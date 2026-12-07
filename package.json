@@ -9,10 +9,10 @@
     "node": ">=26.13.0 <27"
   },
   "scripts": {
-    "dev": "node scripts/build-icon-index.ts && node scripts/build-public-js.ts && node scripts/build-blood-guide.ts && nuxt dev",
-    "build": "node scripts/build-icon-index.ts && node scripts/build-public-js.ts && node scripts/build-blood-guide.ts && nuxt build",
+    "dev": "node scripts/build-icon-index.ts && node scripts/build-public-js.ts && node scripts/build-blood-guide.ts --partial && nuxt dev",
+    "build": "node scripts/build-icon-index.ts && node scripts/build-public-js.ts && node scripts/build-blood-guide.ts --partial && nuxt build",
     "start": "node .output/server/index.mjs",
-    "postinstall": "nuxt prepare && node scripts/build-icon-index.ts && node scripts/build-public-js.ts && node scripts/build-blood-guide.ts",
+    "postinstall": "nuxt prepare && node scripts/build-icon-index.ts && node scripts/build-public-js.ts && node scripts/build-blood-guide.ts --partial",
     "lint": "eslint . && prettier --check . && node scripts/check-text.mjs",
     "format": "prettier --write . && eslint . --fix",
     "typecheck": "nuxt typecheck",

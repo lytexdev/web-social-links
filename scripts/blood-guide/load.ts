@@ -9,12 +9,14 @@ import {
   categorySchema,
   chapterSchema,
   glossarySchema,
+  indexEntrySchema,
   markerSchema,
   sourceSchema,
   type BloodGuide,
   type Category,
   type Chapter,
   type GlossaryEntry,
+  type IndexEntry,
   type Marker,
   type MarkerInput,
   type Source,
@@ -180,12 +182,27 @@ function checkMarker(
   if (marker.lastReviewed > context.today) add('lastReviewed lies in the future')
 }
 
-export function loadBloodGuide(dir: string, options: { today: string }): LoadResult {
+function parseSources(folder: string, problems: Problem[]) {
+  if (!existsSync(folder)) {
+    problems.push({ file: folder, message: 'missing' })
+    return []
+  }
+  return readdirSync(folder)
+    .filter((name) => name.endsWith('.yaml'))
+    .sort()
+    .flatMap((name) => parseList(join(folder, name), sourceSchema, problems))
+}
+
+export function loadBloodGuide(
+  dir: string,
+  options: { today: string; partial?: boolean },
+): LoadResult {
   const problems: Problem[] = []
   const checks: OpenCheck[] = []
 
   const categoryEntries = parseList(join(dir, 'categories.yaml'), categorySchema, problems)
-  const sourceEntries = parseList(join(dir, 'sources.yaml'), sourceSchema, problems)
+  const indexEntries = parseList(join(dir, 'index.yaml'), indexEntrySchema, problems)
+  const sourceEntries = parseSources(join(dir, 'sources'), problems)
   const glossaryEntries = parseList(join(dir, 'glossary.yaml'), glossarySchema, problems)
   const markerEntries = parseFolder(join(dir, 'markers'), markerSchema, problems)
   const chapterEntries = parseFolder(join(dir, 'chapters'), chapterSchema, problems)
@@ -210,7 +227,36 @@ export function loadBloodGuide(dir: string, options: { today: string }): LoadRes
     if (slugs.has(value.slug)) problems.push({ file, message: `duplicate slug ${value.slug}` })
     slugs.add(value.slug)
   }
-  const markerSlugs = new Set(markerEntries.map((entry) => entry.value.slug))
+  const index: IndexEntry[] = indexEntries.map((entry) => entry.value)
+  const planned = new Map<string, IndexEntry>()
+  for (const entry of index) {
+    if (planned.has(entry.slug)) {
+      problems.push({ file: 'index.yaml', message: `duplicate slug ${entry.slug}` })
+    }
+    planned.set(entry.slug, entry)
+  }
+  const markerSlugs = new Set(
+    index.filter((entry) => entry.kind === 'marker').map((entry) => entry.slug),
+  )
+  const written = new Map<string, { kind: 'marker' | 'chapter'; category: string }>()
+  for (const { value } of markerEntries)
+    written.set(value.slug, { kind: 'marker', category: value.category })
+  for (const { value } of chapterEntries)
+    written.set(value.slug, { kind: 'chapter', category: value.category })
+  for (const [slug, entry] of written) {
+    const plan = planned.get(slug)
+    if (!plan) problems.push({ file: 'index.yaml', message: `${slug} is not listed` })
+    else if (plan.kind !== entry.kind || plan.category !== entry.category) {
+      problems.push({ file: 'index.yaml', message: `${slug} differs in kind or category` })
+    }
+  }
+  if (!options.partial) {
+    for (const entry of index) {
+      if (!written.has(entry.slug)) {
+        problems.push({ file: 'index.yaml', message: `${entry.slug} has no content file` })
+      }
+    }
+  }
 
   checkConversions(registry, problems, checks)
 
@@ -243,16 +289,21 @@ export function loadBloodGuide(dir: string, options: { today: string }): LoadRes
     return value
   })
 
+  const known = new Set([...planned.keys(), ...glossaryEntries.map((entry) => entry.value.slug)])
   const glossary: GlossaryEntry[] = glossaryEntries.map(({ value, file }) => {
     for (const slug of value.related) {
-      if (!slugs.has(slug)) problems.push({ file, message: `related: unknown entry ${slug}` })
+      if (!known.has(slug)) problems.push({ file, message: `related: unknown entry ${slug}` })
     }
     return value
   })
+  const order = new Map(index.map((entry, position) => [entry.slug, position]))
+  markers.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0))
+  chapters.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0))
 
   return {
     guide: {
       categories,
+      index,
       markers,
       chapters,
       sources: [...registry.values()],

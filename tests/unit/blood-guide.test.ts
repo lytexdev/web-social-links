@@ -54,12 +54,25 @@ const folders: string[] = []
 function guideWith(
   markers: Array<Record<string, unknown>>,
   chapters: Array<Record<string, unknown>> = [],
+  partial = true,
 ) {
   const dir = mkdtempSync(join(tmpdir(), 'blood-guide-'))
   folders.push(dir)
-  for (const name of ['categories.yaml', 'sources.yaml', 'glossary.yaml']) {
-    cpSync(join(CONTENT, name), join(dir, name))
+  for (const name of ['categories.yaml', 'sources', 'glossary.yaml']) {
+    cpSync(join(CONTENT, name), join(dir, name), { recursive: true })
   }
+  writeFileSync(
+    join(dir, 'index.yaml'),
+    stringify([
+      { slug: 'testmarker', kind: 'marker', category: 'glukose', title: 'Testmarker' },
+      {
+        slug: 'kleines-blutbild',
+        kind: 'chapter',
+        category: 'blutbild',
+        title: 'Kleines Blutbild',
+      },
+    ]),
+  )
   mkdirSync(join(dir, 'markers'))
   mkdirSync(join(dir, 'chapters'))
   for (const entry of markers) {
@@ -71,7 +84,7 @@ function guideWith(
   for (const entry of chapters) {
     writeFileSync(join(dir, 'chapters', `${String(entry.slug)}.yaml`), stringify(entry))
   }
-  return loadBloodGuide(dir, { today: TODAY })
+  return loadBloodGuide(dir, { today: TODAY, partial })
 }
 
 function messages(result: ReturnType<typeof loadBloodGuide>): string {
@@ -84,9 +97,18 @@ afterEach(() => {
 
 describe('blood guide content', () => {
   it('loads the repository content without problems', () => {
-    const result = loadBloodGuide(CONTENT, { today: TODAY })
+    const result = loadBloodGuide(CONTENT, { today: TODAY, partial: true })
     expect(messages(result)).toBe('')
     expect(result.guide.categories).toHaveLength(15)
+  })
+
+  it('requires every content file in the index and every index entry as a file', () => {
+    const strict = messages(guideWith([marker()], [], false))
+    expect(strict).toMatch(/kleines-blutbild has no content file/)
+    const unlisted = messages(guideWith([marker({ slug: 'fremd', fileName: 'fremd' })]))
+    expect(unlisted).toMatch(/fremd is not listed/)
+    const moved = messages(guideWith([marker({ category: 'lipide' })]))
+    expect(moved).toMatch(/differs in kind or category/)
   })
 
   it('accepts a complete marker and resolves its units from the conversion table', () => {

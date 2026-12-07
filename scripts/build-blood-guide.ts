@@ -7,7 +7,8 @@ const source = join(root, 'content', 'guides', 'blutwerte')
 const outDir = join(root, 'server', 'assets', 'guides')
 const today = new Date().toISOString().slice(0, 10)
 
-const { guide, problems, checks } = loadBloodGuide(source, { today })
+const partial = process.argv.includes('--partial')
+const { guide, problems, checks } = loadBloodGuide(source, { today, partial })
 
 if (problems.length > 0) {
   for (const problem of problems) {

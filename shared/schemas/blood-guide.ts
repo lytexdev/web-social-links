@@ -278,6 +278,15 @@ export const categorySchema = z
   })
   .strict()
 
+export const indexEntrySchema = z
+  .object({
+    slug,
+    kind: z.enum(['marker', 'chapter']),
+    category: z.enum(CATEGORY_IDS),
+    title: prose,
+  })
+  .strict()
+
 export const glossarySchema = z
   .object({
     slug,
@@ -297,6 +306,7 @@ export type MarkerInput = z.output<typeof markerSchema>
 export type Chapter = z.output<typeof chapterSchema>
 export type Category = z.output<typeof categorySchema>
 export type GlossaryEntry = z.output<typeof glossarySchema>
+export type IndexEntry = z.output<typeof indexEntrySchema>
 export type VerifyEntry = z.output<typeof verifySchema>
 
 export type Marker = Omit<MarkerInput, 'conversion' | 'units'> & {
@@ -306,6 +316,7 @@ export type Marker = Omit<MarkerInput, 'conversion' | 'units'> & {
 
 export interface BloodGuide {
   categories: Category[]
+  index: IndexEntry[]
   markers: Marker[]
   chapters: Chapter[]
   sources: Source[]
