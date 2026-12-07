@@ -1,0 +1,38 @@
+- id: pubchem
+  type: Referenzdaten
+  citation: National Center for Biotechnology Information. PubChem Compound Database, molare Massen der Analyten
+  url: https://pubchem.ncbi.nlm.nih.gov/
+- id: si-brochure
+  type: Referenzdaten
+  citation: Bureau International des Poids et Mesures. The International System of Units (SI), 9. Auflage, 2019
+  url: https://www.bipm.org/en/publications/si-brochure
+- id: hoelzel-2004
+  type: Referenzdaten
+  citation: Hoelzel W, Weykamp C, Jeppsson JO, et al. IFCC reference system for measurement of hemoglobin A1c in human blood and the national standardization schemes in the United States, Japan, and Sweden. Clin Chem 2004;50(1):166-174
+  doi: 10.1373/clinchem.2003.024802
+  pmid: '14709644'
+- id: nathan-2008
+  type: Kohorte
+  citation: Nathan DM, Kuenen J, Borg R, et al. Translating the A1C assay into estimated average glucose values. Diabetes Care 2008;31(8):1473-1478
+  doi: 10.2337/dc08-0545
+  pmid: '18540046'
+- id: miller-2009
+  type: Referenzdaten
+  citation: Miller WG, Thienpont LM, Van Uytfanghe K, et al. Toward standardization of insulin immunoassays. Clin Chem 2009;55(5):1011-1018
+  doi: 10.1373/clinchem.2008.118380
+  pmid: '19325009'
+- id: knopp-2019
+  type: Review
+  citation: Knopp JL, Holder-Pearson L, Chase JG. Insulin Units and Conversion Factors. J Diabetes Sci Technol 2019;13(3):597-600
+  doi: 10.1177/1932296818805074
+  pmid: '30318910'
+- id: clemmons-2011
+  type: Leitlinie
+  citation: Clemmons DR. Consensus statement on the standardization and evaluation of growth hormone and insulin-like growth factor assays. Clin Chem 2011;57(4):555-559
+  doi: 10.1373/clinchem.2010.150631
+  pmid: '21285256'
+- id: kronenberg-2022
+  type: Leitlinie
+  citation: Kronenberg F, Mora S, Stroes ESG, et al. Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis. A European Atherosclerosis Society consensus statement. Eur Heart J 2022;43(39):3925-3946
+  doi: 10.1093/eurheartj/ehac361
+  pmid: '36036785'

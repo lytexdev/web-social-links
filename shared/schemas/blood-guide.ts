@@ -1,0 +1,313 @@
+import { z } from 'zod'
+
+export const EVIDENCE_GRADES = ['A', 'B', 'C', 'D'] as const
+export const CATEGORY_IDS = [
+  'methodik',
+  'blutbild',
+  'entzuendung',
+  'glukose',
+  'lipide',
+  'vitamine',
+  'leber',
+  'muskel',
+  'niere',
+  'elektrolyte',
+  'schilddruese',
+  'eisen',
+  'hormone',
+  'herz',
+  'sonstiges',
+] as const
+export const MATRICES = [
+  'Serum',
+  'Plasma',
+  'Vollblut',
+  'Erythrozyten',
+  'Urin',
+  'berechnet',
+  'Abstrich',
+] as const
+export const UNIT_SYSTEMS = ['konventionell', 'SI'] as const
+export const RANGE_TYPES = ['referenz', 'optimal', 'klinische-schwelle', 'risiko'] as const
+export const SEXES = ['m', 'f', 'all'] as const
+export const CYCLE_PHASES = [
+  'follikulaer',
+  'ovulatorisch',
+  'luteal',
+  'postmenopausal',
+  'schwangerschaft',
+] as const
+export const FREQUENCIES = ['häufig', 'gelegentlich', 'selten'] as const
+export const FASTING = ['zwingend', 'empfohlen', 'irrelevant'] as const
+export const CAPILLARY = ['gut', 'eingeschränkt', 'ungeeignet', 'unklar'] as const
+export const SOURCE_TYPES = [
+  'Leitlinie',
+  'Meta-Analyse',
+  'RCT',
+  'Kohorte',
+  'Review',
+  'Mechanistisch',
+  'Lehrbuch',
+  'Referenzdaten',
+] as const
+export const OUTCOME_SOURCE_TYPES: ReadonlySet<string> = new Set([
+  'Leitlinie',
+  'Meta-Analyse',
+  'RCT',
+  'Kohorte',
+])
+export const TAGS = ['kraftsport', 'trt-ped', 'frauen-hormone', 'longevity'] as const
+export const CALCULATOR_IDS = [
+  'homa',
+  'free-testosterone',
+  'fai',
+  'egfr',
+  'ldl',
+  'non-hdl',
+  'tsat',
+  'calcium-corrected',
+  'de-ritis',
+  'r-ratio',
+  'nlr',
+  'apob-apoa1',
+  'tg-hdl',
+  'urea-creatinine',
+  'eag',
+  'psa-5ari',
+  'units',
+] as const
+export const CHAPTER_KINDS = ['methodik', 'uebersicht'] as const
+
+const BANNED_PHRASES = [
+  'sprich mit deinem arzt',
+  'sprechen sie mit ihrem arzt',
+  'frag deinen arzt',
+  'konsultiere',
+  'konsultieren sie',
+  'keine panik',
+]
+
+export const SLUG = /^[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?$/
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
+
+function styled(schema: z.ZodString) {
+  return schema.superRefine((value, ctx) => {
+    const lowered = value.toLowerCase()
+    for (const phrase of BANNED_PHRASES) {
+      if (lowered.includes(phrase)) ctx.addIssue({ code: 'custom', message: `phrase: ${phrase}` })
+    }
+  })
+}
+
+export const prose = styled(z.string().trim().min(1))
+export const listItem = styled(z.string().trim().min(1)).refine((value) => !value.endsWith('.'), {
+  message: 'list item ends with a period',
+})
+const slug = z.string().regex(SLUG)
+const isoDate = z.string().regex(ISO_DATE)
+
+export const sourceSchema = z
+  .object({
+    id: slug,
+    citation: prose,
+    doi: z
+      .string()
+      .regex(/^10\.\d{4,9}\/\S+$/)
+      .optional(),
+    pmid: z
+      .string()
+      .regex(/^\d{1,9}$/)
+      .optional(),
+    url: z.url({ protocol: /^https$/ }).optional(),
+    type: z.enum(SOURCE_TYPES),
+  })
+  .strict()
+  .refine((value) => value.doi || value.pmid || value.url, {
+    message: 'source needs a doi, pmid or url',
+  })
+
+export const unitSchema = z
+  .object({
+    symbol: z.string().trim().min(1).max(24),
+    system: z.enum(UNIT_SYSTEMS),
+    factorToBase: z.number().positive().nullable(),
+    offsetToBase: z.number().optional(),
+    conversionNote: prose.optional(),
+  })
+  .strict()
+
+export const rangeSchema = z
+  .object({
+    sex: z.enum(SEXES),
+    ageMin: z.number().int().min(0).max(120).optional(),
+    ageMax: z.number().int().min(0).max(120).optional(),
+    cyclePhase: z.enum(CYCLE_PHASES).optional(),
+    condition: prose.optional(),
+    low: z.number().optional(),
+    high: z.number().optional(),
+    unit: z.string().trim().min(1),
+    type: z.enum(RANGE_TYPES),
+    label: prose,
+    basis: prose.optional(),
+    evidence: z.enum(EVIDENCE_GRADES),
+    sourceIds: z.array(slug).min(1),
+  })
+  .strict()
+  .refine((value) => value.low !== undefined || value.high !== undefined, {
+    message: 'range needs low or high',
+  })
+  .refine(
+    (value) => value.low === undefined || value.high === undefined || value.low <= value.high,
+    {
+      message: 'low above high',
+    },
+  )
+  .refine(
+    (value) =>
+      value.ageMin === undefined || value.ageMax === undefined || value.ageMin <= value.ageMax,
+    { message: 'ageMin above ageMax' },
+  )
+  .refine((value) => value.type !== 'optimal' || value.basis, {
+    message: 'an optimal range states its basis',
+  })
+  .refine((value) => !value.cyclePhase || value.sex === 'f', {
+    message: 'cycle phase only applies to sex f',
+  })
+
+export const causeSchema = z
+  .object({
+    text: listItem,
+    mechanism: prose.optional(),
+    frequency: z.enum(FREQUENCIES).optional(),
+  })
+  .strict()
+
+export const verifySchema = z
+  .object({
+    field: z.string().trim().min(1).max(80),
+    note: prose,
+  })
+  .strict()
+
+export const faqSchema = z.object({ question: prose, answer: prose }).strict()
+
+export const markerSchema = z
+  .object({
+    slug,
+    name: prose,
+    abbreviations: z.array(z.string().trim().min(1).max(24)),
+    synonyms: z.array(z.string().trim().min(1).max(60)),
+    englishName: prose,
+    category: z.enum(CATEGORY_IDS),
+    matrix: z.enum(MATRICES),
+    tube: prose.optional(),
+    conversion: slug.optional(),
+    units: z.array(unitSchema).min(1).optional(),
+    ranges: z.array(rangeSchema),
+    summary: prose,
+    metaDescription: prose.pipe(z.string().max(160)),
+    physiology: prose,
+    mechanism: prose,
+    halfLife: prose.optional(),
+    highCauses: z.array(causeSchema),
+    lowCauses: z.array(causeSchema),
+    preanalytics: z
+      .object({
+        fasting: z.enum(FASTING),
+        timeOfDay: prose.optional(),
+        trainingPause: prose.optional(),
+        interferences: z.array(listItem),
+      })
+      .strict(),
+    confounders: z.array(listItem),
+    pedTrtContext: prose.optional(),
+    capillary: z
+      .object({
+        fingerprick: z.enum(CAPILLARY),
+        tasso: z.enum(CAPILLARY),
+        note: prose,
+      })
+      .strict(),
+    clusterWith: z.array(slug),
+    calculators: z.array(z.enum(CALCULATOR_IDS)).optional(),
+    tags: z.array(z.enum(TAGS)).default([]),
+    pitfalls: z.array(listItem),
+    evidenceSummary: prose,
+    evidence: z.enum(EVIDENCE_GRADES),
+    faq: z.array(faqSchema).default([]),
+    sources: z.array(slug).min(1),
+    lastReviewed: isoDate,
+    verify: z.array(verifySchema).default([]),
+  })
+  .strict()
+  .refine((value) => Boolean(value.conversion) !== Boolean(value.units), {
+    message: 'set either conversion or units',
+  })
+
+export const chapterSectionSchema = z
+  .object({
+    id: slug,
+    title: prose,
+    body: prose,
+  })
+  .strict()
+
+export const chapterSchema = z
+  .object({
+    slug,
+    kind: z.enum(CHAPTER_KINDS),
+    title: prose,
+    category: z.enum(CATEGORY_IDS),
+    summary: prose,
+    metaDescription: prose.pipe(z.string().max(160)),
+    sections: z.array(chapterSectionSchema).min(1),
+    markers: z.array(slug).default([]),
+    evidence: z.enum(EVIDENCE_GRADES).optional(),
+    sources: z.array(slug).default([]),
+    lastReviewed: isoDate,
+    verify: z.array(verifySchema).default([]),
+  })
+  .strict()
+
+export const categorySchema = z
+  .object({
+    id: z.enum(CATEGORY_IDS),
+    title: prose,
+    summary: prose,
+    icon: z.string().regex(/^[a-z0-9-]+$/),
+  })
+  .strict()
+
+export const glossarySchema = z
+  .object({
+    slug,
+    term: prose,
+    definition: prose,
+    related: z.array(slug).default([]),
+  })
+  .strict()
+
+export type EvidenceGrade = (typeof EVIDENCE_GRADES)[number]
+export type CategoryId = (typeof CATEGORY_IDS)[number]
+export type Source = z.output<typeof sourceSchema>
+export type Unit = z.output<typeof unitSchema>
+export type Range = z.output<typeof rangeSchema>
+export type Cause = z.output<typeof causeSchema>
+export type MarkerInput = z.output<typeof markerSchema>
+export type Chapter = z.output<typeof chapterSchema>
+export type Category = z.output<typeof categorySchema>
+export type GlossaryEntry = z.output<typeof glossarySchema>
+export type VerifyEntry = z.output<typeof verifySchema>
+
+export type Marker = Omit<MarkerInput, 'conversion' | 'units'> & {
+  conversion: string | null
+  units: Unit[]
+}
+
+export interface BloodGuide {
+  categories: Category[]
+  markers: Marker[]
+  chapters: Chapter[]
+  sources: Source[]
+  glossary: GlossaryEntry[]
+}

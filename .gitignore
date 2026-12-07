@@ -23,4 +23,5 @@ AGENTS.md
 .DS_Store
 *.tsbuildinfo
 server/assets/icons/
+server/assets/guides/
 public/js/calc/

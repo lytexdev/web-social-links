@@ -1,0 +1,60 @@
+- id: methodik
+  title: Methodik und Testmodalität
+  summary: Matrix, Röhrchen, Entnahmeart und Präanalytik entscheiden darüber, ob ein Wert überhaupt interpretierbar ist
+  icon: test-pipe
+- id: blutbild
+  title: Blutbild
+  summary: Zellzahlen und Erythrozytenindizes aus EDTA-Vollblut, vom kleinen Blutbild bis zur Differenzierung
+  icon: droplet
+- id: entzuendung
+  title: Entzündung
+  summary: Akute-Phase-Reaktion und systemische Inflammation über CRP und IL-6
+  icon: flame
+- id: glukose
+  title: Glukosestoffwechsel und Pankreas
+  summary: Glukose, Insulin, Langzeitmarker und exokrine Pankreasenzyme
+  icon: candy
+- id: lipide
+  title: Lipide und kardiovaskuläres Risiko
+  summary: Cholesterinmasse, Partikelzahl, genetisches Lp(a) und Membranfettsäuren
+  icon: droplet-half-2
+- id: vitamine
+  title: Vitamine und Methylierung
+  summary: Vitamin D, B12, Folat, B6 und Homocystein als funktioneller Endpunkt
+  icon: sun
+- id: leber
+  title: Leber
+  summary: Zellschaden, Cholestase und Syntheseleistung, abgegrenzt gegen Muskel und Hämolyse
+  icon: filter
+- id: muskel
+  title: Muskel und Energiestoffwechsel
+  summary: Creatinkinase und Laktat zwischen Trainingsreiz, Diagnostik und Leistungsdiagnostik
+  icon: barbell
+- id: niere
+  title: Niere
+  summary: Filtrationsmarker, eGFR-Gleichungen, Harnsäure und Albuminurie
+  icon: ripple
+- id: elektrolyte
+  title: Elektrolyte und Mineralien
+  summary: Natrium, Kalium, Magnesium, Kalzium und Chlorid mit ihren präanalytischen Artefakten
+  icon: bolt
+- id: schilddruese
+  title: Schilddrüse
+  summary: TSH, freie Hormone und Deiodierung im Regelkreis
+  icon: butterfly
+- id: eisen
+  title: Eisenstatus
+  summary: Transport, Speicher und Hepcidin als Schalter zwischen Mangel und Entzündung
+  icon: atom
+- id: hormone
+  title: Hormone
+  summary: Gonadenachse, Bindungsproteine, Prolaktin und die GH-IGF-1-Achse
+  icon: gender-bigender
+- id: herz
+  title: Herz
+  summary: Natriuretische Peptide als Wandspannungsmarker
+  icon: heartbeat
+- id: sonstiges
+  title: Sonstiges
+  summary: PSA und das STI-Panel mit Matrix, diagnostischen Fenstern und Bestätigungstests
+  icon: shield-check
