@@ -18,6 +18,7 @@ defineProps<{ model: CalculatorPageModel }>()
       :data-route-labels="JSON.stringify(model.labels.halflife.routes)"
       :data-route-notes="JSON.stringify(model.labels.halflife.routeNotes)"
       :data-spray-label="model.labels.peptide.drawSpray"
+      :data-scale-labels="JSON.stringify(model.labels.peptide.scales)"
       :data-chart-at="model.labels.halflife.chartAt"
       :data-effect-at="model.labels.halflife.effectChartAt"
       :data-material-labels="

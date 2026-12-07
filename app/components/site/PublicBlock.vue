@@ -85,9 +85,6 @@ defineProps<{ block: BlockView; chrome: ChromeModel }>()
         <span aria-hidden="true" class="contents" v-html="chrome.icons.arrow" />
       </a>
     </div>
-    <p v-if="block.href" class="p-sub" hidden :data-code-note="`c-${block.id}`">
-      {{ chrome.text.copyOnOpen }}
-    </p>
     <p class="sr-only" aria-live="polite" :data-copy-status="`c-${block.id}`" />
   </div>
   <aside v-else-if="block.kind === 'notice'" class="p-notice" :data-tone="block.tone">

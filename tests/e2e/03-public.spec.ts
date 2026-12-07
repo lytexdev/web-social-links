@@ -130,7 +130,6 @@ test.describe('public pages', () => {
     const page = await context.newPage()
     await page.goto('/')
     await expect(page.getByRole('button', { name: 'Kopieren' })).toBeHidden()
-    await expect(page.getByText(/Der Code wird beim Öffnen/)).toBeHidden()
     await expect(page.getByText('LYTEX', { exact: true })).toBeVisible()
     await expect(page.locator('a.p-ticket-media')).toBeVisible()
     await context.close()
@@ -144,7 +143,6 @@ test.describe('public pages', () => {
         route.fulfill({ status: 200, contentType: 'text/html', body: '<p>Shop</p>' }),
       )
       await page.goto('/')
-      await expect(page.getByText(/Der Code wird beim Öffnen/)).toBeVisible()
       const media = page.locator('a.p-ticket-media')
       await expect(media.locator('svg')).toBeVisible()
       await media.click()

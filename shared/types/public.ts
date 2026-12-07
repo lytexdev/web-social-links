@@ -96,7 +96,6 @@ export interface PublicText {
   newTab: string
   copy: string
   copied: string
-  copyOnOpen: string
   channels: string
   imprint: string
   privacy: string

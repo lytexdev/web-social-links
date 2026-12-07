@@ -32,7 +32,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - The topic filter on the references page no longer shows a second arrow next to its own one
 - The calculators are called Tools & Rechner, in the admin and on the public overview
-- The nasal spray bottle is drawn narrower and taller
+- The nasal spray bottle is drawn narrower and taller, with a cap and the doses as dots below it
+- The syringe is drawn with a needle, a numbered scale that follows the chosen size and a plunger that moves with the amount, and both drawings stay inside the result box on every width
 
 - The client address comes from `X-Real-IP` set by the reverse proxy; `TRUSTED_PROXIES`, `PROXY_PEER_HEADER`, `APP_PORT`, `PROXY_NETWORK` and `APP_ENCRYPTION_KEY_PREVIOUS` are gone
 - The admin view for traffic origins is now called Origins and short links
@@ -43,6 +44,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Fixed
 
+- The syringe drawing stuck out of the result box next to the amount
+- The scale under the syringe kept the name of the previously chosen syringe while typing
 - Without JavaScript the peptide calculator ignored the switch to the nasal spray and always computed a syringe
 - Publishing could leave out a setting or block edit typed moments earlier
 - A scrollable table could not be reached with the keyboard

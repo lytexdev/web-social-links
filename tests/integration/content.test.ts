@@ -188,8 +188,6 @@ describe('publishing', () => {
       `<a href="/go/${codeBlock.id}" class="p-ticket-media" data-shape="icon" aria-label="Partner" data-code-go="c-${codeBlock.id}">`,
     )
     expect(html).toMatch(media)
-    expect(html).toContain(`data-code-note="c-${codeBlock.id}"`)
-    expect(html).toContain('Der Code wird beim Öffnen des Links kopiert')
     expect(html.match(new RegExp(`data-code-go="c-${codeBlock.id}"`, 'g'))).toHaveLength(2)
   })
 

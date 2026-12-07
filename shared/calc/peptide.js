@@ -15,6 +15,12 @@ export const SYRINGE_SCALES = [
 export const SYRINGE_SIZES = [0.3, 0.5, 1]
 export const ALTERNATIVE_SOLVENTS = [0.5, 1, 2, 3, 5]
 export const SPRAY_DOTS = 12
+export const SYRINGE = { start: 44, span: 234, seal: 6 }
+
+export function syringeFill(fill) {
+  const share = Number.isFinite(fill) ? Math.max(0, Math.min(1, fill)) : 0
+  return Math.round(share * SYRINGE.span)
+}
 
 export function sprayDots(count) {
   return Array.from({ length: SPRAY_DOTS }, (_, index) => {
@@ -32,6 +38,9 @@ export const PEPTIDE_DIGITS = {
   volumeMl: 3,
   units: 1,
   capacityUnits: 0,
+  scaleQuarter: 0,
+  scaleHalf: 0,
+  scaleThree: 0,
   vialMcg: 0,
   dosesPerVial: 1,
   wholeDoses: 0,
@@ -95,6 +104,9 @@ export function computePeptide(raw) {
     volumeMl,
     units,
     capacityUnits,
+    scaleQuarter: capacityUnits * 0.25,
+    scaleHalf: capacityUnits * 0.5,
+    scaleThree: capacityUnits * 0.75,
     vialMcg,
     dosesPerVial,
     wholeDoses,

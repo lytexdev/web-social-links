@@ -3,7 +3,13 @@ import { formatDuration, formatNumber, formatValues } from './calc/format.js'
 import { HALFLIFE_DIGITS, computeHalflife, effectShare } from './calc/halflife.js'
 import { findSubstance } from './calc/substances.js'
 import { createPicker } from './picker.js'
-import { PEPTIDE_DIGITS, computePeptide, sprayDots } from './calc/peptide.js'
+import {
+  PEPTIDE_DIGITS,
+  SYRINGE,
+  computePeptide,
+  sprayDots,
+  syringeFill,
+} from './calc/peptide.js'
 
 const form = document.querySelector('.c-form')
 const page = document.querySelector('[data-calculator]')
@@ -92,7 +98,10 @@ if (form && page) {
       }
     }
     for (const node of page.querySelectorAll('[data-calc-fill]')) {
-      node.setAttribute('width', String(Math.round((result.fill ?? 0) * 240)))
+      node.setAttribute('width', String(syringeFill(result.fill ?? 0)))
+    }
+    for (const node of page.querySelectorAll('[data-calc-seal]')) {
+      node.setAttribute('x', String(SYRINGE.start + syringeFill(result.fill ?? 0)))
     }
     for (const node of page.querySelectorAll('[data-calc-dose]')) {
       node.setAttribute('height', String(Math.max(2, Math.round((result.doseShare ?? 0) * 156))))
@@ -104,6 +113,8 @@ if (form && page) {
       }
       const sprayText = page.querySelector('[data-spray-text]')
       if (sprayText) sprayText.textContent = `${sprayLabel}: ${values.spraysPerDose}`
+      const scaleText = page.querySelector('[data-scale-text]')
+      if (scaleText) scaleText.textContent = scaleLabels[result.input.scale] ?? ''
     }
     for (const redraw of chartDraws) redraw()
     for (const row of page.querySelectorAll('[data-alt]')) {
@@ -123,6 +134,7 @@ if (form && page) {
   }
 
   const sprayLabel = page.getAttribute('data-spray-label') ?? ''
+  const scaleLabels = JSON.parse(page.getAttribute('data-scale-labels') ?? '{}')
   const tools = page.querySelector('[data-tools]')
   const remember = page.querySelector('[data-remember]')
   const copyButton = page.querySelector('[data-copy-url]')

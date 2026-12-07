@@ -1,6 +1,12 @@
 <script setup lang="ts">
 import type { CalculatorPageModel } from '#shared/types/public'
-import { DOSE_UNITS, PEPTIDE_FIELDS, SYRINGE_SCALES } from '#shared/calc/peptide.js'
+import {
+  DOSE_UNITS,
+  PEPTIDE_FIELDS,
+  SYRINGE,
+  SYRINGE_SCALES,
+  syringeFill,
+} from '#shared/calc/peptide.js'
 
 const props = defineProps<{ model: CalculatorPageModel }>()
 const t = computed(() => props.model.labels.peptide)
@@ -8,7 +14,10 @@ const scales = SYRINGE_SCALES as Array<{ key: string; unitsPerMl: number }>
 const doseUnits = DOSE_UNITS as string[]
 type Field = { min: number; max: number; step: number }
 const fields = PEPTIDE_FIELDS as Record<'vial' | 'solvent' | 'dose', Field>
-const ticks = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+const ticks = Array.from({ length: 19 }, (_, index) => index + 1)
+const bar = SYRINGE as { start: number; span: number; seal: number }
+const fillWidth = computed(() => syringeFill(props.model.fill) as number)
+const sealX = computed(() => bar.start + fillWidth.value)
 
 function format(template: string, values: Record<string, string>): string {
   return template.replace(/\{(\w+)\}/g, (_, key: string) => values[key] ?? '')
@@ -154,82 +163,108 @@ function format(template: string, values: Record<string, string>): string {
           <p class="p-notice" data-calc-when="tooSmall" :hidden="!model.flags.tooSmall">
             {{ t.tooSmall }}
           </p>
+          <p class="c-hint" data-calc-when="isSpray" :hidden="!model.flags.isSpray">
+            {{ t.sprayPictureHint }}
+          </p>
         </div>
         <div class="c-headline-art">
           <figure class="c-syringe" data-calc-when="isSyringe" :hidden="model.flags.isSpray">
-            <svg viewBox="0 0 320 60" role="img" :aria-label="`${t.draw}: ${model.values.units}`">
-              <rect x="24" y="16" width="240" height="24" rx="3" class="c-barrel" />
+            <svg viewBox="0 0 316 84" role="img" :aria-label="`${t.draw}: ${model.values.units}`">
+              <line x1="6" y1="40" x2="26" y2="40" class="c-needle" />
+              <polygon points="26,34 44,29 44,51 26,46" class="c-hub" />
+              <rect x="50" y="37" width="246" height="6" rx="3" class="c-rod" />
+              <rect x="44" y="24" width="240" height="32" rx="4" class="c-barrel" />
               <rect
-                x="24"
-                y="16"
-                :width="Math.round(model.fill * 240)"
-                height="24"
-                rx="3"
+                x="44"
+                y="24"
+                :width="fillWidth"
+                height="32"
+                rx="4"
                 class="c-fill"
                 data-calc-fill
               />
               <line
                 v-for="tick in ticks"
                 :key="tick"
-                :x1="24 + tick * 24"
-                y1="16"
-                :x2="24 + tick * 24"
-                :y2="tick === 5 ? 40 : 26"
-                class="c-tick"
+                :x1="44 + tick * 12"
+                :y1="tick % 5 === 0 ? 13 : 17"
+                :x2="44 + tick * 12"
+                y2="24"
+                :class="tick % 5 === 0 ? 'c-tick c-tick-major' : 'c-tick'"
               />
-              <rect x="264" y="20" width="26" height="16" rx="2" class="c-barrel" />
-              <rect x="290" y="24" width="22" height="8" rx="2" class="c-barrel" />
-              <rect x="8" y="26" width="16" height="4" rx="2" class="c-barrel" />
-              <text x="24" y="56" class="c-scale-text">0</text>
-              <text x="264" y="56" text-anchor="end" class="c-scale-text" data-calc="capacityUnits">
+              <rect :x="sealX" y="21" width="6" height="38" rx="2" class="c-seal" data-calc-seal />
+              <rect x="284" y="16" width="7" height="48" rx="2" class="c-barrel" />
+              <rect x="296" y="26" width="9" height="28" rx="3" class="c-barrel" />
+              <text x="44" y="76" class="c-scale-text">0</text>
+              <text
+                x="104"
+                y="76"
+                text-anchor="middle"
+                class="c-scale-text"
+                data-calc="scaleQuarter"
+              >
+                {{ model.values.scaleQuarter }}
+              </text>
+              <text x="164" y="76" text-anchor="middle" class="c-scale-text" data-calc="scaleHalf">
+                {{ model.values.scaleHalf }}
+              </text>
+              <text x="224" y="76" text-anchor="middle" class="c-scale-text" data-calc="scaleThree">
+                {{ model.values.scaleThree }}
+              </text>
+              <text x="284" y="76" text-anchor="end" class="c-scale-text" data-calc="capacityUnits">
                 {{ model.values.capacityUnits }}
               </text>
             </svg>
-            <figcaption class="c-hint">{{ t.scales[model.form.scale ?? 'u100'] }}</figcaption>
+            <figcaption class="c-hint" data-scale-text>
+              {{ t.scales[model.form.scale ?? 'u100'] }}
+            </figcaption>
           </figure>
 
           <figure class="c-spray" data-calc-when="isSpray" :hidden="!model.flags.isSpray">
-            <svg viewBox="0 0 190 264" role="img" :aria-label="t.sprayPicture">
+            <svg viewBox="0 0 190 276" role="img" :aria-label="t.sprayPicture">
               <g class="c-plume" data-plume>
-                <circle cx="70" cy="20" r="3.5" />
-                <circle cx="56" cy="13" r="2.5" />
-                <circle cx="84" cy="13" r="2.5" />
-                <circle cx="70" cy="5" r="2" />
+                <circle cx="70" cy="18" r="3.5" />
+                <circle cx="56" cy="11" r="2.5" />
+                <circle cx="84" cy="11" r="2.5" />
+                <circle cx="70" cy="4" r="2" />
               </g>
-              <rect x="62" y="28" width="16" height="22" rx="2" class="c-barrel" />
-              <rect x="54" y="50" width="32" height="14" rx="3" class="c-barrel" />
-              <rect x="46" y="64" width="48" height="188" rx="14" class="c-barrel" />
-              <rect x="52" y="88" width="36" height="156" rx="9" class="c-liquid" />
+              <rect x="64" y="26" width="12" height="12" rx="2" class="c-barrel" />
+              <rect x="57" y="38" width="26" height="26" rx="4" class="c-barrel" />
+              <line x1="65" y1="44" x2="65" y2="58" class="c-ridge" />
+              <line x1="75" y1="44" x2="75" y2="58" class="c-ridge" />
+              <rect x="52" y="64" width="36" height="14" rx="3" class="c-barrel" />
+              <rect x="46" y="78" width="48" height="186" rx="14" class="c-barrel" />
+              <rect x="52" y="100" width="36" height="156" rx="9" class="c-liquid" />
               <rect
                 x="52"
-                y="88"
+                y="100"
                 width="36"
                 :height="Math.max(2, Math.round(model.doseShare * 156))"
                 rx="6"
                 class="c-dose-slice"
                 data-calc-dose
               />
-              <line x1="90" y1="96" x2="100" y2="96" class="c-tick" />
-              <line x1="96" y1="212" x2="100" y2="212" class="c-tick" />
-              <text x="104" y="100" class="c-scale-text">{{ t.sprayDose }}</text>
-              <text x="104" y="216" class="c-scale-text">{{ t.sprayVial }}</text>
+              <line x1="90" y1="110" x2="102" y2="110" class="c-lead" />
+              <line x1="90" y1="226" x2="102" y2="226" class="c-lead" />
+              <text x="106" y="114" class="c-scale-text">{{ t.sprayDose }}</text>
+              <text x="106" y="230" class="c-scale-text">{{ t.sprayVial }}</text>
             </svg>
-            <figcaption class="c-hint">{{ t.sprayPictureHint }}</figcaption>
+            <figcaption>
+              <span class="c-dots">
+                <span class="sr-only" data-spray-text
+                  >{{ t.drawSpray }}: {{ model.values.spraysPerDose }}</span
+                >
+                <span
+                  v-for="(level, index) in model.sprayDots"
+                  :key="index"
+                  class="c-dot-spray"
+                  :data-level="level"
+                  :data-dot="index"
+                  aria-hidden="true"
+                />
+              </span>
+            </figcaption>
           </figure>
-
-          <p class="c-dots" data-calc-when="isSpray" :hidden="!model.flags.isSpray">
-            <span class="sr-only" data-spray-text
-              >{{ t.drawSpray }}: {{ model.values.spraysPerDose }}</span
-            >
-            <span
-              v-for="(level, index) in model.sprayDots"
-              :key="index"
-              class="c-dot-spray"
-              :data-level="level"
-              :data-dot="index"
-              aria-hidden="true"
-            />
-          </p>
         </div>
       </div>
 

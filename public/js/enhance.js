@@ -21,8 +21,6 @@ document.querySelectorAll('[data-code-go]').forEach((link) => {
   const id = link.getAttribute('data-code-go')
   const source = document.getElementById(id)
   if (!source || !navigator.clipboard) return
-  const note = document.querySelector(`[data-code-note="${id}"]`)
-  if (note) note.hidden = false
   link.addEventListener('click', (event) => {
     if (event.defaultPrevented || event.button !== 0) return
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
