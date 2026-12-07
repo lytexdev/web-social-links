@@ -130,7 +130,7 @@ describe('references pages', () => {
   it('list, search and filter the entries without cookies or inline scripts', async () => {
     const index = await page('/quellen')
     expect(index.headers['set-cookie']).toBeUndefined()
-    expect(index.headers['x-robots-tag']).toContain('noindex')
+    expect(index.headers['x-robots-tag']).toBe('index, follow, max-image-preview:large')
     expect(String(index.headers['content-security-policy'])).not.toContain('unsafe-inline')
     expect(index.text).toContain('<h1 class="p-name r-heading">Quellenangaben</h1>')
     expect(index.text).toContain('href="/quellen/schlaf-grundlagen"')

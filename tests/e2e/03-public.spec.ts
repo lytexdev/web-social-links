@@ -85,11 +85,13 @@ test.describe('public pages', () => {
       )
       for (const entry of headers)
         expect(entry.robots, entry.url).toBe(
-          'noindex, nofollow, noarchive, nosnippet, noimageindex',
+          entry.url.split('?')[0] === `${origin}${route}`
+            ? 'index, follow, max-image-preview:large'
+            : 'noindex, nofollow, noarchive, nosnippet, noimageindex',
         )
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
         'content',
-        'noindex, nofollow',
+        'index, follow, max-image-preview:large',
       )
       const scripts = await page
         .locator('script')

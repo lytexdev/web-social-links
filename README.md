@@ -6,7 +6,7 @@ A self-hosted link-in-bio page with an admin CMS, cookieless server-side analyti
 | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
 | ![Public page in the dark datasheet preset on a phone](.github/screenshots/public-dark-mobile.png) | ![Public page in the light paper preset on a phone](.github/screenshots/public-light-mobile.png) | ![Admin editor with block list and live preview](.github/screenshots/admin-editor.png) |
 
-The public page is plain server-rendered HTML and CSS: no framework JavaScript, no cookies, no requests to other origins, `noindex` everywhere. Content is edited as a draft in the admin and published as numbered revisions.
+The public page is plain server-rendered HTML and CSS: no framework JavaScript, no cookies, no requests to other origins. Public pages may be indexed by search engines unless Settings turns this off; the admin, the preview, redirects, media and error pages always send `noindex`. Content is edited as a draft in the admin and published as numbered revisions.
 
 ## Quick start
 

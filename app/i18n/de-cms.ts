@@ -529,9 +529,9 @@ export const deCms = {
     navAdd: 'Button hinzufügen',
     navRemove: 'Entfernen',
     aiCrawlers: 'Gesperrte KI-Crawler',
-    aiCrawlersHint:
-      'Ein User-Agent pro Zeile. Suchmaschinen bleiben erlaubt, damit sie noindex sehen.',
+    aiCrawlersHint: 'Ein User-Agent pro Zeile. Suchmaschinen bleiben erlaubt.',
     animatedImages: 'Animierte GIF und WebP behalten',
+    indexing: 'Öffentliche Seiten von Suchmaschinen indexieren lassen',
     legal: 'Rechtliches',
     impressum: 'Impressum',
     privacy: 'Datenschutz',

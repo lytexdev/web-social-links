@@ -26,13 +26,16 @@ async function preview(event: H3Event): Promise<void> {
     ? snapshotForRevision(revision)
     : (await buildSnapshot('preview')).snapshot
   if (!snapshot) throw createError({ statusCode: 404, statusMessage: 'Not Found' })
-  event.context.publicModel = buildPageModel(snapshot, {
-    source,
-    now: Date.now(),
-    origin: useEnv().publicOrigin,
-    path: '/',
-    preview: true,
-  })
+  event.context.publicModel = {
+    ...buildPageModel(snapshot, {
+      source,
+      now: Date.now(),
+      origin: useEnv().publicOrigin,
+      path: '/',
+      preview: true,
+    }),
+    indexable: false,
+  }
 }
 
 export default defineEventHandler(async (event) => {

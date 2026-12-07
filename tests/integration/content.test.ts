@@ -158,7 +158,8 @@ describe('publishing', () => {
     expect(page.headers['set-cookie']).toBeUndefined()
     expect(page.headers['cache-control']).toBe('no-cache')
     const html = page.text
-    expect(html).toContain('<meta name="robots" content="noindex, nofollow">')
+    expect(html).toContain('<meta name="robots" content="index, follow, max-image-preview:large">')
+    expect(html).toMatch(/<link rel="canonical" href="[^"]+\/">/)
     expect(html).toContain('Erika Musterfrau')
     expect(html).toMatch(new RegExp(`href="/go/${affiliateLink.id}"`))
     expect(html).toContain('>Anzeige<')
@@ -173,9 +174,7 @@ describe('publishing', () => {
     const csp = String(page.headers['content-security-policy'])
     expect(csp).not.toMatch(/unsafe-(inline|eval)/)
     expect(csp).toMatch(/style-src 'self' 'sha256-/)
-    expect(page.headers['x-robots-tag']).toBe(
-      'noindex, nofollow, noarchive, nosnippet, noimageindex',
-    )
+    expect(page.headers['x-robots-tag']).toBe('index, follow, max-image-preview:large')
   })
 
   it('links the discount code media and copies the code before the link opens', async () => {
@@ -198,6 +197,7 @@ describe('publishing', () => {
     })
     expect(page.status).toBe(200)
     expect(page.text).toContain(`/go/${affiliateLink.id}?s=instagram`)
+    expect(page.text).toContain(`<link rel="canonical" href="${server.origin}/">`)
   })
 
   it('redirects published links, appends UTM and refuses hidden or scheduled ones', async () => {
@@ -505,5 +505,30 @@ describe('meta routes', () => {
     expect(security.text).toMatch(/Expires: \d{4}-\d{2}-\d{2}T/)
     const health = await rawRequest(server, '/healthz', { ip: '203.0.113.31' })
     expect(health.text).toBe('ok')
+  })
+})
+
+describe('indexing', () => {
+  it('keeps errors and the preview out of the index and honours the switch', async () => {
+    const missing = await rawRequest(server, '/does-not-exist', { ip: '203.0.113.6' })
+    expect(missing.status).toBe(404)
+    expect(missing.headers['x-robots-tag']).toBe(
+      'noindex, nofollow, noarchive, nosnippet, noimageindex',
+    )
+    const preview = await admin.send('/admin/preview')
+    expect(preview.headers['x-robots-tag']).toBe(
+      'noindex, nofollow, noarchive, nosnippet, noimageindex',
+    )
+    expect(preview.text).toContain('<meta name="robots" content="noindex, nofollow">')
+    await admin.send('/api/admin/settings/site', { method: 'PUT', body: { indexing: false } })
+    await admin.send('/api/admin/publish', { body: { note: '' } })
+    const hidden = await rawRequest(server, '/', { ip: '203.0.113.6' })
+    expect(hidden.headers['x-robots-tag']).toBe(
+      'noindex, nofollow, noarchive, nosnippet, noimageindex',
+    )
+    expect(hidden.text).toContain('<meta name="robots" content="noindex, nofollow">')
+    expect(hidden.text).not.toContain('rel="canonical"')
+    await admin.send('/api/admin/settings/site', { method: 'PUT', body: { indexing: true } })
+    await admin.send('/api/admin/publish', { body: { note: '' } })
   })
 })

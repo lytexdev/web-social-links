@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { PublicModel } from '#shared/types/public'
+import { INDEX_META } from '#shared/constants/routing'
 
 const event = useRequestEvent()
 const model = event?.context.publicModel as PublicModel | undefined
@@ -7,7 +8,7 @@ if (!model) throw createError({ statusCode: 404, statusMessage: 'Not Found', fat
 
 const meta = [
   { name: 'description', content: model.description },
-  { name: 'robots', content: 'noindex, nofollow' },
+  { name: 'robots', content: model.indexable ? INDEX_META : 'noindex, nofollow' },
   { property: 'og:type', content: 'website' },
   { property: 'og:title', content: model.title },
   { property: 'og:description', content: model.description },
@@ -30,7 +31,10 @@ useHead({
   htmlAttrs: { lang: model.lang },
   bodyAttrs: { class: 'p-body', 'data-bg': model.background, 'data-rows': model.rowStyle },
   meta,
-  link: model.favicon ? [{ rel: 'icon', href: model.favicon, type: 'image/webp' }] : [],
+  link: [
+    ...(model.indexable ? [{ rel: 'canonical' as const, href: model.canonical }] : []),
+    ...(model.favicon ? [{ rel: 'icon' as const, href: model.favicon, type: 'image/webp' }] : []),
+  ],
   style: [{ key: 'theme', innerHTML: model.themeCss }],
 })
 </script>

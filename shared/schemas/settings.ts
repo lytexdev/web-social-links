@@ -89,6 +89,7 @@ export const siteSchema = z.object({
   lang: z.enum(['de', 'en']).default('de'),
   aiCrawlers: z.array(text(64)).max(60).default(DEFAULT_AI_CRAWLERS),
   animatedImages: z.boolean().default(false),
+  indexing: z.boolean().default(true),
   nav: z
     .array(z.object({ id: idField, label: text(40), href: internalPath, icon: iconField }))
     .max(6)

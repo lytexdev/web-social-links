@@ -298,6 +298,15 @@ async function setLanguage(value: 'de' | 'en'): Promise<void> {
         />
         {{ t.settings.animatedImages }}
       </label>
+      <label class="flex items-center gap-3 text-sm">
+        <input
+          v-model="settings.site.indexing"
+          type="checkbox"
+          class="a-check"
+          @change="store.queue('site', 0)"
+        />
+        {{ t.settings.indexing }}
+      </label>
     </section>
 
     <section class="a-section mt-8 grid gap-4" aria-labelledby="set-legal">

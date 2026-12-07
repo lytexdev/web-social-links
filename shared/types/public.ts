@@ -115,6 +115,7 @@ export interface ChromeModel {
   title: string
   description: string
   canonical: string
+  indexable: boolean
   ogImage: string | null
   themeCss: string
   favicon: string | null

@@ -1,3 +1,5 @@
+import type { PublicModel } from '../../shared/types/public'
+import { INDEX_META } from '../../shared/constants/routing'
 import { buildDocumentCsp } from '../utils/csp'
 import { routeKind } from '../utils/route-kind'
 
@@ -13,6 +15,9 @@ export default defineNitroPlugin((nitroApp) => {
       embeds: admin && !preview,
     })
     response.headers['x-frame-options'] = preview ? 'SAMEORIGIN' : 'DENY'
+    const model = event.context.publicModel as PublicModel | undefined
+    if (!admin && model?.indexable && (response.statusCode ?? 200) === 200)
+      response.headers['x-robots-tag'] = INDEX_META
     if (admin) response.headers['cache-control'] = 'no-store'
     else response.headers['cache-control'] = 'no-cache'
   })

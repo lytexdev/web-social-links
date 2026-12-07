@@ -106,6 +106,7 @@ export function chrome(snapshot: Snapshot, origin: string, path: string): Chrome
     title: settings.site.title || settings.profile.displayName || 'Links',
     description: settings.site.description || settings.profile.bio,
     canonical: `${origin}${path}`,
+    indexable: settings.site.indexing,
     ogImage:
       og && settings.site.ogImage
         ? `${origin}/media/${mediaFileName(settings.site.ogImage, og.hash, 'og', 'jpg')}`
@@ -319,7 +320,7 @@ export function buildPageModel(
   snapshot: Snapshot,
   options: { source: string; now: number; origin: string; path: string; preview: boolean },
 ): PageModel {
-  const base = chrome(snapshot, options.origin, options.path)
+  const base = chrome(snapshot, options.origin, '/')
   const { settings } = snapshot
   const nav = navLinks(snapshot)
   const { blocks, affiliate } = blockViews(snapshot, snapshot.blocks, options)

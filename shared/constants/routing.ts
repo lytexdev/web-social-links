@@ -45,6 +45,8 @@ export const RESERVED_SLUGS = new Set([
   'server-status',
 ])
 
+export const INDEX_META = 'index, follow, max-image-preview:large'
+
 export const SLUG_PATTERN = /^[a-z0-9](?:[a-z0-9-]{0,30}[a-z0-9])?$/
 
 export function isTrapPath(path: string): boolean {
