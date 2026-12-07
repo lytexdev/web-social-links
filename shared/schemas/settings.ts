@@ -156,6 +156,11 @@ export const calculatorsSchema = z.object({
   halflife: calculatorEntry.default({ enabled: false, title: '', intro: '', content: '' }),
 })
 
+export const guidesSchema = z.object({
+  title: text(70).default('Guides'),
+  intro: text(600).default(''),
+})
+
 export const settingsSchemas = {
   profile: profileSchema,
   theme: themeSchema,
@@ -165,6 +170,7 @@ export const settingsSchemas = {
   site: siteSchema,
   references: referencesSchema,
   calculators: calculatorsSchema,
+  guides: guidesSchema,
 }
 
 export type SettingKey = keyof typeof settingsSchemas

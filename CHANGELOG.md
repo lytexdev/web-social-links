@@ -32,6 +32,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - The topic filter on the references page no longer shows a second arrow next to its own one
 - The calculators are called Tools & Rechner, in the admin and on the public overview
+- Tools & Rechner moved below `/guides`, by default `/guides/rechner`; the previous address redirects permanently and keeps the entered values, and `/guides` lists every visible guide
 - Public pages may be indexed by search engines by default, with a canonical address and a switch in Settings to turn it off; the admin, the preview, redirects, media and error pages stay `noindex`
 - The nasal spray bottle is drawn narrower and taller, with a cap and the doses as dots below it
 - The syringe is drawn with a needle, a numbered scale that follows the chosen size and a plunger that moves with the amount, and both drawings stay inside the result box on every width

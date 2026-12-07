@@ -17,6 +17,8 @@ export const PUBLIC_TEXT: Record<'de' | 'en', Omit<PublicText, 'affiliate'>> = {
     toTop: 'Nach oben',
     themeLight: 'Auf helles Design umschalten',
     themeDark: 'Auf dunkles Design umschalten',
+    home: 'Zur Startseite',
+    guides: 'Alle Guides',
   },
   en: {
     newTab: 'opens in a new tab',
@@ -34,5 +36,7 @@ export const PUBLIC_TEXT: Record<'de' | 'en', Omit<PublicText, 'affiliate'>> = {
     toTop: 'Back to top',
     themeLight: 'Switch to the light theme',
     themeDark: 'Switch to the dark theme',
+    home: 'Back to the start page',
+    guides: 'All guides',
   },
 }

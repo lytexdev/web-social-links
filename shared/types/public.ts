@@ -108,6 +108,8 @@ export interface PublicText {
   toTop: string
   themeLight: string
   themeDark: string
+  home: string
+  guides: string
 }
 
 export interface ChromeModel {
@@ -253,12 +255,11 @@ export interface ReferenceDocModel extends ChromeModel {
   }
 }
 
-export interface CalculatorIndexModel extends ChromeModel {
-  kind: 'calculators'
+export interface IndexListModel extends ChromeModel {
+  kind: 'calculators' | 'guides'
   heading: string
   intro: string
-  basePath: string
-  labels: CalculatorText
+  back: { href: string; label: string }
   items: Array<{ href: string; title: string; intro: string }>
 }
 
@@ -312,5 +313,5 @@ export type PublicModel =
   | DocumentModel
   | ReferenceIndexModel
   | ReferenceDocModel
-  | CalculatorIndexModel
+  | IndexListModel
   | CalculatorPageModel

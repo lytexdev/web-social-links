@@ -402,7 +402,13 @@ export const enCms: typeof deCms = {
       'Calculators are their own subpages. They compute on the server, so they work without JavaScript, and update in the browser as you type. The address carries the input and can be shared.',
     base: 'Overview',
     path: 'Address',
-    pathHint: 'The overview lives at /{path}, each calculator below it.',
+    pathHint:
+      'The overview lives at /guides/{path}, each calculator below it. The old address /{path} redirects there.',
+    guides: 'Guides',
+    guidesIntro:
+      'An overview of all guides, the tools and calculators among them, lives at /guides. It appears as soon as at least one guide is visible.',
+    guidesTitle: 'Title of the guides overview',
+    guidesText: 'Introduction of the guides overview',
     indexTitle: 'Title of the overview',
     indexIntro: 'Introduction of the overview',
     indexIntroHint: 'Appears above the list of calculators.',

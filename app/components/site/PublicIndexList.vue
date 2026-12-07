@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import type { CalculatorIndexModel } from '#shared/types/public'
+import type { IndexListModel } from '#shared/types/public'
 
-defineProps<{ model: CalculatorIndexModel }>()
+defineProps<{ model: IndexListModel }>()
 </script>
 
 <template>
   <div class="p-document r-page">
-    <a href="/" class="p-back"
-      ><span aria-hidden="true" v-html="model.icons.back" />{{ model.labels.common.home }}</a
+    <a :href="model.back.href" class="p-back"
+      ><span aria-hidden="true" v-html="model.icons.back" />{{ model.back.label }}</a
     >
     <main id="main">
       <header class="r-hero">

@@ -6,7 +6,8 @@ import {
   calculatorsSchema,
   type CalculatorKey,
 } from '../../shared/schemas/settings'
-import type { CalculatorIndexModel, CalculatorPageModel } from '../../shared/types/public'
+import { GUIDES_PATH } from '../../shared/constants/routing'
+import type { CalculatorPageModel, IndexListModel } from '../../shared/types/public'
 import { CALORIES_DIGITS, computeCalories } from '../../shared/calc/calories.js'
 import { HALFLIFE_DIGITS, computeHalflife, substanceOptions } from '../../shared/calc/halflife.js'
 import { SUBSTANCE_CATEGORIES } from '../../shared/calc/substances.js'
@@ -82,6 +83,10 @@ const DURATION_KEYS = [
   'eAxis3',
   'eAxis4',
 ]
+
+export function calculatorBase(path: string): string {
+  return `/${GUIDES_PATH}/${path}`
+}
 
 export function calculatorSettings(snapshot: Snapshot) {
   return calculatorsSchema.parse(snapshot.settings.calculators ?? {})
@@ -179,8 +184,8 @@ export function buildCalculator(
     heading,
     intro: entry.intro,
     path: options.path,
-    basePath: `/${settings.path}`,
-    indexHref: others.length > 0 ? `/${settings.path}` : null,
+    basePath: calculatorBase(settings.path),
+    indexHref: others.length > 0 ? calculatorBase(settings.path) : null,
     labels,
     form,
     values: formatValues(locale, result.values, digitsFor(key)) as Record<string, string>,
@@ -251,7 +256,7 @@ export function buildCalculator(
 export function buildCalculatorIndex(
   snapshot: Snapshot,
   options: { origin: string; path: string },
-): CalculatorIndexModel {
+): IndexListModel {
   const settings = calculatorSettings(snapshot)
   const base = chrome(snapshot, options.origin, options.path)
   const labels = CALCULATOR_TEXT[base.lang]
@@ -263,10 +268,9 @@ export function buildCalculatorIndex(
     description: settings.indexIntro || base.description,
     heading,
     intro: settings.indexIntro,
-    basePath: `/${settings.path}`,
-    labels,
+    back: { href: `/${GUIDES_PATH}`, label: base.text.guides },
     items: enabledCalculators(snapshot).map((key) => ({
-      href: `/${settings.path}/${SEGMENT_FOR[key]}`,
+      href: `${calculatorBase(settings.path)}/${SEGMENT_FOR[key]}`,
       title: settings[key].title || labels.index.title,
       intro: settings[key].intro,
     })),
@@ -291,13 +295,13 @@ const SEGMENTS: Record<string, CalculatorKey> = {
 export function resolveCalculators(
   event: H3Event,
   path: string,
+  segments: string[],
   snapshot: Snapshot,
   origin: string,
 ): 'handled' | 'missing' | 'other' {
   const settings = calculatorSettings(snapshot)
   const available = enabledCalculators(snapshot)
   if (available.length === 0) return 'other'
-  const segments = path.split('/').filter(Boolean)
   if (segments[0] !== settings.path) return 'other'
   if (segments.length === 1) {
     event.context.publicModel = buildCalculatorIndex(snapshot, { origin, path })

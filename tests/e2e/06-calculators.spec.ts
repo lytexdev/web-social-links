@@ -16,11 +16,15 @@ test('enables both calculators and publishes them', async ({ page }) => {
   await page.getByRole('link', { name: 'Tools & Rechner' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Tools & Rechner' })).toBeVisible()
   await expectAccessible(page)
-  await page.getByRole('checkbox', { name: 'Rechner unter /rechner/kalorien anzeigen' }).check()
-  await page.getByRole('textbox', { name: 'Titel', exact: true }).first().fill('Kalorienrechner')
-  await page.getByRole('checkbox', { name: 'Rechner unter /rechner/peptide anzeigen' }).check()
   await page
-    .getByRole('checkbox', { name: 'Rechner unter /rechner/wirkstoff-abbau anzeigen' })
+    .getByRole('checkbox', { name: 'Rechner unter /guides/rechner/kalorien anzeigen' })
+    .check()
+  await page.getByRole('textbox', { name: 'Titel', exact: true }).first().fill('Kalorienrechner')
+  await page
+    .getByRole('checkbox', { name: 'Rechner unter /guides/rechner/peptide anzeigen' })
+    .check()
+  await page
+    .getByRole('checkbox', { name: 'Rechner unter /guides/rechner/wirkstoff-abbau anzeigen' })
     .check()
   await page.getByRole('textbox', { name: 'Titel', exact: true }).nth(1).fill('Peptid-Rechner')
   await page.getByRole('textbox', { name: 'Titel', exact: true }).last().fill('Wirkstoff-Abbau')
@@ -30,10 +34,10 @@ test('enables both calculators and publishes them', async ({ page }) => {
 })
 
 test('the calorie calculator updates while typing and stays shareable', async ({ page }) => {
-  await page.goto('/rechner')
+  await page.goto('/guides/rechner')
   await expectAccessible(page)
   await page.getByRole('link', { name: /Kalorienrechner/ }).click()
-  await expect(page).toHaveURL(/\/rechner\/kalorien/)
+  await expect(page).toHaveURL(/\/guides\/rechner\/kalorien/)
   await expectAccessible(page)
   const total = page.locator('[data-calc="tdee"]').first()
   await expect(total).toHaveText('2.538')
@@ -51,7 +55,7 @@ test('the peptide calculator draws the syringe and warns about awkward amounts',
   page,
 }) => {
   await page.setViewportSize({ width: 320, height: 900 })
-  await page.goto('/rechner/peptide')
+  await page.goto('/guides/rechner/peptide')
   await expectAccessible(page)
   const overflow = await page.evaluate(
     () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
@@ -76,14 +80,16 @@ test('the peptide calculator draws the syringe and warns about awkward amounts',
 test('the calculators work without JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false })
   const page = await context.newPage()
-  await page.goto('/rechner/kalorien?age=40&height=190&weight=90&activity=sitting&sessions=0')
+  await page.goto(
+    '/guides/rechner/kalorien?age=40&height=190&weight=90&activity=sitting&sessions=0',
+  )
   await expect(page.locator('[data-calc="bmr"]').first()).toHaveText('1.893')
   await expect(page.getByRole('button', { name: 'Berechnen' })).toBeVisible()
   await context.close()
 })
 
 test('the decay calculator switches substance, curve and reference together', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau?substance=caffeine&dose=200&hours=5')
+  await page.goto('/guides/rechner/wirkstoff-abbau?substance=caffeine&dose=200&hours=5')
   await expectAccessible(page)
   await expect(page.locator('[data-calc="percent"]')).toHaveText('50')
   await expect(page.locator('[data-calc="remaining"]').last()).toHaveText('100')
@@ -102,7 +108,7 @@ test('the decay calculator switches substance, curve and reference together', as
 })
 
 test('the decay calculator shows the effect curve without a half-life', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau?substance=hhc&route=smoked&hours=0.2')
+  await page.goto('/guides/rechner/wirkstoff-abbau?substance=hhc&route=smoked&hours=0.2')
   await expectAccessible(page)
   await expect(page.getByText('keine Halbwertszeit gemessen').first()).toBeVisible()
   await expect(page.locator('[data-calc="percent"]')).toBeHidden()
@@ -116,7 +122,9 @@ test('the decay calculator shows the effect curve without a half-life', async ({
 })
 
 test('cannabis is worked out from the flower and the route', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau?substance=thc&route=smoked&amount=0.5&potency=20')
+  await page.goto(
+    '/guides/rechner/wirkstoff-abbau?substance=thc&route=smoked&amount=0.5&potency=20',
+  )
   await expectAccessible(page)
   await expect(page.getByLabel('Menge Blüten in Gramm')).toHaveValue('0.5')
   await expect(page.locator('[data-calc="content"]')).toHaveText('100')
@@ -131,7 +139,9 @@ test('cannabis is worked out from the flower and the route', async ({ page }) =>
 })
 
 test('alcohol falls by a fixed amount per hour', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau?substance=alcohol&amount=500&potency=5&weight=80')
+  await page.goto(
+    '/guides/rechner/wirkstoff-abbau?substance=alcohol&amount=500&potency=5&weight=80',
+  )
   await expectAccessible(page)
   await expect(page.locator('[data-chart="effect"]')).toBeHidden()
   await expect(page.locator('[data-calc="bac"]')).toHaveText('0,36')
@@ -144,7 +154,7 @@ test('alcohol falls by a fixed amount per hour', async ({ page }) => {
 })
 
 test('every public page offers a back link and a way to the top', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau')
+  await page.goto('/guides/rechner/wirkstoff-abbau')
   const back = page.getByRole('link', { name: 'Alle Tools & Rechner' })
   await expect(back.locator('svg')).toBeVisible()
   const top = page.locator('[data-to-top]')
@@ -161,7 +171,7 @@ test('the calculator copies its link and remembers input only on request', async
   context,
 }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
-  await page.goto('/rechner/kalorien')
+  await page.goto('/guides/rechner/kalorien')
   await page.fill('#c-weight', '83')
   await expect(page).toHaveURL(/weight=83/)
   await page.getByRole('button', { name: 'Link kopieren' }).click()
@@ -172,7 +182,7 @@ test('the calculator copies its link and remembers input only on request', async
   await page.getByRole('checkbox', { name: 'Eingaben merken' }).check()
   await page.fill('#c-weight', '84')
   await expect(page).toHaveURL(/weight=84/)
-  await page.goto('/rechner/kalorien')
+  await page.goto('/guides/rechner/kalorien')
   await expect(page.locator('#c-weight')).toHaveValue('84')
   await page.getByRole('checkbox', { name: 'Eingaben merken' }).check()
   await page.locator('.c-tools [data-reset]').click()
@@ -182,7 +192,7 @@ test('the calculator copies its link and remembers input only on request', async
 })
 
 test('the substance field searches and drives the dependent fields', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau')
+  await page.goto('/guides/rechner/wirkstoff-abbau')
   const search = page.getByRole('combobox', { name: 'Wirkstoff' })
   await expect(search).toHaveValue('Koffein')
   await expect(page.locator('[data-field="route"]')).toBeHidden()
@@ -215,7 +225,7 @@ test('the substance field searches and drives the dependent fields', async ({ pa
 })
 
 test('the decay curve can be read by pointer and by keyboard', async ({ page }) => {
-  await page.goto('/rechner/wirkstoff-abbau?substance=caffeine&dose=100&hours=5')
+  await page.goto('/guides/rechner/wirkstoff-abbau?substance=caffeine&dose=100&hours=5')
   const chart = page.locator('[data-chart="remaining"]')
   const readout = page.locator('#c-chart-readout')
   const probe = chart.locator('[data-probe]')
@@ -242,7 +252,7 @@ test('the decay curve can be read by pointer and by keyboard', async ({ page }) 
 })
 
 test('the peptide calculator switches between syringe and nasal spray', async ({ page }) => {
-  await page.goto('/rechner/peptide?vial=5&solvent=2&dose=250')
+  await page.goto('/guides/rechner/peptide?vial=5&solvent=2&dose=250')
   await expect(page.locator('[data-calc="units"]').first()).toHaveText('10')
   await expect(page.locator('.c-syringe')).toBeVisible()
 
@@ -265,7 +275,7 @@ test('the peptide calculator switches between syringe and nasal spray', async ({
 })
 
 test('the theme switch is off until the operator turns it on', async ({ page }) => {
-  await page.goto('/rechner/kalorien')
+  await page.goto('/guides/rechner/kalorien')
   await expect(page.locator('[data-theme-toggle]')).toHaveCount(0)
   await login(page)
   await page.waitForURL(/\/admin$/)
@@ -275,7 +285,7 @@ test('the theme switch is off until the operator turns it on', async ({ page }) 
   await page.getByRole('button', { name: 'Jetzt veröffentlichen' }).click()
   await expect(page.getByText(/Revision \d+ ist live/)).toBeVisible()
 
-  await page.goto('/rechner/kalorien')
+  await page.goto('/guides/rechner/kalorien')
   const toggle = page.getByRole('button', { name: /Design umschalten/ })
   await expect(toggle).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.dataset.theme)).toBeUndefined()

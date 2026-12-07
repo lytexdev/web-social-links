@@ -13,8 +13,11 @@ export const TRAP_PATHS = [
   '/server-status',
 ] as const
 
+export const GUIDES_PATH = 'guides'
+
 export const RESERVED_SLUGS = new Set([
   'admin',
+  GUIDES_PATH,
   'api',
   'go',
   'p',

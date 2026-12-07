@@ -18,7 +18,7 @@ useHead({ title: () => t.value.calculators.title })
 onBeforeRouteLeave(() => store.flushAll())
 onMounted(() => store.load())
 
-const basePath = computed(() => `/${settings.value?.calculators.path ?? ''}`)
+const basePath = computed(() => `/guides/${settings.value?.calculators.path ?? ''}`)
 const anyEnabled = computed(() => keys.some((key) => settings.value?.calculators[key].enabled))
 </script>
 
@@ -27,7 +27,41 @@ const anyEnabled = computed(() => keys.some((key) => settings.value?.calculators
     <PublishBar :title="t.calculators.title" />
     <p class="max-w-[44rem] text-sm text-muted">{{ t.calculators.intro }}</p>
 
-    <section class="a-section mt-6 grid gap-4" aria-labelledby="calc-base">
+    <section class="a-section mt-6 grid gap-4" aria-labelledby="calc-guides">
+      <h2 id="calc-guides" class="a-subheading">{{ t.calculators.guides }}</h2>
+      <p class="max-w-[44rem] text-sm text-muted">{{ t.calculators.guidesIntro }}</p>
+      <AdminField
+        v-slot="field"
+        :label="t.calculators.guidesTitle"
+        :error="store.error('guides', 'title')"
+      >
+        <input
+          :id="field.id"
+          v-model="settings.guides.title"
+          class="a-input sm:max-w-[30rem]"
+          maxlength="70"
+          :aria-invalid="field.invalid"
+          @input="store.queue('guides')"
+        />
+      </AdminField>
+      <AdminField
+        v-slot="field"
+        :label="t.calculators.guidesText"
+        optional
+        :error="store.error('guides', 'intro')"
+      >
+        <textarea
+          :id="field.id"
+          v-model="settings.guides.intro"
+          class="a-textarea"
+          maxlength="600"
+          :aria-describedby="field.describedby"
+          @input="store.queue('guides')"
+        />
+      </AdminField>
+    </section>
+
+    <section class="a-section grid gap-4" aria-labelledby="calc-base">
       <h2 id="calc-base" class="a-subheading">{{ t.calculators.base }}</h2>
       <div class="grid gap-4 sm:grid-cols-2">
         <AdminField

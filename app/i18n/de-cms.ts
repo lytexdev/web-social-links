@@ -424,7 +424,13 @@ export const deCms = {
       'Rechner sind eigenständige Unterseiten. Sie rechnen auf dem Server, funktionieren also auch ohne JavaScript, und aktualisieren sich im Browser beim Tippen. Die Adresse enthält die Eingaben und lässt sich teilen.',
     base: 'Übersicht',
     path: 'Adresse',
-    pathHint: 'Die Übersicht liegt unter /{path}, jeder Rechner darunter.',
+    pathHint:
+      'Die Übersicht liegt unter /guides/{path}, jeder Rechner darunter. Die alte Adresse /{path} leitet dorthin weiter.',
+    guides: 'Guides',
+    guidesIntro:
+      'Unter /guides liegt eine Übersicht aller Guides, darunter die Tools & Rechner. Sie erscheint, sobald mindestens ein Guide sichtbar ist.',
+    guidesTitle: 'Titel der Guides-Übersicht',
+    guidesText: 'Einleitung der Guides-Übersicht',
     indexTitle: 'Titel der Übersicht',
     indexIntro: 'Einleitung der Übersicht',
     indexIntroHint: 'Erscheint über der Liste der Rechner.',
