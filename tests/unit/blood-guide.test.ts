@@ -1,8 +1,8 @@
-import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, describe, expect, it } from 'vitest'
-import { stringify } from 'yaml'
+import { parse, stringify } from 'yaml'
 import { loadBloodGuide, renderVerifyList } from '../../scripts/blood-guide/load.ts'
 
 const CONTENT = join(import.meta.dirname, '..', '..', 'content', 'guides', 'blutwerte')
@@ -61,16 +61,12 @@ function guideWith(
   for (const name of ['categories.yaml', 'sources', 'glossary.yaml']) {
     cpSync(join(CONTENT, name), join(dir, name), { recursive: true })
   }
+  const index = parse(readFileSync(join(CONTENT, 'index.yaml'), 'utf8')) as unknown[]
   writeFileSync(
     join(dir, 'index.yaml'),
     stringify([
+      ...index,
       { slug: 'testmarker', kind: 'marker', category: 'glukose', title: 'Testmarker' },
-      {
-        slug: 'kleines-blutbild',
-        kind: 'chapter',
-        category: 'blutbild',
-        title: 'Kleines Blutbild',
-      },
     ]),
   )
   mkdirSync(join(dir, 'markers'))

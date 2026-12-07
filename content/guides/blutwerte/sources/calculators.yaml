@@ -1,0 +1,59 @@
+- id: matthews-1985
+  type: Mechanistisch
+  citation: Matthews DR, Hosker JP, Rudenski AS, et al. Homeostasis model assessment. Insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man. Diabetologia 1985;28(7):412-419
+  doi: 10.1007/BF00280883
+  pmid: '3899825'
+- id: katz-2000
+  type: Kohorte
+  citation: Katz A, Nambi SS, Mather K, et al. Quantitative insulin sensitivity check index. A simple, accurate method for assessing insulin sensitivity in humans. J Clin Endocrinol Metab 2000;85(7):2402-2410
+  doi: 10.1210/jcem.85.7.6661
+  pmid: '10902785'
+- id: vermeulen-1999
+  type: Kohorte
+  citation: Vermeulen A, Verdonck L, Kaufman JM. A critical evaluation of simple methods for the estimation of free testosterone in serum. J Clin Endocrinol Metab 1999;84(10):3666-3672
+  doi: 10.1210/jcem.84.10.6079
+  pmid: '10523012'
+- id: inker-2021
+  type: Kohorte
+  citation: Inker LA, Eneanya ND, Coresh J, et al. New creatinine- and cystatin C-based equations to estimate GFR without race. N Engl J Med 2021;385(19):1737-1749
+  doi: 10.1056/NEJMoa2102953
+  pmid: '34554658'
+- id: inker-2012
+  type: Kohorte
+  citation: Inker LA, Schmid CH, Tighiouart H, et al. Estimating glomerular filtration rate from serum creatinine and cystatin C. N Engl J Med 2012;367(1):20-29
+  doi: 10.1056/NEJMoa1114248
+  pmid: '22762315'
+- id: kdigo-2024
+  type: Leitlinie
+  citation: KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117-S314
+  doi: 10.1016/j.kint.2023.10.018
+  pmid: '38490803'
+- id: friedewald-1972
+  type: Mechanistisch
+  citation: Friedewald WT, Levy RI, Fredrickson DS. Estimation of the concentration of low-density lipoprotein cholesterol in plasma, without use of the preparative ultracentrifuge. Clin Chem 1972;18(6):499-502
+  pmid: '4337382'
+- id: sampson-2020
+  type: Kohorte
+  citation: Sampson M, Ling C, Sun Q, et al. A new equation for calculation of low-density lipoprotein cholesterol in patients with normolipidemia and/or hypertriglyceridemia. JAMA Cardiol 2020;5(5):540-548
+  doi: 10.1001/jamacardio.2020.0013
+  pmid: '32101259'
+- id: payne-1973
+  type: Kohorte
+  citation: Payne RB, Little AJ, Williams RB, Milner JR. Interpretation of serum calcium in patients with abnormal serum proteins. Br Med J 1973;4(5893):643-646
+  doi: 10.1136/bmj.4.5893.643
+  pmid: '4758544'
+- id: kwo-2017
+  type: Leitlinie
+  citation: Kwo PY, Cohen SM, Lim JK. ACG Clinical Guideline. Evaluation of abnormal liver chemistries. Am J Gastroenterol 2017;112(1):18-35
+  doi: 10.1038/ajg.2016.517
+  pmid: '27995906'
+- id: chalasani-2021
+  type: Leitlinie
+  citation: Chalasani NP, Maddur H, Russo MW, et al. ACG Clinical Guideline. Diagnosis and management of idiosyncratic drug-induced liver injury. Am J Gastroenterol 2021;116(5):878-898
+  doi: 10.14309/ajg.0000000000001259
+  pmid: '33929376'
+- id: etzioni-2005
+  type: RCT
+  citation: Etzioni RD, Howlader N, Shaw PA, et al. Long-term effects of finasteride on prostate specific antigen levels. Results from the Prostate Cancer Prevention Trial. J Urol 2005;174(3):877-881
+  doi: 10.1097/01.ju.0000169255.64518.fb
+  pmid: '16093979'

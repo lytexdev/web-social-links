@@ -2,8 +2,10 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { parse } from 'yaml'
 import type { z } from 'zod'
+import { BLOOD_CALCULATORS } from '../../shared/calc/blood-calculators.js'
 import { BLOOD_CONVERSIONS } from '../../shared/calc/blood-units.js'
 import {
+  CALCULATOR_IDS,
   CATEGORY_IDS,
   OUTCOME_SOURCE_TYPES,
   categorySchema,
@@ -49,6 +51,10 @@ interface Conversion {
 }
 
 const CONVERSIONS = BLOOD_CONVERSIONS as Record<string, Conversion>
+const CALCULATORS = BLOOD_CALCULATORS as Record<
+  string,
+  { sources: string[]; markers: string[]; verify?: string[] }
+>
 
 function readYaml(file: string, problems: Problem[]): unknown {
   try {
@@ -134,6 +140,35 @@ function checkConversions(registry: Map<string, Source>, problems: Problem[], ch
     }
     for (const note of table.verify)
       checks.push({ scope: `Umrechnung ${key}`, field: 'factor', note })
+  }
+}
+
+function checkCalculators(
+  registry: Map<string, Source>,
+  planned: Set<string>,
+  problems: Problem[],
+  checks: OpenCheck[],
+) {
+  const declared = new Set<string>(CALCULATOR_IDS.filter((id) => id !== 'units'))
+  for (const id of declared) {
+    if (!CALCULATORS[id])
+      problems.push({ file: 'shared/calc/blood-calculators.js', message: `missing ${id}` })
+  }
+  for (const [id, calculator] of Object.entries(CALCULATORS)) {
+    const file = `shared/calc/blood-calculators.js#${id}`
+    if (!declared.has(id)) problems.push({ file, message: 'not listed in CALCULATOR_IDS' })
+    if (calculator.sources.length === 0 && (calculator.verify ?? []).length === 0) {
+      problems.push({ file, message: 'calculator needs a source or a verify note' })
+    }
+    for (const source of calculator.sources) {
+      if (!registry.has(source)) problems.push({ file, message: `unknown source ${source}` })
+    }
+    for (const slug of calculator.markers) {
+      if (!planned.has(slug)) problems.push({ file, message: `unknown marker ${slug}` })
+    }
+    for (const note of calculator.verify ?? []) {
+      checks.push({ scope: `Rechner ${id}`, field: 'formula', note })
+    }
   }
 }
 
@@ -259,6 +294,7 @@ export function loadBloodGuide(
   }
 
   checkConversions(registry, problems, checks)
+  checkCalculators(registry, markerSlugs, problems, checks)
 
   const markers: Marker[] = markerEntries.map(({ value, file }) => {
     const units = resolveUnits(value, file, problems)
