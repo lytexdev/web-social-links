@@ -77,6 +77,35 @@ export const CALCULATOR_IDS = [
   'units',
 ] as const
 export const CHAPTER_KINDS = ['methodik', 'uebersicht'] as const
+export const FIGURE_IDS = [
+  'zentrifuge',
+  'testmodalitaeten',
+  'erythrozyten-lebenszyklus',
+  'hpg-achse',
+  'hpt-achse',
+  'gh-igf1-achse',
+  'eisenstoffwechsel',
+  'lipoproteine',
+  'nephron',
+  'leberzonierung',
+  'glukose-insulin',
+  'zirkadian',
+  'akute-phase',
+  'trough-peak',
+] as const
+export const RESERVED_GUIDE_SLUGS: ReadonlySet<string> = new Set([
+  'rechner',
+  'muster',
+  'vergleich',
+  'panel',
+  'netzwerk',
+  'glossar',
+  'checkliste',
+  'hinweise',
+  'suche',
+  'grafiken',
+])
+export const PATTERN_LEVELS = ['niedrig', 'normal', 'hoch', 'beliebig'] as const
 
 const BANNED_PHRASES = [
   'sprich mit deinem arzt',
@@ -230,6 +259,7 @@ export const markerSchema = z
       .strict(),
     clusterWith: z.array(slug),
     calculators: z.array(z.enum(CALCULATOR_IDS)).optional(),
+    figures: z.array(z.enum(FIGURE_IDS)).default([]),
     tags: z.array(z.enum(TAGS)).default([]),
     pitfalls: z.array(listItem),
     evidenceSummary: prose,
@@ -257,11 +287,13 @@ export const chapterSchema = z
     slug,
     kind: z.enum(CHAPTER_KINDS),
     title: prose,
+    keywords: z.array(z.string().trim().min(1).max(60)).default([]),
     category: z.enum(CATEGORY_IDS),
     summary: prose,
     metaDescription: prose.pipe(z.string().max(160)),
     sections: z.array(chapterSectionSchema).min(1),
     markers: z.array(slug).default([]),
+    figures: z.array(z.enum(FIGURE_IDS)).default([]),
     evidence: z.enum(EVIDENCE_GRADES).optional(),
     sources: z.array(slug).default([]),
     lastReviewed: isoDate,
@@ -275,6 +307,74 @@ export const categorySchema = z
     title: prose,
     summary: prose,
     icon: z.string().regex(/^[a-z0-9-]+$/),
+    keywords: z.array(z.string().trim().min(1).max(60)).default([]),
+  })
+  .strict()
+
+export const patternSchema = z
+  .object({
+    slug,
+    title: prose,
+    intro: prose,
+    axes: z
+      .array(
+        z
+          .object({ key: z.string().regex(/^[a-z][a-zA-Z0-9]*$/), label: prose, marker: slug })
+          .strict(),
+      )
+      .min(2)
+      .max(4),
+    rows: z
+      .array(
+        z
+          .object({
+            when: z.record(z.string(), z.enum(PATTERN_LEVELS)),
+            label: prose,
+            interpretation: prose,
+            evidence: z.enum(EVIDENCE_GRADES),
+            next: z.array(slug).default([]),
+          })
+          .strict(),
+      )
+      .min(2),
+    sources: z.array(slug).min(1),
+    verify: z.array(verifySchema).default([]),
+  })
+  .strict()
+  .superRefine((value, ctx) => {
+    const keys = new Set(value.axes.map((axis) => axis.key))
+    value.rows.forEach((row, index) => {
+      for (const key of Object.keys(row.when)) {
+        if (!keys.has(key))
+          ctx.addIssue({
+            code: 'custom',
+            path: ['rows', index, 'when'],
+            message: `unknown axis ${key}`,
+          })
+      }
+    })
+  })
+
+export const panelSchema = z
+  .object({
+    slug,
+    title: prose,
+    intro: prose,
+    markers: z.array(slug).min(1),
+    notes: z.array(listItem).default([]),
+    sources: z.array(slug).default([]),
+    verify: z.array(verifySchema).default([]),
+  })
+  .strict()
+
+export const checklistItemSchema = z
+  .object({
+    id: slug,
+    text: listItem,
+    detail: prose.optional(),
+    markers: z.array(slug).default([]),
+    sources: z.array(slug).default([]),
+    verify: z.array(verifySchema).default([]),
   })
   .strict()
 
@@ -307,6 +407,10 @@ export type Chapter = z.output<typeof chapterSchema>
 export type Category = z.output<typeof categorySchema>
 export type GlossaryEntry = z.output<typeof glossarySchema>
 export type IndexEntry = z.output<typeof indexEntrySchema>
+export type Pattern = z.output<typeof patternSchema>
+export type Panel = z.output<typeof panelSchema>
+export type ChecklistItem = z.output<typeof checklistItemSchema>
+export type FigureId = (typeof FIGURE_IDS)[number]
 export type VerifyEntry = z.output<typeof verifySchema>
 
 export type Marker = Omit<MarkerInput, 'conversion' | 'units'> & {
@@ -321,4 +425,7 @@ export interface BloodGuide {
   chapters: Chapter[]
   sources: Source[]
   glossary: GlossaryEntry[]
+  patterns: Pattern[]
+  panels: Panel[]
+  checklist: ChecklistItem[]
 }

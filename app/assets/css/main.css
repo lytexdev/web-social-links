@@ -4,6 +4,7 @@
 @import './base.css';
 @import './admin.css';
 @import './public.css';
+@import './blood.css';
 
 @theme {
   --color-*: initial;

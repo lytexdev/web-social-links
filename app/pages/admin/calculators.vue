@@ -61,6 +61,49 @@ const anyEnabled = computed(() => keys.some((key) => settings.value?.calculators
       </AdminField>
     </section>
 
+    <section class="a-section grid gap-4" aria-labelledby="calc-blood">
+      <h2 id="calc-blood" class="a-subheading">{{ t.calculators.blood }}</h2>
+      <p class="max-w-[44rem] text-sm text-muted">{{ t.calculators.bloodIntro }}</p>
+      <label class="flex items-center gap-3 text-sm">
+        <input
+          v-model="settings.guides.blood.enabled"
+          type="checkbox"
+          class="a-check"
+          @change="store.queue('guides', 0)"
+        />
+        {{ t.calculators.bloodEnabled }}
+      </label>
+      <AdminField
+        v-slot="field"
+        :label="t.calculators.bloodTitle"
+        :error="store.error('guides', 'blood.title')"
+      >
+        <input
+          :id="field.id"
+          v-model="settings.guides.blood.title"
+          class="a-input sm:max-w-[30rem]"
+          maxlength="70"
+          :aria-invalid="field.invalid"
+          @input="store.queue('guides')"
+        />
+      </AdminField>
+      <AdminField
+        v-slot="field"
+        :label="t.calculators.bloodText"
+        optional
+        :error="store.error('guides', 'blood.intro')"
+      >
+        <textarea
+          :id="field.id"
+          v-model="settings.guides.blood.intro"
+          class="a-textarea"
+          maxlength="600"
+          :aria-describedby="field.describedby"
+          @input="store.queue('guides')"
+        />
+      </AdminField>
+    </section>
+
     <section class="a-section grid gap-4" aria-labelledby="calc-base">
       <h2 id="calc-base" class="a-subheading">{{ t.calculators.base }}</h2>
       <div class="grid gap-4 sm:grid-cols-2">

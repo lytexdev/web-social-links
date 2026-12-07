@@ -405,6 +405,12 @@ export const enCms: typeof deCms = {
     pathHint:
       'The overview lives at /guides/{path}, each calculator below it. The old address /{path} redirects there.',
     guides: 'Guides',
+    blood: 'Blood value guide',
+    bloodIntro:
+      'Lab values with ranges, evidence grades, preanalytics and calculators at /guides/blutwerte. The content comes from the repository, this only sets visibility, title and introduction.',
+    bloodEnabled: 'Publish the blood value guide',
+    bloodTitle: 'Title of the blood value guide',
+    bloodText: 'Introduction of the blood value guide',
     guidesIntro:
       'An overview of all guides, the tools and calculators among them, lives at /guides. It appears as soon as at least one guide is visible.',
     guidesTitle: 'Title of the guides overview',

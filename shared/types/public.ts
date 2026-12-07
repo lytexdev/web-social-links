@@ -1,3 +1,4 @@
+import type { BloodPageModel } from './blood-guide'
 import type { CalculatorText } from '../constants/calculator-text'
 import type {
   EvidenceLevel,
@@ -309,6 +310,7 @@ export interface CalculatorPageModel extends ChromeModel {
 }
 
 export type PublicModel =
+  | BloodPageModel
   | PageModel
   | DocumentModel
   | ReferenceIndexModel

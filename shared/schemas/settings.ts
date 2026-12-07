@@ -148,7 +148,9 @@ const calculatorEntry = z.object({
 })
 
 export const calculatorsSchema = z.object({
-  path: pathSlug.default('rechner'),
+  path: pathSlug
+    .refine((value) => value !== 'blutwerte', { message: 'reserved' })
+    .default('rechner'),
   indexTitle: text(70).default('Tools & Rechner'),
   indexIntro: text(600).default(''),
   calories: calculatorEntry.default({ enabled: false, title: '', intro: '', content: '' }),
@@ -159,6 +161,13 @@ export const calculatorsSchema = z.object({
 export const guidesSchema = z.object({
   title: text(70).default('Guides'),
   intro: text(600).default(''),
+  blood: z
+    .object({
+      enabled: z.boolean().default(true),
+      title: text(70).default('Blutwerte-Guide'),
+      intro: text(600).default(''),
+    })
+    .default({ enabled: true, title: 'Blutwerte-Guide', intro: '' }),
 })
 
 export const settingsSchemas = {

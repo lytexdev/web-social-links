@@ -212,8 +212,8 @@ function canonicalValue(spec, raw, unit) {
 export function readCalculatorInput(id, query) {
   const calculator = BLOOD_CALCULATORS[id]
   const read = (name) => (typeof query[name] === 'string' ? query[name].slice(0, 24) : '')
-  const input = {}
-  const values = {}
+  const input = Object.create(null)
+  const values = Object.create(null)
   for (const spec of calculator.fields) {
     const unit = read(`${spec.key}Unit`)
     input[spec.key] = read(spec.key)
@@ -391,7 +391,7 @@ export function adjustedPsa(psa, years) {
 }
 
 function numbers(entries) {
-  const result = {}
+  const result = Object.create(null)
   for (const [key, value] of Object.entries(entries)) {
     if (typeof value === 'number' && Number.isFinite(value)) result[key] = value
   }
@@ -401,8 +401,8 @@ function numbers(entries) {
 export function computeBloodCalculator(id, query) {
   if (!Object.hasOwn(BLOOD_CALCULATORS, id)) return null
   const { input, values: v } = readCalculatorInput(id, query)
-  const flags = {}
-  let values = {}
+  const flags = Object.create(null)
+  let values = Object.create(null)
   if (id === 'homa') {
     const result = homa(v.glucose, v.insulin)
     values = numbers({ ...result })

@@ -10,8 +10,12 @@ import {
   OUTCOME_SOURCE_TYPES,
   categorySchema,
   chapterSchema,
+  RESERVED_GUIDE_SLUGS,
+  checklistItemSchema,
   glossarySchema,
   indexEntrySchema,
+  panelSchema,
+  patternSchema,
   markerSchema,
   sourceSchema,
   type BloodGuide,
@@ -239,6 +243,9 @@ export function loadBloodGuide(
   const indexEntries = parseList(join(dir, 'index.yaml'), indexEntrySchema, problems)
   const sourceEntries = parseSources(join(dir, 'sources'), problems)
   const glossaryEntries = parseList(join(dir, 'glossary.yaml'), glossarySchema, problems)
+  const patternEntries = parseList(join(dir, 'patterns.yaml'), patternSchema, problems)
+  const panelEntries = parseList(join(dir, 'panels.yaml'), panelSchema, problems)
+  const checklistEntries = parseList(join(dir, 'checklist.yaml'), checklistItemSchema, problems)
   const markerEntries = parseFolder(join(dir, 'markers'), markerSchema, problems)
   const chapterEntries = parseFolder(join(dir, 'chapters'), chapterSchema, problems)
 
@@ -269,6 +276,9 @@ export function loadBloodGuide(
       problems.push({ file: 'index.yaml', message: `duplicate slug ${entry.slug}` })
     }
     planned.set(entry.slug, entry)
+    if (RESERVED_GUIDE_SLUGS.has(entry.slug)) {
+      problems.push({ file: 'index.yaml', message: `${entry.slug} is reserved for a guide page` })
+    }
   }
   const markerSlugs = new Set(
     index.filter((entry) => entry.kind === 'marker').map((entry) => entry.slug),
@@ -332,6 +342,33 @@ export function loadBloodGuide(
     }
     return value
   })
+  const checkRefs = (file: string, slugsUsed: string[], sources: string[]) => {
+    for (const slug of slugsUsed) {
+      if (!markerSlugs.has(slug)) problems.push({ file, message: `unknown marker ${slug}` })
+    }
+    for (const id of sources) {
+      if (!registry.has(id)) problems.push({ file, message: `unknown source ${id}` })
+    }
+  }
+  const patterns = patternEntries.map(({ value, file }) => {
+    checkRefs(
+      file,
+      [...value.axes.map((axis) => axis.marker), ...value.rows.flatMap((row) => row.next)],
+      value.sources,
+    )
+    for (const entry of value.verify) checks.push({ scope: `Muster ${value.title}`, ...entry })
+    return value
+  })
+  const panels = panelEntries.map(({ value, file }) => {
+    checkRefs(file, value.markers, value.sources)
+    for (const entry of value.verify) checks.push({ scope: `Panel ${value.title}`, ...entry })
+    return value
+  })
+  const checklist = checklistEntries.map(({ value, file }) => {
+    checkRefs(file, value.markers, value.sources)
+    for (const entry of value.verify) checks.push({ scope: `Checkliste ${value.id}`, ...entry })
+    return value
+  })
   const order = new Map(index.map((entry, position) => [entry.slug, position]))
   markers.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0))
   chapters.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0))
@@ -344,6 +381,9 @@ export function loadBloodGuide(
       chapters,
       sources: [...registry.values()],
       glossary,
+      patterns,
+      panels,
+      checklist,
     },
     problems,
     checks,

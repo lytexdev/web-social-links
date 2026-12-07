@@ -11,6 +11,11 @@ export default defineNitroPlugin((nitroApp) => {
     if (event.context.publicModel?.kind === 'references') {
       html.bodyAppend.push('<script src="/js/references.js" defer></script>')
     }
+    const model = event.context.publicModel
+    if (model?.kind === 'blood') {
+      html.head.push(`<script type="application/ld+json">${model.jsonLd}</script>`)
+      html.bodyAppend.push('<script src="/js/blood-guide.js" type="module"></script>')
+    }
     if (event.context.publicModel?.kind === 'calculator') {
       html.bodyAppend.push('<script src="/js/calculators.js" type="module"></script>')
     }

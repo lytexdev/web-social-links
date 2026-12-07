@@ -58,7 +58,14 @@ function guideWith(
 ) {
   const dir = mkdtempSync(join(tmpdir(), 'blood-guide-'))
   folders.push(dir)
-  for (const name of ['categories.yaml', 'sources', 'glossary.yaml']) {
+  for (const name of [
+    'categories.yaml',
+    'sources',
+    'glossary.yaml',
+    'patterns.yaml',
+    'panels.yaml',
+    'checklist.yaml',
+  ]) {
     cpSync(join(CONTENT, name), join(dir, name), { recursive: true })
   }
   const index = parse(readFileSync(join(CONTENT, 'index.yaml'), 'utf8')) as unknown[]

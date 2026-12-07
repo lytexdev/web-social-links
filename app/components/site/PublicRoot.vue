@@ -41,6 +41,7 @@ useHead({
 
 <template>
   <PublicPage v-if="model.kind === 'page'" :model="model" />
+  <PublicBlood v-else-if="model.kind === 'blood'" :model="model" />
   <PublicReferences v-else-if="model.kind === 'references'" :model="model" />
   <PublicReference v-else-if="model.kind === 'reference'" :model="model" />
   <PublicIndexList

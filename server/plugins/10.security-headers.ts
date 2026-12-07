@@ -18,7 +18,8 @@ export default defineNitroPlugin((nitroApp) => {
     const model = event.context.publicModel as PublicModel | undefined
     if (!admin && model?.indexable && (response.statusCode ?? 200) === 200)
       response.headers['x-robots-tag'] = INDEX_META
-    if (admin) response.headers['cache-control'] = 'no-store'
+    if (admin || (model?.kind === 'blood' && model.sensitive))
+      response.headers['cache-control'] = 'no-store'
     else response.headers['cache-control'] = 'no-cache'
   })
 })

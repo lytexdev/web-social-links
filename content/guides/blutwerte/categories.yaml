@@ -2,59 +2,152 @@
   title: Methodik und Testmodalität
   summary: Matrix, Röhrchen, Entnahmeart und Präanalytik entscheiden darüber, ob ein Wert überhaupt interpretierbar ist
   icon: test-pipe
+  keywords:
+    - Präanalytik
+    - Blutabnahme
+    - Röhrchen
+    - Fingerprick
+    - Kapillarblut
+    - Heimtest
+    - Tasso
+    - Serum
+    - Plasma
+    - Vollblut
+    - Zentrifuge
 - id: blutbild
   title: Blutbild
   summary: Zellzahlen und Erythrozytenindizes aus EDTA-Vollblut, vom kleinen Blutbild bis zur Differenzierung
   icon: droplet
+  keywords:
+    - Blutbild
+    - kleines Blutbild
+    - großes Blutbild
+    - Differentialblutbild
+    - CBC
+    - Blutzellen
 - id: entzuendung
   title: Entzündung
   summary: Akute-Phase-Reaktion und systemische Inflammation über CRP und IL-6
   icon: flame
+  keywords:
+    - Entzündungswerte
+    - Entzündungsmarker
+    - Inflammation
+    - Akute-Phase
 - id: glukose
   title: Glukosestoffwechsel und Pankreas
   summary: Glukose, Insulin, Langzeitmarker und exokrine Pankreasenzyme
   icon: candy
+  keywords:
+    - Zuckerwert
+    - Blutzucker
+    - Zucker
+    - Diabetes
+    - Insulinresistenz
+    - Pankreas
+    - Bauchspeicheldrüse
 - id: lipide
   title: Lipide und kardiovaskuläres Risiko
   summary: Cholesterinmasse, Partikelzahl, genetisches Lp(a) und Membranfettsäuren
   icon: droplet-half-2
+  keywords:
+    - Blutfette
+    - Cholesterin
+    - Fettwerte
+    - Lipidprofil
+    - Herz-Kreislauf
 - id: vitamine
   title: Vitamine und Methylierung
   summary: Vitamin D, B12, Folat, B6 und Homocystein als funktioneller Endpunkt
   icon: sun
+  keywords:
+    - Vitaminstatus
+    - Mikronährstoffe
+    - Methylierung
+    - B-Vitamine
 - id: leber
   title: Leber
   summary: Zellschaden, Cholestase und Syntheseleistung, abgegrenzt gegen Muskel und Hämolyse
   icon: filter
+  keywords:
+    - Leberwerte
+    - Leberenzyme
+    - Transaminasen
+    - Fettleber
+    - Galle
 - id: muskel
   title: Muskel und Energiestoffwechsel
   summary: Creatinkinase und Laktat zwischen Trainingsreiz, Diagnostik und Leistungsdiagnostik
   icon: barbell
+  keywords:
+    - Muskelwerte
+    - Muskelschaden
+    - Leistungsdiagnostik
+    - Muskelkater
 - id: niere
   title: Niere
   summary: Filtrationsmarker, eGFR-Gleichungen, Harnsäure und Albuminurie
   icon: ripple
+  keywords:
+    - Nierenwerte
+    - Nierenfunktion
+    - Filtration
+    - Harn
 - id: elektrolyte
   title: Elektrolyte und Mineralien
   summary: Natrium, Kalium, Magnesium, Kalzium und Chlorid mit ihren präanalytischen Artefakten
   icon: bolt
+  keywords:
+    - Blutsalze
+    - Mineralstoffe
+    - Salze
+    - Mineralien
 - id: schilddruese
   title: Schilddrüse
   summary: TSH, freie Hormone und Deiodierung im Regelkreis
   icon: butterfly
+  keywords:
+    - Schilddrüsenwerte
+    - Schilddrüse
+    - Thyroid
+    - Unterfunktion
+    - Überfunktion
 - id: eisen
   title: Eisenstatus
   summary: Transport, Speicher und Hepcidin als Schalter zwischen Mangel und Entzündung
   icon: atom
+  keywords:
+    - Eisenwerte
+    - Eisenmangel
+    - Eisenspeicher
+    - Blutarmut
+    - Anämie
 - id: hormone
   title: Hormone
   summary: Gonadenachse, Bindungsproteine, Prolaktin und die GH-IGF-1-Achse
   icon: gender-bigender
+  keywords:
+    - Hormonwerte
+    - Hormonstatus
+    - Sexualhormone
+    - Androgene
+    - Östrogene
+    - Fruchtbarkeit
+    - Zyklus
 - id: herz
   title: Herz
   summary: Natriuretische Peptide als Wandspannungsmarker
   icon: heartbeat
+  keywords:
+    - Herzwerte
+    - Herzinsuffizienz
+    - Herzschwäche
 - id: sonstiges
   title: Sonstiges
   summary: PSA und das STI-Panel mit Matrix, diagnostischen Fenstern und Bestätigungstests
   icon: shield-check
+  keywords:
+    - Prostata
+    - Geschlechtskrankheiten
+    - sexuell übertragbare Infektionen
+    - Vorsorge

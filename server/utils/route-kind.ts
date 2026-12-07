@@ -24,7 +24,12 @@ export function routeKind(path: string): RouteKind {
   if (pathname.startsWith('/api/admin/') || pathname === '/api/admin') return 'admin-api'
   if (pathname.startsWith('/api/')) return 'unknown-api'
   if (pathname.startsWith('/go/')) return 'go'
-  if (pathname === '/robots.txt' || pathname.startsWith('/.well-known/')) return 'meta'
+  if (
+    pathname === '/robots.txt' ||
+    pathname === '/sitemap.xml' ||
+    pathname.startsWith('/.well-known/')
+  )
+    return 'meta'
   return 'public-page'
 }
 

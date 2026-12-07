@@ -9,13 +9,16 @@ import {
   enabledCalculators,
   resolveCalculators,
 } from './calculators-render'
+import { bloodEntry, resolveBlood, type BloodAssets } from './blood-guide-render'
 import type { Snapshot } from './publish'
 import { chrome } from './render'
 
 type GuideEntry = IndexListModel['items'][number]
 
-export function guideEntries(snapshot: Snapshot): GuideEntry[] {
+export function guideEntries(snapshot: Snapshot, blood: BloodAssets | null = null): GuideEntry[] {
   const entries: GuideEntry[] = []
+  const bloodItem = bloodEntry(snapshot, blood)
+  if (bloodItem) entries.push(bloodItem)
   if (enabledCalculators(snapshot).length > 0) {
     const calculators = calculatorSettings(snapshot)
     entries.push({
@@ -30,8 +33,9 @@ export function guideEntries(snapshot: Snapshot): GuideEntry[] {
 export function buildGuidesIndex(
   snapshot: Snapshot,
   options: { origin: string; path: string },
+  blood: BloodAssets | null = null,
 ): IndexListModel | null {
-  const items = guideEntries(snapshot)
+  const items = guideEntries(snapshot, blood)
   if (items.length === 0) return null
   const settings = guidesSchema.parse(snapshot.settings.guides ?? {})
   const base = chrome(snapshot, options.origin, options.path)
@@ -62,17 +66,20 @@ export function resolveGuides(
   path: string,
   snapshot: Snapshot,
   origin: string,
+  blood: BloodAssets | null = null,
 ): 'handled' | 'missing' | 'other' | Promise<void> {
   const legacy = legacyTarget(event, path, snapshot)
   if (legacy) return sendRedirect(event, legacy, 301)
   const segments = path.split('/').filter(Boolean)
   if (segments[0] !== GUIDES_PATH) return 'other'
   if (segments.length === 1) {
-    const model = buildGuidesIndex(snapshot, { origin, path })
+    const model = buildGuidesIndex(snapshot, { origin, path }, blood)
     if (!model) return 'missing'
     event.context.publicModel = model
     return 'handled'
   }
+  const bloodResult = resolveBlood(event, path, segments.slice(1), snapshot, origin, blood)
+  if (bloodResult !== 'other') return bloodResult
   const calculators = resolveCalculators(event, path, segments.slice(1), snapshot, origin)
   return calculators === 'other' ? 'missing' : calculators
 }

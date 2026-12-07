@@ -2,6 +2,7 @@ import { z } from 'zod'
 import { generatePrivacyPolicy } from '../../../services/legal-templates'
 import { listBlocks } from '../../../services/blocks'
 import { getSetting } from '../../../services/settings'
+import { guidesSchema } from '../../../../shared/schemas/settings'
 import { parseBody } from '../../../utils/http'
 
 export default defineEventHandler(async (event) => {
@@ -16,6 +17,7 @@ export default defineEventHandler(async (event) => {
       retentionDays: analytics.retentionDays,
       cloudflare: body.cloudflare,
       affiliate,
+      bloodGuide: guidesSchema.parse(getSetting('guides') ?? {}).blood.enabled,
     }),
   }
 })

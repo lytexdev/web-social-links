@@ -1,10 +1,11 @@
 import type { H3Event } from 'h3'
 import { DIRECT_SOURCE } from '../../shared/constants/platforms'
-import { RESERVED_SLUGS, SLUG_PATTERN } from '../../shared/constants/routing'
+import { GUIDES_PATH, RESERVED_SLUGS, SLUG_PATTERN } from '../../shared/constants/routing'
 import { checkLinkUrl } from '../../shared/utils/url-policy'
 import { cachedPageModel } from '../services/public-cache'
 import { buildDocumentModel, buildPageModel, resolveLinkTarget, withUtm } from '../services/render'
 import { buildSnapshot, latestSnapshot, snapshotForRevision } from '../services/publish'
+import { loadBloodAssets } from '../services/blood-guide-data'
 import { resolveGuides } from '../services/guides-render'
 import { resolveReferences } from '../services/references-render'
 import { SESSION_COOKIE, readSession } from '../services/sessions'
@@ -63,7 +64,8 @@ async function resolvePublic(event: H3Event, path: string): Promise<unknown> {
   if (references instanceof Promise) return references
   if (references !== 'other') return
 
-  const guides = resolveGuides(event, path, snapshot, origin)
+  const blood = path.startsWith(`/${GUIDES_PATH}`) ? await loadBloodAssets() : null
+  const guides = resolveGuides(event, path, snapshot, origin, blood)
   if (guides instanceof Promise) return guides
   if (guides !== 'other') return
 

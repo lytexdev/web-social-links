@@ -214,3 +214,19 @@ export function approximateLpa(value, from) {
   if (from === LPA_APPROXIMATION.to) return { low: value / high, high: value / low }
   return null
 }
+
+export function convertWithUnits(units, value, from, to) {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return null
+  if (from === to) return value
+  const source = units.find((entry) => entry.symbol === from)
+  const target = units.find((entry) => entry.symbol === to)
+  if (!source || !target) return null
+  if (source.factorToBase === null || target.factorToBase === null) return null
+  const base = (value + (source.offsetToBase ?? 0)) * source.factorToBase
+  return base / target.factorToBase - (target.offsetToBase ?? 0)
+}
+
+export function preferredUnit(units, system) {
+  const match = units.find((entry) => entry.system === system)
+  return (match ?? units[0])?.symbol ?? ''
+}

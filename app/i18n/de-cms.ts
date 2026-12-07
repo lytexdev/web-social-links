@@ -427,6 +427,12 @@ export const deCms = {
     pathHint:
       'Die Übersicht liegt unter /guides/{path}, jeder Rechner darunter. Die alte Adresse /{path} leitet dorthin weiter.',
     guides: 'Guides',
+    blood: 'Blutwerte-Guide',
+    bloodIntro:
+      'Laborwerte mit Bereichen, Evidenzgraden, Präanalytik und Rechnern unter /guides/blutwerte. Die Inhalte kommen aus dem Repository, hier stehen nur Sichtbarkeit, Titel und Einleitung.',
+    bloodEnabled: 'Blutwerte-Guide veröffentlichen',
+    bloodTitle: 'Titel des Blutwerte-Guides',
+    bloodText: 'Einleitung des Blutwerte-Guides',
     guidesIntro:
       'Unter /guides liegt eine Übersicht aller Guides, darunter die Tools & Rechner. Sie erscheint, sobald mindestens ein Guide sichtbar ist.',
     guidesTitle: 'Titel der Guides-Übersicht',
