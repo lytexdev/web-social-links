@@ -1,6 +1,7 @@
 import type { H3Event } from 'h3'
 import { sendRedirect } from 'h3'
-import { GUIDES_PATH } from '../../shared/constants/routing'
+import { BLOOD_PATH } from '../../shared/constants/blood-guide-text'
+import { GLOSSARY_BASE, GLOSSARY_PATH, GUIDES_PATH } from '../../shared/constants/routing'
 import { guidesSchema } from '../../shared/schemas/settings'
 import type { IndexListModel } from '../../shared/types/public'
 import {
@@ -9,7 +10,12 @@ import {
   enabledCalculators,
   resolveCalculators,
 } from './calculators-render'
-import { bloodEntry, resolveBlood, type BloodAssets } from './blood-guide-render'
+import {
+  bloodEntry,
+  buildGlossaryModel,
+  resolveBlood,
+  type BloodAssets,
+} from './blood-guide-render'
 import type { Snapshot } from './publish'
 import { chrome } from './render'
 
@@ -25,6 +31,13 @@ export function guideEntries(snapshot: Snapshot, blood: BloodAssets | null = nul
       href: calculatorBase(calculators.path),
       title: calculators.indexTitle,
       intro: calculators.indexIntro,
+    })
+  }
+  if (blood && entries.length > 0 && blood.compiled.guide.glossary.length > 0) {
+    entries.push({
+      href: GLOSSARY_BASE,
+      title: 'Glossar',
+      intro: 'Fachbegriffe aus allen Guides, kurz und verständlich erklärt.',
     })
   }
   return entries
@@ -76,6 +89,15 @@ export function resolveGuides(
     const model = buildGuidesIndex(snapshot, { origin, path }, blood)
     if (!model) return 'missing'
     event.context.publicModel = model
+    return 'handled'
+  }
+  if (segments[1] === BLOOD_PATH && segments[2] === GLOSSARY_PATH && segments.length === 3) {
+    return sendRedirect(event, GLOSSARY_BASE, 301)
+  }
+  if (segments[1] === GLOSSARY_PATH) {
+    const listed = guideEntries(snapshot, blood).some((entry) => entry.href === GLOSSARY_BASE)
+    if (segments.length > 2 || !blood || !listed) return 'missing'
+    event.context.publicModel = buildGlossaryModel(snapshot, blood, { origin, path })
     return 'handled'
   }
   const bloodResult = resolveBlood(event, path, segments.slice(1), snapshot, origin, blood)

@@ -36,7 +36,7 @@ export default defineEventHandler(async (event) => {
     for (const chapter of guide.chapters) {
       entries.push({ path: `${BLOOD_BASE}/${chapter.slug}`, lastmod: chapter.lastReviewed })
     }
-    for (const tool of BLOOD_TOOLS) {
+    for (const tool of BLOOD_TOOLS.filter((entry) => entry.slug !== 'glossar')) {
       entries.push({ path: `${BLOOD_BASE}/${tool.slug}`, lastmod: published })
     }
     for (const id of [...Object.keys(BLOOD_CALCULATOR_TEXT), 'einheiten']) {

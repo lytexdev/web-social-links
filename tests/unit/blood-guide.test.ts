@@ -61,7 +61,6 @@ function guideWith(
   for (const name of [
     'categories.yaml',
     'sources',
-    'glossary.yaml',
     'patterns.yaml',
     'panels.yaml',
     'checklist.yaml',
@@ -87,7 +86,11 @@ function guideWith(
   for (const entry of chapters) {
     writeFileSync(join(dir, 'chapters', `${String(entry.slug)}.yaml`), stringify(entry))
   }
-  return loadBloodGuide(dir, { today: TODAY, partial })
+  return loadBloodGuide(dir, {
+    today: TODAY,
+    partial,
+    glossary: join(CONTENT, '..', 'glossar.yaml'),
+  })
 }
 
 function messages(result: ReturnType<typeof loadBloodGuide>): string {

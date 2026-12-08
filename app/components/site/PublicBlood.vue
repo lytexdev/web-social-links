@@ -17,7 +17,7 @@ defineProps<{ model: BloodPageModel }>()
         </li>
       </ol>
     </nav>
-    <nav class="b-nav" aria-label="Blutwerte-Guide">
+    <nav v-if="model.nav.length > 0" class="b-nav" aria-label="Blutwerte-Guide">
       <ul>
         <li v-for="item in model.nav" :key="item.href">
           <a :href="item.href" :aria-current="item.current ? 'page' : undefined">{{

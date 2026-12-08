@@ -53,6 +53,25 @@ describe('blood value guide', () => {
     expect(response.headers['x-robots-tag']).toContain('index')
   })
 
+  it('serves one glossary for all guides and moves the old address there', async () => {
+    const glossary = await page('/guides/glossar')
+    expect(glossary.status).toBe(200)
+    expect(glossary.text).toContain('id="immunoassay"')
+    expect(glossary.text).toContain('href="#sandwich-assay"')
+    expect(glossary.text).not.toContain('aria-label="Blutwerte-Guide"')
+    const old = await page('/guides/blutwerte/glossar')
+    expect(old.status).toBe(301)
+    expect(old.headers.location).toBe('/guides/glossar')
+    const marker = await page('/guides/blutwerte/ferritin')
+    expect(marker.text).toMatch(/class="b-term-link" href="\/guides\/glossar#/)
+    expect(marker.text).not.toContain('/guides/blutwerte/glossar')
+    const overview = await page('/guides')
+    expect(overview.text).toContain('href="/guides/glossar"')
+    const sitemap = await page('/sitemap.xml')
+    expect(sitemap.text).toContain('/guides/glossar</loc>')
+    expect(sitemap.text).not.toContain('/guides/blutwerte/glossar</loc>')
+  })
+
   it('links a prerendered preview image per guide page that messengers may fetch', async () => {
     const marker = await page('/guides/blutwerte/ferritin')
     const match = marker.text.match(
@@ -103,7 +122,6 @@ describe('blood value guide', () => {
       'panel',
       'checkliste',
       'netzwerk',
-      'glossar',
       'hinweise',
       'grafiken',
     ]) {

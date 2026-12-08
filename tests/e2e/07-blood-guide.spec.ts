@@ -96,7 +96,7 @@ test('tool pages pass accessibility checks in light mode and with reduced motion
     'vergleich?m=ferritin,tsh',
     'netzwerk',
     'grafiken',
-    'glossar',
+    '../glossar',
     'hinweise',
   ]) {
     await page.goto(`/guides/blutwerte/${path}`)

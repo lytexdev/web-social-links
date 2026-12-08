@@ -102,7 +102,7 @@ export function glossaryLinker(guide: BloodGuide, base: string): GlossaryLinker 
             used.add(term.slug)
             const start = match.index + (match[1]?.length ?? 0)
             const word = match[2] ?? ''
-            const card = `<span class="b-term"><a class="b-term-link" href="${base}/glossar#${term.slug}" aria-describedby="term-${term.slug}">${word}</a><span class="b-term-card" role="tooltip" id="term-${term.slug}">${escapeHtml(term.definition)}</span></span>`
+            const card = `<span class="b-term"><a class="b-term-link" href="${base}#${term.slug}" aria-describedby="term-${term.slug}">${word}</a><span class="b-term-card" role="tooltip" id="term-${term.slug}">${escapeHtml(term.definition)}</span></span>`
             text = `${text.slice(0, start)}\u0000${used.size}\u0000${text.slice(start + word.length)}`
             text = text.replace(`\u0000${used.size}\u0000`, card)
           }

@@ -32,7 +32,7 @@ import {
   TAG_LABELS,
   UNIT_CONVERTER_TEXT,
 } from '../../shared/constants/blood-guide-text'
-import { GUIDES_PATH } from '../../shared/constants/routing'
+import { GLOSSARY_BASE, GLOSSARY_PATH, GUIDES_PATH } from '../../shared/constants/routing'
 import {
   CAPILLARY,
   EVIDENCE_GRADES,
@@ -125,6 +125,10 @@ function markerLink(guide: BloodGuide, slug: string): BloodLink | null {
   const chapter = guide.chapters.find((entry) => entry.slug === slug)
   if (chapter) return { href: `${BLOOD_BASE}/${slug}`, label: chapter.title }
   return null
+}
+
+export function toolHref(slug: string): string {
+  return slug === GLOSSARY_PATH ? GLOSSARY_BASE : `${BLOOD_BASE}/${slug}`
 }
 
 function links(guide: BloodGuide, slugs: string[]): BloodLink[] {
@@ -557,7 +561,7 @@ function indexView(guide: BloodGuide, query: Query, icons: Record<string, string
     groups,
     methods,
     tools: BLOOD_TOOLS.map((tool) => ({
-      href: `${BLOOD_BASE}/${tool.slug}`,
+      href: toolHref(tool.slug),
       label: tool.title,
       detail: tool.text,
     })),
@@ -974,7 +978,12 @@ function glossaryView(guide: BloodGuide): GlossaryView {
         slug: term.slug,
         term: term.term,
         html: renderProse(term.definition),
-        related: links(guide, term.related),
+        related: term.related.flatMap((slug) => {
+          const marker = markerLink(guide, slug)
+          if (marker) return [marker]
+          const other = guide.glossary.find((entry) => entry.slug === slug)
+          return other ? [{ href: `#${other.slug}`, label: other.term }] : []
+        }),
       })),
   }
 }
@@ -1084,7 +1093,7 @@ function resolvePage(
 ): Resolved | null {
   const { guide } = assets.compiled
   searchSource = assets.compiled.search
-  const linker = glossaryLinker(guide, BLOOD_BASE)
+  const linker = glossaryLinker(guide, GLOSSARY_BASE)
   const heading = settings.title || 'Blutwerte-Guide'
   const root = { href: BLOOD_BASE, label: heading }
   const base = (
@@ -1172,7 +1181,6 @@ function resolvePage(
       panel: () => panelView(guide, query),
       checkliste: () => checklistView(guide, query),
       netzwerk: () => networkView(assets.compiled),
-      glossar: () => glossaryView(guide),
       hinweise: () => infoView(),
       grafiken: () => ({ view: 'figures', figures: [...FIGURE_IDS] }),
     }
@@ -1239,7 +1247,7 @@ export function buildBloodModel(
     intro: resolved.intro,
     crumbs,
     nav: NAV.map((entry) => ({
-      href: entry.slug ? `${BLOOD_BASE}/${entry.slug}` : BLOOD_BASE,
+      href: entry.slug ? toolHref(entry.slug) : BLOOD_BASE,
       label: entry.label,
       current: entry.slug === resolved.section,
     })),
@@ -1264,6 +1272,44 @@ export function buildBloodModel(
     footerNote:
       'Bildungsinhalt, keine Diagnose und keine Therapieempfehlung. Eingegebene Werte bleiben im Browser.',
     page: resolved.page,
+  }
+}
+
+export function buildGlossaryModel(
+  snapshot: Snapshot,
+  assets: BloodAssets,
+  options: { origin: string; path: string },
+): BloodPageModel {
+  const { guide } = assets.compiled
+  const base = chrome(snapshot, options.origin, options.path)
+  const guidesTitle = guidesSchema.parse(snapshot.settings.guides ?? {}).title || 'Guides'
+  const heading = 'Glossar'
+  const intro = 'Fachbegriffe aus allen Guides, kurz und verständlich erklärt.'
+  const crumbs = [
+    { href: `/${GUIDES_PATH}`, label: guidesTitle },
+    { href: GLOSSARY_BASE, label: heading },
+  ]
+  const page = glossaryView(guide)
+  const ogFile = assets.compiled.og?.[GLOSSARY_PATH]
+  return {
+    ...base,
+    ogImage: ogFile ? `${options.origin}${BLOOD_OG_BASE}/${ogFile}` : base.ogImage,
+    kind: 'blood',
+    title: base.title ? `${heading} · ${base.title}` : heading,
+    description: intro,
+    sensitive: false,
+    basePath: BLOOD_BASE,
+    heading,
+    intro,
+    crumbs,
+    nav: [],
+    unitSystem: 'konventionell',
+    unitToggle: null,
+    jsonLd: jsonLd(options.origin, base.canonical, heading, intro, crumbs, page, guide),
+    legend: EVIDENCE_GRADES.map((grade) => ({ grade, text: EVIDENCE_LEGEND[grade] })),
+    glossary: [],
+    footerNote: 'Bildungsinhalt, keine Diagnose und keine Therapieempfehlung.',
+    page,
   }
 }
 

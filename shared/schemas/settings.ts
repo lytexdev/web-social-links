@@ -149,7 +149,7 @@ const calculatorEntry = z.object({
 
 export const calculatorsSchema = z.object({
   path: pathSlug
-    .refine((value) => value !== 'blutwerte', { message: 'reserved' })
+    .refine((value) => value !== 'blutwerte' && value !== 'glossar', { message: 'reserved' })
     .default('rechner'),
   indexTitle: text(70).default('Tools & Rechner'),
   indexIntro: text(600).default(''),

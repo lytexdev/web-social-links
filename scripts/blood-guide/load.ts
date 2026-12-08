@@ -234,7 +234,7 @@ function parseSources(folder: string, problems: Problem[]) {
 
 export function loadBloodGuide(
   dir: string,
-  options: { today: string; partial?: boolean },
+  options: { today: string; partial?: boolean; glossary?: string },
 ): LoadResult {
   const problems: Problem[] = []
   const checks: OpenCheck[] = []
@@ -242,7 +242,11 @@ export function loadBloodGuide(
   const categoryEntries = parseList(join(dir, 'categories.yaml'), categorySchema, problems)
   const indexEntries = parseList(join(dir, 'index.yaml'), indexEntrySchema, problems)
   const sourceEntries = parseSources(join(dir, 'sources'), problems)
-  const glossaryEntries = parseList(join(dir, 'glossary.yaml'), glossarySchema, problems)
+  const glossaryEntries = parseList(
+    options.glossary ?? join(dir, '..', 'glossar.yaml'),
+    glossarySchema,
+    problems,
+  )
   const patternEntries = parseList(join(dir, 'patterns.yaml'), patternSchema, problems)
   const panelEntries = parseList(join(dir, 'panels.yaml'), panelSchema, problems)
   const checklistEntries = parseList(join(dir, 'checklist.yaml'), checklistItemSchema, problems)

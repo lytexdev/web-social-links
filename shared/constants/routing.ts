@@ -14,6 +14,8 @@ export const TRAP_PATHS = [
 ] as const
 
 export const GUIDES_PATH = 'guides'
+export const GLOSSARY_PATH = 'glossar'
+export const GLOSSARY_BASE = `/${GUIDES_PATH}/${GLOSSARY_PATH}`
 
 export const RESERVED_SLUGS = new Set([
   'admin',
