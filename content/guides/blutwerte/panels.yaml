@@ -1,1 +1,252 @@
-[]
+- slug: basis-check
+  title: Basis-Check
+  intro: Eine breite Ausgangsmessung über Blutbild, Glukose, Lipide, Niere, Leber, Schilddrüse und Eisen. Sie dient als persönlicher Ausgangswert, gegen den spätere Verläufe gelesen werden.
+  markers:
+    - haemoglobin
+    - haematokrit
+    - mcv
+    - leukozyten
+    - thrombozyten
+    - nuechtern-glukose
+    - hba1c
+    - ldl-cholesterin
+    - hdl-cholesterin
+    - triglyceride
+    - kreatinin
+    - egfr
+    - gpt
+    - ggt
+    - tsh
+    - ferritin
+    - natrium
+    - kalium
+  notes:
+    - Lipide müssen nach EAS und EFLM nicht nüchtern gemessen werden, für die Nüchternglukose gilt das nicht
+    - TSH genügt als Suchtest; fT4 erst bei auffälligem TSH oder Verdacht auf zentrale Störung
+    - Ferritin nur zusammen mit CRP interpretieren, wenn ein Infekt in den Wochen davor lag
+    - Der Wert ist vor allem ein persönlicher Ausgangspunkt für spätere Vergleiche im selben Labor
+  sources:
+    - nordestgaard-2016
+    - ada-2026
+    - garber-2012
+    - kwo-2017
+    - kdigo-2024
+    - namaste-2017
+
+- slug: kraftsport
+  title: Kraftsport
+  intro: Intensives Training verändert Muskelenzyme, Kreatinin und Eisenhaushalt, ohne dass ein Organ geschädigt ist. Das Panel trennt Trainingsartefakte von Befunden, die bleiben.
+  markers:
+    - creatinkinase
+    - got
+    - gpt
+    - ggt
+    - kreatinin
+    - cystatin-c
+    - egfr
+    - haemoglobin
+    - haematokrit
+    - ferritin
+    - transferrinsaettigung
+    - crp
+    - testosteron
+    - tsh
+  notes:
+    - Nach ungewohntem Krafttraining blieben GOT, GPT und CK in einer Studie mindestens sieben Tage erhöht, deshalb Belastungspause vor der Entnahme einplanen
+    - GGT, alkalische Phosphatase und Bilirubin reagieren nicht auf Muskelarbeit und helfen bei der Abgrenzung zur Leber
+    - Viel Muskelmasse und Kreatin-Supplemente heben Kreatinin, Cystatin C prüft die Filtration unabhängig davon
+    - Ausdauer- und Hochvolumentraining erhöhen den Eisenbedarf über Hämolyse, Schweiß und belastungsinduziertes Hepcidin
+  sources:
+    - pettersson-2008
+    - kdigo-2024
+    - wang-2023
+    - sim-2019
+  verify:
+    - field: notes.2
+      note: Kreatin-Supplemente als Einflussgröße auf Kreatinin mit Quelle belegen
+
+- slug: trt-monitoring
+  title: TRT-Monitoring
+  intro: Die Endocrine-Society-Leitlinie definiert, welche Werte vor Beginn einer Testosterontherapie und im Verlauf gemessen werden. Das Panel folgt dieser Leitlinie und ergänzt die kardiometabolischen Werte, auf die Androgene wirken.
+  markers:
+    - testosteron
+    - shbg
+    - lh
+    - fsh
+    - prolaktin
+    - haematokrit
+    - haemoglobin
+    - psa
+    - estradiol
+    - ferritin
+    - transferrinsaettigung
+    - hdl-cholesterin
+    - ldl-cholesterin
+    - apolipoprotein-b
+    - hba1c
+  notes:
+    - Die Diagnose braucht mindestens zwei morgendliche Nüchternmessungen mit niedrigem Testosteron und passenden Symptomen
+    - LH und FSH vor Beginn unterscheiden primären von sekundärem Hypogonadismus; unter Therapie sind sie supprimiert und nicht mehr aussagekräftig
+    - Bei sekundärem Hypogonadismus empfiehlt die Leitlinie Prolaktin und Eisensättigung
+    - Ein Hämatokrit über 50 Prozent vor Beginn braucht Abklärung, über 54 Prozent unter Therapie gilt als Grund für Pause und Neubewertung
+    - Kontrollen von Testosteron und Hämatokrit sieht die Leitlinie nach drei bis sechs Monaten und danach jährlich vor
+    - Der Messzeitpunkt relativ zur letzten Gabe hängt von der Darreichungsform ab und muss bei jeder Messung dokumentiert werden
+    - PSA folgt den Vorsorgeregeln für das Alter und wird nach Therapiebeginn kontrolliert
+    - Androgene senken HDL-Cholesterin, orale Präparate stärker als injiziertes Testosteron
+  sources:
+    - bhasin-2018
+    - thompson-1989
+    - hartgens-2004
+    - brambilla-2009
+    - rosner-2007
+  verify:
+    - field: markers
+      note: Ob bhasin-2018 eine routinemäßige Östradiolmessung empfiehlt oder nur bei Symptomen, nachlesen
+    - field: notes.6
+      note: Konkrete Altersgruppen und Kontrollintervall für PSA aus bhasin-2018 übernehmen
+
+- slug: frauen-zyklus
+  title: Frauen und Zyklus
+  intro: Gonadotropine, Östradiol und Progesteron ändern sich innerhalb eines Zyklus um ein Vielfaches. Ohne dokumentierten Zyklustag lassen sich diese Werte nicht interpretieren.
+  markers:
+    - lh
+    - fsh
+    - estradiol
+    - progesteron
+    - prolaktin
+    - testosteron
+    - shbg
+    - amh
+    - tsh
+    - ferritin
+    - haemoglobin
+  notes:
+    - Referenzbereiche für LH, FSH, Östradiol und Progesteron sind nach Zyklusphase getrennt und schwanken auch zwischen Zyklen derselben Frau
+    - Basale Gonadotropine und Östradiol werden in der frühen Follikelphase gemessen, Progesteron zur Ovulationsbestätigung in der mittleren Lutealphase
+    - Für biochemischen Hyperandrogenismus empfiehlt die PCOS-Leitlinie Gesamt- und freies Testosteron, bevorzugt mit Massenspektrometrie
+    - AMH kann nach der Leitlinie von 2023 bei Erwachsenen die Ultraschallbeurteilung polyzystischer Ovarien ersetzen
+    - Hormonelle Kontrazeptiva erhöhen SHBG und unterdrücken die Achse, Androgen- und Gonadotropinwerte sind darunter nur eingeschränkt verwertbar
+    - Menstruationsblutverlust ist eine häufige Ursache für leere Eisenspeicher
+  sources:
+    - stricker-2006
+    - teede-2023
+    - ko-2020
+  verify:
+    - field: notes.1
+      note: Zeitfenster frühe Follikelphase (Zyklustag 2 bis 5) und mittlere Lutealphase mit Quelle belegen
+    - field: notes.4
+      note: Empfohlene Pause hormoneller Kontrazeptiva vor Androgenmessung in teede-2023 prüfen
+
+- slug: schilddruese
+  title: Schilddrüse
+  intro: TSH ist der empfindlichste Einzelwert, aber nur bei intakter Hypophyse. Das Panel ergänzt fT4 und fT3, um zentrale Störungen, T3-Thyreotoxikose und Low-T3 zu erkennen.
+  markers:
+    - tsh
+    - ft4
+    - ft3
+    - rt3
+  notes:
+    - TSH allein übersieht eine zentrale Hypothyreose, bei Hypophysenerkrankung immer fT4 messen
+    - Bei supprimiertem TSH gehört fT3 dazu, sonst bleibt eine T3-Thyreotoxikose unerkannt
+    - Hoch dosiertes Biotin verfälscht Streptavidin-basierte Assays, falsch niedriges TSH und falsch hohes fT4 imitieren eine Hyperthyreose
+    - Akute Erkrankung und Energiedefizit senken fT3 bei normalem TSH, Messungen in dieser Phase sind schwer verwertbar
+    - Reverse T3 hat außerhalb der Forschung keinen etablierten diagnostischen Stellenwert
+  sources:
+    - garber-2012
+    - ross-2016
+    - persani-2019
+    - li-2017
+    - favresse-2018
+    - fliers-2015
+  verify:
+    - field: notes.4
+      note: Aussage zum diagnostischen Stellenwert von rT3 mit Quelle belegen
+
+- slug: eisenstatus
+  title: Eisenstatus
+  intro: Speicher, Transport und Verbrauch werden getrennt gemessen. Erst zusammen mit einem Entzündungsmarker lässt sich entscheiden, ob Ferritin den Speicher oder eine Akute-Phase-Reaktion abbildet.
+  markers:
+    - ferritin
+    - transferrinsaettigung
+    - eisen
+    - transferrin
+    - crp
+    - haemoglobin
+    - mcv
+    - rdw
+  notes:
+    - Ferritin ist der beste Einzelwert für leere Speicher, wird aber von Entzündung angehoben
+    - Die AGA-Leitlinie wertet Ferritin unter 45 µg/l als Eisenmangel
+    - Eisenüberladung verlangt eine erhöhte Transferrinsättigung, Ferritin allein genügt nicht
+    - Serumeisen allein ist wegen starker Tagesschwankung kaum verwertbar und dient vor allem zur Berechnung der Sättigung
+  sources:
+    - ko-2020
+    - garcia-casal-2021
+    - namaste-2017
+    - thurnham-2010
+    - easl-2022
+  verify:
+    - field: notes.3
+      note: Quelle für die Tagesschwankung des Serumeisens ergänzen
+
+- slug: kardiometabolisch
+  title: Kardiometabolisch
+  intro: Atherogene Partikel, Glukosestoffwechsel, Entzündung und Nierenfunktion bestimmen gemeinsam das kardiovaskuläre Risiko. Das Panel misst jede Achse mit dem Marker, den die Leitlinien bevorzugen.
+  markers:
+    - ldl-cholesterin
+    - non-hdl-cholesterin
+    - apolipoprotein-b
+    - lipoprotein-a
+    - hdl-cholesterin
+    - triglyceride
+    - hba1c
+    - nuechtern-glukose
+    - nuechtern-insulin
+    - hs-crp
+    - gpt
+    - egfr
+    - uacr
+  notes:
+    - ApoB erfasst die Zahl atherogener Partikel und ist bei hohen Triglyceriden, Diabetes und Adipositas genauer als LDL-C
+    - Lp(a) ist überwiegend genetisch festgelegt und muss in der Regel nur einmal im Leben gemessen werden
+    - hs-CRP nur ohne akuten Infekt verwerten, die AHA-Klassen sind unter 1, 1 bis 3 und über 3 mg/l
+    - Nicht nüchterne Lipide sind für die Risikobewertung gleichwertig, bei Triglyceriden über 5 mmol/l nüchtern wiederholen
+    - eGFR und Albuminurie sind eigenständige kardiovaskuläre Risikomarker
+  sources:
+    - mach-2020
+    - mach-2025
+    - kronenberg-2022
+    - nordestgaard-2016
+    - pearson-2003
+    - ada-2026
+    - kdigo-2024
+
+- slug: longevity
+  title: Longevity
+  intro: Für eine langfristige Risikoeinschätzung zählen Marker mit Outcome-Daten aus großen Kohorten, nicht die Länge des Panels. Das Panel beschränkt sich auf Werte, deren Zusammenhang mit Sterblichkeit oder kardiovaskulären Ereignissen belegt ist.
+  markers:
+    - apolipoprotein-b
+    - lipoprotein-a
+    - hba1c
+    - hs-crp
+    - kreatinin
+    - cystatin-c
+    - egfr
+    - uacr
+    - ferritin
+    - haemoglobin
+  notes:
+    - ApoB und Lp(a) beschreiben die kausale Partikellast der Atherosklerose
+    - Eine eGFRcys mindestens 30 Prozent unter eGFRcr war in einer großen Meta-Analyse mit höherer Gesamt- und kardiovaskulärer Sterblichkeit verbunden
+    - Sehr hohes und sehr niedriges Ferritin sind mit erhöhter Sterblichkeit assoziiert, die Kausalität ist offen
+    - Marker ohne Outcome-Daten wie biologische Altersuhren gehören nicht in dieses Panel
+  sources:
+    - mach-2020
+    - kronenberg-2022
+    - sniderman-2019
+    - estrella-2025
+    - carrero-2023
+    - kdigo-2024
+    - pearson-2003
+    - ellervik-2014
+    - moksnes-2022

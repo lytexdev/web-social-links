@@ -1,0 +1,187 @@
+slug: ggt
+name: GGT
+abbreviations:
+  - GGT
+  - Gamma-GT
+  - γGT
+  - GGTP
+synonyms:
+  - Gamma-Glutamyltransferase
+  - Gamma-Glutamyl-Transpeptidase
+  - gamma-glutamyl transferase
+  - Gamma GT
+  - Leberwert
+  - Alkoholwert
+englishName: Gamma-glutamyl transferase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, Lithium-Heparin-Plasma ist bei den meisten Systemen zugelassen
+conversion: enzyme
+ranges: []
+summary: >-
+  GGT ist ein membranständiges Enzym, das extrazelluläres Glutathion spaltet und damit die Glutathionsynthese der
+  Zelle versorgt. Im Serum steigt es bei Cholestase, Alkoholkonsum, Fettleber und unter enzyminduzierenden
+  Medikamenten. Innerhalb des Normbereichs folgt GGT oxidativem Stress und sagt metabolisches Syndrom und
+  Gesamtmortalität dosisabhängig voraus. Für Sporttreibende ist es der wichtigste Gegencheck, weil Muskelarbeit
+  GGT nicht erhöht.
+metaDescription: GGT als Marker für Cholestase, Alkohol, Enzyminduktion und oxidativen Stress, Gegencheck zu GOT und GPT nach Krafttraining.
+physiology: >-
+  Gamma-Glutamyltransferase sitzt an der Außenseite der Zellmembran, besonders in Gallengangsepithel, Hepatozyten,
+  Niere und Pankreas. Sie überträgt den Gamma-Glutamylrest von extrazellulärem Glutathion auf Aminosäuren und
+  macht so Cystein für die intrazelluläre Glutathionsynthese verfügbar. Damit ist sie Teil der antioxidativen
+  Versorgung der Zelle (**Whitfield 2001**).
+
+  Paradox ist, dass dieselbe Reaktion in Gegenwart von Eisen oder anderen Übergangsmetallen reaktive
+  Sauerstoffspezies erzeugen kann. GGT ist also nicht nur ein passiver Indikator für oxidative Belastung, sondern
+  potenziell selbst daran beteiligt (**Lee 2004**). Welcher Teil der Serum-GGT aus welcher Zelle stammt, ist nicht
+  geklärt.
+mechanism: >-
+  **Drei Signale in einem Wert.** GGT steigt aus drei mechanistisch verschiedenen Gründen:
+
+  - **Cholestase.** Gallestau löst membrangebundene GGT aus den Gallengangszellen. GGT steigt dann parallel zur
+    alkalischen Phosphatase und bestätigt deren hepatische Herkunft
+  - **Enzyminduktion.** Alkohol und enzyminduzierende Medikamente wie Antikonvulsiva steigern die Synthese,
+    ohne dass Zellen zugrunde gehen (**Whitfield 2001**)
+  - **Oxidativer Stress.** In epidemiologischen Daten verhielt sich GGT innerhalb des Normbereichs invers zu
+    antioxidativen Vitaminen und positiv zu Häm-Eisen in der Nahrung und sagte F2-Isoprostane, Fibrinogen und
+    CRP fünf bis 15 Jahre später dosisabhängig voraus (**Lee 2004**)
+
+  **Alkohol.** GGT ist ein etablierter, aber unscharfer Alkoholmarker. Im WHO/ISBRA-Datensatz trennte GGT
+  schädlichen von moderatem Konsum mit einer Fläche unter der ROC-Kurve von 0,77, gegenüber 0,82 für CDT. Für den
+  Übergang von moderatem zu riskantem Konsum lag die Fläche nur bei 0,70 (**Korzec 2009**). GGT eignet sich deshalb zur
+  Verlaufskontrolle bei bekannter Exposition, nicht zum Nachweis einzelner Trinkepisoden.
+
+  **Prognose.** In der Meta-Analyse von 19 Kohorten mit über 9 Millionen Teilnehmern lag das relative Risiko der
+  Gesamtmortalität im obersten gegenüber dem untersten Drittel bei 1,60, je 5 U/l höherer GGT bei 1,07, ohne
+  erkennbare Schwelle (**Kunutsor 2014**). Für das metabolische Syndrom ergab eine zweite Meta-Analyse aus zehn
+  prospektiven Kohorten mit 67 905 Teilnehmern ein relatives Risiko von 1,88 im obersten Drittel, mit nicht
+  linearem Verlauf (**Kunutsor 2015**). Beides sind Assoziationen, keine Belege, dass eine Senkung der GGT selbst
+  etwas bewirkt.
+
+  **Muskel als Abgrenzung.** Nach einer Stunde Krafttraining stiegen GOT, GPT, LDH und CK für mindestens sieben
+  Tage, GGT blieb normal (**Pettersson 2008**). Bei Bodybuildern mit und ohne Androgene waren CK, GOT und GPT
+  erhöht und GGT normal (**Dickerman 1999**). Erhöhte Transaminasen mit normaler GGT sind deshalb bei Trainierenden
+  das typische Muskelmuster.
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für GGT liegt hier nicht vor. Praktisch relevant ist, dass der induzierte
+  Anteil nach Ende der Exposition über Wochen abklingt, eine Kontrolle wenige Tage nach Alkoholverzicht zeigt
+  deshalb noch nicht den Ausgangswert.
+highCauses:
+  - text: Regelmäßiger Alkoholkonsum
+    mechanism: Enzyminduktion und hepatozelluläre Belastung, die Trennschärfe gegenüber moderatem Konsum ist begrenzt
+    frequency: häufig
+  - text: Fettleber, Übergewicht und Insulinresistenz
+    mechanism: Oxidativer und metabolischer Stress der Leberzelle, GGT steigt dosisabhängig mit dem Risiko für metabolisches Syndrom
+    frequency: häufig
+  - text: Cholestase innerhalb oder außerhalb der Leber
+    mechanism: Ablösung der membrangebundenen GGT aus Gallengangsepithel, gemeinsam mit der alkalischen Phosphatase
+    frequency: gelegentlich
+  - text: Enzyminduzierende Medikamente wie Phenytoin, Carbamazepin oder Phenobarbital
+    mechanism: Gesteigerte Synthese ohne Zellschaden
+    frequency: gelegentlich
+  - text: Orale 17-alpha-alkylierte Androgene mit cholestatischem Schaden
+    mechanism: Gallestau mit Bilirubin- und GGT-Anstieg, im Gegensatz zur reinen Muskelreaktion des Trainings
+    frequency: gelegentlich
+  - text: Pankreaserkrankungen und Herzinsuffizienz mit Leberstauung
+    mechanism: Gewebeschaden in anderen GGT-haltigen Organen oder venöse Stauung der Leber
+    frequency: selten
+lowCauses:
+  - text: Niedrige Werte sind in der Regel kein Befund
+    mechanism: Ein niedriger Wert zeigt fehlende Induktion und fehlenden Gallestau an, epidemiologisch ist er mit dem geringsten Risiko verbunden
+    frequency: häufig
+  - text: Starke Hämolyse der Probe
+    mechanism: In der Arbeit von Lippi fiel GGT mit zunehmendem Zelllysat, also ein Messartefakt und kein Befund
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben
+  trainingPause: Krafttraining erhöht GGT nicht, ein Trainingsverbot ist für GGT allein nicht nötig. Weil GGT meist mit GOT und GPT bestimmt wird, gilt für das Panel eine Woche Pause
+  interferences:
+    - Starke Hämolyse senkt den Messwert
+    - Nur auf das IFCC-Verfahren bei 37 Grad kalibrierte Methoden sind vergleichbar
+confounders:
+  - Alkoholkonsum in den Wochen vor der Messung
+  - Enzyminduzierende Medikamente
+  - Körpergewicht, Taillenumfang und Insulinresistenz
+  - Rauchen
+  - Geschlecht, Männer liegen höher
+pedTrtContext: >-
+  GGT ist bei Trainierenden der wichtigste Gegencheck zu erhöhten Transaminasen. Muskelarbeit hebt GOT und GPT,
+  aber nicht GGT (**Pettersson 2008**, **Dickerman 1999**). Steigt GGT unter oralen 17-alpha-alkylierten Substanzen
+  mit [Bilirubin](/guides/blutwerte/bilirubin) und [alkalischer Phosphatase](/guides/blutwerte/alkalische-phosphatase),
+  deutet das auf eine Cholestase hin, das häufigste Schadensmuster dieser Substanzklasse (**Nieschlag 2015**). Im
+  spanischen DILI-Register fiel die Androgenschädigung durch besonders hohes Bilirubin auf, und in cholestatischen
+  Fällen stiegen Bilirubin und Kreatinin am stärksten (**Robles-Diaz 2015**). Isoliert erhöhte GGT bei normalen
+  Transaminasen spricht dagegen eher für Alkohol, Enzyminduktion oder metabolische Belastung.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für GGT aus Kapillarblut liegt mir keine Validierungsstudie gegen venöses Serum vor. GGT ist gegenüber Hämolyse
+    weniger empfindlich als GOT, fällt bei starker Hämolyse aber ab (**Lippi 2006**). Eine Einstufung ohne
+    Validierungsdaten wäre geraten.
+clusterWith:
+  - gpt
+  - got
+  - alkalische-phosphatase
+  - bilirubin
+  - triglyceride
+  - ferritin
+  - hs-crp
+  - harnsaeure
+  - nuechtern-insulin
+figures:
+  - leberzonierung
+tags:
+  - kraftsport
+  - trt-ped
+  - longevity
+pitfalls:
+  - Erhöhte Transaminasen bei normaler GGT sind bei Trainierenden meist Muskel und nicht Leber
+  - GGT ist kein sicherer Alkoholnachweis, gegenüber moderatem Konsum trennt es nur mäßig
+  - Enzyminduzierende Medikamente erhöhen GGT ohne Leberschaden
+  - Eine erhöhte alkalische Phosphatase mit normaler GGT spricht eher für Knochen als für Leber
+  - Ein Wert im Normbereich ist epidemiologisch nicht neutral, das Risiko steigt bereits innerhalb des Normbereichs
+evidenceSummary: >-
+  **Grad A** für GGT als Marker von Cholestase und Enzyminduktion und als Bestätigung der hepatischen Herkunft
+  einer erhöhten alkalischen Phosphatase. Das ist Konsens der Übersichtsarbeiten und der Leitlinien zur
+  Leberabklärung.
+
+  **Grad A** für die Assoziation mit Gesamtmortalität und metabolischem Syndrom, gestützt auf zwei Meta-Analysen
+  prospektiver Kohorten mit dosisabhängigem Verlauf. Kausalität ist damit nicht belegt.
+
+  **Grad B** für GGT als Alkoholmarker. Die Trennschärfe ist im WHO/ISBRA-Datensatz mäßig, CDT ist überlegen.
+
+  **Grad C** für GGT als Maß für oxidativen Stress. Die Hypothese stützt sich auf epidemiologische Assoziationen
+  und experimentelle Daten zur Radikalbildung, nicht auf Interventionsstudien.
+
+  **Grad B** für die Abgrenzung gegenüber Muskelschaden aus einer kontrollierten Belastungsstudie und einer
+  Fall-Kontroll-Studie.
+evidence: A
+faq:
+  - question: Ist eine erhöhte GGT immer ein Alkoholzeichen?
+    answer: Nein. Fettleber, Übergewicht, Gallestau und enzyminduzierende Medikamente erhöhen GGT ebenso. Als Alkoholmarker ist GGT nur mäßig trennscharf und schwächer als CDT.
+  - question: Warum ist meine GGT normal, obwohl GOT und GPT erhöht sind?
+    answer: Das ist das typische Muster nach intensivem Krafttraining. Muskelarbeit setzt Transaminasen und CK frei, aber keine GGT.
+  - question: Ist eine niedrige GGT besser?
+    answer: Epidemiologisch ja, das Risiko für Gesamtmortalität und metabolisches Syndrom steigt schon innerhalb des Normbereichs dosisabhängig. Ob eine gezielte Senkung etwas bewirkt, ist nicht untersucht.
+sources:
+  - whitfield-2001
+  - lee-2004
+  - kunutsor-2014
+  - kunutsor-2015
+  - pettersson-2008
+  - dickerman-1999
+  - nieschlag-2015
+  - robles-diaz-2015
+  - korzec-2009
+  - kwo-2017
+  - lippi-2006
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Geschlechtsspezifisches Laborreferenzintervall für GGT aus einer zitierbaren Primärquelle ergänzen, etwa NORIP nach Rustad 2004 im Volltext
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit von GGT und das Abklingen nach Alkoholverzicht suchen
+  - field: confounders
+    note: Rauchen und Geschlechtsunterschied als Einflussgrößen mit einer Primärquelle belegen, Whitfield 2001 im Volltext prüfen

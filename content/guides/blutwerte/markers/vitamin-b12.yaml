@@ -1,0 +1,219 @@
+slug: vitamin-b12
+name: Vitamin B12 und Holo-Transcobalamin
+abbreviations:
+  - B12
+  - Cbl
+  - holoTC
+  - HoloTC
+  - Holo-TC
+  - MMA
+  - cB12
+synonyms:
+  - Cobalamin
+  - Cyanocobalamin
+  - Methylcobalamin
+  - Hydroxocobalamin
+  - Holotranscobalamin
+  - aktives B12
+  - Methylmalonsäure
+  - B12-Mangel
+  - vitamin B12
+englishName: Vitamin B12 (cobalamin) and holotranscobalamin
+category: vitamine
+matrix: Serum
+tube: Serum. Methylmalonsäure als Zweitmarker aus Serum oder Plasma per LC-MS/MS
+conversion: vitaminB12
+ranges:
+  - sex: all
+    high: 200
+    unit: pmol/l
+    type: klinische-schwelle
+    label: Gesamt-B12, übliche Definition eines subklinischen Mangels, als alleiniger Marker unzuverlässig
+    evidence: C
+    sourceIds:
+      - hannibal-2016
+  - sex: all
+    high: 203
+    unit: pg/ml
+    type: klinische-schwelle
+    label: Gesamt-B12 niedrig nach der Definition der DPP-Auswertung
+    evidence: B
+    sourceIds:
+      - aroda-2016
+  - sex: all
+    low: 203
+    high: 298
+    unit: pg/ml
+    type: klinische-schwelle
+    label: Gesamt-B12 grenzwertig niedrig, Grauzone mit Bedarf an Funktionsmarkern
+    evidence: C
+    sourceIds:
+      - aroda-2016
+      - devalia-2014
+  - sex: all
+    high: 32
+    unit: pmol/l
+    type: klinische-schwelle
+    label: Holo-Transcobalamin, Screeningschwelle für metabolischen Mangel mit 83 Prozent Sensitivität und 60 Prozent Spezifität gegen MMA über 0,45 µmol/l
+    evidence: B
+    sourceIds:
+      - heil-2012
+summary: >-
+  Gesamt-B12 im Serum ist ein schwacher Statusmarker, weil der größte Teil an Haptocorrin gebunden und für Zellen
+  nicht verfügbar ist. Holo-Transcobalamin misst die aufnahmefähige Fraktion, Methylmalonsäure und Homocystein den
+  funktionellen Mangel. Zwischen klar niedrig und sicher ausreichend liegt eine breite Grauzone, die nur mit diesen
+  Funktionsmarkern aufgelöst werden kann. Metformin und Säureblocker verschieben den Status messbar.
+metaDescription: Vitamin B12, Holo-Transcobalamin und Methylmalonsäure, Grauzone von 200 bis 300 pg/ml, Metformin und PPI als Ursachen, Diagnostik ohne Goldstandard.
+physiology: >-
+  Cobalamin ist Koenzym für genau zwei Enzyme: die zytosolische **Methioninsynthase**, die Homocystein mit einer
+  Methylgruppe aus 5-Methyltetrahydrofolat zu Methionin remethyliert, und die mitochondriale
+  **Methylmalonyl-CoA-Mutase**, die Methylmalonyl-CoA zu Succinyl-CoA umlagert. Fällt eine der Reaktionen aus,
+  stauen sich Homocystein beziehungsweise Methylmalonsäure an (**Hannibal 2016**).
+
+
+  Im Blut liegt B12 an zwei Proteine gebunden vor: an Haptocorrin, das den Großteil trägt, aber keine Aufnahme in
+  periphere Zellen vermittelt, und an Transcobalamin. Nur der Komplex **Holo-Transcobalamin** wird über einen
+  spezifischen Rezeptor von Zellen aufgenommen, seine Konzentration spiegelt die aktuelle Zufuhr (**Naik 2018**).
+  Die Resorption hängt von Magensäure, Intrinsic Factor aus den Parietalzellen und einem intakten terminalen Ileum
+  ab.
+mechanism: >-
+  Weil Gesamt-B12 überwiegend Haptocorrin-gebundenes, biologisch inaktives B12 misst, kann der Wert normal oder
+  sogar hoch sein, während Zellen funktionell unterversorgt sind, und umgekehrt bedeutet ein niedriger Wert nicht
+  immer einen Mangel (**Hannibal 2016**). Die britische Leitlinie folgert daraus, dass es keinen Goldstandard gibt,
+  das klinische Bild Vorrang hat und Methylmalonsäure als Zweitlinientest die Unsicherheit klärt; Holo-TC könne
+  Erstlinientest sein, lasse aber ebenfalls eine Grauzone (**Devalia 2014**).
+
+
+  Der **kombinierte Indikator cB12** fasst Gesamt-B12, Holo-TC, Methylmalonsäure und Homocystein in einem Wert
+  zusammen: cB12 = log10[(holoTC × B12)/(MMA × Hcy)] minus Altersfaktor. Werte unter -0,5 grenzen Gruppen mit
+  B12-Mangel ab. Liegt Serumfolat unter 10 nmol/l und geht Homocystein ein, muss der Wert korrigiert werden, weil
+  Folatmangel Homocystein unabhängig von B12 erhöht (**Fedosov 2015**).
+
+
+  Arzneimittel greifen an der Resorption an: Säureblocker hemmen die Freisetzung von Nahrungs-B12 aus Proteinen,
+  Metformin ist mit sinkenden Spiegeln über die Behandlungsjahre assoziiert (**Lam 2013**, **Aroda 2016**).
+halfLife: >-
+  Eine Plasmahalbwertszeit für Gesamt-B12 oder Holo-TC wird hier nicht angegeben, weil keine geprüfte Primärquelle
+  vorliegt. Praktisch relevant ist, dass Holo-TC als Fraktion der frischen Aufnahme früher auf veränderte Zufuhr
+  reagiert als Gesamt-B12 (**Naik 2018**), und dass ein manifester Mangel wegen der Leberspeicher oft erst nach
+  langer Unterversorgung auftritt.
+highCauses:
+  - text: Supplementierung oral oder parenteral, auch B12 in Energydrinks und Kombipräparaten
+    mechanism: Direkter Anstieg des Gesamt-B12, nach Injektionen über Wochen erhöht. Ein hoher Wert nach Supplementierung sagt nichts über den Status vor Beginn
+    frequency: häufig
+  - text: Lebererkrankungen
+    mechanism: Freisetzung von B12 aus geschädigten Hepatozyten und verminderte Clearance
+    frequency: gelegentlich
+  - text: Myeloproliferative Erkrankungen
+    mechanism: Erhöhtes Haptocorrin aus Granulozyten bindet mehr B12, der Gesamtwert steigt ohne funktionellen Überschuss
+    frequency: selten
+  - text: Niereninsuffizienz
+    mechanism: Verminderte Ausscheidung, gleichzeitig steigen Methylmalonsäure und Homocystein ohne B12-Mangel
+    frequency: gelegentlich
+lowCauses:
+  - text: Vegane oder streng vegetarische Ernährung ohne Supplementierung
+    mechanism: B12 stammt fast ausschließlich aus tierischen Lebensmitteln
+    frequency: häufig
+  - text: Atrophische Gastritis und perniziöse Anämie
+    mechanism: Verlust von Magensäure und Intrinsic Factor, bei perniziöser Anämie autoimmun gegen Parietalzellen oder Intrinsic Factor
+    frequency: gelegentlich
+  - text: Langzeittherapie mit Protonenpumpenhemmern oder H2-Blockern
+    mechanism: Säuremangel verhindert die Freisetzung aus Nahrungsproteinen. Zwei oder mehr Jahre PPI waren mit einer Odds Ratio von 1,65 für B12-Mangel assoziiert, über 1,5 Tabletten täglich mit 1,95
+    frequency: häufig
+  - text: Metformin
+    mechanism: In der DPPOS-Kohorte stieg das Mangelrisiko je Behandlungsjahr um den Faktor 1,13, niedrige oder grenzwertige Werte unter 298 pg/ml fanden sich nach 13 Jahren bei 20,3 Prozent gegenüber 15,6 Prozent unter Placebo
+    frequency: häufig
+  - text: Ileumresektion, Morbus Crohn, bariatrische Operation
+    mechanism: Verlust der Resorptionsfläche oder der Magensäure- und Intrinsic-Factor-Produktion
+    frequency: gelegentlich
+  - text: Lachgas, auch als Freizeitdroge
+    mechanism: Distickstoffmonoxid oxidiert das Cobalt im Cobalamin und inaktiviert die Methioninsynthase funktionell, auch bei normalem Gesamt-B12
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Keine relevante zirkadiane Rhythmik beschrieben
+  interferences:
+    - Antikörper gegen Intrinsic Factor können kompetitive B12-Assays stören und bei perniziöser Anämie falsch normale Werte liefern
+    - Kürzliche B12-Injektion oder hochdosierte orale Einnahme hebt Gesamt-B12 und Holo-TC und verdeckt einen vorbestehenden Mangel
+    - Methylmalonsäure steigt bei eingeschränkter Nierenfunktion ohne B12-Mangel
+confounders:
+  - Supplemente in den Tagen und Wochen vor der Messung
+  - Nierenfunktion, die Methylmalonsäure und Homocystein unabhängig von B12 erhöht
+  - Folatstatus, der Homocystein mitbestimmt
+  - Schwangerschaft und orale Kontrazeptiva, die Gesamt-B12 über Bindungsproteine verschieben
+  - Lebererkrankungen und myeloproliferative Erkrankungen
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Gesamt-B12 und Holo-TC aus Kapillarblut liegt keine hier zitierbare Validierungsstudie gegen venöses Serum
+    vor. Die Eignung bleibt offen.
+clusterWith:
+  - folat
+  - homocystein
+  - vitamin-b6
+  - mcv
+  - haemoglobin
+  - rdw
+  - kreatinin
+calculators:
+  - units
+figures:
+  - erythrozyten-lebenszyklus
+tags:
+  - longevity
+pitfalls:
+  - Ein normales Gesamt-B12 schließt einen funktionellen Mangel nicht aus, bei Verdacht entscheiden Methylmalonsäure oder Holo-TC
+  - Ein hohes Gesamt-B12 ohne Supplementierung ist kein Zeichen guter Versorgung und kann auf Leber- oder Bluterkrankungen hinweisen
+  - Methylmalonsäure ist bei Niereninsuffizienz nicht verwertbar
+  - Folsäure korrigiert die Anämie eines B12-Mangels, nicht aber die neurologischen Schäden
+  - Neurologische Symptome können ohne Anämie und ohne Makrozytose auftreten
+  - Werte nach Beginn einer Supplementierung erlauben keine Aussage mehr über die Ursache
+evidenceSummary: >-
+  **Grad A** für die Biochemie: Methioninsynthase und Methylmalonyl-CoA-Mutase sind die einzigen B12-abhängigen
+  Enzyme, Homocystein und Methylmalonsäure steigen bei Mangel.
+
+
+  **Grad B bis C** für Grenzwerte. Die britische Leitlinie hält definitive Cut-offs wegen der Methodenvielfalt für
+  nicht möglich und empfiehlt lokale Referenzbereiche (**Devalia 2014**). Subklinischer Mangel betrifft je nach
+  Definition 2,5 bis 26 Prozent der Bevölkerung, seine klinische Relevanz ist unklar (**Green 2017**). Holo-TC hatte
+  in einer niederländischen Multicenterstudie eine größere Fläche unter der ROC-Kurve als Gesamt-B12, bei 32 pmol/l
+  mit 83 Prozent Sensitivität, aber nur 60 Prozent Spezifität (**Heil 2012**). In einer Kohorte junger indischer
+  Vegetarier lag die beste Holo-TC-Schwelle bei 19,6 pmol/l, eine Schwelle gilt also nicht populationsübergreifend
+  (**Naik 2018**).
+
+
+  **Grad B** für Arzneimittel als Ursache. Metformin ist in der randomisierten DPP-Kohorte mit Mangel und
+  Neuropathie bei niedrigem B12 assoziiert (**Aroda 2016**), PPI und H2-Blocker in einer Fall-Kontroll-Studie mit
+  25 956 Fällen dosisabhängig (**Lam 2013**).
+evidence: B
+faq:
+  - question: Ist Holo-TC besser als normales Vitamin B12?
+    answer: Holo-TC misst die Fraktion, die Zellen aufnehmen können, und trennt in Studien besser als Gesamt-B12. Es bleibt aber eine Grauzone, in der Methylmalonsäure den Ausschlag gibt.
+  - question: Mein B12 liegt bei 250 pg/ml, habe ich einen Mangel?
+    answer: Das liegt in der Grauzone. Ob ein funktioneller Mangel besteht, zeigen Methylmalonsäure und Homocystein, bei Metformin, Säureblockern oder veganer Ernährung ist die Abklärung wichtiger als bei unauffälliger Anamnese.
+  - question: Warum ist mein B12 zu hoch?
+    answer: Fast immer durch Supplemente oder Injektionen. Ohne Einnahme gehören Leber, Niere und Blutbild in die Abklärung, weil Bindungsproteine dort den Gesamtwert heben.
+sources:
+  - hannibal-2016
+  - devalia-2014
+  - green-2017
+  - fedosov-2015
+  - heil-2012
+  - naik-2018
+  - aroda-2016
+  - lam-2013
+lastReviewed: '2026-12-07'
+verify:
+  - field: highCauses
+    note: Erhöhtes Gesamt-B12 bei Leber-, Nieren- und myeloproliferativen Erkrankungen mit Primärquellen belegen, bisher nur mechanistisch
+  - field: lowCauses
+    note: Lachgas als Ursache eines funktionellen B12-Mangels mit einer Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Störung kompetitiver B12-Assays durch Intrinsic-Factor-Antikörper mit Primärquelle belegen, etwa Fallserien zu falsch normalen Werten bei perniziöser Anämie
+  - field: confounders
+    note: Einfluss von Schwangerschaft und oralen Kontrazeptiva auf Gesamt-B12 mit einer Quelle belegen
+  - field: halfLife
+    note: Halbwertszeiten von Holo-TC und Haptocorrin-gebundenem B12 aus einer Primärquelle ergänzen
+  - field: ranges
+    note: Methylmalonsäure-Schwellen (häufig 0,26 bis 0,45 µmol/l) als eigener Marker fehlen, das Schema bietet keinen Platz für einen Zweitanalyten mit eigener Einheit

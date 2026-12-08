@@ -1,0 +1,229 @@
+slug: shbg
+name: SHBG
+abbreviations:
+  - SHBG
+  - TeBG
+synonyms:
+  - sexualhormonbindendes Globulin
+  - Sexualhormon-bindendes Globulin
+  - Testosteron-bindendes Globulin
+  - sex hormone-binding globulin
+englishName: Sex hormone-binding globulin
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz, gemeinsam mit Testosteron und Albumin aus derselben Probe
+units:
+  - symbol: nmol/l
+    system: SI
+    factorToBase: 1
+    conversionNote: >-
+      SHBG wird in nmol/l angegeben. Eine Angabe in µg/ml ist unüblich und setzt eine Annahme über die molare
+      Masse des Dimers voraus, weshalb hier keine Umrechnung geführt wird
+ranges: []
+summary: >-
+  SHBG bestimmt, welcher Anteil der Sexualhormone verfügbar ist, und entscheidet damit darüber, ob ein
+  Gesamttestosteron überhaupt interpretierbar ist. Die Konzentration wird in der Leber reguliert und folgt dem
+  hepatischen Fettstoffwechsel: Insulinresistenz und Monosaccharide senken sie, Schilddrüsenhormone und Estrogene
+  heben sie. Deshalb ist SHBG zugleich ein empfindlicher Marker für Insulinresistenz und eine Störgröße für jede
+  Hormonbeurteilung.
+metaDescription: SHBG, Regulation in der Leber über HNF-4alpha, Einfluss von Insulin, Schilddrüse, Androgenen und Estrogenen, Grundlage der Vermeulen-Formel.
+physiology: >-
+  SHBG ist ein in der Leber gebildetes Transportglykoprotein, das Testosteron und Dihydrotestosteron mit hoher und
+  Estradiol mit geringerer Affinität bindet. Gebundenes Hormon ist praktisch nicht verfügbar, locker an Albumin
+  gebundenes dagegen teilweise. Die Summe aus freiem und albumingebundenem Anteil ist das bioverfügbare Hormon.
+  Daraus ergibt sich die Doppelrolle: SHBG ist Transportprotein und Regulator der Verfügbarkeit zugleich.
+
+  Die Regulation läuft über die Transkription in der Leberzelle. Die Übersicht von Pugeat zeigt an der
+  Hepatomzelllinie HepG2, dass Schilddrüsen- und Estrogenwirkung sowie eine Reihe von Substanzen die
+  SHBG-Produktion und die Aktivität des SHBG-Promotors steigern, während Monosaccharide wie Glukose und Fruktose
+  sie wirksam senken. Der Mechanismus dahinter ist die Induktion der hepatischen Lipogenese, die den
+  Transkriptionsfaktor HNF-4alpha absenkt, der den SHBG-Promotor kontrolliert. Auch die positive Wirkung der
+  Schilddrüsenhormone wird auf eine Verminderung der hepatischen Lipogenese zurückgeführt. Damit ist erklärt,
+  warum SHBG ein empfindlicher Marker für Insulinresistenz und metabolisches Syndrom ist und nicht nur ein
+  passives Transportprotein.
+mechanism: >-
+  **Konsequenz für die Hormonbeurteilung.** Gesamt- und freies Testosteron laufen auseinander, sobald SHBG vom
+  Mittel abweicht. Bei niedrigem SHBG, etwa bei Adipositas und Insulinresistenz, fällt das Gesamttestosteron
+  zuerst, während das freie länger normal bleibt. Bei hohem SHBG, etwa bei Hyperthyreose, Lebererkrankung oder
+  Estrogenzufuhr, steigt das Gesamttestosteron, ohne dass mehr Hormon verfügbar wird. Die
+  Endocrine-Society-Leitlinie verlangt daher bei Verdacht auf eine veränderte SHBG-Konzentration die Bestimmung
+  des freien Testosterons per Gleichgewichtsdialyse oder über eine validierte Berechnung.
+
+  **Berechnung.** Die Vermeulen-Formel schätzt das freie Testosteron aus Gesamttestosteron, SHBG und Albumin über
+  die Massenwirkungsgesetze der Bindung. Vermeulen verglich sie über einen weiten SHBG-Bereich mit der
+  Gleichgewichtsdialyse und fand praktisch übereinstimmende Werte, mit Ausnahme der Schwangerschaft, in der
+  Estradiol Bindungsstellen besetzt und die Berechnung zu niedrige Werte liefert. Der freie Androgenindex, also
+  das Verhältnis aus Testosteron und SHBG, variiert dagegen systematisch mit der SHBG-Konzentration und ist beim
+  Mann kein verlässlicher Index des bioverfügbaren Testosterons. Beide Rechner sind hier verlinkt, der Unterschied
+  zwischen ihnen ist der Grund, warum SHBG mitbestimmt werden muss.
+
+  **SHBG als eigenständiger Risikomarker.** In einer verschachtelten Fall-Kontroll-Untersuchung innerhalb der
+  Women's Health Study lagen die Odds Ratios für einen neu aufgetretenen Typ-2-Diabetes bei postmenopausalen
+  Frauen ohne Hormontherapie gegenüber dem niedrigsten SHBG-Quartil bei 0,16 im zweiten, 0,04 im dritten und 0,09
+  im vierten Quartil. In einer unabhängigen Kohorte von Männern war das oberste Quartil gegenüber dem untersten
+  mit einer Odds Ratio von 0,10 verbunden. Zwei Varianten im SHBG-Gen, die mit jeweils rund 10 Prozent höheren
+  oder niedrigeren SHBG-Konzentrationen einhergehen, waren in derselben Richtung mit dem Diabetesrisiko assoziiert,
+  und in der mendelschen Randomisierung ergab sich je Standardabweichung höherem SHBG eine Odds Ratio von 0,28 bei
+  Frauen und 0,29 bei Männern. Die Autoren schließen daraus auf eine mögliche kausale Rolle. Als Screeninggröße
+  ist SHBG damit nicht etabliert, als Hinweisgeber auf eine hepatische Insulinresistenz aber mehr als ein
+  Nebenwert.
+halfLife: >-
+  Eine Halbwertszeit für zirkulierendes SHBG ist mir nicht mit einer Primärquelle belegt. Praktisch relevant ist,
+  dass die Konzentration über die Transkription in der Leber reguliert wird und sich damit über Tage bis Wochen
+  verschiebt, nicht über Stunden. Ein einzelner SHBG-Wert ist deshalb stabiler als ein Testosteronwert, reagiert
+  aber auf anhaltende Veränderungen von Ernährung, Gewicht, Schilddrüsenlage und Hormonzufuhr.
+highCauses:
+  - text: Hyperthyreose
+    mechanism: Schilddrüsenhormone steigern die SHBG-Transkription, vermittelt über eine Verminderung der hepatischen Lipogenese
+    frequency: häufig
+  - text: Estrogenzufuhr und Schwangerschaft
+    mechanism: Estrogene steigern SHBG-Produktion und Promotoraktivität
+    frequency: häufig
+  - text: Lebererkrankung
+    mechanism: Veränderte hepatische Syntheseleistung und Hormonmilieu, SHBG steigt bei chronischer Erkrankung
+    frequency: gelegentlich
+  - text: Höheres Alter
+    mechanism: SHBG steigt mit dem Alter, sodass das freie Testosteron früher fällt als das Gesamttestosteron
+    frequency: häufig
+  - text: Starkes Energiedefizit und Anorexie
+    mechanism: Verminderte hepatische Lipogenese mit Anstieg von HNF-4alpha und damit der SHBG-Transkription
+    frequency: gelegentlich
+  - text: Einige Antikonvulsiva
+    mechanism: Enzyminduktion in der Leber mit Anstieg der SHBG-Produktion
+    frequency: gelegentlich
+lowCauses:
+  - text: Adipositas und Insulinresistenz
+    mechanism: Hepatische Lipogenese senkt HNF-4alpha und damit die SHBG-Transkription
+    frequency: häufig
+  - text: Hohe Zufuhr von Monosacchariden
+    mechanism: Glukose und Fruktose senken die SHBG-Expression über Induktion der Lipogenese
+    frequency: häufig
+  - text: Typ-2-Diabetes und metabolisches Syndrom
+    mechanism: Derselbe Weg über Lipogenese und HNF-4alpha, niedriges SHBG ist ein Risikomarker für die Erkrankung selbst
+    frequency: häufig
+  - text: Hypothyreose
+    mechanism: Fehlende Stimulation der SHBG-Transkription
+    frequency: gelegentlich
+  - text: Androgenzufuhr
+    mechanism: Androgene senken SHBG, sodass das Gesamttestosteron den Effekt auf das freie Testosteron unterschätzt
+    frequency: häufig
+  - text: Glukokortikoidzufuhr
+    mechanism: Senkung der SHBG-Produktion, zusätzlich zur Suppression der Achse
+    frequency: gelegentlich
+  - text: Akromegalie und nephrotisches Syndrom
+    mechanism: Veränderte hepatische Regulation beziehungsweise Proteinverlust
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    SHBG hat keine ausgeprägte Tagesrhythmik, wird aber gemeinsam mit Testosteron bestimmt und folgt deshalb
+    dessen Vorgabe: morgens und nüchtern, damit beide Werte aus derselben Probe in die Berechnung des freien
+    Testosterons eingehen
+  trainingPause: Keine quantifizierte Vorgabe belegt. Da SHBG über Tage reguliert wird, verschiebt eine einzelne Einheit den Wert kaum, eine längere Phase mit starkem Defizit dagegen deutlich
+  interferences:
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+    - Assays verschiedener Hersteller sind nicht vollständig harmonisiert, Verläufe gehören ins gleiche Labor
+    - Für die Berechnung des freien Testosterons müssen Testosteron, SHBG und Albumin aus derselben Probe stammen
+    - Heterophile Antikörper erzeugen methodenabhängige Verschiebungen
+confounders:
+  - Körperfettanteil und Insulinsensitivität
+  - Zufuhr von Kohlenhydraten in den Tagen davor
+  - Schilddrüsenlage
+  - Estrogen-, Androgen- oder Glukokortikoidzufuhr
+  - Alter
+  - Leberfunktion
+  - Starkes Energiedefizit
+pedTrtContext: >-
+  Exogene Androgene senken SHBG. Das hat zwei Folgen für die Beurteilung. Erstens unterschätzt das
+  Gesamttestosteron die Veränderung des verfügbaren Hormons, weil mit sinkendem SHBG der freie Anteil steigt.
+  Zweitens wird jeder Vergleich mit einem Ausgangswert verzerrt, wenn SHBG nicht mitbestimmt wird. Für ein
+  Monitoring gehören [Testosteron](/guides/blutwerte/testosteron), SHBG und
+  [Albumin](/guides/blutwerte/albumin) aus derselben Probe, und das freie Testosteron wird über eine validierte
+  Formel berechnet, nicht über den freien Androgenindex.
+
+  Gegenläufig wirken Estrogene und Schilddrüsenhormone, die SHBG heben. Wer Aromatasehemmung, Schilddrüsenhormone
+  und Androgene gleichzeitig im Spiel hat, verändert damit drei Einflüsse auf dieselbe Größe und kann aus einem
+  einzelnen SHBG-Wert nicht mehr ableiten, welcher davon wirkt. Niedriges SHBG bei gleichzeitig niedrigem
+  [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin) und unauffälligem Gewicht ist ein anderer Befund als
+  niedriges SHBG bei Insulinresistenz, auch wenn die Zahl dieselbe ist.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für SHBG aus Kapillarblut gegen venöses Serum vor, die hier zitiert werden
+    könnte. Erschwerend kommt hinzu, dass SHBG selten allein gebraucht wird: Für die Berechnung des freien
+    Testosterons müssen Testosteron, SHBG und Albumin aus derselben Probe validiert sein, sonst überträgt sich der
+    Matrixfehler auf das Rechenergebnis.
+clusterWith:
+  - testosteron
+  - albumin
+  - estradiol
+  - nuechtern-insulin
+  - tsh
+  - ft4
+  - igf-1
+calculators:
+  - free-testosterone
+  - fai
+figures:
+  - hpg-achse
+tags:
+  - trt-ped
+  - kraftsport
+pitfalls:
+  - Gesamttestosteron ohne SHBG ist bei Adipositas, Lebererkrankung oder veränderter Schilddrüsenlage nicht interpretierbar
+  - Niedriges SHBG senkt das Gesamttestosteron, während das freie Testosteron länger normal bleibt
+  - Hohes SHBG hebt das Gesamttestosteron, ohne dass mehr Hormon verfügbar ist
+  - Der freie Androgenindex variiert systematisch mit SHBG und ersetzt die Berechnung nach Vermeulen nicht
+  - Testosteron, SHBG und Albumin müssen für die Berechnung aus derselben Probe stammen
+  - Androgene senken SHBG, Estrogene und Schilddrüsenhormone heben es, bei gleichzeitiger Zufuhr ist die Richtung nicht mehr ablesbar
+  - Niedriges SHBG ist nicht nur eine Störgröße, sondern ein eigenständiger Marker hepatischer Insulinresistenz
+  - Diese Seite nennt keinen Referenzbereich, weil die Assays nicht vollständig harmonisiert sind und der Laborbereich gilt
+evidenceSummary: >-
+  **Grad A** für die Notwendigkeit, SHBG bei der Beurteilung von Testosteron mitzubestimmen. Das ist
+  Leitlinienempfehlung und folgt direkt aus der Bindungsphysiologie.
+
+  **Grad B** für die Übereinstimmung der Vermeulen-Berechnung mit der Gleichgewichtsdialyse. Die Arbeit vergleicht
+  die Verfahren über einen weiten SHBG-Bereich, ist aber eine Einzelstudie von 1999, und die verwendeten
+  Bindungskonstanten werden weiterhin diskutiert.
+
+  **Grad B bis C** für den Regulationsmechanismus über hepatische Lipogenese und HNF-4alpha. Die Belege stammen
+  überwiegend aus Zellkulturversuchen an HepG2-Zellen, zusammengefasst in einer Übersicht. Die Richtung der
+  Effekte ist konsistent, die Übertragung auf den Menschen ist mechanistisch plausibel, aber nicht
+  interventionell geprüft.
+
+  **Grad B** für den Zusammenhang zwischen niedrigem SHBG und Typ-2-Diabetes. Die prospektive Fall-Kontroll-Analyse
+  mit Replikation in einer unabhängigen Männerkohorte und mendelscher Randomisierung ist methodisch stark, umfasst
+  aber je Gruppe nur einige hundert Fälle, und die Odds Ratios zwischen den Quartilen sind auffällig
+  inkonsistent gestaffelt, was gegen eine einfache Dosis-Wirkung spricht.
+
+  **Keine Angabe möglich** zum Referenzbereich. Die Assays sind nicht vollständig harmonisiert, und ein
+  übergreifendes Referenzintervall ist mir nicht mit einer Primärquelle belegt.
+evidence: A
+faq:
+  - question: Warum soll ich SHBG zusammen mit Testosteron messen?
+    answer: Weil Gesamt- und freies Testosteron auseinanderlaufen, sobald SHBG vom Mittel abweicht. Bei Adipositas oder Insulinresistenz ist SHBG niedrig und das Gesamttestosteron fällt zuerst, bei Hyperthyreose oder Estrogenzufuhr ist es hoch und das Gesamttestosteron steigt, ohne dass mehr Hormon verfügbar wird.
+  - question: Was senkt SHBG?
+    answer: 'Vor allem alles, was die hepatische Lipogenese steigert: Adipositas, Insulinresistenz, Typ-2-Diabetes und eine hohe Zufuhr von Glukose und Fruktose. Dazu Androgene, Glukokortikoide und eine Hypothyreose.'
+  - question: Ist ein niedriges SHBG an sich ein Problem?
+    answer: Es ist ein Marker. In einer prospektiven Untersuchung war ein niedriges SHBG bei Frauen und Männern mit einem deutlich höheren Risiko für Typ-2-Diabetes verbunden, und die mendelsche Randomisierung spricht für eine mögliche kausale Rolle. Als Screeningtest ist SHBG dennoch nicht etabliert.
+  - question: Reicht der freie Androgenindex statt der Vermeulen-Formel?
+    answer: Nein. Das Verhältnis aus Testosteron und SHBG variiert systematisch mit der SHBG-Konzentration und bildet den dialysierbaren Anteil nicht konstant ab. Beim Mann ist es kein verlässlicher Index des bioverfügbaren Testosterons.
+sources:
+  - vermeulen-1999
+  - bhasin-2018
+  - pugeat-2010
+  - ding-2009
+  - rosner-2007
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervall für SHBG getrennt nach Geschlecht und Alter aus einer Referenzdatenpublikation mit kalibrierter Methode suchen, bis dahin bewusst kein Bereich geführt
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von zirkulierendem SHBG und für die Zeit bis zur neuen Gleichgewichtskonzentration nach einer Stoffwechseländerung suchen
+  - field: highCauses
+    note: Anstieg von SHBG bei Anorexie und starkem Energiedefizit sowie unter Antikonvulsiva jeweils mit einer eigenen Primärquelle belegen
+  - field: lowCauses
+    note: Senkung von SHBG durch exogene Androgene und durch Glukokortikoide jeweils mit einer eigenen Primärquelle quantifizieren
+  - field: capillary
+    note: Validierungsstudie für SHBG aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen, idealerweise gemeinsam mit Testosteron und Albumin

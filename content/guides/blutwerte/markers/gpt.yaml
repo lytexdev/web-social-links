@@ -1,0 +1,272 @@
+slug: gpt
+name: GPT (ALT)
+abbreviations:
+  - GPT
+  - ALT
+  - ALAT
+  - SGPT
+synonyms:
+  - Alanin-Aminotransferase
+  - Alanin-Aminotransaminase
+  - Glutamat-Pyruvat-Transaminase
+  - alanine aminotransferase
+  - Leberwert
+  - Leberenzym
+englishName: Alanine aminotransferase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, Lithium-Heparin-Plasma ist bei den meisten Systemen zugelassen
+conversion: enzyme
+ranges:
+  - sex: m
+    low: 29
+    high: 33
+    unit: U/l
+    type: klinische-schwelle
+    label: Bandbreite der ACG-Obergrenze für wirklich gesunde Männer, Werte darüber gelten als abklärungsbedürftig
+    evidence: A
+    sourceIds:
+      - kwo-2017
+  - sex: f
+    low: 19
+    high: 25
+    unit: U/l
+    type: klinische-schwelle
+    label: Bandbreite der ACG-Obergrenze für wirklich gesunde Frauen, Werte darüber gelten als abklärungsbedürftig
+    evidence: A
+    sourceIds:
+      - kwo-2017
+  - sex: m
+    high: 30
+    unit: U/l
+    type: klinische-schwelle
+    label: Aktualisierte Obergrenze bei Männern aus 6835 Erstspendern, Sensitivität für HCV-Virämie 76 gegenüber 55 Prozent bei der alten Grenze von 40 U/l
+    evidence: B
+    sourceIds:
+      - prati-2002
+  - sex: f
+    high: 19
+    unit: U/l
+    type: klinische-schwelle
+    label: Aktualisierte Obergrenze bei Frauen, alte Grenze 30 U/l, Spezifität sinkt dabei von 97 auf 89 Prozent
+    evidence: B
+    sourceIds:
+      - prati-2002
+summary: >-
+  GPT ist das empfindlichste Routineenzym für hepatozellulären Schaden und liegt überwiegend im Zytosol der
+  Leberzelle. Die klassischen Laborgrenzen von 40 bis 50 U/l stammen aus Kollektiven mit unerkannter Fettleber,
+  die ACG nennt für wirklich gesunde Personen 29 bis 33 U/l bei Männern und 19 bis 25 U/l bei Frauen. Krafttraining
+  hebt GPT für mindestens eine Woche an, ohne dass die Leber betroffen ist, deshalb gehört CK in jede Beurteilung.
+  Häufigste Ursache einer dauerhaft leichten Erhöhung ist die Fettleber.
+metaDescription: GPT (ALT) als Marker für Leberzellschaden, gesunde Obergrenze 29 bis 33 U/l, Anstieg nach Krafttraining, De-Ritis und R-Ratio.
+physiology: >-
+  Die Alanin-Aminotransferase überträgt die Aminogruppe von Alanin auf 2-Oxoglutarat und liefert Pyruvat und
+  Glutamat. Damit steht sie am Eingang der Gluconeogenese aus Muskelalanin, dem Kern des Glucose-Alanin-Zyklus.
+  Das Enzym ist pyridoxalphosphatabhängig, weshalb die IFCC-Referenzmethode Pyridoxalphosphat zusetzt, um die
+  Apoenzymfraktion vollständig zu aktivieren (**Schumann 2002**).
+
+  Die Aktivität ist im Lebergewebe am höchsten, kommt aber auch in Skelettmuskel und Niere vor. Innerhalb der
+  Leberzelle liegt GPT fast ausschließlich im Zytosol, anders als GOT, das zu einem großen Teil mitochondrial ist.
+  Diese zwei Eigenschaften, Zytosolbindung und relative Leberdominanz, erklären das Verhalten im Serum: Schon eine
+  Permeabilitätsstörung der Zellmembran ohne Zelltod lässt GPT austreten, und die Erhöhung ist bei intakter
+  Muskulatur meist hepatisch.
+mechanism: >-
+  **Was eine Erhöhung bedeutet.** Die ACG-Leitlinie definiert hepatozellulären Schaden als überproportionalen
+  Anstieg von GOT und GPT gegenüber der alkalischen Phosphatase und cholestatischen Schaden als das Gegenteil
+  (**Kwo 2017**). Die Höhe der Erhöhung steuert die Abklärung, nicht die Schwere des Schadens: GPT korreliert mit
+  dem Ausmaß einer akuten Schädigung nicht und mit dem einer chronischen nur schwach, für die Schwere einer akuten
+  Leberschädigung sind Prothrombinzeit und Bilirubin die besseren Indikatoren (**Dufour 2000**).
+
+  **Die Obergrenze ist strittig.** Klassische Referenzbereiche wurden an Kollektiven gewonnen, die Personen mit
+  subklinischer Lebererkrankung enthielten. Prati untersuchte 6835 Erstspender und leitete aus der Subgruppe mit
+  dem niedrigsten Risiko Obergrenzen von 30 U/l für Männer und 19 U/l für Frauen ab. Gegen Hepatitis-C-Virämie
+  stieg die Sensitivität damit von 55 auf 76 Prozent, die Spezifität fiel von 97 auf 89 Prozent. Die ACG nennt als
+  Bereich für wirklich normale Werte 29 bis 33 U/l bei Männern und 19 bis 25 U/l bei Frauen. Praktisch heißt das:
+  Ein Wert von 38 U/l, den das Labor nicht markiert, ist bei einem Mann bereits erklärungsbedürftig, und 25 U/l
+  sind es bei einer Frau.
+
+  **Quotienten statt Einzelwerte.** Zwei Rechner strukturieren die Beurteilung:
+
+  - Der **De-Ritis-Quotient** GOT/GPT trennt Schadensmuster. Bei alkoholbedingtem Schaden und bei Zirrhose liegt
+    er hoch, bei Alkoholabhängigen ohne schwere Lebererkrankung war er in 64 Prozent der Fälle bei 1,0 oder
+    darunter, während 69 Prozent der Patienten mit alkoholischer Zirrhose bei 2 oder darüber lagen (**Nyblom
+    2004**)
+  - Die **R-Ratio** aus GPT und alkalischer Phosphatase, jeweils als Vielfaches der oberen Normgrenze, ordnet eine
+    Leberschädigung dem hepatozellulären, gemischten oder cholestatischen Typ zu und ist Teil der
+    Konsensusdefinition für medikamentös ausgelösten Leberschaden (**Aithal 2011**, **Chalasani 2021**)
+
+  **Muskel als Störquelle.** Fünfzehn gesunde Männer ohne Krafttrainingserfahrung absolvierten ein einstündiges
+  Krafttrainingsprogramm. GOT, GPT, LDH, CK und Myoglobin stiegen signifikant und blieben mindestens sieben Tage
+  erhöht, während Bilirubin, GGT und alkalische Phosphatase im Normbereich blieben (**Pettersson 2008**). Bei
+  Bodybuildern mit und ohne Androgenzufuhr waren CK, GOT und GPT erhöht, GGT dagegen normal, und nur in der
+  Hepatitisgruppe korrelierten Transaminasen und GGT (**Dickerman 1999**). Die Konsequenz ist einfach: Erhöhte
+  Transaminasen bei normaler GGT und hoher CK sind bis zum Gegenbeweis Muskelherkunft.
+halfLife: >-
+  Für die Plasmahalbwertszeit von GPT liegt hier keine belegte Zahl vor. Beobachtbar ist der Verlauf nach einer
+  einmaligen Belastung: Nach einer Stunde Krafttraining war GPT nach sieben Tagen noch erhöht und bei der
+  Nachuntersuchung nach 10 bis 12 Tagen wieder im Ausgangsbereich (**Pettersson 2008**). Für eine Statusbestimmung
+  heißt das, dass zwischen der letzten harten Einheit und der Blutentnahme mindestens eine Woche liegen sollte.
+highCauses:
+  - text: Fettleber, also Steatose mit und ohne Steatohepatitis
+    mechanism: Lipotoxizität und Insulinresistenz führen zu chronischem hepatozellulärem Stress. Die AASLD macht erhöhte Transaminasen zum häufigen Anlass der NAFLD-Abklärung, der Umkehrschluss gilt nicht, weil ein normaler Wert eine Steatose nicht ausschließt
+    frequency: häufig
+  - text: Intensive Muskelarbeit, besonders exzentrisches Krafttraining
+    mechanism: Freisetzung aus dem Muskel, parallel steigen CK und Myoglobin deutlich stärker, GGT bleibt normal
+    frequency: häufig
+  - text: Alkoholkonsum
+    mechanism: Direkte und über Acetaldehyd vermittelte Zellschädigung. Bei Alkohol steigt GOT meist stärker als GPT, der De-Ritis-Quotient wird größer
+    frequency: häufig
+  - text: Virushepatitis A, B, C und E
+    mechanism: Immunvermittelte Zerstörung infizierter Hepatozyten, in der Abklärung erhöhter Transaminasen stehen die Virusmarker an erster Stelle
+    frequency: gelegentlich
+  - text: Medikamentös oder supplementbedingt ausgelöster Leberschaden
+    mechanism: Idiosynkratische Reaktion oder direkte Toxizität, Kräuter- und Nahrungsergänzungsprodukte gehören im westlichen Raum zu den häufigsten Auslösern
+    frequency: gelegentlich
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: Im spanischen und lateinamerikanischen DILI-Register überwog bei Androgenanwendern der hepatozelluläre Schaden mit Ikterus, bei 25 gemeldeten Fällen lag das Durchschnittsalter bei 32 Jahren
+    frequency: gelegentlich
+  - text: Hämochromatose, Autoimmunhepatitis, Morbus Wilson und Alpha-1-Antitrypsin-Mangel
+    mechanism: Chronische hepatozelluläre Schädigung unterschiedlicher Ursache, nach der ACG Teil der Standardabklärung bei persistierender Erhöhung
+    frequency: selten
+  - text: Zöliakie und Schilddrüsenfunktionsstörungen
+    mechanism: Begleitende Transaminasenerhöhung ohne primäre Lebererkrankung, normalisiert sich mit der Behandlung der Grundkrankheit
+    frequency: selten
+lowCauses:
+  - text: Niedrige Werte sind in der Regel kein Befund
+    mechanism: GPT hat als Schadensmarker keine untere klinische Grenze, unterhalb der Normgrenze gibt es nichts zu interpretieren
+    frequency: häufig
+  - text: Pyridoxinmangel bei Methoden ohne Pyridoxalphosphat-Zusatz
+    mechanism: Ohne ausreichendes Coenzym bleibt ein Teil des Enzyms als inaktives Apoenzym zurück, die IFCC-Referenzmethode setzt Pyridoxalphosphat deshalb bewusst zu
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben, entscheidend sind der Abstand zur letzten Belastung und zum letzten Alkoholkonsum
+  trainingPause: Nach einer einzigen harten Krafteinheit bleibt GPT mindestens sieben Tage erhöht, nach 10 bis 12 Tagen war der Ausgangswert wieder erreicht. Für eine Leberbeurteilung ist eine Woche ohne intensives Training die Mindestforderung
+  interferences:
+    - Hämolyse der Probe erhöht GPT, bei starker Hämolyse linear mit dem freien Hämoglobin
+    - Ergebnisse verschiedener Hersteller sind nur vergleichbar, wenn beide auf das IFCC-Verfahren bei 37 Grad kalibriert sind
+    - Methoden ohne Pyridoxalphosphat-Zusatz messen bei Vitamin-B6-Mangel zu niedrig
+    - Die Angabe U/l und µkat/l unterscheidet sich um den Faktor 60, eine Verwechslung sieht wie eine Normalisierung aus
+confounders:
+  - Krafttraining oder Wettkampf in den letzten sieben Tagen
+  - Alkoholkonsum in den Tagen vor der Entnahme
+  - Körpergewicht und Insulinresistenz, beide korrelieren unabhängig mit GPT
+  - Orale Androgene, Isotretinoin, Antibiotika und pflanzliche Supplemente
+  - Geschlecht, weil die Obergrenze bei Frauen deutlich niedriger liegt
+  - Unerkannte Virushepatitis
+pedTrtContext: >-
+  Bei Androgenanwendern laufen zwei Quellen zusammen. Die erste ist Muskel: Krafttraining allein erhöht GOT und GPT
+  für mindestens eine Woche, bei Bodybuildern mit und ohne Androgene waren CK, GOT und GPT erhöht und GGT normal
+  (**Pettersson 2008**, **Dickerman 1999**). Die zweite ist die Leber selbst, und dort unterscheiden sich die
+  Applikationsformen grundlegend. Oral wirksame 17-alpha-alkylierte Substanzen entgehen dem hepatischen
+  First-Pass-Abbau und sind mit Cholestase, Peliosis hepatis, Adenomen und Karzinomen assoziiert, während
+  injizierbare Ester dieses Muster nicht in gleicher Weise zeigen (**Nieschlag 2015**, **Solimini 2017**).
+
+  Das klinische Bild im DILI-Register ist charakteristisch: junge Männer, Durchschnittsalter 32 Jahre,
+  überwiegend hepatozellulärer Schaden mit Ikterus und stationärer Behandlung, und unabhängig vom Schadenstyp
+  deutlich höhere Bilirubinwerte als bei anderen Auslösern. In den cholestatischen Fällen waren Bilirubin und
+  Kreatinin am höchsten, und die Kombination aus cholestatischem Muster und hohem Bilirubin sagte ein akutes
+  Nierenversagen voraus (**Robles-Diaz 2015**). Für das Monitoring folgt daraus eine klare Rangfolge: GPT allein
+  sagt wenig, erst der Vergleich mit [CK](/guides/blutwerte/creatinkinase), [GGT](/guides/blutwerte/ggt),
+  [Bilirubin](/guides/blutwerte/bilirubin) und [alkalischer Phosphatase](/guides/blutwerte/alkalische-phosphatase)
+  trennt Muskel, hepatozellulären Schaden und Cholestase.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    GPT wird in Kapillarpanels kommerziell angeboten, mir liegt jedoch keine Validierungsstudie gegen venöses
+    Serum vor, die hier zitiert werden könnte. Erschwerend kommt hinzu, dass Kapillarproben hämolyseanfällig sind
+    und Hämolyse GPT nach oben verschiebt (**Lippi 2006**). Bis eine methodenspezifische Validierung vorliegt,
+    bleibt die Eignung offen.
+clusterWith:
+  - got
+  - ggt
+  - bilirubin
+  - gldh
+  - ldh
+  - alkalische-phosphatase
+  - albumin
+  - cholinesterase
+  - creatinkinase
+  - ferritin
+  - triglyceride
+  - hba1c
+calculators:
+  - de-ritis
+  - r-ratio
+figures:
+  - leberzonierung
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Die Laborgrenze von 40 bis 50 U/l stammt aus Kollektiven mit unerkannter Fettleber und ist für gesunde Personen zu hoch
+  - Frauen haben eine deutlich niedrigere Obergrenze als Männer, ein geschlechtsunabhängiger Referenzbereich verdeckt Befunde bei Frauen
+  - Erhöhte Transaminasen bei normaler GGT und hoher CK sprechen für Muskelherkunft und nicht für die Leber
+  - Eine Blutentnahme innerhalb einer Woche nach hartem Krafttraining ist für die Leberbeurteilung nicht verwertbar
+  - Die Höhe der GPT sagt nichts über die Schwere der Schädigung, dafür sind Prothrombinzeit und Bilirubin zuständig
+  - Ein normaler Wert schließt eine Fettleber oder Fibrose nicht aus
+  - Ohne alkalische Phosphatase lässt sich das Schadensmuster nicht einordnen, die R-Ratio braucht beide Werte
+  - Verläufe gehören ins gleiche Labor, weil nicht alle Methoden auf die IFCC-Referenz bei 37 Grad kalibriert sind
+evidenceSummary: >-
+  **Grad A** für GPT als sensibelsten Routinemarker des hepatozellulären Schadens und für die Musterlogik aus
+  Transaminasen gegenüber alkalischer Phosphatase. Beides ist Leitlinienaussage der ACG und der AACC mit
+  systematischer Literaturbasis.
+
+  **Grad A bis B** für die niedrigeren Obergrenzen. Die ACG nennt 29 bis 33 U/l für Männer und 19 bis 25 U/l für
+  Frauen als wirklich normalen Bereich, Prati leitet 30 und 19 U/l aus einer retrospektiven Spenderkohorte ab. Die
+  Verschiebung ist methodisch gut begründet, kostet aber Spezifität, und ein Teil der zusätzlich erkannten Fälle
+  hat nur minimale histologische Veränderungen. Laborbereiche folgen dieser Absenkung bis heute nicht einheitlich,
+  der Widerspruch bleibt bestehen.
+
+  **Grad B** für den Belastungseffekt. Pettersson zeigt ihn kontrolliert, allerdings an nur 15 untrainierten
+  Männern mit einem einzigen Belastungsprotokoll. Die Richtung ist durch Dickerman bei trainierten Bodybuildern
+  bestätigt, die Dauer von mindestens sieben Tagen stützt sich auf diese eine Arbeit.
+
+  **Grad B** für die De-Ritis-Logik. Nyblom zeigt die Trennung in drei definierten Patientengruppen, es handelt
+  sich aber um retrospektive Krankenhauskollektive, und in der Zirrhosegruppe fiel der Quotient nach Aufnahme
+  wieder ab.
+
+  **Grad C** für jeden engen Zielwert innerhalb des Normbereichs. In Metaanalysen der Allgemeinbevölkerung war
+  höheres GPT in nordamerikanischen Kohorten mit niedrigerer, in asiatischen mit höherer Gesamtmortalität
+  verbunden, also geografisch inkonsistent (**Kunutsor 2014**). Ein Optimalwert ist daraus nicht ableitbar.
+evidence: A
+faq:
+  - question: Ab welchem GPT-Wert ist die Leber auffällig?
+    answer: Es gibt keinen einheitlichen Wert. Die ACG nennt für wirklich gesunde Personen 29 bis 33 U/l bei Männern und 19 bis 25 U/l bei Frauen, Prati leitet 30 und 19 U/l ab. Viele Labore markieren erst ab 40 bis 50 U/l, weil ihre Referenzkollektive Personen mit Fettleber enthielten.
+  - question: Kann Krafttraining die Leberwerte erhöhen?
+    answer: Ja. Nach einer Stunde Krafttraining waren GOT, GPT, LDH, CK und Myoglobin bei untrainierten Männern mindestens sieben Tage erhöht, während GGT und alkalische Phosphatase normal blieben. Für eine Leberbeurteilung sollte mindestens eine Woche ohne intensives Training liegen.
+  - question: Woran erkenne ich, ob erhöhte Transaminasen vom Muskel kommen?
+    answer: An der Begleitkonstellation. Hohe CK, normale GGT und normale alkalische Phosphatase sprechen für Muskel. Steigt GGT mit, ist die Leber wahrscheinlicher. GLDH ist muskelunabhängig und trennt beide Quellen am klarsten.
+  - question: Was sagt der De-Ritis-Quotient?
+    answer: Er setzt GOT zu GPT. Werte unter 1 passen zu Fettleber und Virushepatitis, Werte über 1 und besonders über 2 zu alkoholbedingtem Schaden und zu Zirrhose. Bei Muskelbeteiligung verschiebt er sich ebenfalls nach oben, weil GOT im Muskel stärker vertreten ist.
+sources:
+  - kwo-2017
+  - prati-2002
+  - dufour-2000-performance
+  - dufour-2000-use
+  - pettersson-2008
+  - dickerman-1999
+  - nyblom-2004
+  - aithal-2011
+  - chalasani-2021
+  - robles-diaz-2015
+  - nieschlag-2015
+  - solimini-2017
+  - rinella-2023
+  - kunutsor-2014
+  - schumann-2002-alt
+  - lippi-2006
+  - jungermann-1996
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Laborreferenzintervall für GPT aus einer zitierbaren Primärquelle ergänzen, die NORIP-Intervalle von Rustad 2004 sind nur im Volltext tabelliert und aus dem Abstract nicht belegbar
+  - field: mechanism
+    note: Die numerischen R-Ratio-Grenzen von 5 und 2 sowie die DILI-Schwellen von Aithal 2011 sind im Volltext zu bestätigen, die Abstracts nennen sie nicht
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit von GPT suchen, bisher nur der Verlauf nach Belastung belegt
+  - field: physiology
+    note: Verteilung von GPT zwischen Zytosol und Mitochondrien sowie der Vergleich der Gewebeaktivitäten mit einer eigenen Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für GPT aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

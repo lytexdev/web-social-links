@@ -1,0 +1,241 @@
+slug: apolipoprotein-b
+name: Apolipoprotein B
+abbreviations:
+  - ApoB
+  - ApoB-100
+  - apo B
+synonyms:
+  - Apolipoprotein B-100
+  - Partikelzahl der atherogenen Lipoproteine
+  - atherogene Partikelzahl
+  - apolipoprotein B
+englishName: Apolipoprotein B
+category: lipide
+matrix: Serum
+tube: Serum oder EDTA-Plasma, nicht nüchtern erforderlich
+conversion: apolipoprotein
+ranges:
+  - sex: all
+    high: 65
+    unit: mg/dl
+    condition: sehr hohes kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Sekundäres Therapieziel der ESC/EAS-Leitlinie bei sehr hohem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 80
+    unit: mg/dl
+    condition: hohes kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Sekundäres Therapieziel der ESC/EAS-Leitlinie bei hohem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 100
+    unit: mg/dl
+    condition: moderates kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Sekundäres Therapieziel der ESC/EAS-Leitlinie bei moderatem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 0.65
+    unit: g/l
+    condition: sehr hohes kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Dasselbe Ziel in SI-Einheiten
+    evidence: A
+    sourceIds:
+      - mach-2020
+summary: >-
+  Jedes atherogene Lipoproteinpartikel trägt genau ein Molekül Apolipoprotein B, deshalb misst ApoB die Zahl der
+  Partikel und nicht die Menge des transportierten Cholesterins. Bei Insulinresistenz, hohen Triglyceriden oder
+  niedrigem LDL-C unter Therapie weichen Partikelzahl und LDL-C voneinander ab, und die Partikelzahl sagt das
+  Risiko besser vorher. Mendelsche Randomisierung zeigt, dass der Nutzen einer Lipidsenkung proportional zur
+  absoluten Änderung von ApoB ist. Die Bestimmung braucht keine Nüchternheit.
+metaDescription: ApoB misst die Zahl atherogener Partikel, ist LDL-C bei Diskordanz überlegen und braucht keine Nüchternheit. Ziele nach Risiko.
+physiology: >-
+  ApoB existiert in zwei Formen. ApoB-48 entsteht im Darm durch RNA-Editing des gleichen Gens und sitzt auf
+  Chylomikronen, ApoB-100 entsteht in der Leber und sitzt auf VLDL, IDL, LDL und Lp(a). Gängige Immunoassays
+  erfassen beide Formen, aber ApoB-48 macht auch postprandial nur einen sehr kleinen Anteil der zirkulierenden
+  ApoB-Moleküle aus, weshalb die ESC/EAS-Leitlinie eine Messung ohne Nüchternheit für zulässig hält.
+
+  Das Prinzip, auf dem der Marker beruht, ist die Stöchiometrie: ein ApoB je Partikel, und dieses Molekül bleibt
+  während der gesamten Lipolysekaskade von VLDL über IDL zu LDL auf dem Partikel. Die Zahl der Partikel bleibt
+  dabei gleich, während der Cholesterinanteil je Partikel stark variiert. Ein ApoB von 100 mg/dl entspricht damit
+  einer definierten Partikelzahl, ein LDL-C von 100 mg/dl nicht.
+mechanism: >-
+  Atherogenese beginnt mit dem Eintritt und der Retention von ApoB-Partikeln in der Intima. Cholesterin kann die
+  Arterienwand nur innerhalb eines ApoB-Partikels erreichen, und die Zahl der eintretenden Partikel wird in erster
+  Linie von der Zahl der Partikel im Lumen bestimmt. Kleine, cholesterinarme Partikel binden stärker an die
+  Glykosaminoglykane des subintimalen Raums und werden häufiger zurückgehalten, cholesterinreiche Partikel
+  deponieren je Partikel mehr Cholesterin. Beide Effekte heben sich weitgehend auf, sodass nach der Analyse von
+  Sniderman alle ApoB-Partikel mit Ausnahme der Remnants bei Typ-III-Hyperlipoproteinämie und von Lp(a) als
+  annähernd gleich atherogen gelten.
+
+  Die kausale Verankerung liefert die Mendelsche Randomisierung von Ference mit 654 783 Teilnehmern und 91 129
+  Koronarereignissen. Triglyceridsenkende Varianten im LPL-Gen und LDL-C-senkende Varianten im LDLR-Gen waren je
+  10 mg/dl niedrigerem ApoB mit praktisch identischer Risikoreduktion assoziiert (Odds Ratio 0,771 gegenüber
+  0,773), obwohl sie ganz unterschiedliche Lipidprofile erzeugen. In der multivariablen Analyse verschwand der
+  Effekt von Triglyceriden und LDL-C nach Adjustierung für ApoB vollständig, während der ApoB-Effekt bestehen
+  blieb. Der Nutzen einer Lipidsenkung ist damit proportional zur absoluten Änderung von ApoB, nicht zur Änderung
+  des Cholesterinanteils.
+
+  **Diskordanz** ist der praktisch wichtigste Punkt. LDL-C und ApoB laufen auseinander, wenn die Partikelgröße
+  vom Mittel abweicht: bei Insulinresistenz, viszeraler Adipositas, hohen Triglyceriden und Typ-2-Diabetes sind
+  die Partikel klein und cholesterinarm, also hoch in der Zahl bei moderatem LDL-C. In der Kohorte von Johannesen
+  mit 13 015 statinbehandelten Personen war ein ApoB über dem Median bei LDL-C unter dem Median mit einer Hazard
+  Ratio von 1,21 für Gesamtmortalität und 1,49 für Myokardinfarkt assoziiert, während der umgekehrte Fall, hohes
+  LDL-C bei niedrigem ApoB, kein erhöhtes Risiko zeigte. Zusätzlich kommt die rechnerische Schwäche von LDL-C
+  hinzu: Die Friedewald-Schätzung wird bei hohen Triglyceriden und bei sehr niedrigem LDL-C unzuverlässig, ApoB
+  wird direkt immunologisch gemessen.
+highCauses:
+  - text: Insulinresistenz, viszerale Adipositas und metabolisches Syndrom
+    mechanism: Erhöhte hepatische VLDL-Sekretion und verlängerte Verweildauer triglyceridreicher Partikel erzeugen viele kleine ApoB-Partikel bei oft unauffälligem LDL-C
+    frequency: häufig
+  - text: Familiäre Hypercholesterinämie
+    mechanism: Verminderte LDL-Rezeptorfunktion verlängert die Zirkulationszeit der Partikel, die Partikelzahl steigt proportional
+    frequency: selten
+  - text: Hypothyreose
+    mechanism: Verminderte Expression des LDL-Rezeptors und reduzierte Clearance
+    frequency: gelegentlich
+  - text: Nephrotisches Syndrom und chronische Nierenerkrankung
+    mechanism: Gesteigerte hepatische Lipoproteinsynthese und veränderte Lipolyse
+    frequency: gelegentlich
+  - text: Cholestase
+    mechanism: Rückstau von Lipiden und veränderte Partikelzusammensetzung
+    frequency: selten
+  - text: Hohe Zufuhr gesättigter Fettsäuren
+    mechanism: Herabregulation des LDL-Rezeptors mit verlängerter Partikelverweildauer
+    frequency: häufig
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: First-Pass-Effekt in der Leber mit starker Induktion der hepatischen Lipase, Abfall von HDL-C und ApoA-I und Anstieg von LDL-C und ApoB
+    frequency: gelegentlich
+  - text: Erhöhtes Lp(a)
+    mechanism: Jedes Lp(a)-Partikel trägt ebenfalls ein ApoB, bei sehr hohem Lp(a) ist ein Teil des gemessenen ApoB diesem Pool zuzuordnen
+    frequency: gelegentlich
+lowCauses:
+  - text: Wirksame Lipidtherapie
+    mechanism: Statine, Ezetimib und PCSK9-Inhibition erhöhen die LDL-Rezeptordichte und senken die Partikelzahl
+    frequency: häufig
+  - text: Hyperthyreose
+    mechanism: Gesteigerte Rezeptorexpression und beschleunigte Clearance
+    frequency: gelegentlich
+  - text: Schwere Lebererkrankung
+    mechanism: Verminderte hepatische Synthese von ApoB und VLDL
+    frequency: gelegentlich
+  - text: Malabsorption und starke Unterernährung
+    mechanism: Fehlendes Substrat für die Lipoproteinsynthese
+    frequency: gelegentlich
+  - text: Abetalipoproteinämie und familiäre Hypobetalipoproteinämie
+    mechanism: Defekte in MTTP oder APOB verhindern den Zusammenbau ApoB-haltiger Partikel
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik. Die ESC/EAS-Leitlinie akzeptiert Blutentnahmen ohne Nüchternheit für die Risikobeurteilung, weil ApoB-48-haltige Chylomikronen auch postprandial nur einen sehr kleinen Teil der ApoB-Moleküle ausmachen
+  interferences:
+    - Starke Lipämie der Probe kann turbidimetrische Assays beeinflussen
+    - Assays sind auf internationale Referenzmaterialien kalibriert, Herstellerunterschiede sind kleiner als bei berechnetem LDL-C, aber nicht null
+    - Eine akute Erkrankung oder ein Myokardinfarkt in den Wochen vor der Messung senkt Lipidwerte vorübergehend
+confounders:
+  - Akute Entzündung oder Infekt in den Wochen vor der Messung
+  - Beginn oder Dosisänderung einer Lipidtherapie in den letzten vier bis sechs Wochen
+  - Starke Gewichtsveränderung oder sehr kohlenhydratarme Ernährung in den Wochen davor
+  - Schwangerschaft
+  - Alkoholkonsum mit Triglyceridanstieg
+  - Erhöhtes Lp(a), das einen Teil des gemessenen ApoB erklärt
+pedTrtContext: >-
+  Androgene wirken auf den Lipidstoffwechsel stark über den Applikationsweg und nicht über die androgene Potenz.
+  In der Crossover-Studie von Thompson an Gewichthebern senkte oral verabreichtes Stanozolol HDL-C um 33 Prozent
+  und ApoA-I um 40 Prozent, erhöhte LDL-C um 29 Prozent und steigerte die postheparinische hepatische Lipase um
+  123 Prozent, während intramuskuläres Testosteronenanthat HDL-C nur um 9 Prozent senkte und LDL-C sogar um 16
+  Prozent fiel. Der Unterschied ist mechanistisch erklärt: 17-alpha-alkylierte Substanzen passieren die Leber
+  zuerst und induzieren dort die hepatische Lipase, Ester im Depot umgehen diesen First-Pass.
+
+  Bei Anwendern mehrerer Substanzen gleichzeitig stieg ApoB in der Studie von Hartgens von 0,96 auf 1,32 g/l,
+  ApoA-I fiel von 1,41 auf 0,71 g/l, und sechs Wochen nach Absetzen waren weder ApoB noch ApoA-I zum Ausgangswert
+  zurückgekehrt. Lp(a) fiel deutlich, was die atherogene Gesamtbilanz nicht umkehrt. Für das Monitoring folgt
+  daraus: ApoB und ApoA-I sind in diesem Kontext aussagekräftiger als LDL-C, weil sie beide Seiten der
+  Verschiebung erfassen, und ein Messzeitpunkt direkt nach dem Absetzen zeigt noch nicht den Erholungswert. Siehe
+  auch [Apolipoprotein A1](/guides/blutwerte/apolipoprotein-a1) und
+  [Testosteron](/guides/blutwerte/testosteron).
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für ApoB aus Kapillarblut gegen venöses Serum vor, die hier zitiert werden
+    könnte. Der Analyt ist ein stabiles Protein und wird turbidimetrisch gemessen, was eine gute Eignung plausibel
+    macht, doch ohne Vergleichsdaten bleibt die Einstufung offen.
+clusterWith:
+  - ldl-cholesterin
+  - non-hdl-cholesterin
+  - apolipoprotein-a1
+  - lipoprotein-a
+  - triglyceride
+  - hdl-cholesterin
+  - nuechtern-insulin
+  - hba1c
+calculators:
+  - apob-apoa1
+figures:
+  - lipoproteine
+tags:
+  - trt-ped
+  - longevity
+pitfalls:
+  - ApoB und LDL-C sind nicht austauschbar, bei Insulinresistenz und hohen Triglyceriden liegt ApoB relativ höher
+  - Ein gutes LDL-C unter Therapie schließt eine hohe Partikelzahl nicht aus, genau diese Diskordanz trägt das Restrisiko
+  - Nüchternheit wird für ApoB nicht gebraucht, die Vorbereitung auf eine Lipidkontrolle ist hier kein Thema
+  - Bei sehr hohem Lp(a) stammt ein Teil des ApoB aus Lp(a)-Partikeln, der Wert ist dann nicht allein LDL zuzuordnen
+  - Die Zielwerte der Leitlinie sind sekundäre Therapieziele für definierte Risikokategorien und keine Referenzbereiche für Gesunde
+  - mg/dl und g/l unterscheiden sich um den Faktor 100, ein ApoB von 80 mg/dl ist 0,8 g/l
+  - Eine akute Erkrankung senkt Lipide vorübergehend, Messungen in dieser Phase unterschätzen das Niveau
+evidenceSummary: >-
+  **Grad A** für die kausale Rolle der ApoB-Partikelzahl. Die Mendelsche Randomisierung von Ference über 63
+  Kohorten und Fall-Kontroll-Studien zeigt, dass genetisch bedingt niedrigere ApoB-Konzentrationen unabhängig vom
+  Lipidprofil mit gleicher Risikoreduktion je 10 mg/dl verbunden sind, und dass der Effekt von Triglyceriden und
+  LDL-C nach Adjustierung für ApoB verschwindet. Die ESC/EAS-Leitlinie von 2019 formuliert daraus sekundäre
+  Zielwerte von unter 65, 80 und 100 mg/dl für sehr hohes, hohes und moderates Risiko und nennt die Messung von
+  ApoB bei erhöhten Triglyceriden, Diabetes, Adipositas und sehr niedrigem LDL-C ausdrücklich.
+
+  **Grad B** für die Überlegenheit bei Diskordanz als Prognosemarker. Die Evidenz stammt aus großen
+  Beobachtungskohorten, vor allem der Copenhagen General Population Study, in denen diskordant hohes ApoB mit
+  erhöhter Mortalität und Infarktrate verbunden ist, während diskordant hohes LDL-C es nicht ist. Das sind
+  Assoziationsdaten, keine randomisierte Prüfung einer ApoB-geführten Therapie gegen eine LDL-C-geführte.
+
+  **Grad C** für alles, was über die Leitlinienziele hinaus als persönlicher Optimalwert benannt wird. Es gibt
+  keine Studie, die ein ApoB-Ziel in der Primärprävention gegen ein anderes geprüft hat. Die Dosis-Wirkungs-Logik
+  der Mendelschen Randomisierung legt nahe, dass niedriger besser ist, beweist aber keine Schwelle.
+
+  **Grad A** für die Nüchternheitsfrage, hier mit Leitlinienkonsens und mechanistischer Begründung über den
+  geringen Anteil von ApoB-48.
+evidence: A
+faq:
+  - question: Ist ApoB besser als LDL-Cholesterin?
+    answer: Als Risikomarker ja, besonders bei Insulinresistenz, hohen Triglyceriden oder niedrigem LDL-C unter Therapie. Die Leitlinie führt LDL-C weiter als primäres Ziel und ApoB als sekundäres, weil die Interventionsstudien auf LDL-C aufgebaut sind.
+  - question: Muss ich für ApoB nüchtern sein?
+    answer: Nein. Auch nach dem Essen stellen ApoB-48-haltige Chylomikronen nur einen sehr kleinen Teil aller ApoB-Partikel, die ESC/EAS-Leitlinie akzeptiert deshalb Proben ohne Nüchternheit.
+  - question: Welcher ApoB-Wert ist das Ziel?
+    answer: Die ESC/EAS-Leitlinie nennt unter 65 mg/dl bei sehr hohem, unter 80 mg/dl bei hohem und unter 100 mg/dl bei moderatem Risiko. Das sind risikoabhängige Therapieziele, keine Referenzwerte.
+  - question: Was bedeutet Diskordanz zwischen ApoB und LDL-C?
+    answer: Dass die Partikel im Mittel mehr oder weniger Cholesterin tragen als erwartet. Viele kleine, cholesterinarme Partikel ergeben ein normales LDL-C bei hoher Partikelzahl, und dieses Muster trägt in Kohortenstudien das höhere Risiko.
+sources:
+  - mach-2020
+  - mach-2025
+  - ference-2019
+  - sniderman-2019
+  - johannesen-2021
+  - thompson-1989
+  - hartgens-2004
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Das Focused Update der ESC/EAS-Leitlinie von 2025 ist als Publikation belegt, der Volltext war aber nicht abrufbar. Prüfen, ob die ApoB-Zielwerte von 65, 80 und 100 mg/dl unverändert gelten oder ob die Kategorien neu gefasst wurden, und die Bereiche dann auf die aktuelle Fassung umstellen
+  - field: capillary
+    note: Validierungsdaten für ApoB aus Kapillarblut oder Trockenblut gegen venöses Serum suchen
+  - field: physiology
+    note: Quantitative Primärquelle für den Anteil von ApoB-48 am gesamten ApoB postprandial ergänzen, die Leitlinie nennt nur die Größenordnung

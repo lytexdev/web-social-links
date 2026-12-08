@@ -1,0 +1,194 @@
+slug: grosses-blutbild
+kind: uebersicht
+title: Großes Blutbild
+keywords:
+  - großes Blutbild
+  - Differentialblutbild
+  - Diff-BB
+  - differential blood count
+  - weiße Blutkörperchen
+  - Linksverschiebung
+  - Immunstatus Blutbild
+category: blutbild
+summary: >-
+  Das große Blutbild ergänzt das kleine um die Differenzierung der Leukozyten in Neutrophile,
+  Lymphozyten, Monozyten, Eosinophile und Basophile. Diese fünf Populationen sind völlig
+  verschieden reguliert, weshalb die Gesamtleukozytenzahl ohne Differenzierung kaum Information
+  trägt. Die wichtigste Interpretationsregel lautet, dass das Blut ein Transportkompartiment ist
+  und Konzentrationsänderungen zuerst Verteilungsänderungen bedeuten.
+metaDescription: Großes Blutbild verstehen, Differenzierung der Leukozyten, Verteilung statt Produktion, Stress, Steroide, Training und Duffy-null.
+sections:
+  - id: fuenf-populationen
+    title: Fünf Populationen, fünf Regulationen
+    body: >-
+      Die Gesamtleukozytenzahl summiert fünf Zelltypen, deren Konzentrationen sich unabhängig
+      voneinander und teilweise gegenläufig verändern. Die Referenzintervalle einer
+      CLSI-konformen Multicenterstudie an rund 2400 Erwachsenen zwischen 18 und 65 Jahren
+      illustrieren die Größenordnungen.
+
+      | Population | Referenzintervall in 10^9/l | Anteil |
+      |---|---|---|
+      | [Neutrophile](/guides/blutwerte/neutrophile) | 2,04 bis 7,54 | 40 bis 74 Prozent |
+      | [Lymphozyten](/guides/blutwerte/lymphozyten) | 1,21 bis 3,77 | 17 bis 47 Prozent |
+      | [Monozyten](/guides/blutwerte/monozyten) | 0,26 bis 0,94 | 4 bis 12 Prozent |
+      | [Eosinophile](/guides/blutwerte/eosinophile) | 0,02 bis 0,50 | 0 bis 6 Prozent |
+      | [Basophile](/guides/blutwerte/basophile) | 0,01 bis 0,09 | 0,1 bis 1,0 Prozent |
+
+      Für Basophile, MCHC, RDW und MPV musste dieselbe Studie herstellerspezifische Bereiche
+      ausweisen, bei den Basophilen reichte die obere Grenze je nach Gerätefamilie von 0,07 bis
+      0,13 x 10^9/l. Ein Basophilenwert ohne Gerätebezug trägt daher kaum Information.
+
+      Die praktische Grundregel: Nur Absolutzahlen sind interpretierbar. Ein Prozentwert kann bei
+      verschobener Gesamtzahl hoch sein, obwohl die absolute Zellzahl niedrig ist.
+  - id: verteilung-statt-produktion
+    title: Verteilung statt Produktion
+    body: >-
+      Die Mehrheit der Neutrophilen liegt nicht im zirkulierenden Blut, sondern im
+      Knochenmarkreservoir und im marginalen Pool an Gefäßwänden. Lymphozyten zirkulieren zwischen
+      Blut, Lymphknoten, Milz und Gewebe, und nur ein kleiner Teil ist zu einem gegebenen Zeitpunkt
+      im Blut. Monozyten passieren das Blut auf dem Weg ins Gewebe. Daraus folgt, dass eine
+      veränderte Blutkonzentration zuerst eine veränderte Verteilung bedeutet.
+
+      Vier Situationen verschieben diese Verteilung regelmäßig:
+
+      - **Akuter Stress und Katecholamine** lösen Neutrophile innerhalb von Minuten aus dem
+        marginalen Pool. Eine Entnahme nach Aufregung oder Treppensteigen liefert höhere Werte
+      - **Körperlage.** Vom Liegen zum Stehen stiegen in einer kontrollierten Serie Leukozyten,
+        Neutrophile, Lymphozyten und Basophile klinisch relevant an, Monozyten nicht
+      - **Glukokortikoide** erzeugen eine Neutrophilie bei gleichzeitiger Lymphopenie. Die
+        Gesamtzahl kann steigen, während die Lymphozyten halbiert sind, und das ist kein
+        Infektzeichen
+      - **Belastung.** Während und nach Training steigt die Leukozytenzahl, und ein bis zwei
+        Stunden danach fallen die Lymphozyten deutlich ab. Diese Senke galt lange als offenes
+        Fenster für Infektionen. Die Neubewertung von Campbell und Turner deutet sie als zeitlich
+        begrenzte Umverteilung in peripheres Gewebe mit erhöhter Immunüberwachung und hält die
+        Evidenz für ein erhöhtes Infektrisiko nach intensiver Belastung für begrenzt
+
+      Chronischer Stress wirkt tiefer als eine Umverteilung. Im Modell von Heidt senkte
+      überschüssiges Noradrenalin über Beta-3-Adrenozeptoren die CXCL12-Konzentration in der
+      Knochenmarknische, hämatopoetische Stammzellen proliferierten stärker und gaben mehr
+      Neutrophile und inflammatorische Monozyten ab. Monozytose und Neutrophilie zeigten sich in
+      derselben Arbeit auch bei Menschen unter chronischer Belastung, die mechanistische Kette
+      stammt aber aus dem Tiermodell.
+  - id: niedrige-werte-einordnen
+    title: Niedrige Werte einordnen
+    body: >-
+      Eine niedrige Neutrophilenzahl ist nicht gleichbedeutend mit einem Immundefekt. Die
+      regulatorische Variante rs2814778 im Promotor des Chemokinrezeptorgens ACKR1 zerstört eine
+      Bindungsstelle für den erythroiden Transkriptionsfaktor GATA1 und führt zum
+      Duffy-null-Phänotyp. In einer Analyse von 6005 afroamerikanischen Teilnehmern aus drei
+      Kohorten war diese Variante über die reine Abstammungszuordnung hinaus mit Leukozyten- und
+      Neutrophilenzahl assoziiert. Legt man eine Grenze von 1,5 x 10^9/l an, ist diese
+      Konstellation weltweit die häufigste Form der Neutropenie, und sie geht nicht mit erhöhter
+      Infektanfälligkeit einher.
+
+      Offen ist, ob überhaupt eine Neutropenie im Sinne einer verminderten Gesamtkörperzahl
+      vorliegt oder nur eine veränderte Verteilung zwischen Blut und Gewebe. Genau diese Frage
+      stellt die Übersichtsarbeit von Palmblad und Höglund in den Mittelpunkt, Methoden zur
+      Bestimmung der Gesamtkörperneutrophilenzahl fehlen.
+
+      Praktisch umgesetzt ist dieses Wissen in der britischen Leitlinie zur ACKR1-Genotypisierung
+      bei Clozapintherapie. Sie empfiehlt eine vorausschauende Genotypisierung und für Personen
+      mit nachgewiesenem Duffy-null-Genotyp abgesenkte Überwachungsschwellen, weil der Genotyp
+      sonst unerkannt bleibt und zu unnötigen Therapieabbrüchen führt. Unabhängig vom Genotyp ist
+      eine hämatologische Beurteilung vorgesehen, wenn Leukozyten unter 2,0 x 10^9/l oder
+      Neutrophile unter 1,0 x 10^9/l liegen und ein klinisches Zeichen wie anhaltendes Fieber ab
+      38 Grad Celsius besteht.
+  - id: abgeleitete-indizes
+    title: Abgeleitete Indizes und ihre Grenzen
+    body: >-
+      Aus dem Differentialblutbild lassen sich Quotienten bilden, von denen die
+      [Neutrophilen-Lymphozyten-Ratio](/guides/blutwerte/nlr) der verbreitetste ist. Ihr Reiz
+      liegt darin, dass Entzündung und Stress die Neutrophilen heben und die Lymphozyten senken,
+      sodass sich beide Effekte im Quotienten addieren.
+
+      Die Datenlage ist zweiseitig. In der Rotterdam-Studie mit 8715 Personen und 11,7 Jahren
+      Nachbeobachtung war die NLR unabhängig mit der Gesamtmortalität assoziiert, mit einer Hazard
+      Ratio von 1,64, für kardiovaskuläre Mortalität 1,92 und für andere Ursachen 1,86, für
+      Krebsmortalität dagegen nicht signifikant. In einer NHANES-Auswertung war eine relative
+      Lymphopenie unter 1,5 x 10^9/l bei 20,1 Prozent und eine schwere Lymphopenie unter
+      1,0 x 10^9/l bei 3,0 Prozent vorhanden, mit Hazard Ratios von 1,3 und 1,8 für die
+      Gesamtmortalität. Besonders aussagekräftig war dort die Kombination aus Lymphopenie, hohem
+      RDW und erhöhtem CRP, bei der die Zehnjahresmortalität je nach Profil von 3,8 bis 62,1
+      Prozent reichte.
+
+      Dem stehen zwei Einschränkungen gegenüber. Erstens existiert keine einheitliche obere
+      Normgrenze, die beiden Referenzarbeiten enden bei 3,53 und bei 4,0. Zweitens erbt jeder
+      Quotient alle Störfaktoren seiner Bestandteile doppelt, und dieselbe NLR kann aus völlig
+      verschiedenen Zahlenpaaren entstehen. Ein Index ohne die beiden Absolutzahlen ist nicht
+      bewertbar.
+  - id: praeanalytik-checkliste
+    title: Präanalytik für das Differentialblutbild
+    body: >-
+      - **Ruhe vor der Entnahme.** Mindestens einige Minuten sitzen, keine Entnahme direkt nach
+        Treppensteigen oder Aufregung
+      - **Körperlage dokumentieren** und für Verläufe gleich halten
+      - **Abstand zur letzten harten Einheit.** Für eine Statusbestimmung mindestens ein Tag ohne
+        erschöpfende Belastung. Eine standardisierte Vorgabe existiert nicht
+      - **Medikamente angeben,** besonders Glukokortikoide in jeder Form sowie Substanzen mit
+        Agranulozytoserisiko wie Metamizol, Thyreostatika und Clozapin
+      - **Rauchstatus angeben.** In der Multicenterstudie zu Referenzintervallen war Rauchen bei
+        Männern der einzige Faktor mit praktisch relevantem Einfluss auf die Leukozytenzahl
+      - **Zeit bis zur Messung begrenzen.** Nach mehreren Stunden fragmentieren Granulozyten und
+        die automatisierte Differenzierung wird unzuverlässig
+      - **Beim Verdacht auf atypische Zellen** den mikroskopischen Ausstrich anfordern.
+        Analysatoren ordnen Blasten und atypische Lymphozyten häufig dem Monozytenkanal zu, und
+        stabkernige Formen erkennen sie nicht zuverlässig
+  - id: typische-fehlschluesse
+    title: Typische Fehlschlüsse
+    body: >-
+      - Prozentangaben ohne Gesamtleukozytenzahl zu lesen
+      - Eine Neutrophilie unter Glukokortikoiden als Infektzeichen zu deuten
+      - Ein Blutbild ein bis zwei Stunden nach dem Training als Immunstatus zu lesen
+      - Eine dauerhaft niedrige Neutrophilenzahl bei Menschen afrikanischer oder nahöstlicher
+        Herkunft als Immundefekt zu behandeln
+      - Eine Leukopenie bei schwerer Infektion als beruhigenden Befund zu nehmen, obwohl sie ein
+        Warnzeichen ist
+      - Einen Eosinophilenwert unter laufender Steroidtherapie als Ausschluss einer Eosinophilie
+        zu verwenden
+      - Einen Basophilenwert von Null als Befund zu deuten, obwohl er Zählstatistik ist
+      - Aus der Gesamtleukozytenzahl auf die Immunkompetenz zu schließen, obwohl das Blut nur ein
+        Transportkompartiment ist
+markers:
+  - leukozyten
+  - neutrophile
+  - lymphozyten
+  - monozyten
+  - eosinophile
+  - basophile
+  - nlr
+figures:
+  - akute-phase
+  - zirkadian
+evidence: B
+sources:
+  - ozarda-2017
+  - wu-2015
+  - pillay-2010
+  - reich-2009
+  - palmblad-2018
+  - rappoport-2019
+  - murtough-2026
+  - heidt-2014
+  - campbell-2018
+  - rowbottom-2000
+  - lima-oliveira-2017
+  - vantiel-2002
+  - valent-2012
+  - siracusa-2013
+  - kapellos-2019
+  - fest-2019
+  - forget-2017
+  - luo-2019
+  - zidar-2019
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.verteilung-statt-produktion
+    note: Mechanismen der Glukokortikoid-Neutrophilie und der Glukokortikoid-Lymphopenie jeweils mit einer Primärquelle belegen
+  - field: sections.verteilung-statt-produktion
+    note: Größe des marginalen Pools und des Knochenmarkreservoirs der Neutrophilen mit einer Primärquelle belegen
+  - field: sections.niedrige-werte-einordnen
+    note: Konkrete abgesenkte Überwachungsschwellen für Personen mit Duffy-null-Genotyp aus der CERSI-PGx-Leitlinie ergänzen, das Abstract nennt nur die Systematik
+  - field: sections.praeanalytik-checkliste
+    note: Empfohlene Wartezeit nach körperlicher Belastung vor einem Differentialblutbild mit einer Primärquelle belegen, bisher nur aus den Zellkinetikdaten abgeleitet

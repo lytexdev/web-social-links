@@ -1,0 +1,306 @@
+slug: ferritin
+name: Ferritin
+abbreviations:
+  - SF
+  - FT
+synonyms:
+  - Serumferritin
+  - Eisenspeicherwert
+  - Eisenspeicher
+  - Speichereisen
+  - serum ferritin
+englishName: Ferritin
+category: eisen
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, Lithium-Heparin-Plasma ist bei den meisten Assays ebenfalls zugelassen
+conversion: ferritin
+ranges:
+  - sex: all
+    high: 12
+    unit: µg/l
+    type: klinische-schwelle
+    label: Entleerte Eisenspeicher
+    evidence: B
+    sourceIds:
+      - cable-2012
+  - sex: all
+    high: 30
+    unit: µg/l
+    type: klinische-schwelle
+    label: Eisenmangel bei Personen mit klinischem Verdacht, Sensitivität 79 Prozent und Spezifität 98 Prozent gegen Knochenmarkseisen
+    evidence: B
+    sourceIds:
+      - garcia-casal-2021
+  - sex: all
+    high: 45
+    unit: µg/l
+    type: klinische-schwelle
+    label: Eisenmangel nach der AGA-Leitlinie, bevorzugt gegenüber 15 µg/l
+    evidence: A
+    sourceIds:
+      - ko-2020
+  - sex: m
+    low: 300
+    unit: µg/l
+    condition: zusammen mit einer Transferrinsättigung über 50 Prozent
+    type: klinische-schwelle
+    label: Provisorische Eisenüberladung bei Männern und postmenopausalen Frauen
+    evidence: A
+    sourceIds:
+      - easl-2022
+  - sex: f
+    low: 200
+    unit: µg/l
+    condition: zusammen mit einer Transferrinsättigung über 45 Prozent
+    type: klinische-schwelle
+    label: Provisorische Eisenüberladung bei prämenopausalen Frauen
+    evidence: A
+    sourceIds:
+      - easl-2022
+  - sex: all
+    high: 50
+    unit: µg/l
+    condition: unter Aderlasstherapie, Induktionsphase
+    type: klinische-schwelle
+    label: Therapieziel der Hämochromatose-Behandlung in der Induktionsphase
+    evidence: A
+    sourceIds:
+      - easl-2022
+  - sex: all
+    low: 200
+    high: 399
+    unit: µg/l
+    type: risiko
+    label: Moderat erhöht, Gesamtmortalität mit Hazard Ratio 1,1 gegenüber unter 200 µg/l in der Copenhagen City Heart Study
+    evidence: B
+    sourceIds:
+      - ellervik-2014
+  - sex: all
+    low: 600
+    unit: µg/l
+    type: risiko
+    label: Deutlich erhöht, Gesamtmortalität mit Hazard Ratio 1,5 gegenüber unter 200 µg/l, mediane Überlebenszeit 55 statt 79 Jahre
+    evidence: B
+    sourceIds:
+      - ellervik-2014
+  - sex: all
+    low: 45
+    high: 200
+    unit: µg/l
+    type: optimal
+    label: Korridor ohne Mangelsignal und ohne beobachtete Übersterblichkeit
+    basis: Untergrenze aus der Mangelschwelle der AGA-Leitlinie, Obergrenze aus der niedrigsten Kategorie der Kohorte von Ellervik, in der die Mortalität noch nicht ansteigt. Ein Korridor aus zwei Endpunkten verschiedener Studien ist keine validierte Zielgröße
+    evidence: C
+    sourceIds:
+      - ko-2020
+      - ellervik-2014
+summary: Ferritin ist der verbreitetste Marker für Speichereisen und gleichzeitig ein Akute-Phase-Protein. Es steigt unter Interleukin-6, Leberschaden und metabolischem Syndrom unabhängig vom Eisenstatus, deshalb gibt es keinen Cutoff, der in allen Situationen gilt. Interpretierbar wird der Wert erst zusammen mit CRP und Transferrinsättigung. Für einen engen Optimalbereich existieren keine Outcome-Daten.
+metaDescription: Ferritin als Eisenspeicher und Akute-Phase-Protein, Schwellen von 12 bis 45 µg/l, Matrix mit CRP und TSAT, Evidenz zur Mortalität.
+physiology: >-
+  Ferritin ist ein 24-mer aus H- und L-Ketten, das bis zu 4500 Eisenatome als Ferrihydrit im Hohlraum bindet und
+  Eisen so in redoxinaktiver Form lagert. Der größte Teil liegt intrazellulär in Hepatozyten, Makrophagen und
+  Erythroblasten. Das im Serum messbare Ferritin ist überwiegend L-kettenreich, eisenarm und wird aktiv sezerniert,
+  es ist also ein Surrogat des Speichers und nicht der Speicher selbst. Die Regulation läuft auf zwei Ebenen:
+  posttranskriptionell über das IRE/IRP-System, das bei Eisenmangel die Translation der Ferritin-mRNA blockiert, und
+  transkriptionell über Entzündungssignale, die die Ferritinsynthese unabhängig vom Eisenangebot hochfahren. Diese
+  Doppelregulation ist der Grund für die gesamte Interpretationsproblematik.
+mechanism: >-
+  Der zentrale Regelkreis des Systemeisens ist Hepcidin, ein Peptid aus der Leber. Interleukin-6 induziert über
+  STAT3 die Hepcidintranskription, Hepcidin bindet Ferroportin an Enterozyten und Makrophagen und führt zu dessen
+  Internalisierung. Die Folge ist eine Blockade der Eisenresorption und der Eisenfreisetzung aus Makrophagen, also
+  Hypoferrämie bei vollen oder sogar überfüllten Speichern. Bei gesunden Probanden genügt eine Infusion von
+  Interleukin-6, um diesen Effekt auszulösen (**Nemeth 2004**).
+
+  Gleichzeitig hebt die Entzündung das Serumferritin selbst. Die Meta-Analyse von Thurnham über 32 Studien beziffert
+  den Anstieg auf 49,6 Prozent bei erhöhtem CRP und 38,2 Prozent bei erhöhtem Alpha-1-Glykoprotein, mit
+  Korrekturfaktoren von 0,77 in der Inkubationsphase, 0,53 in der frühen und 0,75 in der späten Konvaleszenz.
+  Insgesamt erhöht Entzündung Ferritin um rund 30 Prozent und führt dazu, dass Eisenmangel um 14 Prozent zu selten
+  erkannt wird. Das BRINDA-Projekt kommt mit über 50 000 Teilnehmern zum gleichen Schluss und bevorzugt eine
+  Regressionskorrektur gegenüber festen Faktoren oder einer pauschalen Anhebung des Cutoffs auf 30 µg/l.
+
+  Praktisch bedeutet das eine **Ferritin-CRP-TSAT-Matrix** statt eines einzelnen Grenzwerts:
+
+  - Ferritin niedrig, CRP normal: Eisenmangel, die TSAT ist meist ebenfalls niedrig
+  - Ferritin niedrig oder normal, CRP erhöht: Eisenmangel möglich und durch den Akute-Phase-Effekt maskiert, die TSAT trennt besser als Ferritin
+  - Ferritin erhöht, CRP erhöht, TSAT normal oder niedrig: Entzündungsferritin, kein Speicherbefund
+  - Ferritin erhöht, CRP normal, TSAT erhöht: echte Eisenbeladung, Abklärung nach EASL
+  - Ferritin erhöht, CRP normal, TSAT normal: häufigste Konstellation bei metabolischem Syndrom, Alkohol und Steatose
+halfLife: >-
+  Für Serumferritin ist keine belastbare Halbwertszeit publiziert, die hier zitiert werden könnte. Praktisch
+  relevant ist die Trägheit des Speichers: Ferritin reagiert auf Eisenzufuhr oder Blutverlust über Wochen, während
+  der Akute-Phase-Anteil innerhalb von Tagen steigt und wieder fällt. Ein Wert, der kurz nach Infekt, Operation
+  oder hartem Training entsteht, trägt beide Zeitskalen gemischt.
+highCauses:
+  - text: Akute-Phase-Reaktion bei Infekt, Operation, Trauma oder Autoimmunerkrankung
+    mechanism: Interleukin-6 induziert Ferritin- und Hepcidinsynthese, der Anstieg beträgt im Mittel rund 30 Prozent und in der frühen Konvaleszenz bis zu 90 Prozent
+    frequency: häufig
+  - text: Metabolisches Syndrom und Fettleber
+    mechanism: Chronisch niedriggradige Entzündung plus hepatozellulärer Schaden. Ferritin über dem 1,5-fachen der Normgrenze war in der NASH-CRN-Kohorte unabhängig mit fortgeschrittener Fibrose assoziiert, auch ohne hepatische Eisenablagerung
+    frequency: häufig
+  - text: Leberzellschaden jeder Ursache, auch Alkohol
+    mechanism: Freisetzung von intrazellulärem Ferritin aus zerstörten Hepatozyten, die Konzentration folgt dem Transaminasenverlauf und nicht dem Speicher
+    frequency: häufig
+  - text: Hereditäre Hämochromatose, vor allem Homozygotie für p.Cys282Tyr in HFE
+    mechanism: Hepcidinmangel bei intakter Ferroportinfunktion führt zu unregulierter Resorption. Erst die Kombination aus hoher TSAT und hohem Ferritin ist diagnostisch, Ferritin allein nicht
+    frequency: selten
+  - text: Transfusionen und parenterale Eisengaben
+    mechanism: Direkte Beladung des Makrophagenkompartiments
+    frequency: gelegentlich
+  - text: Malignome und hämatologische Erkrankungen
+    mechanism: Tumorassoziierte Zytokinfreisetzung und Ferritinsynthese im Tumorgewebe
+    frequency: gelegentlich
+  - text: Hämolyse und ineffektive Erythropoese
+    mechanism: Eisenrecycling aus abgebauten Erythrozyten erhöht das Makrophageneisen
+    frequency: gelegentlich
+  - text: Biotin in hoher Dosis als Interferenz, nicht als Krankheit
+    mechanism: Biotin blockiert die Streptavidin-Biotin-Kopplung mancher Immunoassays, in kompetitiven Formaten falsch hoch und in Sandwich-Formaten falsch niedrig
+    frequency: gelegentlich
+lowCauses:
+  - text: Blutverlust über den Darm, bei Frauen über die Menstruation
+    mechanism: Chronischer Eisenverlust leert zuerst den Speicher, Hämoglobin und MCV folgen später. Die AGA-Leitlinie adressiert genau diese Konstellation
+    frequency: häufig
+  - text: Regelmäßige Blutspende
+    mechanism: Rund 200 bis 250 mg Eisen je Vollblutspende. In der RISE-Kohorte hatten 27 Prozent der häufig spendenden Frauen und 18 Prozent der Männer entleerte Speicher, bei Erstspenderinnen 20 Prozent
+    frequency: häufig
+  - text: Ausdauer- und Kraftsport mit hohem Umfang
+    mechanism: Belastungsinduzierter Interleukin-6-Anstieg erhöht Hepcidin für Stunden und senkt die Resorption, dazu kommen Schweiß-, Urin- und gastrointestinale Verluste sowie Hämolyse
+    frequency: häufig
+  - text: Niedrige Zufuhr oder schlechte Bioverfügbarkeit, etwa rein pflanzliche Kost
+    mechanism: Nicht-Häm-Eisen wird durch Phytate und Polyphenole gebunden, die Resorptionsrate liegt deutlich unter der von Häm-Eisen
+    frequency: häufig
+  - text: Malabsorption bei Zöliakie, atrophischer Gastritis oder nach bariatrischer Operation
+    mechanism: Verlust der duodenalen Resorptionsfläche oder fehlende Magensäure für die Reduktion von Fe3+ zu Fe2+
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Erhöhter Bedarf für fetale Erythropoese und Plasmavolumenexpansion
+    frequency: häufig
+  - text: Hypothyreose als Begleitbefund
+    mechanism: Verminderte Magensäureproduktion und häufige Koinzidenz mit atrophischer Gastritis
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante zirkadiane Rhythmik beschrieben. Entscheidend ist der Abstand zu Entzündungsereignissen, nicht die Uhrzeit
+  trainingPause: Nach harten Einheiten, Wettkämpfen oder langen Läufen steigt Interleukin-6 und damit Ferritin für mehrere Tage. Für eine Statusbestimmung sind mindestens drei Tage ohne intensive Belastung sinnvoll, die exakte Dauer ist nicht standardisiert
+  interferences:
+    - Hochdosiertes Biotin verschiebt biotinylierte Immunoassays, in der Studie von Li waren 9 von 23 biotinylierten Assays nach 10 mg Biotin täglich über 7 Tage betroffen
+    - Heterophile Antikörper und Rheumafaktoren können Sandwich-Assays verfälschen
+    - Starke Hämolyse der Probe erhöht den Messwert
+    - Assays verschiedener Hersteller sind nicht harmonisiert, Verläufe gehören ins gleiche Labor
+confounders:
+  - Erhöhtes CRP oder Interleukin-6, das Ferritin um rund 30 Prozent nach oben verschiebt und einen Mangel verdecken kann
+  - Alkoholkonsum in den Tagen vor der Entnahme
+  - Fettleber, erhöhte GPT oder GGT
+  - Übergewicht und Insulinresistenz, auch ohne Leberwerterhöhung
+  - Akuter Infekt in den letzten zwei bis drei Wochen
+  - Blutspende in den letzten acht Wochen
+  - Supplementierung mit Eisen in den Tagen vor der Messung
+pedTrtContext: >-
+  Exogene Androgene und Erythropoese-stimulierende Substanzen verschieben den Eisenstoffwechsel in dieselbe
+  Richtung: Die Erythropoese zieht Eisen aus dem Speicher ab, Ferritin fällt, während Hämoglobin und Hämatokrit
+  steigen. Ein fallendes Ferritin bei steigendem Hämatokrit ist deshalb erwartbar und kein Hinweis auf einen Mangel
+  der Zufuhr, sondern auf eine erhöhte Einbaurate. Wird gleichzeitig der Hämatokrit über Aderlass oder Blutspende
+  gesenkt, addieren sich beide Eisensenken, und der Speicher kann innerhalb weniger Monate leer sein. Für die
+  Interpretation gilt die gleiche Matrix wie sonst: ohne Transferrinsättigung und CRP ist ein einzelner
+  Ferritinwert in diesem Kontext nicht aussagekräftig. Ferritin steigt zusätzlich, wenn orale 17-alpha-alkylierte
+  Substanzen die Leber belasten, hier läuft der Anstieg über Hepatozytenschaden und nicht über den Speicher.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für flüssige Kapillarproben aus der Fingerbeere liegt mir keine Validierungsstudie gegen venöses Serum vor, die
+    hier zitiert werden könnte. Für getrocknete Blutstropfen ist die Lage schlechter dokumentiert: In der
+    Validierung des Multiplex-Mikronutrientarrays von Brindle wurde Ferritin aus der Konkordanzanalyse zwischen
+    Trockenblut-Eluat und gepaartem Plasma ausgeschlossen, während fünf von sechs anderen Analyten gut korrelierten.
+    Das stützt die Vermutung, dass Trockenblut für Ferritin schlechter geeignet ist als eine flüssige Probe, belegt
+    sie aber nicht quantitativ. Bis dahin bleibt die Eignung offen.
+clusterWith:
+  - eisen
+  - transferrin
+  - transferrinsaettigung
+  - crp
+  - hs-crp
+  - haemoglobin
+  - mcv
+  - rdw
+  - haematokrit
+  - gpt
+  - ggt
+calculators:
+  - tsat
+figures:
+  - eisenstoffwechsel
+  - akute-phase
+tags:
+  - kraftsport
+  - longevity
+pitfalls:
+  - Ein einzelner Ferritinwert ohne CRP ist nicht interpretierbar, weil Entzündung und Speicher den Wert in dieselbe Richtung ziehen können
+  - Der Grenzwert 15 µg/l stammt aus Mangelerkennung in Bevölkerungsstudien, die AGA bevorzugt für Personen mit klinischem Verdacht 45 µg/l
+  - Normales Ferritin schließt Eisenmangel bei erhöhtem CRP nicht aus, in dieser Situation trennt die Transferrinsättigung besser
+  - Hohes Ferritin ist in der Mehrzahl der Fälle kein Eisenproblem, sondern Entzündung, Leber oder metabolisches Syndrom
+  - Hämochromatose wird nicht über Ferritin diagnostiziert, sondern über die Kombination aus hoher TSAT, hohem Ferritin und Genotyp oder Lebereisen
+  - Die Angaben ng/ml und µg/l sind identisch, ein Faktor wird nicht gebraucht
+  - Ferritinwerte verschiedener Hersteller sind nicht austauschbar, Verlaufsbeurteilung nur im gleichen Labor
+  - Harte Trainingseinheiten und Blutspenden in den Wochen vor der Messung verschieben den Wert in beide Richtungen
+evidenceSummary: >-
+  **Grad A** für die Rolle als Akute-Phase-Protein und für die Notwendigkeit, Ferritin zusammen mit einem
+  Entzündungsmarker zu lesen: Der Mechanismus über Interleukin-6 und Hepcidin ist experimentell belegt, die
+  Größenordnung der Verschiebung stammt aus zwei großen Meta-Analysen, und die WHO-Leitlinie von 2020 macht die
+  gemeinsame Bewertung mit CRP zur Grundlage ihrer Schwellen.
+
+  **Grad A bis B** für die Mangelschwellen. Der Cochrane-Review findet bei einer festen Schwelle von 30 µg/l eine
+  Sensitivität von 79 Prozent und eine Spezifität von 98 Prozent gegen Knochenmarkseisen, allerdings mit niedriger
+  Vertrauenswürdigkeit der Evidenz und ausschließlich bei Personen in medizinischer Abklärung. Für
+  Screeningsituationen bei Gesunden reicht die Evidenz nach eigener Aussage der Autoren nicht aus. Die AGA-Leitlinie
+  empfiehlt 45 µg/l über 15 µg/l, die Grenzwerte streuen in der Literatur zwischen 12 und 200 µg/l.
+
+  **Grad B** für die Assoziation hoher Werte mit Mortalität. In der Copenhagen City Heart Study mit 8988 Personen
+  und 23 Jahren Nachbeobachtung steigt die Gesamtmortalität dosisabhängig, die Autoren beschreiben die Beziehung
+  ausdrücklich als linear und nicht als J-Kurve, und die beigefügte Meta-Analyse der Quartilsvergleiche findet keinen
+  Effekt (Odds Ratio 1,0). Eine U-Form ist bisher vor allem bei Dialysepatienten ohne Entzündung gezeigt, also in
+  einer Sondersituation. Eine Mendelsche Randomisierung in HUNT findet einen schädlichen Effekt steigender
+  Eisenparameter auf die Gesamtmortalität und nur schwache Hinweise auf einen schützenden Effekt am untersten Ende.
+  Die verbreitete Darstellung einer klaren J- oder U-Kurve für Ferritin in der Allgemeinbevölkerung ist damit nicht
+  gedeckt, widersprüchliche Befunde bleiben bestehen.
+
+  **Grad C** für jeden engen Zielkorridor. Es gibt keine Interventionsstudie, die ein Ferritinziel gegen ein anderes
+  geprüft hat. Der hier angegebene Korridor von 45 bis 200 µg/l ist eine Ableitung aus zwei unabhängigen Endpunkten
+  und ersetzt keine Outcome-Daten.
+evidence: B
+faq:
+  - question: Ab welchem Ferritinwert liegt ein Eisenmangel vor?
+    answer: Es gibt keinen Wert, der in allen Situationen gilt. Bei klinischem Verdacht und normalem CRP empfiehlt die AGA-Leitlinie 45 µg/l, der Cochrane-Review arbeitet mit 30 µg/l, entleerte Speicher werden ab etwa 12 bis 15 µg/l definiert. Bei erhöhtem CRP liegen alle diese Schwellen zu tief.
+  - question: Mein Ferritin ist hoch, habe ich zu viel Eisen?
+    answer: Meistens nicht. Entzündung, Fettleber, Alkohol und metabolisches Syndrom erhöhen Ferritin ohne Eisenüberladung. Erst wenn die Transferrinsättigung ebenfalls erhöht ist, also über 45 bis 50 Prozent, wird eine Eisenbeladung wahrscheinlich.
+  - question: Warum ist mein Ferritin trotz guter Ernährung niedrig?
+    answer: Häufige Gründe sind Blutverluste, Blutspenden und hohe Trainingsumfänge. Belastung erhöht Interleukin-6 und damit Hepcidin, was die Resorption für Stunden drosselt.
+  - question: Gibt es einen optimalen Ferritinwert?
+    answer: Nicht belegt. Mangelschwellen und die Bereiche, in denen Kohortenstudien eine Übersterblichkeit sehen, lassen sich benennen, aber kein Zielwert wurde in einer Interventionsstudie gegen einen anderen geprüft.
+sources:
+  - nemeth-2004
+  - thurnham-2010
+  - namaste-2017
+  - ko-2020
+  - garcia-casal-2021
+  - who-ferritin-2020
+  - easl-2022
+  - ellervik-2014
+  - shoji-2017
+  - moksnes-2022
+  - kowdley-2012
+  - sim-2019
+  - cable-2012
+  - brindle-2019
+  - li-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Schwellen der WHO-Leitlinie von 2020 (unter anderem 15 µg/l für Erwachsene, 70 µg/l bei Infektion, Überladungsschwellen) konnten nicht aus dem Volltext belegt werden, weil der PDF-Abruf von iris.who.int mit HTTP 403 abbrach. Entweder Volltext beschaffen und die Schwellen als eigene Bereiche ergänzen, oder die Leitlinie nur für das Prinzip der gemeinsamen Bewertung mit CRP zitieren
+  - field: capillary
+    note: Validierungsstudie für Ferritin aus flüssiger Kapillarprobe gegen venöses Serum suchen, ebenso eine quantitative Arbeit zu Trockenblut gegen Plasma. Brindle 2019 schließt Ferritin nur aus der Analyse aus und liefert keine Korrelationsmaße
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit von Serumferritin suchen, bisher keine belastbare Angabe gefunden
+  - field: mechanism
+    note: Die Eisenmenge je Vollblutspende (rund 200 bis 250 mg) ist aus der Transfusionsliteratur bekannt, hier aber nicht mit einer Primärquelle belegt
+  - field: preanalytics.trainingPause
+    note: Dauer der belastungsinduzierten Ferritinerhöhung in Tagen mit einer Primärquelle belegen, Sim 2019 beschreibt den Hepcidinverlauf, nicht die Rückkehr des Ferritins

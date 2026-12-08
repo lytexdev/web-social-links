@@ -1,0 +1,206 @@
+slug: crp
+name: C-reaktives Protein
+abbreviations:
+  - CRP
+  - CRP-Wert
+synonyms:
+  - C-reaktives Protein
+  - Entzündungswert
+  - Entzündungsmarker
+  - Akute-Phase-Protein
+  - C-reactive protein
+englishName: C-reactive protein
+category: entzuendung
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, je nach Analysator auch EDTA-Plasma
+conversion: crp
+ranges:
+  - sex: all
+    high: 3.1
+    unit: mg/l
+    type: referenz
+    label: 97,5. Perzentile gesunder Blutspender (Median 0,64 mg/l), viele Labore setzen die Grenze methodenbedingt bei 5 mg/l
+    evidence: B
+    sourceIds:
+      - macy-1997
+  - sex: all
+    low: 10
+    unit: mg/l
+    type: klinische-schwelle
+    label: Über 10 mg/l wertet die AHA/CDC-Stellungnahme als Hinweis auf eine akute Entzündung, der Wert wird wiederholt und nicht zur Risikoabschätzung verwendet
+    evidence: B
+    sourceIds:
+      - pearson-2003
+summary: >-
+  CRP ist das klassische Akute-Phase-Protein. Hepatozyten bilden es unter Interleukin-6, die Konzentration kann bei
+  Infektion oder Gewebeschaden auf ein Vielfaches steigen, und weil die Abbaurate konstant ist, spiegelt der Wert
+  allein die aktuelle Syntheserate. Das macht CRP zu einem schnellen, aber unspezifischen Marker: Infekt, Trauma,
+  Operation, Autoimmunerkrankung und ein langer Wettkampf erzeugen das gleiche Signal.
+metaDescription: CRP als Akute-Phase-Protein, Kinetik mit 19 Stunden Halbwertszeit, Training, Infekt und Interpretation erhöhter Werte.
+physiology: >-
+  CRP ist ein Pentraxin aus fünf identischen Untereinheiten, das phosphocholinhaltige Strukturen auf Bakterien und
+  geschädigten Zellen bindet und darüber den klassischen Komplementweg aktiviert. Gebildet wird es überwiegend in
+  Hepatozyten, in kleinerem Umfang auch in glatten Muskelzellen, Makrophagen und Adipozyten. Die Übersicht von
+  Sproston beschreibt einen Anstieg um bis zu das Tausendfache bei Infektion oder Entzündung.
+
+  Die hepatische Synthese wird transkriptionell gesteuert, Hauptsignal ist Interleukin-6, unterstützt durch
+  Interleukin-1. Die Turnover-Studie von Vigushin mit radioaktiv markiertem CRP zeigt eine monoexponentielle Clearance
+  mit einer Halbwertszeit von 19 Stunden, die bei Gesunden und bei Patienten mit Arthritis, Lupus, Infektion oder
+  Tumor gleich ist. Die fraktionelle Katabolismusrate hängt nicht von der Konzentration ab. Folgerung der Autoren:
+  Die Syntheserate ist die einzige relevante Determinante des Plasmaspiegels.
+mechanism: >-
+  Weil die Elimination konstant ist, folgt CRP dem Entzündungsreiz mit einer festen Verzögerung. Der Anstieg setzt
+  erst ein, wenn Interleukin-6 die Leber erreicht hat, und das Maximum liegt deutlich hinter dem Zytokinpeak. Nach
+  Ultramarathons steigt CRP in den Feldstudien der Übersicht von Waśkiewicz langsamer als Interleukin-6, erreicht das
+  Maximum 24 bis 72 Stunden nach dem Rennen und bleibt zwei bis drei Tage erhöht. Interleukin-6 ist zu diesem
+  Zeitpunkt meist schon wieder nahe am Ausgangswert.
+
+  Daraus folgen drei Regeln für die Interpretation:
+
+  - Ein normales CRP wenige Stunden nach Symptombeginn schließt eine beginnende Entzündung nicht aus
+  - Ein fallendes CRP zeigt, dass die Synthese nachlässt, mit einer Halbwertszeit von etwa 19 Stunden halbiert sich der Wert bei abgeschalteter Synthese knapp täglich
+  - Die Höhe des Werts sagt nichts über die Ursache, bakterielle, virale, sterile und belastungsinduzierte Entzündung laufen über denselben Signalweg
+
+  Eine hochsensitive Messung (hs-CRP) ist kein anderer Analyt, sondern dasselbe Protein mit einem Assay, der im
+  Bereich unter 3 mg/l präzise misst. Für die kardiovaskuläre Risikoabschätzung gibt es eine eigene Seite:
+  [hs-CRP](/guides/blutwerte/hs-crp).
+halfLife: >-
+  Rund 19 Stunden, unabhängig von Konzentration und Erkrankung (**Vigushin 1993**). Nach Wegfall des Reizes fällt
+  CRP deshalb über mehrere Tage, ein Wert am Tag nach einer Infektion oder einem Wettkampf enthält noch einen großen
+  Teil der Akute-Phase-Antwort.
+highCauses:
+  - text: Bakterielle und virale Infektionen
+    mechanism: Interleukin-6 aus aktivierten Makrophagen induziert die hepatische CRP-Synthese
+    frequency: häufig
+  - text: Operation, Trauma, Verbrennung
+    mechanism: Sterile Gewebeschädigung löst dieselbe Zytokinkaskade aus wie eine Infektion
+    frequency: häufig
+  - text: Autoimmun- und rheumatische Erkrankungen
+    mechanism: Chronisch erhöhte Interleukin-6-Signalgebung, der Grund für die starke CRP-Senkung unter Interleukin-6-Rezeptorblockade
+    frequency: gelegentlich
+  - text: Lange oder sehr intensive Ausdauerbelastung
+    mechanism: Muskuläres Interleukin-6 erreicht die Leber, CRP folgt mit 24 bis 72 Stunden Verzögerung
+    frequency: häufig
+  - text: Übergewicht und viszerales Fett
+    mechanism: Fettgewebe gibt Interleukin-6 systemisch ab und hebt die Basalsynthese
+    frequency: häufig
+  - text: Orale Kontrazeptiva und orale Östrogene
+    mechanism: Hepatischer First-Pass der Östrogene steigert die Synthese von Leberproteinen. In einer italienischen Querschnittstudie lagen 27,3 Prozent der Anwenderinnen zwischen 3 und 10 mg/l, aber nur 8,5 Prozent der Nichtanwenderinnen
+    frequency: häufig
+  - text: Malignome
+    mechanism: Tumorassoziierte Zytokinfreisetzung
+    frequency: gelegentlich
+lowCauses:
+  - text: Fehlen einer akuten Entzündung, der Normalfall
+    mechanism: Basale Synthese ohne Interleukin-6-Reiz
+    frequency: häufig
+  - text: Therapie mit Interleukin-6-Rezeptor-Antikörpern wie Tocilizumab
+    mechanism: Blockade des Signals, das die hepatische Synthese anstößt, CRP bleibt auch bei schwerer Infektion niedrig
+    frequency: selten
+  - text: Statine
+    mechanism: In JUPITER senkte Rosuvastatin hs-CRP um 37 Prozent, der Mechanismus ist nicht vollständig geklärt
+    frequency: gelegentlich
+  - text: Gewichtsreduktion und regelmäßiges Training
+    mechanism: Weniger Interleukin-6 aus Fettgewebe, im Mittel minus 0,13 mg/l je Kilogramm Gewichtsverlust
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Ohne relevante Tagesrhythmik, entscheidend ist der Abstand zu Infekten, Verletzungen und harten Belastungen
+  trainingPause: Nach Wettkämpfen, langen Ausdauereinheiten oder Trainingsblöcken mit hohem Muskelschaden mindestens drei Tage Abstand, weil CRP erst 24 bis 72 Stunden nach der Belastung sein Maximum erreicht
+  interferences:
+    - Sehr hohe Konzentrationen können bei einzelnen immunturbidimetrischen Verfahren einen Hook-Effekt erzeugen, moderne Analysatoren erkennen das meist
+    - Starke Lipämie stört turbidimetrische Messungen
+    - Ergebnisse von Point-of-Care-Geräten und Laborautomaten sind nicht beliebig austauschbar
+confounders:
+  - Infekt, Impfung oder Verletzung in den letzten zwei Wochen
+  - Intensive oder lange Belastung in den letzten drei Tagen
+  - Orale Kontrazeptiva oder orale Östrogentherapie
+  - Übergewicht
+  - Zahnfleisch- und andere lokale chronische Entzündungen
+  - Statine, Interleukin-6-Blockade, Glukokortikoide
+pedTrtContext: >-
+  Für das Monitoring unter Androgenen oder anderen Substanzen ist CRP vor allem als Störgröße wichtig. Hohe
+  Trainingsvolumina, Injektionsstellen mit lokaler Entzündung oder Abszess und Infekte heben CRP, und mit CRP steigen
+  Ferritin und Hepcidin, während Albumin und Transferrin sinken. Ein erhöhtes Ferritin oder eine verschobene
+  Eisenmatrix ist deshalb ohne CRP nicht interpretierbar, siehe [Ferritin](/guides/blutwerte/ferritin). Orale
+  Östrogene erhöhen CRP über den hepatischen First-Pass, für transdermale Östrogene und für Androgene liegt hier keine
+  belastbare Quelle zur Richtung des Effekts vor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    CRP wird in der Primärversorgung häufig mit Point-of-Care-Geräten aus Fingerbeerenblut gemessen. Für diesen
+    Guide wurde keine Vergleichsstudie gegen venöses Serum ausgewertet, und für Tasso-Systeme liegt keine Arbeit vor.
+    Die Eignung bleibt deshalb offen.
+clusterWith:
+  - hs-crp
+  - interleukin-6
+  - leukozyten
+  - neutrophile
+  - nlr
+  - ferritin
+  - albumin
+  - transferrin
+  - creatinkinase
+figures:
+  - akute-phase
+tags:
+  - kraftsport
+pitfalls:
+  - CRP hinkt dem Entzündungsreiz hinterher, in den ersten Stunden eines Infekts kann der Wert noch normal sein
+  - Ein Wert am Tag nach einem harten Wettkampf ist eine Belastungsreaktion, kein Infektbefund
+  - Die Höhe sagt nichts über die Ursache, bakteriell, viral und steril laufen über denselben Signalweg
+  - Unter Interleukin-6-Blockade ist CRP als Infektmarker unbrauchbar
+  - Normales CRP und hs-CRP sind dasselbe Protein, nur der Messbereich unterscheidet sich
+  - Die biologische Schwankung ist groß, zwei Werte im Abstand von Wochen können sich verdoppeln, ohne dass sich etwas geändert hat
+evidenceSummary: >-
+  **Grad A** für Kinetik und Regulation. Die konstante Clearance mit 19 Stunden Halbwertszeit ist in einer
+  Turnover-Studie direkt gemessen, die Induktion durch Interleukin-6 ist durch die genetische Analyse des
+  Interleukin-6-Rezeptors gestützt: Die Variante Asp358Ala, die das Signal abschwächt, senkt CRP um 8,35 Prozent je
+  Allel (**Swerdlow 2012**).
+
+  **Grad B** für den Referenzbereich. Die Verteilung bei Gesunden ist rechtsschief, Macy findet in 143 Blutspendern
+  einen Median von 0,64 mg/l und eine 97,5. Perzentile von 3,11 mg/l. Die gleiche Arbeit beziffert die
+  intraindividuelle Variabilität auf 42,2 Prozent und die kritische Differenz zweier Messungen auf 118 Prozent. Laborübliche
+  Grenzen von 5 oder 10 mg/l sind methodische Konventionen und keine Outcome-Schwellen.
+
+  **Grad B** für den Belastungseffekt. Die systematische Übersicht von Kasapis beschreibt eine kurzfristige
+  Entzündungsreaktion nach Belastung und einen langfristig senkenden Effekt regelmäßigen Trainings. Die Zeitangaben
+  zum CRP-Maximum stammen aus Feldstudien zu Ultramarathons und lassen sich nicht unverändert auf Krafttraining
+  übertragen.
+evidence: A
+faq:
+  - question: Ab wann ist CRP erhöht?
+    answer: Bei Gesunden liegt CRP meist unter 3 mg/l, viele Labore setzen die Grenze bei 5 mg/l. Werte über 10 mg/l sprechen nach der AHA/CDC-Stellungnahme für eine akute Entzündung.
+  - question: Wie lange bleibt CRP nach einem Infekt oder Wettkampf erhöht?
+    answer: Die Halbwertszeit beträgt rund 19 Stunden. Nach Ultramarathons liegt das Maximum 24 bis 72 Stunden nach dem Rennen, der Wert bleibt zwei bis drei Tage erhöht. Nach einem Infekt hängt die Dauer davon ab, wann die Entzündung abklingt.
+  - question: Kann Krafttraining den CRP-Wert erhöhen?
+    answer: Ja, wenn die Belastung Muskelschaden und Interleukin-6-Freisetzung auslöst. Regelmäßiges Training senkt CRP dagegen langfristig, in der Meta-Analyse von Fedewa auch ohne Gewichtsverlust.
+  - question: Was ist der Unterschied zwischen CRP und hs-CRP?
+    answer: Es ist dasselbe Protein. hs-CRP-Assays messen im Bereich unter 3 mg/l präziser und werden für die kardiovaskuläre Risikoabschätzung genutzt.
+sources:
+  - pepys-2003
+  - vigushin-1993
+  - gabay-1999
+  - sproston-2018
+  - tanaka-2014
+  - macy-1997
+  - pearson-2003
+  - waskiewicz-2025
+  - niemela-2016
+  - kasapis-2005
+  - fedewa-2017
+  - selvin-2007
+  - ridker-2008
+  - cauci-2008
+  - swerdlow-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Schwelle von 10 mg/l und die Empfehlung, solche Werte zu wiederholen, sind aus der AHA/CDC-Stellungnahme von Pearson 2003 bekannt, der Volltext konnte über die PubMed-Werkzeuge nicht abgerufen werden
+  - field: preanalytics.interferences
+    note: Hook-Effekt bei sehr hohen CRP-Konzentrationen und Lipämie-Interferenz turbidimetrischer Verfahren mit einer Primärquelle belegen
+  - field: capillary
+    note: Vergleichsstudie für CRP aus Fingerbeerenblut (Point-of-Care) und aus Tasso-Entnahme gegen venöses Serum suchen
+  - field: physiology
+    note: Pentraxinstruktur, Phosphocholinbindung und Komplementaktivierung stammen aus der Übersicht von Pepys, deren Volltext nicht abgerufen werden konnte

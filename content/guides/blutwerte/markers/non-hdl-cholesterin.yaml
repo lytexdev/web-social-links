@@ -1,0 +1,201 @@
+slug: non-hdl-cholesterin
+name: Non-HDL-Cholesterin
+abbreviations:
+  - Non-HDL-C
+  - non-HDL
+  - NHDL-C
+synonyms:
+  - Nicht-HDL-Cholesterin
+  - atherogenes Cholesterin
+  - Gesamtcholesterin minus HDL
+  - non-high-density lipoprotein cholesterol
+englishName: Non-high-density lipoprotein cholesterol
+category: lipide
+matrix: berechnet
+tube: Berechnet aus Gesamtcholesterin und HDL-C aus Serum oder EDTA-Plasma, keine Nüchternheit nötig
+conversion: cholesterol
+ranges:
+  - sex: all
+    high: 85
+    unit: mg/dl
+    condition: sehr hohes kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Sekundäres Therapieziel der ESC/EAS-Leitlinie bei sehr hohem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 100
+    unit: mg/dl
+    condition: hohes kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Sekundäres Therapieziel der ESC/EAS-Leitlinie bei hohem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 130
+    unit: mg/dl
+    condition: moderates kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Sekundäres Therapieziel der ESC/EAS-Leitlinie bei moderatem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+summary: >-
+  Non-HDL-Cholesterin ist Gesamtcholesterin minus HDL-C und erfasst damit das Cholesterin aller ApoB-haltigen,
+  atherogenen Partikel: LDL, VLDL, IDL, Remnants und Lp(a). Der Wert kostet nichts extra, braucht keine
+  Nüchternheit und hängt nicht von einer Schätzformel ab. In Statinstudien war Non-HDL-C unter Therapie etwas
+  enger mit Ereignissen verbunden als LDL-C, und die ESC/EAS-Leitlinie führt es als sekundäres Therapieziel.
+metaDescription: Non-HDL-C ist Gesamtcholesterin minus HDL-C, erfasst alle atherogenen Partikel, braucht keine Nüchternheit. ESC-Ziele 85, 100, 130 mg/dl.
+physiology: >-
+  Das Cholesterin im Plasma verteilt sich auf zwei Familien: HDL mit ApoA1 und die ApoB-haltigen Lipoproteine.
+  Zieht man HDL-C vom Gesamtcholesterin ab, bleibt das Cholesterin in allen Partikeln, die in die Arterienwand
+  eindringen und dort zurückgehalten werden können. Non-HDL-C ist damit die Summe aus LDL-C und dem Cholesterin
+  der triglyceridreichen Lipoproteine, das Remnant-Cholesterin heißt.
+
+  Rechnerisch ist der Wert robust: Beide Ausgangsgrößen werden direkt gemessen, es gibt keine Annahme über das
+  Verhältnis von Triglyceriden zu VLDL-Cholesterin wie bei Friedewald. Fehler entstehen nur, wenn Gesamt- oder
+  HDL-Cholesterin falsch gemessen werden, und Miller zeigte, dass direkte HDL-Assays bei
+  Fettstoffwechselstörungen herstellerabhängig abweichen. Der [Non-HDL-Rechner](/guides/blutwerte/rechner)
+  übernimmt die Subtraktion.
+mechanism: >-
+  Non-HDL-C ist ein Stellvertreter für die atherogene Partikellast. Bei hohen Triglyceriden steckt ein
+  wachsender Teil des atherogenen Cholesterins in VLDL und Remnants, den LDL-C nicht erfasst. Varbo fand in
+  Kopenhagen für eine genetisch bedingte Erhöhung des Remnant-Cholesterins um 1 mmol/l eine kausale Odds Ratio
+  von 2,8 für ischämische Herzkrankheit. Non-HDL-C schließt dieses Cholesterin ein.
+
+  **Bevölkerungsdaten.** Die Emerging Risk Factors Collaboration mit 302 430 Personen ohne Gefäßerkrankung fand
+  je Standardabweichung (43 mg/dl) höherem Non-HDL-C eine Hazard Ratio von 1,50 für koronare Herzkrankheit,
+  ohne Nüchternheit ebenso stark wie nüchtern. Im Multinational Cardiovascular Risk Consortium von Brunner mit
+  398 846 Personen aus 38 Kohorten stieg die 30-Jahres-Ereignisrate von 7,7 Prozent bei Non-HDL-C unter 2,6
+  mmol/l auf 33,7 Prozent ab 5,7 mmol/l bei Frauen und von 12,8 auf 43,6 Prozent bei Männern. Die adjustierte
+  Hazard Ratio der höchsten Kategorie lag bei 1,9 für Frauen und 2,3 für Männer. Das Modell der Autoren sagt
+  den größten Nutzen einer Halbierung von Non-HDL-C voraus, je früher sie erfolgt.
+
+  **Unter Therapie.** In der Meta-Analyse von Boekholdt über acht Statinstudien mit 38 153 behandelten
+  Patienten war die Hazard Ratio je Standardabweichung für Non-HDL-C mit 1,16 signifikant höher als für LDL-C
+  mit 1,13 und ApoB mit 1,14. ApoB bleibt das direktere Maß der Partikelzahl, weil Non-HDL-C wie LDL-C
+  Cholesterin misst und Partikel mit wenig Cholesterin unterschätzt. Mehr dazu unter
+  [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b) und [LDL-Cholesterin](/guides/blutwerte/ldl-cholesterin).
+highCauses:
+  - text: Insulinresistenz, viszerale Adipositas, Typ-2-Diabetes
+    mechanism: Mehr hepatische VLDL-Sekretion und langsamere Lipolyse erhöhen die Zahl triglyceridreicher ApoB-Partikel und ihr Cholesterin
+    frequency: häufig
+  - text: Polygene Hypercholesterinämie und hohe Zufuhr gesättigter Fettsäuren
+    mechanism: Geringere LDL-Rezeptoraktivität verlängert die Verweildauer der ApoB-Partikel
+    frequency: häufig
+  - text: Familiäre Hypercholesterinämie und familiäre kombinierte Hyperlipidämie
+    mechanism: Gestörte Rezeptorbindung oder Überproduktion ApoB-haltiger Partikel
+    frequency: gelegentlich
+  - text: Hypothyreose, nephrotisches Syndrom, Cholestase
+    mechanism: Geringere Rezeptorexpression, gesteigerte hepatische Lipoproteinsynthese oder Rückstau von Lipiden
+    frequency: gelegentlich
+  - text: Alkohol und Kalorienüberschuss mit Zucker
+    mechanism: Gesteigerte hepatische Lipogenese und VLDL-Sekretion, der Remnant-Anteil steigt
+    frequency: häufig
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: Induktion der hepatischen Lipase hebt LDL-C und senkt HDL-C, beides verschiebt Non-HDL-C nach oben
+    frequency: gelegentlich
+lowCauses:
+  - text: Statine, Ezetimib, PCSK9-Hemmung
+    mechanism: Mehr LDL-Rezeptoren oder weniger Cholesterinresorption senken alle ApoB-Partikel
+    frequency: häufig
+  - text: Akute Erkrankung, Infekt, Myokardinfarkt
+    mechanism: Akute-Phase-Reaktion senkt Lipide vorübergehend
+    frequency: gelegentlich
+  - text: Hyperthyreose, schwere Lebererkrankung, Malabsorption
+    mechanism: Beschleunigte Clearance oder verminderte Synthese der Lipoproteine
+    frequency: gelegentlich
+  - text: Familiäre Hypobetalipoproteinämie
+    mechanism: Defekte im APOB-Gen oder Funktionsverlust von PCSK9
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Nach üblichen Mahlzeiten änderte sich Non-HDL-C in der Copenhagen General Population Study nicht, anders als
+    LDL-C und Triglyceride. Der EAS/EFLM-Konsens akzeptiert deshalb Proben ohne Nüchternheit, und Non-HDL-C ist
+    der Lipidwert, den Nüchternheit am wenigsten beeinflusst
+  interferences:
+    - Fehler in Gesamtcholesterin oder HDL-C gehen direkt in die Differenz ein
+    - Direkte HDL-Assays verschiedener Hersteller weichen bei Fettstoffwechselstörungen voneinander ab
+    - Sehr hohes Lp(a) erhöht Non-HDL-C, weil Lp(a)-Cholesterin mitgezählt wird
+confounders:
+  - Akuter Infekt oder Krankenhausaufenthalt in den Wochen vor der Messung
+  - Neu begonnene oder geänderte Lipidtherapie in den letzten vier bis sechs Wochen
+  - Starke Gewichtsveränderung in den Wochen davor
+  - Schwangerschaft
+  - Hohes Lp(a)
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Point-of-Care-Geräte messen Gesamt- und HDL-Cholesterin aus Kapillarblut. In der Validierung des CardioChek PA
+    durch Robert Lourdes war die Übereinstimmung für Gesamt- und HDL-Cholesterin nur mäßig, und beide Fehler gehen
+    in die Differenz ein. Für Screening brauchbar, für Zielwertentscheidungen zu ungenau. Für postalisch
+    versandtes Kapillarblut liegen mir keine Validierungsdaten vor.
+clusterWith:
+  - ldl-cholesterin
+  - hdl-cholesterin
+  - apolipoprotein-b
+  - triglyceride
+  - lipoprotein-a
+  - apolipoprotein-a1
+  - nuechtern-insulin
+  - hba1c
+calculators:
+  - non-hdl
+figures:
+  - lipoproteine
+tags:
+  - longevity
+pitfalls:
+  - Non-HDL-C enthält Lp(a)-Cholesterin, ein hoher Wert bei unauffälligem LDL-C kann auch daher kommen
+  - Die ESC-Ziele liegen jeweils 30 mg/dl über den LDL-C-Zielen, sie sind risikoabhängige Therapieziele und keine Referenzwerte
+  - Ein normales Non-HDL-C schließt bei vielen kleinen, cholesterinarmen Partikeln ein hohes ApoB nicht aus
+  - Gesamt- und HDL-Cholesterin aus demselben Labor und derselben Probe verwenden, gemischte Werte erzeugen Fehler
+  - Nüchternheit ist für Non-HDL-C nicht nötig, eine akute Erkrankung senkt den Wert aber vorübergehend
+evidenceSummary: >-
+  **Grad A** für Non-HDL-C als Risikomarker: große Meta-Analysen prospektiver Kohorten (Emerging Risk Factors
+  Collaboration, Multinational Cardiovascular Risk Consortium) zeigen einen gestuften, nüchtern wie nicht
+  nüchtern gleichen Zusammenhang mit koronaren Ereignissen. Die ESC/EAS-Leitlinie von 2019 nennt sekundäre
+  Ziele von unter 85, 100 und 130 mg/dl für sehr hohes, hohes und moderates Risiko.
+
+  **Grad B** für die Überlegenheit gegenüber LDL-C unter Statintherapie. Boekholdt zeigt einen kleinen,
+  signifikanten Vorsprung, die Daten sind Assoziationen innerhalb von Studien, keine randomisierte Prüfung
+  einer Non-HDL-gesteuerten Therapie.
+
+  **Grad B** für den Vergleich mit ApoB. Boekholdt sieht Non-HDL-C vorn, Diskordanzanalysen und Mendelsche
+  Randomisierung sprechen eher für ApoB als direkteres Maß der Partikelzahl. Beide sind LDL-C bei hohen
+  Triglyceriden überlegen, untereinander ist die Frage nicht entschieden.
+evidence: A
+faq:
+  - question: Wie berechnet man Non-HDL-Cholesterin?
+    answer: Gesamtcholesterin minus HDL-Cholesterin, beide aus derselben Probe. Weitere Annahmen braucht die Rechnung nicht.
+  - question: Welcher Non-HDL-Wert ist das Ziel?
+    answer: Die ESC/EAS-Leitlinie nennt unter 85 mg/dl bei sehr hohem, unter 100 mg/dl bei hohem und unter 130 mg/dl bei moderatem Risiko. Das sind sekundäre Therapieziele je Risikokategorie.
+  - question: Ist Non-HDL besser als LDL?
+    answer: Bei hohen Triglyceriden ja, weil es das Cholesterin in VLDL und Remnants mitzählt. In der Meta-Analyse von Boekholdt war Non-HDL-C unter Statinen etwas enger mit Ereignissen verbunden als LDL-C.
+  - question: Muss ich für Non-HDL nüchtern sein?
+    answer: Nein. Non-HDL-C änderte sich in der Kopenhagener Bevölkerungsstudie nach üblichen Mahlzeiten nicht.
+sources:
+  - mach-2020
+  - mach-2025
+  - brunner-2019
+  - boekholdt-2012
+  - erfc-2009
+  - langsted-2008
+  - nordestgaard-2016
+  - varbo-2013
+  - kronenberg-2022
+  - thompson-1989
+  - robert-lourdes-2024
+  - miller-2010
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Ziele 85, 100 und 130 mg/dl stammen aus der ESC/EAS-Leitlinie 2019, deren Volltext nicht abgerufen wurde. Mit Volltext und Focused Update 2025 abgleichen
+  - field: highCauses
+    note: Ursachenliste ist Lehrbuchwissen und folgt den Mechanismen der Schwesterseiten LDL-C und Triglyceride, eine eigene Primärquelle je Ursache fehlt
+  - field: pitfalls
+    note: Der Abstand von 30 mg/dl zwischen LDL-C- und Non-HDL-C-Zielen ist aus den Leitlinienwerten abgeleitet, im Volltext von Mach 2020 bestätigen

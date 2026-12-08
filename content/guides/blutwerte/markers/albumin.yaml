@@ -1,0 +1,225 @@
+slug: albumin
+name: Albumin
+abbreviations:
+  - ALB
+  - HSA
+synonyms:
+  - Serumalbumin
+  - humanes Serumalbumin
+  - serum albumin
+  - Eiweiß im Blut
+  - Transportprotein
+englishName: Serum albumin
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, Lithium-Heparin-Plasma ist bei den meisten Systemen zugelassen. Stauung kurz halten
+conversion: protein
+ranges: []
+summary: >-
+  Albumin ist das häufigste Plasmaprotein, wird ausschließlich in der Leber gebildet und bestimmt den onkotischen
+  Druck sowie den Transport zahlreicher Stoffe. Ein niedriger Wert ist seltener ein Syntheseproblem als ein
+  Entzündungs- oder Verteilungsproblem, weil Entzündung die Kapillarpermeabilität erhöht und die Halbwertszeit
+  verkürzt. Albumin geht außerdem in die Kalziumkorrektur und in die Berechnung des freien Testosterons ein,
+  weshalb ein falscher Albuminwert zwei Folgefehler erzeugt.
+metaDescription: Albumin als Syntheseparameter der Leber, Entzündung und Hydratation, Rolle bei der Kalziumkorrektur und beim freien Testosteron.
+physiology: >-
+  Albumin ist ein einkettiges Protein aus mehreren Domänen und das mengenmäßig führende Plasmaprotein. Es
+  bestimmt den größten Teil des onkotischen Drucks und steuert damit die Flüssigkeitsverteilung zwischen den
+  Körperkompartimenten. Gleichzeitig ist es das wichtigste Transport- und Depotprotein des Plasmas, es bindet
+  Fettsäuren, Bilirubin, Kalzium, Metallionen, Hormone und viele Medikamente, beeinflusst deren Pharmakokinetik,
+  macht potenzielle Toxine unschädlich und trägt den größten Teil der antioxidativen Kapazität des Plasmas
+  (**Fanali 2012**).
+
+  Die Synthese findet ausschließlich in Hepatozyten statt und ist innerhalb des Leberläppchens zoniert. Albumin
+  und Fibrinogen werden überwiegend periportal gebildet, andere Plasmaproteine wie Alpha-1-Antitrypsin
+  vorwiegend perivenös (**Jungermann 1996**). Ein großer Teil des Gesamtalbumins liegt nicht im Plasma, sondern
+  im Interstitium, wo es als extrazellulärer Radikalfänger und als Aminosäurenreserve dient (**Soeters 2019**).
+  Der gemessene Serumwert ist deshalb eine Konzentration und keine Massenbilanz.
+mechanism: >-
+  **Entzündung statt Synthese.** Die verbreitete Lesart, ein niedriges Albumin bedeute eine schlechte
+  Syntheseleistung oder einen Eiweißmangel, ist in den meisten Fällen falsch. Entzündung erhöht die
+  Kapillarpermeabilität, Albumin tritt ins Interstitium aus, das Verteilungsvolumen wächst und die Halbwertszeit
+  verkürzt sich. Die Folge ist eine Hypoalbuminämie trotz erhöhter fraktioneller Syntheserate. Der Serumwert
+  spiegelt also den Entzündungszustand, und steigende oder fallende Werte sind brauchbare Indikatoren für eine
+  Besserung oder Verschlechterung. Die Konsequenz der Autoren ist deutlich: Die Ursache der Entzündung behandeln,
+  nicht Albumin infundieren (**Soeters 2019**).
+
+  **Leberfunktion.** Bei chronischer Lebererkrankung fällt Albumin erst, wenn relevante Syntheseleistung verloren
+  geht, und verhält sich damit wie die [Cholinesterase](/guides/blutwerte/cholinesterase), die in einer Kohorte
+  mit dem Child-Pugh-Stadium und dem MELD-Score korrelierte (**Temel 2015**). Für die Schwere einer akuten
+  Leberschädigung sind dagegen Prothrombinzeit und Bilirubin die besseren Indikatoren, nicht Albumin und nicht
+  die Transaminasenhöhe (**Dufour 2000**).
+
+  **Hydratation.** Weil Albumin als Konzentration gemessen wird, bewegt jede Plasmavolumenänderung den Wert.
+  Dehydratation, lange Venenstauung und eine Entnahme im Stehen erhöhen ihn, Volumenzufuhr, Schwangerschaft und
+  eine Messung im Liegen senken ihn. Ein scheinbar guter Wert bei Dehydratation und ein scheinbar schlechter nach
+  Infusion sind beides Verdünnungseffekte.
+
+  **Albumin als Rechengröße.** Zwei Rechner hängen direkt davon ab:
+
+  - Die **Kalziumkorrektur** rechnet das Gesamtkalzium auf einen normalen Albuminwert um, weil ein Teil des
+    Kalziums proteingebunden zirkuliert. Die Formel folgt der Regression von Payne an Patienten mit veränderten
+    Serumproteinen (**Payne 1973**)
+  - Das **freie Testosteron** nach Vermeulen braucht neben SHBG die Albuminkonzentration, weil ein Teil des
+    Testosterons locker an Albumin gebunden ist. Ein falscher Albuminwert verschiebt das Ergebnis mit
+
+  **Grenzen als Risikomarker.** Albumin sinkt mit Alter, Komorbidität und Verlust von Muskelmasse und Funktion,
+  und niedrige Werte sind mit schlechterer Lebensqualität und kürzerer Lebenserwartung verbunden. Das ist
+  Assoziation und keine Interventionsgrundlage, Albumininfusionen senkten in der Intensivmedizin weder
+  Infektionsraten noch Sterblichkeit (**Soeters 2019**).
+halfLife: >-
+  Die Halbwertszeit von Albumin liegt im Bereich mehrerer Wochen und verkürzt sich bei Entzündung, was zusammen
+  mit dem größeren Verteilungsvolumen die Hypoalbuminämie erklärt (**Soeters 2019**). Eine exakte Zahl ist hier
+  nicht mit einer Primärquelle belegt. Praktisch heißt die lange Halbwertszeit, dass Albumin kurzfristige
+  Ernährungsänderungen nicht abbildet und als Verlaufsparameter träge ist.
+highCauses:
+  - text: Dehydratation
+    mechanism: Hämokonzentration bei verringertem Plasmavolumen, die Albuminmasse bleibt unverändert
+    frequency: häufig
+  - text: Lange Venenstauung bei der Blutentnahme
+    mechanism: Lokale Flüssigkeitsverschiebung ins Interstitium erhöht die Proteinkonzentration im abgestauten Abschnitt
+    frequency: häufig
+  - text: Entnahme im Stehen oder direkt nach dem Aufstehen
+    mechanism: Orthostatische Plasmavolumenverschiebung, Werte liegen höher als im Liegen
+    frequency: gelegentlich
+  - text: Intensive Belastung mit Schweißverlust
+    mechanism: Akuter Flüssigkeitsverlust vor der Plasmavolumenexpansion der Folgetage
+    frequency: gelegentlich
+lowCauses:
+  - text: Systemische Entzündung, Infekt, Operation oder Trauma
+    mechanism: Erhöhte Kapillarpermeabilität, größeres Verteilungsvolumen und verkürzte Halbwertszeit trotz gesteigerter fraktioneller Synthese
+    frequency: häufig
+  - text: Fortgeschrittene chronische Lebererkrankung und Zirrhose
+    mechanism: Verlust funktionsfähiger Hepatozyten, Albumin fällt gemeinsam mit der Cholinesterase und den Gerinnungsfaktoren
+    frequency: gelegentlich
+  - text: Nephrotisches Syndrom und andere renale Eiweißverluste
+    mechanism: Verlust über den geschädigten Glomerulus, nachweisbar über die Albumin-Kreatinin-Ratio im Urin
+    frequency: gelegentlich
+  - text: Eiweißverlustenteropathie und chronisch entzündliche Darmerkrankungen
+    mechanism: Enteraler Verlust plus entzündungsbedingte Umverteilung
+    frequency: selten
+  - text: Mangelernährung, Kachexie und schwere katabole Zustände
+    mechanism: Fehlende Substrate bei gleichzeitig meist bestehender Entzündung, der Anteil der reinen Unterversorgung ist kleiner als oft angenommen
+    frequency: gelegentlich
+  - text: Überwässerung und Infusionstherapie
+    mechanism: Verdünnung bei vergrößertem Plasmavolumen
+    frequency: häufig
+  - text: Schwangerschaft
+    mechanism: Physiologische Plasmavolumenexpansion senkt die Konzentration ohne Massenverlust
+    frequency: häufig
+  - text: Alter mit Verlust von Muskelmasse und Funktion
+    mechanism: Der Abfall begleitet Komorbidität und Inflammation und ist mit kürzerer Lebenserwartung assoziiert
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine ausgeprägte Tagesrhythmik beschrieben, Körperlage und Flüssigkeitszustand wirken stärker als die Uhrzeit
+  trainingPause: Nach intensiver Belastung verschiebt sich das Plasmavolumen, zunächst durch Flüssigkeitsverlust nach oben und in den Folgetagen durch Plasmavolumenexpansion nach unten. Für einen verwertbaren Wert ist ein Tag ohne erschöpfende Belastung und ein normaler Trinkzustand sinnvoll
+  interferences:
+    - Lange Venenstauung erhöht den Wert durch lokale Hämokonzentration
+    - Messung im Liegen ergibt niedrigere Werte als im Stehen, weil sich das Plasmavolumen verschiebt
+    - Bromkresolgrün- und Bromkresolpurpur-Methoden liefern systematisch unterschiedliche Ergebnisse
+    - Starke Hämolyse senkt den gemessenen Wert
+confounders:
+  - Hydratationszustand und Infusionstherapie
+  - Systemische Entzündung, auch niedriggradig
+  - Körperlage und Dauer der Venenstauung bei der Entnahme
+  - Schwangerschaft durch die Plasmavolumenexpansion
+  - Eiweißverlust über Niere oder Darm
+  - Messmethode des Labors
+pedTrtContext: >-
+  Albumin ist unter Androgenen vor allem eine Rechengröße. Das freie Testosteron nach Vermeulen braucht neben
+  [SHBG](/guides/blutwerte/shbg) die Albuminkonzentration, und weil Androgenzufuhr SHBG senkt, verschiebt sich das
+  Verhältnis von gesamtem zu freiem [Testosteron](/guides/blutwerte/testosteron) ohnehin. Ein durch Dehydratation
+  oder Stauung verfälschter Albuminwert addiert einen zweiten Fehler.
+
+  Als Leberparameter ist Albumin in diesem Kontext wenig empfindlich. Orale 17-alpha-alkylierte Substanzen zeigen
+  sich zuerst an [Bilirubin](/guides/blutwerte/bilirubin), [GGT](/guides/blutwerte/ggt) und der
+  [alkalischen Phosphatase](/guides/blutwerte/alkalische-phosphatase), während Albumin wegen seiner langen
+  Halbwertszeit erst bei relevantem Funktionsverlust fällt. Fällt Albumin zusammen mit der
+  [Cholinesterase](/guides/blutwerte/cholinesterase), ist das ein Funktions- und kein Zellschadenssignal. Hartes
+  Training verschiebt Albumin außerdem über das Plasmavolumen in beide Richtungen, akut nach oben durch
+  Flüssigkeitsverlust und über Tage nach unten durch Plasmavolumenexpansion.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: Für Albumin aus Kapillar- oder Tasso-Proben liegt mir keine Validierungsstudie gegen venöses Serum vor. Erschwerend kommt hinzu, dass bereits zwischen den etablierten Farbstoffmethoden systematische Unterschiede bestehen, sodass eine Kapillarmethode eigens validiert sein müsste.
+clusterWith:
+  - cholinesterase
+  - bilirubin
+  - gpt
+  - ggt
+  - crp
+  - kalzium
+  - uacr
+  - shbg
+  - testosteron
+calculators:
+  - calcium-corrected
+  - free-testosterone
+figures:
+  - leberzonierung
+  - akute-phase
+tags:
+  - kraftsport
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein niedriges Albumin ist meist ein Entzündungs- und Verteilungszeichen und kein Eiweißmangel
+  - Dehydratation und lange Venenstauung erzeugen scheinbar gute Werte
+  - Mehr Eiweiß in der Ernährung hebt ein entzündungsbedingt niedriges Albumin nicht
+  - Ein falscher Albuminwert verfälscht die Kalziumkorrektur und das berechnete freie Testosteron gleich mit
+  - Bromkresolgrün und Bromkresolpurpur ergeben systematisch verschiedene Werte, Verläufe nur im gleichen Labor
+  - Für die Schwere einer akuten Leberschädigung ist Albumin wegen seiner langen Halbwertszeit ungeeignet
+evidenceSummary: >-
+  **Grad A** für die Rolle als Träger des onkotischen Drucks und als zentrales Transportprotein, mechanistisch und
+  strukturell gut belegt.
+
+  **Grad A** für den Entzündungsmechanismus der Hypoalbuminämie, also Kapillarleck, größeres Verteilungsvolumen
+  und verkürzte Halbwertszeit trotz gesteigerter Synthese. Das ist Konsens der Übersichtsliteratur und erklärt die
+  klinischen Beobachtungen besser als die Vorstellung eines Eiweißmangels.
+
+  **Grad A** gegen die Albumininfusion als Therapie eines niedrigen Werts, gestützt auf Intensivstudien ohne
+  Effekt auf Flüssigkeitsbedarf, Infektionsraten und Sterblichkeit.
+
+  **Grad B** für Albumin als Marker der hepatischen Syntheseleistung bei chronischer Lebererkrankung. Die
+  Richtung ist konsistent, die hier zitierte Kohorte ist klein, und Albumin ist dafür weniger sensitiv als
+  Gerinnungsparameter.
+
+  **Grad C** für die Kalziumkorrektur mit dem verbreiteten Faktor. Payne arbeitete mit einer eigenen Regression,
+  und die Übertragbarkeit auf heutige Methoden ist umstritten, siehe die offenen Punkte beim Rechner.
+
+  **Grad C** für Zielwerte innerhalb des Referenzbereichs. Dass höhere Werte innerhalb der Norm mit besserer
+  Prognose einhergehen, ist beobachtet, aber keine Interventionsgrundlage.
+evidence: A
+faq:
+  - question: Bedeutet ein niedriges Albumin, dass ich zu wenig Eiweiß esse?
+    answer: In der Regel nicht. Entzündung erhöht die Kapillarpermeabilität, Albumin wandert ins Gewebe und die Halbwertszeit sinkt, obwohl die Leber mehr produziert. Mangelernährung spielt eine Rolle, ist aber selten die alleinige Ursache.
+  - question: Kann ich mein Albumin mit mehr Protein anheben?
+    answer: Nicht gezielt. Bei Entzündung bleibt der Wert niedrig, solange die Ursache besteht, und auch Albumininfusionen haben in der Intensivmedizin keinen Vorteil gezeigt. Sinnvoll ist, die Ursache zu klären.
+  - question: Warum schwankt mein Albumin zwischen zwei Messungen?
+    answer: Weil es eine Konzentration ist. Flüssigkeitszustand, Körperlage, Dauer der Venenstauung und Infusionen verschieben den Wert, ohne dass sich die Albuminmasse ändert.
+  - question: Wozu brauche ich Albumin bei anderen Rechnern?
+    answer: Für die Kalziumkorrektur, weil ein Teil des Kalziums an Albumin gebunden ist, und für das berechnete freie Testosteron nach Vermeulen, in das Albumin neben SHBG eingeht. Ein falscher Albuminwert verfälscht beide Ergebnisse.
+sources:
+  - fanali-2012
+  - soeters-2019
+  - jungermann-1996
+  - temel-2015
+  - kwo-2017
+  - dufour-2000-use
+  - payne-1973
+  - lippi-2006
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervall für Albumin aus einer zitierbaren Quelle ergänzen, NORIP nach Rustad 2004 enthält Albumin, die Zahlen stehen nur im Volltext, und die Werte hängen von der Farbstoffmethode ab
+  - field: halfLife
+    note: Primärquelle mit einer Zahl für die Halbwertszeit von Albumin suchen, Soeters 2019 beschreibt nur die Verkürzung bei Entzündung
+  - field: physiology
+    note: Die Verteilung zwischen Plasma und Interstitium sowie die tägliche Syntheseleistung mit einer quantitativen Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Den systematischen Unterschied zwischen Bromkresolgrün und Bromkresolpurpur sowie den Effekt von Körperlage und Stauung je mit einer Primärquelle belegen
+  - field: mechanism
+    note: Der Korrekturfaktor der Kalziumkorrektur ist beim Rechner als offener Punkt vermerkt, Payne 1973 nutzte eine eigene Regression. Die Formulierung hier bleibt bewusst ohne Zahl
+  - field: capillary
+    note: Validierungsstudie für Albumin aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

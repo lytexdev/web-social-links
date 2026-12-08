@@ -1,0 +1,156 @@
+slug: vitamin-b6
+name: Vitamin B6 (Pyridoxal-5-Phosphat)
+abbreviations:
+  - PLP
+  - P5P
+  - B6
+  - PN
+synonyms:
+  - Pyridoxal-5'-phosphat
+  - Pyridoxalphosphat
+  - Pyridoxin
+  - Pyridoxal
+  - Pyridoxamin
+  - B6-Überdosierung
+  - B6-Mangel
+  - vitamin B6
+englishName: Vitamin B6 (pyridoxal 5'-phosphate)
+category: vitamine
+matrix: Plasma
+tube: EDTA- oder Heparinplasma, lichtgeschützt. Einige Labore messen im Vollblut, die Werte sind nicht austauschbar
+conversion: pyridoxalPhosphate
+ranges:
+  - sex: all
+    high: 20
+    unit: nmol/l
+    type: klinische-schwelle
+    label: Plasma-PLP, unterhalb gilt die Versorgung als unzureichend
+    evidence: B
+    sourceIds:
+      - morris-2010
+summary: >-
+  Gemessen wird meist Pyridoxal-5-Phosphat, die aktive Koenzymform. Der Wert hängt nicht nur von der Zufuhr ab,
+  sondern auch von Entzündung, Albumin, alkalischer Phosphatase und Nierenfunktion, ein niedriger Wert bei hohem CRP
+  ist deshalb kein sicherer Mangel. Relevanter als der Mangel ist bei Supplementanwendern das Gegenteil: Hohe Spiegel
+  aus Pyridoxin-Präparaten sind mit einer sensorischen Neuropathie verbunden.
+metaDescription: Vitamin B6 als PLP, Mangelschwelle 20 nmol/l, Störfaktoren Entzündung und Albumin, sensorische Neuropathie bei hohen Spiegeln durch Supplemente.
+physiology: >-
+  Pyridoxal-5-Phosphat ist Koenzym von über hundert Enzymen, vor allem im Aminosäurestoffwechsel: Transaminasen,
+  Decarboxylasen für Neurotransmitter wie GABA, Serotonin und Dopamin, die Transsulfuration von Homocystein über
+  Cystathionin und der Kynureninweg. Nahrungs-B6 liegt als Pyridoxin, Pyridoxal und Pyridoxamin vor; die
+  **Pyridoxalkinase** phosphoryliert die Vorstufen, in der Leber entsteht PLP, das an Albumin gebunden zirkuliert und
+  vor der Zellaufnahme durch die alkalische Phosphatase wieder dephosphoryliert wird (**Ueland 2015**).
+mechanism: >-
+  PLP im Plasma ist der verbreitetste direkte Statusmarker, aber kein reiner Zufuhrmarker. Entzündung, Aktivität der
+  alkalischen Phosphatase, niedriges Albumin, Nierenfunktion und anorganisches Phosphat verschieben den Wert, deshalb
+  empfiehlt die Übersicht von Ueland eine Kombination aus direkten und funktionellen Markern, etwa
+  Kynurenin-Metaboliten oder Cystathionin (**Ueland 2015**). In NHANES 2003 bis 2004 war bei gleicher B6-Zufuhr von
+  2 bis 3 mg täglich ein PLP unter 20 nmol/l bei CRP bis 3 mg/l in unter 10 Prozent, bei CRP über 10 mg/l in fast
+  50 Prozent zu finden (**Morris 2010**). Ob Entzündung den Bedarf erhöht oder PLP nur umverteilt, ist offen.
+
+
+  Für die Neurotoxizität hoher Dosen ist der führende Mechanismus eine **Hemmung der Pyridoxalkinase** durch
+  inaktives Pyridoxin in hoher Konzentration. Das ähnelt erblichen Pyridoxalkinase-Defekten, die eine axonale
+  sensorische Neuropathie verursachen. Weil Pyridoxin die Blut-Hirn-Schranke schlecht passiert, bleibt die Störung
+  peripher; vermutet wird eine gestörte GABA-Signalgebung in sensorischen Neuronen (**Hadtstein 2021**). Der
+  Mechanismus ist plausibel, aber nicht bewiesen.
+halfLife: >-
+  Eine geprüfte Plasmahalbwertszeit für PLP wird hier nicht angegeben. Nach Absetzen hochdosierter Pyridoxin-Präparate
+  berichten Betroffene in den Fallberichten über eine subjektive Besserung (**Muhamad 2023**). Wie schnell der Spiegel
+  fällt und wie lange die Nerven zur Erholung brauchen, ist nicht systematisch untersucht.
+highCauses:
+  - text: Pyridoxin aus Supplementen, Multivitaminen, B-Komplex-Präparaten und angereicherten Getränken
+    mechanism: Über Nahrung ist eine Überladung nicht möglich. In vier französischen Universitätskliniken stieg der Anteil erhöhter B6-Werte auf fast 40 Prozent aller Messungen, vor allem nach bariatrischer Operation mit Dauersupplementierung
+    frequency: häufig
+  - text: Unbemerkte Mehrfachzufuhr aus mehreren Präparaten
+    mechanism: B6 ist in vielen Kombipräparaten enthalten, die Dosen addieren sich, ohne dass B6 als Einzelsupplement eingenommen wird
+    frequency: häufig
+lowCauses:
+  - text: Systemische Entzündung
+    mechanism: PLP fällt bei hohem CRP auch bei ausreichender Zufuhr, Umverteilung oder erhöhter Verbrauch sind nicht getrennt
+    frequency: häufig
+  - text: Alkoholkonsum
+    mechanism: Acetaldehyd beschleunigt den Abbau von PLP, dazu kommen geringe Zufuhr und Lebererkrankung
+    frequency: gelegentlich
+  - text: Niereninsuffizienz und Dialyse
+    mechanism: Veränderte Verteilung und Verluste über die Dialyse
+    frequency: gelegentlich
+  - text: Arzneimittel wie Isoniazid, Hydralazin, Penicillamin und Levodopa
+    mechanism: Bildung inaktiver Komplexe mit PLP oder Hemmung PLP-abhängiger Enzyme
+    frequency: gelegentlich
+  - text: Malabsorption und Zustand nach bariatrischer Operation ohne Supplementierung
+    mechanism: Verminderte Resorption im Dünndarm, B6-Mangel ist eine der Ursachen akuter Ernährungsneuropathien nach bariatrischer Chirurgie
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben. Abstand zur letzten Supplementeinnahme ist wichtiger als die Uhrzeit
+  interferences:
+    - PLP ist lichtempfindlich, Proben sollten lichtgeschützt transportiert werden
+    - Plasma- und Vollblutmessungen haben verschiedene Referenzbereiche und sind nicht austauschbar
+    - Niedriges Albumin und hohe alkalische Phosphatase senken PLP ohne echten Mangel
+confounders:
+  - CRP und andere Entzündungsmarker
+  - Albumin und alkalische Phosphatase
+  - Nierenfunktion
+  - Supplemente einschließlich Multivitaminen und Elektrolytgetränken
+  - Schwangerschaft
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für PLP aus Kapillarblut liegt keine hier zitierbare Validierungsstudie vor. Da einige Labore ohnehin Vollblut
+    messen und Plasma und Vollblut verschiedene Bereiche haben, ist der Vergleich mit venösen Werten unsicher.
+clusterWith:
+  - homocystein
+  - vitamin-b12
+  - folat
+  - crp
+  - albumin
+  - alkalische-phosphatase
+  - got
+  - gpt
+calculators:
+  - units
+tags:
+  - kraftsport
+pitfalls:
+  - Ein niedriges PLP bei erhöhtem CRP ist nicht automatisch ein Mangel
+  - Hohe Werte entstehen fast immer aus Supplementen, oft aus Kombipräparaten, die nicht als B6-Quelle wahrgenommen werden
+  - Kribbeln und Taubheit an Händen und Füßen bei hohem B6 werden leicht einem Mangel zugeschrieben und mit noch mehr B-Vitaminen behandelt
+  - Vollblut- und Plasmawerte nicht vergleichen
+evidenceSummary: >-
+  **Grad B** für PLP unter 20 nmol/l als Grenze unzureichender Versorgung, angewendet in NHANES (**Morris 2010**),
+  mit der Einschränkung, dass Entzündung und Albumin den Wert unabhängig von der Zufuhr senken (**Ueland 2015**).
+
+
+  **Grad B** für die Neurotoxizität hoher Spiegel. Ein systematischer Review findet, dass hohe B6-Spiegel, meist aus
+  Supplementen, eine überwiegend sensorische axonale Neuropathie auslösen können, die sich nach Absetzen bessert.
+  Für niedriges B6 als direkte Ursache einer Neuropathie gibt es dagegen keine sichere Evidenz, und ein
+  therapeutischer Nutzen von B6 bei Neuropathie ist nicht belegt (**Muhamad 2023**). Ein verlässlicher Spiegel, ab dem
+  die Neuropathie beginnt, ist nicht definiert; die Dosis-Wirkungs-Beziehung stammt aus Fallserien.
+
+
+  **Grad C** für den Mechanismus über die Pyridoxalkinase (**Hadtstein 2021**).
+evidence: B
+faq:
+  - question: Kann man zu viel Vitamin B6 haben?
+    answer: Ja. Hohe Spiegel aus Supplementen sind mit einer sensorischen Neuropathie verbunden, die sich nach Absetzen meist bessert. Über die Nahrung ist das nicht erreichbar.
+  - question: Mein B6 ist hoch, obwohl ich kein B6 nehme. Woher kommt das?
+    answer: Meist aus Multivitaminen, B-Komplexen, Magnesium- oder Zinkpräparaten mit B6-Zusatz oder angereicherten Getränken. Die Etiketten aller Präparate zusammenzählen.
+  - question: Warum ist mein B6 bei einer Entzündung niedrig?
+    answer: PLP fällt bei systemischer Entzündung auch bei normaler Zufuhr. In NHANES hatte bei gleicher Zufuhr fast die Hälfte der Personen mit CRP über 10 mg/l ein PLP unter 20 nmol/l.
+sources:
+  - ueland-2015
+  - morris-2010
+  - muhamad-2023
+  - hadtstein-2021
+  - bossard-2022
+  - hansen-2025
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Laborübliche Obergrenze für Plasma-PLP und einen Spiegel, ab dem Neuropathiefälle gehäuft auftreten, mit Primärquelle ergänzen, etwa aus den Meldedaten der niederländischen oder australischen Arzneimittelbehörde
+  - field: lowCauses
+    note: Arzneimittelinteraktionen (Isoniazid, Hydralazin, Penicillamin, Levodopa) und Alkohol mit Primärquellen belegen
+  - field: preanalytics.interferences
+    note: Lichtempfindlichkeit von PLP in der Probe mit einer präanalytischen Studie belegen

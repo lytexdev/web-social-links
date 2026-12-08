@@ -1,1 +1,807 @@
-[]
+- slug: eisenmangel-entzuendung-ueberladung
+  title: Eisenmangel, Entzündung oder Überladung
+  intro: Ferritin ist Speicherprotein und Akute-Phase-Protein zugleich. Erst CRP und Transferrinsättigung trennen leere Speicher, durch Hepcidin blockierte Speicher und echte Eisenüberladung.
+  axes:
+    - key: ferritin
+      label: Ferritin
+      marker: ferritin
+    - key: crp
+      label: CRP
+      marker: crp
+    - key: tsat
+      label: Transferrinsättigung
+      marker: transferrinsaettigung
+  rows:
+    - when:
+        ferritin: niedrig
+        crp: beliebig
+        tsat: niedrig
+      label: Absoluter Eisenmangel
+      interpretation: Die Speicher sind leer, und es fehlt Eisen für den Transport zum Knochenmark. Weil Entzündung Ferritin anhebt, ist ein niedriges Ferritin auch bei erhöhtem CRP verwertbar. Die AGA-Leitlinie wertet Ferritin unter 45 µg/l als Eisenmangel.
+      evidence: A
+      next:
+        - haemoglobin
+        - mcv
+        - rdw
+    - when:
+        ferritin: normal
+        crp: hoch
+        tsat: niedrig
+      label: Eisenverteilungsstörung bei Entzündung
+      interpretation: IL-6 induziert Hepcidin, Hepcidin baut Ferroportin ab. Eisen bleibt in Makrophagen und Enterozyten, das Serumeisen und die Sättigung fallen, Ferritin steigt als Akute-Phase-Protein. Ein normales Ferritin schließt einen gleichzeitigen Eisenmangel dann nicht aus; Korrekturverfahren für Entzündung existieren auf Populationsebene.
+      evidence: B
+      next:
+        - ferritin
+        - transferrinsaettigung
+        - hs-crp
+    - when:
+        ferritin: hoch
+        crp: hoch
+        tsat: beliebig
+      label: Hyperferritinämie im Rahmen einer Akute-Phase-Reaktion
+      interpretation: Ferritin ist hier vor allem Entzündungsmarker und sagt wenig über den Speicher. Messung nach Abklingen der Entzündung wiederholen, bevor eine Speicherdiagnose gestellt wird.
+      evidence: B
+      next:
+        - ferritin
+        - crp
+    - when:
+        ferritin: hoch
+        crp: normal
+        tsat: hoch
+      label: Verdacht auf Eisenüberladung
+      interpretation: Hohe Sättigung bedeutet, dass mehr Eisen in den Transportpool gelangt, als Transferrin binden kann, typisch bei unzureichender Hepcidinbildung wie bei der HFE-Hämochromatose. Die EASL setzt die Schwelle bei Sättigung über 45 bis 50 Prozent zusammen mit erhöhtem Ferritin.
+      evidence: A
+      next:
+        - transferrinsaettigung
+        - gpt
+        - ggt
+    - when:
+        ferritin: hoch
+        crp: normal
+        tsat: normal
+      label: Hyperferritinämie ohne Eisenüberladung
+      interpretation: Bei normaler Sättigung ist ein erhöhtes Ferritin meist kein Speicherproblem. Häufige Treiber sind Leberverfettung, Alkohol und metabolisches Syndrom; Ferritin korreliert bei Fettleber mit dem histologischen Schweregrad.
+      evidence: B
+      next:
+        - gpt
+        - ggt
+        - triglyceride
+        - nuechtern-insulin
+    - when:
+        ferritin: normal
+        crp: normal
+        tsat: niedrig
+      label: Isoliert niedrige Sättigung
+      interpretation: Das Serumeisen schwankt stark mit Tageszeit und Mahlzeit, daher ist eine einzelne niedrige Sättigung bei normalem Ferritin unspezifisch. Möglich sind eine beginnende Eisenverarmung, eine von CRP nicht erfasste Entzündung oder schlicht Tagesschwankung.
+      evidence: C
+      next:
+        - transferrinsaettigung
+        - ferritin
+        - hs-crp
+  sources:
+    - nemeth-2004
+    - thurnham-2010
+    - namaste-2017
+    - ko-2020
+    - garcia-casal-2021
+    - easl-2022
+    - kowdley-2012
+  verify:
+    - field: rows.5.interpretation
+      note: Quelle für die Tages- und Mahlzeitabhängigkeit des Serumeisens ergänzen
+
+- slug: schilddruesenachse
+  title: TSH, fT4 und fT3
+  intro: TSH reagiert logarithmisch auf kleine Änderungen von fT4. Die Richtung von TSH relativ zu fT4 zeigt, ob die Störung in der Schilddrüse, in Hypophyse und Hypothalamus, in der Konversion oder im Assay liegt.
+  axes:
+    - key: tsh
+      label: TSH
+      marker: tsh
+    - key: ft4
+      label: fT4
+      marker: ft4
+    - key: ft3
+      label: fT3
+      marker: ft3
+  rows:
+    - when:
+        tsh: hoch
+        ft4: niedrig
+        ft3: beliebig
+      label: Manifeste primäre Hypothyreose
+      interpretation: Die Schilddrüse liefert zu wenig Thyroxin, die Hypophyse reagiert über fehlende negative Rückkopplung mit mehr TSH. fT3 bleibt durch gesteigerte Konversion oft lange normal und ist für die Diagnose entbehrlich.
+      evidence: A
+      next:
+        - tsh
+        - ft4
+    - when:
+        tsh: hoch
+        ft4: normal
+        ft3: beliebig
+      label: Subklinische Hypothyreose
+      interpretation: Die Achse kompensiert über mehr TSH. Vor einer Bewertung Kontrolle nach einigen Wochen, weil TSH schwankt; Makro-TSH und Assay-Interferenzen können ein erhöhtes TSH vortäuschen. Der obere TSH-Grenzwert steigt mit dem Alter.
+      evidence: B
+      next:
+        - tsh
+        - ft4
+    - when:
+        tsh: niedrig
+        ft4: hoch
+        ft3: beliebig
+      label: Manifeste Hyperthyreose oder Biotin-Interferenz
+      interpretation: Überschüssiges Schilddrüsenhormon unterdrückt TSH. Dasselbe Muster entsteht künstlich durch hoch dosiertes Biotin in Streptavidin-basierten Immunoassays, weil Sandwich-Assays (TSH) dann falsch niedrig und kompetitive Assays (fT4) falsch hoch messen.
+      evidence: A
+      next:
+        - ft3
+        - tsh
+    - when:
+        tsh: niedrig
+        ft4: normal
+        ft3: hoch
+      label: T3-Thyreotoxikose
+      interpretation: Die Schilddrüse oder ein autonomer Knoten sezerniert bevorzugt T3. Ohne fT3 bliebe diese Form bei normalem fT4 unerkannt, deshalb fT3 bestimmen, wenn TSH supprimiert ist.
+      evidence: B
+      next:
+        - ft3
+    - when:
+        tsh: niedrig
+        ft4: normal
+        ft3: normal
+      label: Subklinische Hyperthyreose oder Übersubstitution
+      interpretation: Geringe Hormonüberschüsse senken TSH, bevor fT4 und fT3 den Bereich verlassen. Unter Levothyroxin ist das meist eine Dosisfrage, ohne Medikation eine beginnende Autonomie oder Thyreoiditis.
+      evidence: B
+      next:
+        - tsh
+        - ft3
+    - when:
+        tsh: beliebig
+        ft4: niedrig
+        ft3: beliebig
+      label: Zentrale Hypothyreose, wenn TSH nicht erhöht ist
+      interpretation: Bei niedrigem fT4 müsste TSH steigen. Ein niedriges oder unpassend normales TSH zeigt eine unzureichende Stimulation durch Hypophyse oder Hypothalamus. TSH-Screening allein übersieht diese Form; das Muster gilt nur, wenn TSH nicht erhöht ist.
+      evidence: B
+      next:
+        - ft4
+        - lh
+        - fsh
+        - prolaktin
+        - igf-1
+    - when:
+        tsh: normal
+        ft4: normal
+        ft3: niedrig
+      label: Low-T3-Konstellation
+      interpretation: Bei schwerer Krankheit, Entzündung und Energiedefizit sinkt die periphere Konversion von T4 zu T3 über Deiodinase-Regulation, während TSH unverändert bleibt. Das gilt überwiegend als Anpassung, nicht als Schilddrüsenerkrankung.
+      evidence: B
+      next:
+        - ft3
+        - crp
+    - when:
+        tsh: hoch
+        ft4: hoch
+        ft3: beliebig
+      label: Unpassend nicht supprimiertes TSH
+      interpretation: Hohes fT4 sollte TSH unterdrücken. Bleibt TSH normal oder hoch, ist zuerst eine Assay-Interferenz auszuschließen (heterophile Antikörper, Biotin, Makro-TSH). Selten liegen ein TSH-produzierendes Hypophysenadenom oder eine Schilddrüsenhormonresistenz zugrunde.
+      evidence: B
+      next:
+        - tsh
+        - ft4
+        - ft3
+  sources:
+    - garber-2012
+    - ross-2016
+    - persani-2019
+    - fliers-2015
+    - hadlow-2013
+    - surks-2007
+    - hattori-2015
+    - favresse-2018
+    - li-2017
+  verify:
+    - field: rows.6.interpretation
+      note: fliers-2015 behandelt Intensivpatienten; Übertragung auf Kaloriendefizit und Training mit eigener Quelle belegen
+    - field: rows.1.interpretation
+      note: Empfohlenes Kontrollintervall bei subklinischer Hypothyreose in garber-2012 nachschlagen und ggf. beziffern
+
+- slug: gonadenachse-mann
+  title: Testosteron, LH, FSH und SHBG beim Mann
+  intro: LH treibt die Leydig-Zellen, FSH die Spermatogenese, Testosteron und Östradiol hemmen beide zurück. Ob die Gonadotropine zum Testosteron passen, unterscheidet Hodenversagen, zentrale Hemmung und exogene Androgene.
+  axes:
+    - key: testosteron
+      label: Gesamttestosteron
+      marker: testosteron
+    - key: lh
+      label: LH
+      marker: lh
+    - key: fsh
+      label: FSH
+      marker: fsh
+    - key: shbg
+      label: SHBG
+      marker: shbg
+  rows:
+    - when:
+        testosteron: niedrig
+        lh: hoch
+        fsh: hoch
+        shbg: beliebig
+      label: Primärer Hypogonadismus
+      interpretation: Der Hoden produziert trotz maximaler Stimulation zu wenig Testosteron; fehlende Rückkopplung hebt LH und FSH an.
+      evidence: A
+      next:
+        - testosteron
+    - when:
+        testosteron: niedrig
+        lh: niedrig
+        fsh: niedrig
+        shbg: beliebig
+      label: Sekundärer Hypogonadismus
+      interpretation: Hypothalamus oder Hypophyse stimulieren zu wenig. Funktionelle Ursachen sind Opioide, Glukokortikoide, Adipositas und schwere Allgemeinerkrankung; nach Absetzen anaboler Steroide kann die Achse über Jahre supprimiert bleiben. Ein normales LH bei niedrigem Testosteron ist ebenfalls unpassend niedrig. Die Leitlinie empfiehlt dann Prolaktin und Eisensättigung.
+      evidence: A
+      next:
+        - prolaktin
+        - transferrinsaettigung
+        - ferritin
+        - estradiol
+    - when:
+        testosteron: hoch
+        lh: niedrig
+        fsh: niedrig
+        shbg: beliebig
+      label: Exogene Androgene
+      interpretation: Zugeführtes Testosteron oder andere Androgene unterdrücken GnRH, LH und FSH über negative Rückkopplung. Das niedrige FSH erklärt die eingeschränkte Spermatogenese unter Testosterontherapie und AAS.
+      evidence: A
+      next:
+        - haematokrit
+        - estradiol
+        - hdl-cholesterin
+    - when:
+        testosteron: niedrig
+        lh: normal
+        fsh: normal
+        shbg: niedrig
+      label: Niedriges Gesamttestosteron durch niedriges SHBG
+      interpretation: Weniger Bindungsprotein senkt das Gesamttestosteron, die freie Fraktion kann normal sein. Typisch bei Adipositas und Insulinresistenz. Die Leitlinie empfiehlt in dieser Lage freies Testosteron.
+      evidence: A
+      next:
+        - testosteron
+        - nuechtern-insulin
+    - when:
+        testosteron: niedrig
+        lh: normal
+        fsh: normal
+        shbg: normal
+      label: Einzelner niedriger Wert ohne passende Achse
+      interpretation: Testosteron hat einen Morgengipfel und fällt nach Glukose oder Mahlzeit akut. Ein einzelner niedriger Wert zählt erst nach Wiederholung nüchtern am Morgen.
+      evidence: A
+      next:
+        - testosteron
+  sources:
+    - bhasin-2018
+    - rasmussen-2016
+    - pope-2014
+    - vermeulen-1999
+    - brambilla-2009
+    - caronia-2013
+
+- slug: leber-oder-muskel
+  title: Leber oder Muskel
+  intro: GOT und GPT kommen nicht nur in der Leber vor, sondern auch im Skelettmuskel. Nach Krafttraining steigen sie zusammen mit CK, während leberspezifischere Enzyme wie GGT unverändert bleiben.
+  axes:
+    - key: got
+      label: GOT (AST)
+      marker: got
+    - key: gpt
+      label: GPT (ALT)
+      marker: gpt
+    - key: ck
+      label: CK
+      marker: creatinkinase
+    - key: ggt
+      label: GGT
+      marker: ggt
+  rows:
+    - when:
+        got: hoch
+        gpt: beliebig
+        ck: hoch
+        ggt: normal
+      label: Muskuläre Freisetzung nach Belastung
+      interpretation: Mikrotrauma der Muskelfasern setzt CK, GOT, LDH und Myoglobin frei, GPT steigt bei starker Belastung mit. In einer Studie mit ungewohntem Krafttraining blieben GOT und GPT mindestens sieben Tage erhöht, GGT, alkalische Phosphatase und Bilirubin blieben normal.
+      evidence: B
+      next:
+        - creatinkinase
+        - got
+        - gpt
+    - when:
+        got: beliebig
+        gpt: hoch
+        ck: normal
+        ggt: beliebig
+      label: Hepatozelluläres Muster
+      interpretation: Bei normaler CK spricht ein GPT-Anstieg für Hepatozytenschaden. Häufige Ursachen sind Fettleber, Alkohol, Medikamente und virale Hepatitis; orale 17-alpha-alkylierte Androgene sind eine bekannte Ursache von Leberschäden.
+      evidence: B
+      next:
+        - ggt
+        - ferritin
+        - triglyceride
+        - hba1c
+    - when:
+        got: normal
+        gpt: normal
+        ck: hoch
+        ggt: normal
+      label: Isolierte CK-Erhöhung
+      interpretation: Muskuläre Freisetzung ohne relevante Transaminasenantwort, typisch nach intensivem oder ungewohntem Training. Bleibt die CK in Ruhe erhöht, lohnt eine Kontrolle nach Belastungspause.
+      evidence: B
+      next:
+        - creatinkinase
+        - kreatinin
+    - when:
+        got: beliebig
+        gpt: beliebig
+        ck: normal
+        ggt: hoch
+      label: GGT-betontes Muster
+      interpretation: GGT steigt bei Cholestase, Alkoholkonsum und Enzyminduktion durch Medikamente. Mit erhöhter alkalischer Phosphatase spricht das für eine biliäre Ursache, ohne sie eher für Induktion oder Alkohol.
+      evidence: B
+      next:
+        - alkalische-phosphatase
+        - bilirubin
+  sources:
+    - pettersson-2008
+    - kwo-2017
+    - chalasani-2021
+    - pope-2014
+  verify:
+    - field: rows.2.interpretation
+      note: Dauer der empfohlenen Belastungspause vor CK-Kontrolle mit Quelle beziffern
+
+- slug: anaemie-muster
+  title: MCV, Ferritin, B12 und Folat
+  intro: Die Größe der Erythrozyten verrät, ob Hämoglobinsynthese (Eisen) oder DNA-Synthese (B12, Folat) begrenzt ist. Gegenläufige Mängel können sich im MCV gegenseitig verdecken.
+  axes:
+    - key: mcv
+      label: MCV
+      marker: mcv
+    - key: ferritin
+      label: Ferritin
+      marker: ferritin
+    - key: b12
+      label: Vitamin B12
+      marker: vitamin-b12
+    - key: folat
+      label: Folat
+      marker: folat
+  rows:
+    - when:
+        mcv: niedrig
+        ferritin: niedrig
+        b12: beliebig
+        folat: beliebig
+      label: Eisenmangel mit Mikrozytose
+      interpretation: Ohne ausreichend Eisen bleibt die Hämoglobinsynthese zurück, die Vorläuferzellen teilen sich häufiger und die Erythrozyten werden kleiner und blasser.
+      evidence: A
+      next:
+        - haemoglobin
+        - rdw
+        - transferrinsaettigung
+    - when:
+        mcv: normal
+        ferritin: niedrig
+        b12: normal
+        folat: normal
+      label: Eisenmangel ohne Mikrozytose
+      interpretation: Die Speicher leeren sich vor der Erythropoese. Das MCV sinkt erst, wenn der Mangel länger besteht, daher schließt ein normales MCV einen Eisenmangel nicht aus.
+      evidence: B
+      next:
+        - ferritin
+        - haemoglobin
+    - when:
+        mcv: niedrig
+        ferritin: normal
+        b12: beliebig
+        folat: beliebig
+      label: Mikrozytose ohne leere Speicher
+      interpretation: Kandidaten sind eine Thalassämie-Anlage, bei der die Globinkettensynthese begrenzt ist, und eine Anämie der Entzündung, bei der Hepcidin das Eisen blockiert.
+      evidence: B
+      next:
+        - crp
+        - erythrozyten
+        - transferrinsaettigung
+    - when:
+        mcv: hoch
+        ferritin: beliebig
+        b12: niedrig
+        folat: beliebig
+      label: Verdacht auf B12-Mangel
+      interpretation: B12 ist Kofaktor der Methionin-Synthase; fehlt es, stockt die DNA-Synthese und es entstehen große Zellen. Serum-B12 hat keinen Goldstandard-Grenzwert, Methylmalonsäure und Homocystein helfen bei Grenzwerten.
+      evidence: B
+      next:
+        - homocystein
+        - folat
+    - when:
+        mcv: hoch
+        ferritin: beliebig
+        b12: normal
+        folat: niedrig
+      label: Verdacht auf Folatmangel
+      interpretation: Folat liefert Methylgruppen für die Thymidinsynthese; der Mangel erzeugt dasselbe megaloblastäre Bild wie B12-Mangel. Serumfolat ist gleichwertig zum Erythrozytenfolat und reagiert schneller auf die Zufuhr.
+      evidence: B
+      next:
+        - homocystein
+        - vitamin-b12
+    - when:
+        mcv: hoch
+        ferritin: beliebig
+        b12: normal
+        folat: normal
+      label: Makrozytose ohne Vitaminmangel
+      interpretation: Häufigste Ursachen sind Alkohol und Medikamente, außerdem Hypothyreose, Lebererkrankung und eine erhöhte Retikulozytenzahl nach Blutung oder Hämolyse.
+      evidence: B
+      next:
+        - ggt
+        - tsh
+        - got
+    - when:
+        mcv: normal
+        ferritin: niedrig
+        b12: niedrig
+        folat: beliebig
+      label: Kombinierter Mangel mit normalem MCV
+      interpretation: Mikrozytose und Makrozytose heben sich im Mittelwert auf. Die Größenverteilung wird breit, deshalb fällt das Bild eher über eine erhöhte RDW auf.
+      evidence: C
+      next:
+        - rdw
+        - haemoglobin
+  sources:
+    - ko-2020
+    - garcia-casal-2021
+    - nemeth-2004
+    - devalia-2014
+    - kaferle-2009
+  verify:
+    - field: rows.2.interpretation
+      note: Quelle für Thalassämie-Anlage als Ursache einer Mikrozytose mit normalem Ferritin ergänzen
+    - field: rows.6.interpretation
+      note: Quelle für normales MCV mit erhöhter RDW bei kombiniertem Eisen- und B12-Mangel ergänzen
+
+- slug: glukose-insulin-hba1c
+  title: Nüchternglukose, Nüchterninsulin und HbA1c
+  intro: Glukose zeigt den Momentwert, HbA1c den Mittelwert über die Lebensdauer der Erythrozyten, Insulin den Aufwand, mit dem die Glukose gehalten wird.
+  axes:
+    - key: glukose
+      label: Nüchternglukose
+      marker: nuechtern-glukose
+    - key: insulin
+      label: Nüchterninsulin
+      marker: nuechtern-insulin
+    - key: hba1c
+      label: HbA1c
+      marker: hba1c
+  rows:
+    - when:
+        glukose: normal
+        insulin: hoch
+        hba1c: normal
+      label: Kompensierte Insulinresistenz
+      interpretation: Leber und Muskel reagieren schwächer auf Insulin, die Betazellen gleichen mit mehr Sekretion aus und halten die Glukose normal. Der HOMA-Index fasst das zusammen. Insulin-Immunoassays sind nicht standardisiert, Grenzwerte gelten nur laborintern.
+      evidence: C
+      next:
+        - homa-index
+        - triglyceride
+        - hdl-cholesterin
+    - when:
+        glukose: hoch
+        insulin: beliebig
+        hba1c: hoch
+      label: Prädiabetes oder Diabetes
+      interpretation: Beide Achsen zeigen dauerhaft erhöhte Glukose. Die ADA definiert Diabetes ab HbA1c 6,5 Prozent oder Nüchternglukose 126 mg/dl, Prädiabetes ab 5,7 Prozent beziehungsweise 100 mg/dl; ohne eindeutige Hyperglykämie braucht die Diagnose zwei auffällige Werte.
+      evidence: A
+      next:
+        - c-peptid
+        - hba1c
+    - when:
+        glukose: hoch
+        insulin: beliebig
+        hba1c: normal
+      label: Glukose hoch, HbA1c normal
+      interpretation: Möglich sind eine isoliert gestörte Nüchternglukose, ein Stress- oder Messwert nach nicht eingehaltener Nüchternheit, oder ein falsch niedriges HbA1c durch verkürzte Erythrozytenlebensdauer (Hämolyse, Blutverlust, Erythropoese-Stimulation).
+      evidence: B
+      next:
+        - nuechtern-glukose
+        - haemoglobin
+    - when:
+        glukose: normal
+        insulin: beliebig
+        hba1c: hoch
+      label: HbA1c hoch, Glukose normal
+      interpretation: Ältere Erythrozytenpopulationen, etwa bei Eisenmangel, verlängern die Glykierungszeit und heben HbA1c ohne höhere Glukose. Alternativ liegt eine überwiegend postprandiale Hyperglykämie vor.
+      evidence: B
+      next:
+        - ferritin
+        - haemoglobin
+    - when:
+        glukose: hoch
+        insulin: niedrig
+        hba1c: hoch
+      label: Hyperglykämie mit niedrigem Insulin
+      interpretation: Hohe Glukose sollte Insulin stimulieren. Bleibt Insulin niedrig, spricht das für ein Sekretionsdefizit der Betazellen statt Resistenz. C-Peptid zeigt die Eigenproduktion unabhängig von injiziertem Insulin.
+      evidence: B
+      next:
+        - c-peptid
+  sources:
+    - ada-2026
+    - matthews-1985
+    - miller-2009
+    - english-2015
+    - kim-2010
+    - radin-2014
+  verify:
+    - field: rows.4.interpretation
+      note: Quelle für C-Peptid und Insulinmangel als Unterscheidung von Typ-1-Diabetes ergänzen
+
+- slug: ldl-apob-diskordanz
+  title: LDL-Cholesterin und ApoB
+  intro: Jedes atherogene Lipoprotein trägt genau ein ApoB. LDL-C misst die Cholesterinmasse, ApoB die Partikelzahl. Wenn beide auseinanderlaufen, folgt das Risiko der Partikelzahl.
+  axes:
+    - key: ldl
+      label: LDL-C
+      marker: ldl-cholesterin
+    - key: apob
+      label: ApoB
+      marker: apolipoprotein-b
+    - key: tg
+      label: Triglyceride
+      marker: triglyceride
+  rows:
+    - when:
+        ldl: normal
+        apob: hoch
+        tg: beliebig
+      label: Viele cholesterinarme Partikel
+      interpretation: Bei hohen Triglyceriden tauscht CETP Cholesterinester gegen Triglyceride, Lipasen verkleinern die Partikel. Es entstehen viele kleine, cholesterinarme LDL. LDL-C unterschätzt dann das Risiko, das in Diskordanzanalysen der Partikelzahl folgt. Typisch bei Insulinresistenz.
+      evidence: A
+      next:
+        - non-hdl-cholesterin
+        - nuechtern-insulin
+        - hba1c
+    - when:
+        ldl: hoch
+        apob: normal
+        tg: beliebig
+      label: Wenige cholesterinreiche Partikel
+      interpretation: Große, cholesterinreiche LDL bringen mehr Cholesterin pro Partikel mit. Das Risiko liegt näher an dem, was ApoB anzeigt, als an LDL-C.
+      evidence: B
+      next:
+        - apolipoprotein-b
+        - lipoprotein-a
+    - when:
+        ldl: hoch
+        apob: hoch
+        tg: beliebig
+      label: Konkordant erhöht
+      interpretation: Masse und Partikelzahl zeigen dasselbe. Lp(a) einmal bestimmen, weil es unabhängig von beiden zum Risiko beiträgt.
+      evidence: A
+      next:
+        - lipoprotein-a
+    - when:
+        ldl: normal
+        apob: normal
+        tg: hoch
+      label: Hohe Triglyceride ohne Partikelüberschuss
+      interpretation: Triglyceridreiche Partikel sind größer, aber nicht zahlreicher. Nicht nüchtern steigen Triglyceride im Mittel nur moderat; bei sehr hohen Werten nüchtern wiederholen.
+      evidence: B
+      next:
+        - triglyceride
+        - nuechtern-glukose
+  sources:
+    - mach-2020
+    - mach-2025
+    - sniderman-2019
+    - sniderman-2014
+    - glavinovic-2022
+    - johannesen-2021
+    - kronenberg-2022
+    - nordestgaard-2016
+
+- slug: kreatinin-cystatin-c
+  title: Kreatinin und Cystatin C
+  intro: Kreatinin stammt aus Muskel-Kreatin und hängt von Muskelmasse und Ernährung ab, Cystatin C wird von allen kernhaltigen Zellen gebildet. Laufen beide eGFR-Werte auseinander, ist die kombinierte Gleichung am genauesten.
+  axes:
+    - key: kreatinin
+      label: Kreatinin
+      marker: kreatinin
+    - key: cystatin
+      label: Cystatin C
+      marker: cystatin-c
+  rows:
+    - when:
+        kreatinin: hoch
+        cystatin: normal
+      label: Kreatinin durch Muskelmasse oder Zufuhr erhöht
+      interpretation: Mehr Muskelmasse, Fleischmahlzeit und Kreatin-Supplemente heben Kreatinin ohne Filtrationsverlust. eGFRcr unterschätzt dann die tatsächliche GFR, Cystatin C und die kombinierte Gleichung liegen näher an der gemessenen GFR.
+      evidence: B
+      next:
+        - egfr
+        - uacr
+    - when:
+        kreatinin: normal
+        cystatin: hoch
+      label: Cystatin C höher als erwartet
+      interpretation: Cystatin C steigt außer bei GFR-Verlust auch durch Entzündung, Glukokortikoide, Hyperthyreose, Adipositas und Rauchen. Geringe Muskelmasse kann gleichzeitig ein normales Kreatinin vortäuschen. Eine eGFRcys mindestens 30 Prozent unter eGFRcr war in einer Meta-Analyse mit höherer Sterblichkeit und mehr kardiovaskulären Ereignissen verbunden.
+      evidence: B
+      next:
+        - egfr
+        - crp
+        - tsh
+    - when:
+        kreatinin: hoch
+        cystatin: hoch
+      label: Reduzierte Filtration wahrscheinlich
+      interpretation: Zwei Filtrationsmarker mit unterschiedlichen Störgrößen zeigen dasselbe. Die Diagnose einer chronischen Nierenerkrankung braucht nach KDIGO die Dauer über drei Monate und die Albuminurie zur Einstufung.
+      evidence: A
+      next:
+        - egfr
+        - uacr
+        - kalium
+    - when:
+        kreatinin: niedrig
+        cystatin: normal
+      label: Geringe Muskelmasse
+      interpretation: Wenig Muskulatur liefert wenig Kreatinin, eGFRcr überschätzt dann die GFR. Cystatin C ist hier aussagekräftiger.
+      evidence: B
+      next:
+        - egfr
+  sources:
+    - kdigo-2024
+    - inker-2012
+    - inker-2021
+    - wang-2023
+    - estrella-2025
+    - carrero-2023
+  verify:
+    - field: rows.0.interpretation
+      note: Kreatin-Supplemente und Fleischmahlzeit als Nicht-GFR-Determinanten in kdigo-2024 prüfen
+    - field: rows.1.interpretation
+      note: Liste der Nicht-GFR-Determinanten von Cystatin C gegen kdigo-2024 prüfen
+
+- slug: natrium-kalium-praeanalytik
+  title: Natrium und Kalium, Präanalytik oder echte Störung
+  intro: Kalium liegt intrazellulär rund dreißigfach höher als im Plasma; jeder Zellschaden im Röhrchen hebt den Messwert. Natrium wird durch Glukose, Lipide und Proteine verschoben, ohne dass sich der Wasserhaushalt ändert.
+  axes:
+    - key: natrium
+      label: Natrium
+      marker: natrium
+    - key: kalium
+      label: Kalium
+      marker: kalium
+    - key: glukose
+      label: Glukose
+      marker: glukose
+    - key: thrombozyten
+      label: Thrombozyten
+      marker: thrombozyten
+  rows:
+    - when:
+        natrium: normal
+        kalium: hoch
+        glukose: beliebig
+        thrombozyten: normal
+      label: Pseudohyperkaliämie durch Entnahme oder Transport
+      interpretation: Faustschluss bei liegender Stauung setzt Kalium aus arbeitendem Muskel frei, Hämolyse, lange Lagerung und Kühlung vor dem Zentrifugieren lassen Kalium aus Erythrozyten austreten. Ohne Symptome und EKG-Befund zuerst korrekt nachmessen.
+      evidence: B
+      next:
+        - kalium
+    - when:
+        natrium: beliebig
+        kalium: hoch
+        glukose: beliebig
+        thrombozyten: hoch
+      label: Pseudohyperkaliämie bei Thrombozytose
+      interpretation: Bei der Gerinnung im Serumröhrchen geben Thrombozyten Kalium ab. Ein normales Plasma-Kalium aus Heparinröhrchen bestätigt den Artefakt.
+      evidence: B
+      next:
+        - kalium
+    - when:
+        natrium: niedrig
+        kalium: beliebig
+        glukose: hoch
+        thrombozyten: beliebig
+      label: Translokationale Hyponatriämie
+      interpretation: Glukose zieht osmotisch Wasser aus den Zellen und verdünnt Natrium, ohne dass ein Wasserüberschuss vorliegt. Die Leitlinie verlangt, das Natrium vor der Bewertung auf die Glukose zu beziehen.
+      evidence: A
+      next:
+        - glukose
+        - hba1c
+    - when:
+        natrium: niedrig
+        kalium: beliebig
+        glukose: normal
+        thrombozyten: beliebig
+      label: Hyponatriämie, Osmolalität klären
+      interpretation: Sehr hohe Lipide oder Proteine verdrängen Plasmawasser und senken das mit indirekter ionenselektiver Elektrode gemessene Natrium (Pseudohyponatriämie). Bei normaler Osmolalität ist das wahrscheinlich, bei niedriger liegt eine echte hypotone Hyponatriämie vor, etwa durch hohe Wasserzufuhr bei Ausdauerbelastung, Thiazide oder SIADH.
+      evidence: A
+      next:
+        - triglyceride
+        - albumin
+        - natrium
+    - when:
+        natrium: niedrig
+        kalium: hoch
+        glukose: beliebig
+        thrombozyten: normal
+      label: Hyponatriämie mit Hyperkaliämie
+      interpretation: Fehlt Aldosteron, verliert die Niere Natrium und hält Kalium zurück. Das Muster gehört zur Abklärung einer primären Nebenniereninsuffizienz; ein präanalytisch erhöhtes Kalium ist vorher auszuschließen.
+      evidence: B
+      next:
+        - kalium
+        - natrium
+        - kreatinin
+  sources:
+    - meng-2015
+    - saleh-anaraki-2022
+    - don-1990
+    - simundic-2018
+    - spasovski-2014
+  verify:
+    - field: intro
+      note: Faktor des intra- zu extrazellulären Kaliumgradienten mit Quelle belegen oder streichen
+    - field: rows.3.interpretation
+      note: Belastungsassoziierte Hyponatriämie mit eigener Quelle belegen
+    - field: rows.4.interpretation
+      note: Nebenniereninsuffizienz als Ursache im Algorithmus von spasovski-2014 prüfen
+
+- slug: haematokrit-androgene
+  title: Hämatokrit, Testosteron und Ferritin
+  intro: Androgene stimulieren die Erythropoese. Ob ein hoher Hämatokrit durch Androgene, Wassermangel oder eine andere Ursache entsteht und ob Aderlässe die Eisenspeicher leeren, zeigt die Kombination.
+  axes:
+    - key: hkt
+      label: Hämatokrit
+      marker: haematokrit
+    - key: testosteron
+      label: Testosteron
+      marker: testosteron
+    - key: ferritin
+      label: Ferritin
+      marker: ferritin
+  rows:
+    - when:
+        hkt: hoch
+        testosteron: hoch
+        ferritin: beliebig
+      label: Androgeninduzierte Erythrozytose
+      interpretation: Testosteron steigert die Erythrozytenbildung dosisabhängig. Die Endocrine-Society-Leitlinie wertet einen Hämatokrit über 54 Prozent unter Therapie als Grund für Pause und Neubewertung, einen Ausgangswert über 50 Prozent als Abklärungsgrund vor Beginn.
+      evidence: A
+      next:
+        - haemoglobin
+        - haematokrit
+    - when:
+        hkt: hoch
+        testosteron: beliebig
+        ferritin: niedrig
+      label: Erythrozytose mit leeren Speichern
+      interpretation: Wiederholte Blutentnahmen und Spenden entziehen pro Einheit Eisen und senken Ferritin; der Hämatokrit kann dabei hoch bleiben, wenn der Erythropoese-Antrieb fortbesteht. Die Erythrozyten werden kleiner.
+      evidence: B
+      next:
+        - mcv
+        - transferrinsaettigung
+    - when:
+        hkt: hoch
+        testosteron: normal
+        ferritin: normal
+      label: Erhöhter Hämatokrit ohne Androgenüberschuss
+      interpretation: Ein relativer Anstieg entsteht durch Plasmaverlust bei Wassermangel und durch lange Stauung. Absolute Ursachen sind Hypoxie (Schlafapnoe, Rauchen, Höhe) und myeloproliferative Erkrankungen.
+      evidence: C
+      next:
+        - haemoglobin
+        - erythrozyten
+  sources:
+    - bhasin-2018
+    - cable-2012
+    - pope-2014
+  verify:
+    - field: rows.2.interpretation
+      note: Quellen für Hämokonzentration und hypoxische Ursachen einer Erythrozytose ergänzen
+    - field: rows.0.interpretation
+      note: Dosisabhängigkeit der Erythropoese unter Testosteron mit Primärquelle belegen

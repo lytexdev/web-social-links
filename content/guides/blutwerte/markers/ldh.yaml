@@ -1,0 +1,182 @@
+slug: ldh
+name: LDH
+abbreviations:
+  - LDH
+  - LD
+  - LDH-1
+  - LDH-5
+synonyms:
+  - Laktatdehydrogenase
+  - Lactatdehydrogenase
+  - lactate dehydrogenase
+  - Zellzerfallswert
+  - Hämolysemarker
+englishName: Lactate dehydrogenase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, hämolysefrei entnehmen und zügig zentrifugieren
+conversion: enzyme
+ranges: []
+summary: >-
+  LDH kommt in nahezu allen Zellen vor und ist deshalb ein unspezifischer Marker für Zellumsatz. Praktisch wird es
+  für drei Fragen genutzt, nämlich Hämolyse, Muskelschaden und Zellumsatz bei Tumor- oder Bluterkrankungen. Die
+  größte Fehlerquelle sitzt vor der Messung: Schon eine kaum sichtbare Hämolyse der Probe hebt LDH klinisch
+  relevant. Krafttraining erhöht LDH für mindestens eine Woche.
+metaDescription: LDH als unspezifischer Zellumsatzmarker, Hämolyse in der Probe, Anstieg nach Krafttraining, Isoenzyme LDH-1 bis LDH-5.
+physiology: >-
+  Die Laktatdehydrogenase katalysiert reversibel die Umwandlung von Pyruvat zu Laktat und regeneriert dabei NAD,
+  was anaerobe Glykolyse überhaupt erst möglich macht. Das Enzym ist ein Tetramer aus den Untereinheiten H und M
+  und bildet fünf Isoenzyme, von LDH-1 mit vier H-Ketten bis LDH-5 mit vier M-Ketten. Die Verteilung ist
+  gewebetypisch, LDH-1 und LDH-2 überwiegen in Herzmuskel und Erythrozyten, LDH-5 in Leber und Skelettmuskel.
+
+  Weil jede Zelle glykolysiert, ist LDH im Zytosol praktisch aller Gewebe vorhanden. Die Aktivität im Serum steigt
+  entsprechend bei jedem relevanten Zelluntergang, unabhängig vom Organ. Innerhalb der Leber folgt LDH der
+  Zonierung des Kohlenhydratstoffwechsels, die periportale und perivenöse Hepatozyten unterschiedlich mit
+  glykolytischen und gluconeogenetischen Enzymen ausstattet (**Jungermann 1996**).
+mechanism: >-
+  **Hämolyse ist die wichtigste Störgröße.** Erythrozyten enthalten sehr viel LDH. In der Verdünnungsreihe von
+  Lippi stieg LDH linear mit dem Anteil an Zelllysat, und klinisch bedeutsame Veränderungen traten bereits bei
+  freiem Hämoglobin unter 0,6 g/l auf, also bei visuell kaum erkennbarer Hämolyse. Eine statistische Korrektur
+  anhand des Hämolysegrades war nicht verlässlich möglich, weshalb die Autoren eine neue Probe empfehlen
+  (**Lippi 2006**). Steigen LDH, GOT und Kalium gemeinsam, ohne dass es dazu ein klinisches Bild gibt, ist die
+  Probe die wahrscheinlichste Erklärung.
+
+  **In vivo Hämolyse sieht ähnlich aus.** Bei echter intravasaler Hämolyse steigen LDH und unkonjugiertes
+  Bilirubin, Haptoglobin fällt und die Retikulozyten steigen. Diese Kombination unterscheidet das biologische
+  Ereignis vom Probenartefakt, LDH allein kann es nicht.
+
+  **Muskel.** Nach einer Stunde Krafttraining stiegen LDH, GOT, GPT, CK und Myoglobin signifikant und blieben
+  mindestens sieben Tage erhöht (**Pettersson 2008**). Bei Belastungen mit mechanischer Erythrozytenschädigung,
+  etwa langen Läufen, addieren sich Muskel- und Hämolyseanteil.
+
+  **Leber.** Für die Leberdiagnostik ist LDH ein Randmarker. Die ACG-Leitlinie baut die Abklassifizierung auf
+  Transaminasen, alkalischer Phosphatase und Bilirubin auf (**Kwo 2017**). Nützlich ist LDH bei akuter hypoxischer
+  oder toxischer Leberschädigung, bei der es stark und früh ansteigt, sowie als Hinweisgeber, wenn ein erhöhter
+  Transaminasenwert zusammen mit Hämolyse auftritt.
+
+  **Zellumsatz.** Bei hämatologischen und soliden Tumoren dient LDH als Maß für Tumorlast und Zellumsatz und ist
+  in mehreren Prognosemodellen enthalten. Diese Verwendung liegt außerhalb der Leberdiagnostik und braucht
+  klinischen Kontext.
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für LDH und seine Isoenzyme liegt hier nicht vor. Bekannt ist, dass die
+  Isoenzyme unterschiedlich schnell eliminiert werden, weshalb das Serummuster nicht exakt dem Gewebemuster des
+  Ursprungsorgans entspricht. Nach einer einmaligen Krafteinheit war LDH nach sieben Tagen noch erhöht
+  (**Pettersson 2008**).
+highCauses:
+  - text: Hämolyse der Probe durch Entnahme, Transport oder Lagerung
+    mechanism: Freisetzung von Erythrozyten-LDH in vitro, schon bei kaum sichtbarer Rötung klinisch relevant, gemeinsam mit GOT und Kalium
+    frequency: häufig
+  - text: Muskelarbeit und Muskelschaden
+    mechanism: Freisetzung von LDH-5 aus Skelettmuskel, parallel steigen CK und Myoglobin stärker
+    frequency: häufig
+  - text: Intravasale Hämolyse jeder Ursache
+    mechanism: Erythrozytenzerfall mit Anstieg von LDH und unkonjugiertem Bilirubin bei fallendem Haptoglobin
+    frequency: gelegentlich
+  - text: Akute hypoxische oder toxische Leberschädigung
+    mechanism: Ausgedehnter Zelluntergang setzt LDH früh und stark frei
+    frequency: gelegentlich
+  - text: Hämatologische und solide Tumoren
+    mechanism: Hoher Zellumsatz und gesteigerte Glykolyse im Tumorgewebe
+    frequency: gelegentlich
+  - text: Herzinfarkt, Lungenembolie und Niereninfarkt
+    mechanism: Gewebsnekrose mit Freisetzung der jeweiligen Isoenzyme, diagnostisch heute durch spezifischere Marker ersetzt
+    frequency: selten
+  - text: Megaloblastäre Anämie bei Vitamin-B12- oder Folatmangel
+    mechanism: Ineffektive Erythropoese mit Zelluntergang im Knochenmark, LDH steigt teils stark
+    frequency: selten
+lowCauses:
+  - text: Niedrige Werte sind kein Befund
+    mechanism: LDH ist ein Zellumsatzmarker ohne untere klinische Grenze
+    frequency: häufig
+  - text: Genetische LDH-Untereinheiten-Varianten
+    mechanism: Varianten und LDH-Immunglobulin-Komplexe verändern das messbare Isoenzymmuster und können Ergebnisse verzerren
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben
+  trainingPause: Nach einer harten Krafteinheit bleibt LDH mindestens sieben Tage erhöht. Für eine Beurteilung von Hämolyse oder Zellumsatz sollte eine Woche ohne intensives Training liegen
+  interferences:
+    - Hämolyse erhöht LDH stark und bereits bei visuell kaum erkennbarer Rötung
+    - Langes Stehenlassen von Vollblut vor dem Zentrifugieren erhöht den Wert
+    - Kälteexposition der Probe schädigt Erythrozyten und erhöht LDH
+    - LDH-Immunglobulin-Komplexe und genetische Varianten verändern das Isoenzymmuster
+confounders:
+  - Qualität der Blutentnahme und Zeit bis zum Zentrifugieren
+  - Krafttraining oder langer Lauf in den letzten sieben Tagen
+  - Mechanische Hämolyse bei Ausdauerbelastung
+  - Akuter Infekt
+  - Tumorerkrankungen und hämatologische Erkrankungen
+pedTrtContext: >-
+  Bei Trainierenden ist LDH praktisch nie isoliert zu bewerten. Es steigt nach Krafttraining zusammen mit
+  [CK](/guides/blutwerte/creatinkinase), [GOT](/guides/blutwerte/got) und [GPT](/guides/blutwerte/gpt) und bleibt
+  mindestens eine Woche erhöht (**Pettersson 2008**). Unter Androgenen kommt ein zweiter Mechanismus hinzu: Die
+  gesteigerte Erythropoese erhöht [Hämatokrit](/guides/blutwerte/haematokrit) und Blutviskosität, was mechanische
+  Erythrozytenschädigung begünstigen kann. Steigt LDH gemeinsam mit unkonjugiertem
+  [Bilirubin](/guides/blutwerte/bilirubin), lohnt die Abgrenzung von Hämolyse gegen Leberschaden, und für Letzteren
+  ist [GLDH](/guides/blutwerte/gldh) der klarere Marker, weil es muskelunabhängig ist.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Für LDH aus Kapillarblut liegt mir keine Validierungsstudie gegen venöses Serum vor. Die Einstufung als
+    ungeeignet folgt aus dem Mechanismus, denn LDH ist einer der hämolyseempfindlichsten Routineanalyten, und
+    Kapillarentnahmen aus der Fingerbeere sind hämolyseanfällig (**Lippi 2006**). Für Tasso-Geräte fehlen Daten.
+clusterWith:
+  - gpt
+  - got
+  - gldh
+  - bilirubin
+  - creatinkinase
+  - kalium
+  - haemoglobin
+  - haematokrit
+  - vitamin-b12
+figures:
+  - erythrozyten-lebenszyklus
+  - leberzonierung
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Erhöhte LDH ohne klinischen Kontext ist meistens ein Problem der Blutentnahme
+  - LDH, GOT und Kalium gemeinsam erhöht sprechen für Hämolyse der Probe
+  - LDH ist kein Leberwert im engeren Sinn, für Leberfragen sind Transaminasen, alkalische Phosphatase und Bilirubin zuständig
+  - Nach Krafttraining oder langem Lauf ist LDH für mindestens eine Woche nicht verwertbar
+  - Das Serum-Isoenzymmuster entspricht nicht exakt dem Gewebemuster, weil die Isoenzyme unterschiedlich schnell eliminiert werden
+evidenceSummary: >-
+  **Grad A** für die Hämolyseinterferenz. Sie ist experimentell in Verdünnungsreihen quantifiziert, tritt bereits
+  bei kaum sichtbarer Hämolyse auf und lässt sich nicht verlässlich rechnerisch korrigieren.
+
+  **Grad A** für die fehlende Organspezifität. Das ist Lehrbuch- und Leitlinienkonsens und ergibt sich aus der
+  ubiquitären Verteilung des Enzyms.
+
+  **Grad B** für den Belastungseffekt aus der kontrollierten Studie an 15 Männern.
+
+  **Grad C** für jede quantitative Zuordnung über das Isoenzymmuster. Die unterschiedlichen Eliminationsraten und
+  mögliche Immunglobulinkomplexe machen das Muster im Serum unzuverlässig.
+evidence: B
+faq:
+  - question: Mein LDH ist erhöht, mein Arzt sagt, das sei nicht wichtig. Warum?
+    answer: Weil LDH in nahezu allen Zellen vorkommt und schon eine unauffällige Hämolyse der Blutprobe den Wert hebt. Ohne passende Begleitwerte wie Haptoglobin, Retikulozyten, CK oder Bilirubin ist ein isoliert erhöhter LDH-Wert nicht interpretierbar.
+  - question: Woran erkenne ich, ob die LDH-Erhöhung von der Blutprobe kommt?
+    answer: An der typischen Dreierkonstellation aus erhöhter LDH, erhöhtem GOT und erhöhtem Kalium ohne klinisches Korrelat. Eine neue Probe klärt das, eine Rechenkorrektur anhand des Hämolysegrades ist nicht verlässlich.
+  - question: Zeigt LDH eine Hämolyse im Körper an?
+    answer: Nur im Verbund. Bei echter Hämolyse steigen LDH und unkonjugiertes Bilirubin, Haptoglobin fällt und die Retikulozyten steigen.
+sources:
+  - lippi-2006
+  - pettersson-2008
+  - kwo-2017
+  - dufour-2000-performance
+  - jungermann-1996
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervall für LDH aus einer zitierbaren Quelle ergänzen, NORIP nach Rustad 2004 enthält LDH, die Zahlen stehen nur im Volltext, und die Angaben hängen stark vom Messverfahren ab
+  - field: physiology
+    note: Die gewebetypische Verteilung der Isoenzyme LDH-1 bis LDH-5 mit einer zitierbaren Primärquelle belegen, die hier genutzte Übersicht von Maekawa 1995 ist nur als japanischer Volltext verfügbar
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeiten der LDH-Isoenzyme suchen
+  - field: mechanism
+    note: Die Verwendung von LDH in Prognosemodellen hämatologischer und solider Tumoren mit Leitlinienquellen belegen, falls dieser Abschnitt bestehen bleiben soll
+  - field: preanalytics.interferences
+    note: Den Effekt von Kälteexposition und verzögertem Zentrifugieren mit einer Primärquelle belegen

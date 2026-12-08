@@ -1,0 +1,219 @@
+slug: mpv
+name: MPV
+abbreviations:
+  - MPV
+  - MTV
+synonyms:
+  - mittleres Thrombozytenvolumen
+  - mittleres Plättchenvolumen
+  - Thrombozytenvolumen
+  - mean platelet volume
+englishName: Mean platelet volume
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung etwa 120 Minuten nach der Entnahme, weil Thrombozyten in EDTA bis dahin schwellen. Zitratblut ergibt systematisch kleinere Werte
+units:
+  - symbol: fl
+    system: SI
+    factorToBase: 1
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 7
+    high: 11.8
+    unit: fl
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Teilkollektiv eines Herstellers, andere Geräte ergaben 5,8 bis 11,9 und 9,0 bis 12,7 fl
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    low: 7.2
+    high: 10.8
+    unit: fl
+    condition: EDTA-Blut, Messung 120 Minuten nach der Entnahme
+    type: referenz
+    label: Referenzbereich aus einer methodisch standardisierten Serie an 100 gesunden Spendern, in Zitratblut 6,1 bis 9,5 fl
+    evidence: C
+    sourceIds:
+      - lance-2010
+summary: >-
+  Das MPV ist das mittlere Volumen der Thrombozyten und einer der methodisch unzuverlässigsten
+  Parameter des Blutbilds. Es hängt vom Antikoagulans, von der Zeit zwischen Entnahme und Messung
+  und vom Analysatortyp ab, und die Spannweite der publizierten Referenzbereiche ist größer als
+  die meisten berichteten Krankheitseffekte. Interpretierbar ist es nur unter streng
+  standardisierten Bedingungen.
+metaDescription: MPV als mittleres Thrombozytenvolumen, starke Abhängigkeit von EDTA, Messzeitpunkt und Analysator, begrenzte klinische Aussagekraft.
+physiology: >-
+  Das MPV ist der Mittelwert der Thrombozytenvolumina. Junge, gerade aus dem Megakaryozyten
+  abgeschnürte Thrombozyten sind größer und granulareicher als alte. Daraus leitet sich die
+  Grundidee ab, das MPV als Maß der Plättchenneubildung zu lesen, analog zu den Retikulozyten bei
+  der Erythropoese: Ein hohes MPV bei niedriger Zahl spricht für gesteigerten Umsatz mit
+  kompensatorischer Produktion, ein niedriges MPV bei niedriger Zahl für eine Produktionsstörung.
+
+  Diese Idee ist physiologisch plausibel, methodisch aber schwer einzulösen. Thrombozyten
+  verändern ihr Volumen in vitro aktiv. In EDTA schwellen sie über etwa 120 Minuten und erreichen
+  dann ein Plateau, in Zitrat über etwa 60 Minuten und auf einem niedrigeren Niveau. In einer
+  Serie lag das MPV in Zitrat bei 7,0 fl mit einer Standardabweichung von 0,69 und in EDTA bei
+  8,0 fl mit 0,8 (**Lancé 2010**). Die Differenz von einem Femtoliter zwischen zwei
+  Antikoagulanzien übersteigt die Effektgrößen vieler publizierter klinischer Assoziationen.
+mechanism: >-
+  **Standardisierung ist die Voraussetzung, nicht die Feinarbeit.** Die oben genannte Arbeit
+  empfiehlt eine Messung 120 Minuten nach der Venenpunktion in EDTA und gibt dafür einen eigenen
+  Referenzbereich an. Dieselbe Arbeit fand in ihrem Kollektiv von 100 Spendern keine umgekehrte
+  Beziehung zwischen MPV und Thrombozytenzahl, die oft unterstellt wird (**Lancé 2010**).
+
+  **Analysatorabhängigkeit.** In der nationalen Multicenterstudie war das MPV einer der Parameter,
+  für die ein Panel frisch präparierter Vollblutproben eine herstellerabhängige Verschiebung
+  zeigte. Die Autoren mussten deshalb drei getrennte Referenzbereiche ausweisen, die von 5,8 bis
+  11,9 fl, 7,0 bis 11,8 fl und 9,0 bis 12,7 fl reichen (**Ozarda 2017**). Ein MPV von 9 fl liegt
+  damit je nach Gerät in der Mitte des Bereichs oder an seiner Untergrenze.
+
+  **Klinische Assoziationen.** In einer Meta-Analyse von 34 Arbeiten war das MPV bei akutem
+  Schlaganfall erhöht, mit einer standardisierten Mittelwertdifferenz von 0,52, und die
+  Thrombozytenzahl niedriger mit minus 0,30. Bemerkenswert ist die Subgruppenanalyse derselben
+  Arbeit: Der signifikante MPV-Unterschied zeigte sich nur in EDTA-Proben, der signifikante
+  Thrombozytenunterschied nur in Zitratproben. Die Autoren empfehlen ausdrücklich, auf die Zeit
+  zwischen Punktion und Messung, auf das Antikoagulans und auf den Gerätetyp zu achten
+  (**Sadeghi 2020**). Das ist weniger ein Befund über Schlaganfälle als einer über die
+  Messgröße.
+
+  **Diagnostische Kennzahlen.** Für die Neugeborenensepsis liegt eine Meta-Analyse mit einer
+  Sensitivität von 0,675 und einer Spezifität von 0,733 bei einem optimalen Trennwert von 9,28 fl
+  vor (**Milas 2022**). Das ist eine mäßige Trennschärfe bei einem Trennwert, der innerhalb der
+  Gerätedifferenzen liegt.
+
+  **Körperlage.** Vom Liegen zum Stehen stieg das MPV in einer kontrollierten Serie klinisch
+  relevant an (**Lima-Oliveira 2017**).
+halfLife: >-
+  Das MPV hat keine eigene Zeitkonstante im Organismus. Die relevanten Zeitskalen sind die
+  Thrombozytenlebensdauer von etwa 8 bis 10 Tagen für echte Änderungen der Altersverteilung des
+  Pools und die 120 Minuten Schwellzeit in EDTA für den Messwert selbst. Von zwei MPV-Werten
+  verschiedener Labore ist der Unterschied in der Regel methodisch und nicht biologisch.
+highCauses:
+  - text: Gesteigerter Thrombozytenumsatz bei peripherem Verbrauch oder Abbau
+    mechanism: Junge, größere Plättchen dominieren den Pool, analog zur Retikulozytose bei der Erythropoese
+    frequency: gelegentlich
+  - text: Messung in EDTA nach mehr als zwei Stunden Standzeit
+    mechanism: Thrombozyten schwellen in EDTA bis etwa 120 Minuten, eine späte Messung liefert höhere Werte
+    frequency: häufig
+  - text: Analysatorwechsel oder Laborwechsel
+    mechanism: Herstellerabhängige Verschiebung, die publizierten Referenzbereiche unterscheiden sich um mehr als 3 fl
+    frequency: häufig
+  - text: Entnahme im Stehen
+    mechanism: Plasmavolumenverschiebung mit messbarem Effekt auf Thrombozytenzahl und MPV
+    frequency: häufig
+  - text: Myeloproliferative Neoplasien
+    mechanism: Klonale Megakaryopoese mit anisozytären und oft großen Plättchen
+    frequency: selten
+  - text: Angeborene Makrothrombozytopenien
+    mechanism: Strukturdefekte des Zytoskeletts mit konstant großen Plättchen und niedriger Zahl
+    frequency: selten
+lowCauses:
+  - text: Messung in Zitrat statt EDTA
+    mechanism: Thrombozyten in Zitrat sind systematisch kleiner, in einer Serie 7,0 gegenüber 8,0 fl
+    frequency: häufig
+  - text: Produktionsstörung im Knochenmark
+    mechanism: Wenige und kleine Plättchen, weil keine kompensatorische Neubildung läuft
+    frequency: gelegentlich
+  - text: Sehr frühe Messung unmittelbar nach der Entnahme
+    mechanism: Die Schwellung in EDTA ist noch nicht abgeschlossen
+    frequency: gelegentlich
+  - text: Wiskott-Aldrich-Syndrom und verwandte Mikrothrombozytopenien
+    mechanism: Angeborene Zytoskelettdefekte mit kleinen Plättchen
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine Tagesrhythmik. Entscheidend ist die Zeit zwischen Entnahme und Messung, empfohlen werden 120 Minuten in EDTA
+  trainingPause: Keine belastbaren Daten zur Trainingsabhängigkeit. Da Belastung Thrombozyten aus dem Milzpool mobilisiert, ist eine Verschiebung der Altersverteilung plausibel, aber nicht belegt
+  interferences:
+    - Das Antikoagulans verschiebt den Wert um etwa 1 fl, EDTA ergibt größere Werte als Zitrat
+    - Die Standzeit bis zur Messung verschiebt den Wert, Plateau in EDTA nach etwa 120 Minuten
+    - Analysatoren verschiedener Hersteller liefern systematisch verschiedene Werte
+    - Thrombozytenaggregate und Riesenthrombozyten verzerren die Volumenverteilung
+    - Schistozyten und Zellfragmente können in den Thrombozytenkanal einstreuen
+confounders:
+  - Antikoagulans des Röhrchens
+  - Zeit zwischen Entnahme und Messung
+  - Analysatortyp des Labors
+  - Körperlage bei der Entnahme
+  - Begleitende Thrombozytopenie oder Thrombozytose
+pedTrtContext: >-
+  Für das MPV gibt es im Kontext von TRT und PED keine belastbare Datenlage. Die
+  Übersichtsarbeit von Warren und Grossmann hält die Frage nach klinisch relevanten
+  Androgeneffekten auf Thrombozyten ausdrücklich offen (**Warren 2022**). Angesichts der
+  methodischen Streuung des Parameters wäre ein kleiner biologischer Effekt mit
+  Routinemessungen ohnehin nicht nachweisbar. Wer das MPV im Verlauf verfolgt, braucht dasselbe
+  Labor, dasselbe Antikoagulans und eine vergleichbare Standzeit, sonst misst er die Logistik und
+  nicht die Biologie.
+capillary:
+  fingerprick: ungeeignet
+  tasso: ungeeignet
+  note: >-
+    Das MPV setzt eine aktivierungsfreie Probe voraus, und genau das leistet eine Kapillarprobe
+    nicht: Gewebsthromboplastin aus der Stichstelle, lange Füllzeit und Quetschen aktivieren
+    Thrombozyten, die daraufhin ihre Form und ihr Volumen ändern und aggregieren. Für die
+    Thrombozytenzahl war der Variationskoeffizient aufeinanderfolgender Tropfen bis zu 4-fach
+    höher als venös (**Bond 2015**), für das MPV wurde dort nichts berichtet. Da bereits der
+    Wechsel des Antikoagulans den Wert um etwa 1 fl verschiebt (**Lancé 2010**), ist eine
+    Kapillarmessung für diesen Parameter nicht sinnvoll interpretierbar.
+clusterWith:
+  - thrombozyten
+  - leukozyten
+  - haemoglobin
+  - haematokrit
+  - ldh
+  - crp
+figures: []
+tags: []
+pitfalls:
+  - Das MPV ist ohne Angabe von Antikoagulans, Standzeit und Gerät nicht interpretierbar
+  - Zitrat ergibt rund 1 fl kleinere Werte als EDTA
+  - Die publizierten Referenzbereiche verschiedener Geräte reichen von 5,8 bis 12,7 fl, ein Einzelwert sagt ohne Gerätebezug wenig
+  - Die oft unterstellte umgekehrte Beziehung zwischen MPV und Thrombozytenzahl fand sich in einer standardisierten Serie an 100 Gesunden nicht
+  - Berichtete Krankheitsassoziationen sind oft kleiner als die methodische Streuung
+  - Eine Kapillarprobe aktiviert Thrombozyten und macht den Wert unbrauchbar
+evidenceSummary: >-
+  **Grad B** für die Methodenabhängigkeit, und sie ist der wichtigste Befund zu diesem Parameter.
+  Eine standardisierte Serie zeigt den Unterschied zwischen Zitrat und EDTA und den Zeitverlauf
+  der Schwellung, und eine CLSI-konforme Multicenterstudie musste drei herstellerabhängige
+  Referenzbereiche ausweisen.
+
+  **Grad C** für alle klinischen Assoziationen. Die Meta-Analyse zum Schlaganfall findet einen
+  Effekt, der nur in EDTA-Proben signifikant ist, während der Thrombozytenbefund nur in
+  Zitratproben signifikant war. Das Muster spricht dafür, dass ein relevanter Teil der Literatur
+  Methodenunterschiede abbildet. Für die Neugeborenensepsis liegt die Trennschärfe mit einer
+  Sensitivität von 0,675 und einer Spezifität von 0,733 im mäßigen Bereich.
+
+  **Grad C** für die Interpretation als Umsatzmarker. Die Analogie zu den Retikulozyten ist
+  physiologisch plausibel, in einer standardisierten Serie fand sich jedoch keine umgekehrte
+  Beziehung zwischen MPV und Thrombozytenzahl.
+
+  **Grad D** für die Verwendung des MPV als eigenständigen Risiko- oder Verlaufsparameter in der
+  Routinediagnostik ohne strenge Standardisierung.
+evidence: C
+faq:
+  - question: Was bedeutet ein hohes MPV?
+    answer: Zuerst eine methodische Frage. Antikoagulans, Standzeit bis zur Messung und Gerätetyp verschieben den Wert stärker als die meisten berichteten Krankheitseffekte. Biologisch spricht ein hohes MPV bei niedriger Thrombozytenzahl für gesteigerten Umsatz mit kompensatorischer Neubildung.
+  - question: Ist das MPV ein Marker für Thromboserisiko?
+    answer: Nicht belastbar. Die vorliegenden Assoziationen sind klein und teilweise methodisch erklärbar, und es gibt keine Studie, die eine Intervention anhand des MPV geprüft hat.
+  - question: Warum unterscheiden sich meine MPV-Werte zwischen zwei Laboren?
+    answer: Weil die Geräte systematisch verschieden messen. In einer Multicenterstudie reichten die herstellerabhängigen Referenzbereiche von 5,8 bis 12,7 fl. Verläufe gehören deshalb in dasselbe Labor.
+sources:
+  - ozarda-2017
+  - lance-2010
+  - milas-2022
+  - sadeghi-2020
+  - lima-oliveira-2017
+  - warren-2022
+  - bond-2015
+  - lippi-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Aussage, dass junge Thrombozyten größer und granulareicher sind, mit einer Primärquelle belegen
+  - field: halfLife
+    note: Primärquelle für die Thrombozytenlebensdauer von 8 bis 10 Tagen ergänzen
+  - field: preanalytics.trainingPause
+    note: Daten zum Effekt körperlicher Belastung auf das MPV suchen, bisher nur aus der Milzpoolmobilisierung abgeleitet

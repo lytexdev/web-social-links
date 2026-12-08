@@ -1,0 +1,188 @@
+slug: got
+name: GOT (AST)
+abbreviations:
+  - GOT
+  - AST
+  - ASAT
+  - SGOT
+synonyms:
+  - Aspartat-Aminotransferase
+  - Aspartat-Aminotransaminase
+  - Glutamat-Oxalacetat-Transaminase
+  - aspartate aminotransferase
+  - Leberwert
+  - Transaminase
+englishName: Aspartate aminotransferase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, Lithium-Heparin-Plasma ist bei den meisten Systemen zugelassen. Hämolysefrei entnehmen
+conversion: enzyme
+ranges: []
+summary: >-
+  GOT kommt in Leber, Skelettmuskel, Herz und Erythrozyten vor und ist deshalb deutlich weniger leberspezifisch
+  als GPT. Seinen Wert entfaltet es im Verhältnis zu GPT, dem De-Ritis-Quotienten, der hepatozellulären Schaden
+  von alkoholbedingtem Schaden und Zirrhose trennt. Krafttraining, Hämolyse in der Probe und Muskelerkrankungen
+  heben GOT ohne Leberbeteiligung. Ohne CK ist ein erhöhtes GOT bei Sporttreibenden nicht interpretierbar.
+metaDescription: GOT (AST) zwischen Leber und Muskel, De-Ritis-Quotient GOT/GPT, Anstieg nach Krafttraining und durch Hämolyse in der Probe.
+physiology: >-
+  Die Aspartat-Aminotransferase überträgt die Aminogruppe von Aspartat auf 2-Oxoglutarat und bildet Oxalacetat und
+  Glutamat. Sie verbindet Aminosäure- und Energiestoffwechsel und ist Teil des Malat-Aspartat-Shuttles, das
+  Reduktionsäquivalente aus dem Zytosol in die Mitochondrien bringt. Es gibt eine zytosolische und eine
+  mitochondriale Isoform, beide pyridoxalphosphatabhängig, weshalb das IFCC-Referenzverfahren bei 37 Grad
+  Pyridoxalphosphat zusetzt (**Schumann 2002**).
+
+  Gewebeverteilung und Zellort bestimmen die Interpretation. GOT ist in Leber, Herz- und Skelettmuskel, Niere und
+  Erythrozyten aktiv. Ein Serumanstieg sagt also zunächst nur, dass irgendwo Zellen Inhalt verloren haben. Erst
+  der Vergleich mit GPT, CK, GGT und LDH zeigt, woher.
+mechanism: >-
+  **De-Ritis-Quotient.** Der Quotient GOT/GPT ist das eigentliche Werkzeug dieses Markers. Bei Fettleber und
+  Virushepatitis überwiegt GPT, der Quotient liegt unter 1. Bei alkoholbedingtem Schaden und bei Zirrhose
+  verschiebt er sich nach oben. Nyblom verglich drei Gruppen: Bei Alkoholabhängigen im Entzug lag der Quotient in
+  64 Prozent der Fälle bei 1,0 oder darunter und nur ausnahmsweise bei 2 oder darüber, bei alkoholischer Zirrhose
+  dagegen in 69 Prozent bei 2 oder darüber. Ein hoher Quotient zeigt demnach eher fortgeschrittene Lebererkrankung
+  an als den Konsum selbst (**Nyblom 2004**). Auch bei primär biliärer Cholangitis war der Quotient bei Zirrhose
+  signifikant höher und mit Varizen und Aszites assoziiert, prognostisch trug er dort aber nicht (**Nyblom
+  2006**).
+
+  **Muskel.** Nach einer Stunde Krafttraining stiegen GOT, GPT, LDH, CK und Myoglobin bei untrainierten Männern
+  signifikant und blieben mindestens sieben Tage erhöht, GGT, Bilirubin und alkalische Phosphatase nicht
+  (**Pettersson 2008**). Weil GOT im Muskel stärker vertreten ist als GPT, steigt bei Muskelschaden auch der
+  De-Ritis-Quotient. Ein Quotient über 1 nach dem Training ist deshalb kein Alkoholbefund.
+
+  **Hämolyse.** Erythrozyten enthalten GOT. In der Arbeit von Lippi verschob schon eine visuell kaum erkennbare
+  Hämolyse unter 0,6 g/l freiem Hämoglobin GOT klinisch relevant nach oben, und eine verlässliche rechnerische
+  Korrektur war nicht möglich (**Lippi 2006**). Eine isolierte GOT-Erhöhung mit hoher LDH und hohem Kalium ist
+  bis zum Beweis des Gegenteils ein Probenproblem.
+
+  **Prognose in der Bevölkerung.** In der Meta-Analyse von 19 Kohorten mit über 9 Millionen Teilnehmern fand sich
+  für GOT kein belastbarer Zusammenhang mit der Gesamtmortalität, relatives Risiko 1,23 mit einem
+  Konfidenzintervall von 0,80 bis 1,88 (**Kunutsor 2014**).
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für GOT liegt hier nicht vor. Nach einer einzelnen Krafteinheit war GOT nach
+  sieben Tagen noch erhöht und nach 10 bis 12 Tagen wieder im Ausgangsbereich (**Pettersson 2008**). Dieser
+  Verlauf mischt Freisetzung aus geschädigten Fasern und Elimination und ist keine Halbwertszeit im engeren Sinn.
+highCauses:
+  - text: Muskelschaden durch Krafttraining, Wettkampf oder Rhabdomyolyse
+    mechanism: Freisetzung aus Skelettmuskel, begleitet von deutlich höherer CK und Myoglobin, GGT bleibt normal
+    frequency: häufig
+  - text: Hämolyse der Probe
+    mechanism: Austritt von Erythrozyten-GOT in vitro, schon bei kaum sichtbarer Hämolyse klinisch relevant, zusammen mit LDH und Kalium
+    frequency: häufig
+  - text: Fettleber
+    mechanism: Hepatozellulärer Stress, GPT ist meist höher als GOT, bei fortgeschrittener Fibrose kippt das Verhältnis
+    frequency: häufig
+  - text: Alkoholbedingter Leberschaden und Zirrhose
+    mechanism: Der De-Ritis-Quotient steigt mit dem Krankheitsstadium, bei alkoholischer Zirrhose lag er in 69 Prozent der Fälle bei 2 oder darüber
+    frequency: gelegentlich
+  - text: Virushepatitis und medikamentös ausgelöster Leberschaden
+    mechanism: Hepatozellulärer Zelltod, GPT steigt meist mindestens gleich stark
+    frequency: gelegentlich
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: Hepatozellulärer oder cholestatischer Schaden, bei Anwendern mit Training zusätzlich Muskelanteil
+    frequency: gelegentlich
+  - text: Herzmuskelschaden und hämolytische Erkrankungen
+    mechanism: Freisetzung aus Myokard oder zerfallenden Erythrozyten, heute über Troponin und Hämolyseparameter abgeklärt
+    frequency: selten
+lowCauses:
+  - text: Niedrige Werte sind in der Regel kein Befund
+    mechanism: GOT ist ein Schadensmarker ohne untere klinische Grenze
+    frequency: häufig
+  - text: Pyridoxinmangel bei Methoden ohne Pyridoxalphosphat-Zusatz
+    mechanism: Ein Teil des Enzyms liegt als inaktives Apoenzym vor und wird ohne Coenzymzusatz nicht erfasst
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben
+  trainingPause: Nach einer einzigen harten Krafteinheit bleibt GOT mindestens sieben Tage erhöht. Für eine Leberbeurteilung ist eine Woche ohne intensives Training die Mindestforderung, nach ungewohnter exzentrischer Belastung eher länger
+  interferences:
+    - Hämolyse erhöht GOT bereits bei visuell kaum erkennbarer Rötung des Serums
+    - Langes Stehenlassen von Vollblut vor dem Zentrifugieren begünstigt Hämolyse
+    - Methoden ohne Pyridoxalphosphat-Zusatz messen bei Vitamin-B6-Mangel zu niedrig
+    - Nur auf das IFCC-Verfahren bei 37 Grad kalibrierte Methoden sind vergleichbar
+confounders:
+  - Krafttraining, Ausdauerwettkampf oder Muskelverletzung in den letzten sieben bis zehn Tagen
+  - Hämolyse der Probe
+  - Alkoholkonsum
+  - Muskelmasse und Trainingsstatus
+  - Orale Androgene und andere hepatotoxische Substanzen
+pedTrtContext: >-
+  Bei Trainierenden ist GOT der unzuverlässigste der Leberwerte, weil es den größten Muskelanteil trägt. Bodybuilder
+  mit und ohne Androgene hatten erhöhte CK, GOT und GPT bei normaler GGT, eine Korrelation zwischen Transaminasen
+  und GGT fand sich nur bei Hepatitispatienten (**Dickerman 1999**). Ein erhöhter De-Ritis-Quotient ist in diesem
+  Kontext meist Muskelsignal. Eine echte Leberbelastung durch orale 17-alpha-alkylierte Substanzen zeigt sich
+  zuverlässiger an [GLDH](/guides/blutwerte/gldh), [GGT](/guides/blutwerte/ggt),
+  [Bilirubin](/guides/blutwerte/bilirubin) und dem Verhältnis von [GPT](/guides/blutwerte/gpt) zur
+  [alkalischen Phosphatase](/guides/blutwerte/alkalische-phosphatase).
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Für GOT aus Kapillarblut liegt mir keine Validierungsstudie gegen venöses Serum vor. Die Einstufung als
+    eingeschränkt beruht auf dem Mechanismus: Fingerbeerenentnahme mit Quetschen begünstigt Hämolyse, und GOT
+    gehört zu den Analyten, die schon bei kaum sichtbarer Hämolyse klinisch relevant steigen (**Lippi 2006**). Für
+    Tasso-Geräte fehlen Daten.
+clusterWith:
+  - gpt
+  - ggt
+  - gldh
+  - ldh
+  - creatinkinase
+  - bilirubin
+  - alkalische-phosphatase
+  - kalium
+calculators:
+  - de-ritis
+figures:
+  - leberzonierung
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - GOT ist nicht leberspezifisch, ohne CK ist ein erhöhter Wert bei Sporttreibenden nicht interpretierbar
+  - Ein De-Ritis-Quotient über 1 nach dem Training ist Muskelsignal und kein Hinweis auf Alkohol
+  - Isoliert erhöhtes GOT mit hoher LDH und hohem Kalium spricht für Hämolyse der Probe
+  - Ein hoher De-Ritis-Quotient zeigt eher fortgeschrittene Lebererkrankung als aktuellen Alkoholkonsum an
+  - Werte in U/l und µkat/l unterscheiden sich um den Faktor 60
+evidenceSummary: >-
+  **Grad A** für die fehlende Leberspezifität und die Notwendigkeit, GOT gemeinsam mit GPT zu lesen. Das ist
+  Leitlinienaussage der ACG und der AACC.
+
+  **Grad B** für den De-Ritis-Quotienten als Hinweis auf alkoholbedingten Schaden und Zirrhose. Die Daten stammen
+  aus retrospektiven Krankenhauskollektiven, die Trennung ist deutlich, aber der Quotient sinkt nach Aufnahme
+  wieder und ist bei Trainierenden durch Muskel verzerrt.
+
+  **Grad B** für den Belastungseffekt aus einer kontrollierten Studie an 15 Männern, bestätigt in der Richtung
+  durch eine Fall-Kontroll-Studie an Bodybuildern.
+
+  **Grad A** für die Hämolyseinterferenz, experimentell an seriellen Verdünnungen gezeigt.
+
+  Für einen Zusammenhang mit der Gesamtmortalität fehlt belastbare Evidenz, die Meta-Analyse von Kunutsor findet
+  keinen signifikanten Effekt.
+evidence: B
+faq:
+  - question: Was bedeutet ein GOT höher als GPT?
+    answer: Ein De-Ritis-Quotient über 1 passt zu alkoholbedingtem Schaden, fortgeschrittener Fibrose oder Zirrhose, aber ebenso zu Muskelschaden nach Training und zu Hämolyse der Probe. Erst CK, GGT und LDH trennen diese Ursachen.
+  - question: Warum ist mein GOT nach dem Training erhöht?
+    answer: GOT kommt reichlich im Skelettmuskel vor. Nach einer Stunde Krafttraining blieb es bei untrainierten Männern mindestens sieben Tage erhöht, zusammen mit CK und Myoglobin.
+  - question: Kann eine schlechte Blutabnahme GOT erhöhen?
+    answer: Ja. Erythrozyten enthalten GOT, und schon eine visuell kaum erkennbare Hämolyse verschiebt den Wert klinisch relevant nach oben. LDH und Kalium steigen dann mit.
+sources:
+  - kwo-2017
+  - dufour-2000-performance
+  - nyblom-2004
+  - nyblom-2006
+  - pettersson-2008
+  - dickerman-1999
+  - lippi-2006
+  - kunutsor-2014
+  - schumann-2002-ast
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Laborreferenzintervall für GOT nach Geschlecht aus einer zitierbaren Primärquelle ergänzen, etwa den NORIP-Intervallen von Rustad 2004 im Volltext
+  - field: physiology
+    note: Anteil der mitochondrialen Isoform und die relative Gewebeaktivität mit einer Primärquelle belegen
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit von GOT suchen, die AACC-Leitlinie von Dufour 2000 nennt sie vermutlich im Volltext
+  - field: capillary
+    note: Validierungsstudie für GOT aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

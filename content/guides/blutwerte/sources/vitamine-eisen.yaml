@@ -1,0 +1,193 @@
+- id: holick-2011
+  type: Leitlinie
+  citation: Holick MF, Binkley NC, Bischoff-Ferrari HA, et al. Evaluation, treatment, and prevention of vitamin D deficiency. an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96(7):1911-1930
+  doi: 10.1210/jc.2011-0385
+  pmid: '21646368'
+- id: charoenngam-2019
+  type: Review
+  citation: Charoenngam N, Shirvani A, Holick MF. Vitamin D for skeletal and non-skeletal health. what we should know. J Clin Orthop Trauma 2019;10(6):1082-1093
+  doi: 10.1016/j.jcot.2019.07.004
+  pmid: '31708633'
+- id: ross-2011
+  type: Leitlinie
+  citation: Ross AC, Manson JE, Abrams SA, et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine. what clinicians need to know. J Clin Endocrinol Metab 2011;96(1):53-58
+  doi: 10.1210/jc.2010-2704
+  pmid: '21118827'
+- id: rosen-2012
+  type: Review
+  citation: Rosen CJ, Abrams SA, Aloia JF, et al. IOM committee members respond to Endocrine Society vitamin D guideline. J Clin Endocrinol Metab 2012;97(4):1146-1152
+  doi: 10.1210/jc.2011-2218
+  pmid: '22442278'
+- id: demay-2024
+  type: Leitlinie
+  citation: Demay MB, Pittas AG, Bikle DD, et al. Vitamin D for the Prevention of Disease. An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2024;109(8):1907-1947
+  doi: 10.1210/clinem/dgae290
+  pmid: '38828931'
+- id: manson-2019
+  type: RCT
+  citation: Manson JE, Cook NR, Lee IM, et al. Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease. N Engl J Med 2019;380(1):33-44
+  doi: 10.1056/NEJMoa1809944
+  pmid: '30415629'
+- id: leboff-2022
+  type: RCT
+  citation: LeBoff MS, Chou SH, Ratliff KA, et al. Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults. N Engl J Med 2022;387(4):299-309
+  doi: 10.1056/NEJMoa2202106
+  pmid: '35939577'
+- id: neale-2022
+  type: RCT
+  citation: Neale RE, Baxter C, Romero BD, et al. The D-Health Trial. a randomised controlled trial of the effect of vitamin D on mortality. Lancet Diabetes Endocrinol 2022;10(2):120-128
+  doi: 10.1016/S2213-8587(21)00345-4
+  pmid: '35026158'
+- id: bouillon-2019
+  type: Review
+  citation: Bouillon R, Marcocci C, Carmeliet G, et al. Skeletal and Extraskeletal Actions of Vitamin D. Current Evidence and Outstanding Questions. Endocr Rev 2019;40(4):1109-1151
+  doi: 10.1210/er.2018-00126
+  pmid: '30321335'
+- id: jones-2008
+  type: Review
+  citation: Jones G. Pharmacokinetics of vitamin D toxicity. Am J Clin Nutr 2008;88(2):582S-586S
+  doi: 10.1093/ajcn/88.2.582S
+  pmid: '18689406'
+- id: powe-2013
+  type: Kohorte
+  citation: Powe CE, Evans MK, Wenger J, et al. Vitamin D-binding protein and vitamin D status of black Americans and white Americans. N Engl J Med 2013;369(21):1991-2000
+  doi: 10.1056/NEJMoa1306357
+  pmid: '24256378'
+- id: sempos-2017
+  type: Referenzdaten
+  citation: Sempos CT, Betz JM, Camara JE, et al. General Steps to Standardize the Laboratory Measurement of Serum Total 25-Hydroxyvitamin D. J AOAC Int 2017;100(5):1230-1233
+  doi: 10.5740/jaoacint.17-0259
+  pmid: '28766476'
+- id: aroda-2016
+  type: RCT
+  citation: Aroda VR, Edelstein SL, Goldberg RB, et al. Long-term Metformin Use and Vitamin B12 Deficiency in the Diabetes Prevention Program Outcomes Study. J Clin Endocrinol Metab 2016;101(4):1754-1761
+  doi: 10.1210/jc.2015-3754
+  pmid: '26900641'
+- id: lam-2013
+  type: Kohorte
+  citation: Lam JR, Schneider JL, Zhao W, Corley DA. Proton pump inhibitor and histamine 2 receptor antagonist use and vitamin B12 deficiency. JAMA 2013;310(22):2435-2442
+  doi: 10.1001/jama.2013.280490
+  pmid: '24327038'
+- id: green-2017
+  type: Review
+  citation: Green R, Allen LH, Bjørke-Monsen AL, et al. Vitamin B12 deficiency. Nat Rev Dis Primers 2017;3:17040
+  doi: 10.1038/nrdp.2017.40
+  pmid: '28660890'
+- id: fedosov-2015
+  type: Referenzdaten
+  citation: Fedosov SN, Brito A, Miller JW, Green R, Allen LH. Combined indicator of vitamin B12 status. modification for missing biomarkers and folate status and recommendations for revised cut-points. Clin Chem Lab Med 2015;53(8):1215-1225
+  doi: 10.1515/cclm-2014-0818
+  pmid: '25720072'
+- id: hannibal-2016
+  type: Review
+  citation: Hannibal L, Lysne V, Bjørke-Monsen AL, et al. Biomarkers and Algorithms for the Diagnosis of Vitamin B12 Deficiency. Front Mol Biosci 2016;3:27
+  doi: 10.3389/fmolb.2016.00027
+  pmid: '27446930'
+- id: heil-2012
+  type: Referenzdaten
+  citation: Heil SG, de Jonge R, de Rotte MC, et al. Screening for metabolic vitamin B12 deficiency by holotranscobalamin in patients suspected of vitamin B12 deficiency. a multicentre study. Ann Clin Biochem 2012;49(Pt 2):184-189
+  doi: 10.1258/acb.2011.011039
+  pmid: '22302152'
+- id: naik-2018
+  type: Referenzdaten
+  citation: Naik S, Mahalle N, Bhide V. Identification of vitamin B12 deficiency in vegetarian Indians. Br J Nutr 2018;119(6):629-635
+  doi: 10.1017/S0007114518000090
+  pmid: '29446340'
+- id: cordero-2015
+  type: Leitlinie
+  citation: Cordero AM, Crider KS, Rogers LM, Cannon MJ, Berry RJ. Optimal serum and red blood cell folate concentrations in women of reproductive age for prevention of neural tube defects. World Health Organization guidelines. MMWR Morb Mortal Wkly Rep 2015;64(15):421-423
+  pmid: '25905896'
+- id: bailey-2015
+  type: Review
+  citation: Bailey LB, Stover PJ, McNulty H, et al. Biomarkers of Nutrition for Development, Folate Review. J Nutr 2015;145(7):1636S-1680S
+  doi: 10.3945/jn.114.206599
+  pmid: '26451605'
+- id: ueland-2015
+  type: Review
+  citation: Ueland PM, Ulvik A, Rios-Avila L, Midttun Ø, Gregory JF. Direct and Functional Biomarkers of Vitamin B6 Status. Annu Rev Nutr 2015;35:33-70
+  doi: 10.1146/annurev-nutr-071714-034330
+  pmid: '25974692'
+- id: morris-2010
+  type: Kohorte
+  citation: Morris MS, Sakakeeny L, Jacques PF, Picciano MF, Selhub J. Vitamin B-6 intake is inversely related to, and the requirement is affected by, inflammation status. J Nutr 2010;140(1):103-110
+  doi: 10.3945/jn.109.114397
+  pmid: '19906811'
+- id: muhamad-2023
+  type: Review
+  citation: Muhamad R, Akrivaki A, Papagiannopoulou G, Zavridis P, Zis P. The Role of Vitamin B6 in Peripheral Neuropathy. A Systematic Review. Nutrients 2023;15(13):2823
+  doi: 10.3390/nu15132823
+  pmid: '37447150'
+- id: hadtstein-2021
+  type: Mechanistisch
+  citation: Hadtstein F, Vrolijk M. Vitamin B-6-Induced Neuropathy. Exploring the Mechanisms of Pyridoxine Toxicity. Adv Nutr 2021;12(5):1911-1929
+  doi: 10.1093/advances/nmab033
+  pmid: '33912895'
+- id: bossard-2022
+  type: Referenzdaten
+  citation: Bossard V, Bourmeyster N, Pasini S, et al. Problematic rise of vitamin B6 supplementation overuse and potential risk to bariatric surgery patients. Nutrition 2022;102:111738
+  doi: 10.1016/j.nut.2022.111738
+  pmid: '35810581'
+- id: homocysteine-studies-2002
+  type: Meta-Analyse
+  citation: Homocysteine Studies Collaboration. Homocysteine and risk of ischemic heart disease and stroke. a meta-analysis. JAMA 2002;288(16):2015-2022
+  doi: 10.1001/jama.288.16.2015
+  pmid: '12387654'
+- id: holmes-2011
+  type: Meta-Analyse
+  citation: Holmes MV, Newcombe P, Hubacek JA, et al. Effect modification by population dietary folate on the association between MTHFR genotype, homocysteine, and stroke risk. a meta-analysis of genetic studies and randomised trials. Lancet 2011;378(9791):584-594
+  doi: 10.1016/S0140-6736(11)60872-6
+  pmid: '21803414'
+- id: clarke-2010
+  type: Meta-Analyse
+  citation: Clarke R, Halsey J, Lewington S, et al. Effects of lowering homocysteine levels with B vitamins on cardiovascular disease, cancer, and cause-specific mortality. Meta-analysis of 8 randomized trials involving 37 485 individuals. Arch Intern Med 2010;170(18):1622-1631
+  doi: 10.1001/archinternmed.2010.348
+  pmid: '20937919'
+- id: refsum-2004
+  type: Review
+  citation: Refsum H, Smith AD, Ueland PM, et al. Facts and recommendations about total homocysteine determinations. an expert opinion. Clin Chem 2004;50(1):3-32
+  doi: 10.1373/clinchem.2003.021634
+  pmid: '14709635'
+- id: smith-2010
+  type: RCT
+  citation: Smith AD, Smith SM, de Jager CA, et al. Homocysteine-lowering by B vitamins slows the rate of accelerated brain atrophy in mild cognitive impairment. a randomized controlled trial. PLoS One 2010;5(9):e12244
+  doi: 10.1371/journal.pone.0012244
+  pmid: '20838622'
+- id: hansen-2025
+  type: Review
+  citation: Hansen KIT, Grønlund EW, Kondziella D. Acute non-alcoholic nutritional neuropathies in high-income countries. a systematic review. Dan Med J 2025;72(11)
+  doi: 10.61409/A05250359
+  pmid: '41133339'
+- id: pratt-2017
+  type: RCT
+  citation: Pratt RD, Swinkels DW, Ikizler TA, Gupta A. Pharmacokinetics of Ferric Pyrophosphate Citrate, a Novel Iron Salt, Administered Intravenously to Healthy Volunteers. J Clin Pharmacol 2017;57(3):312-320
+  doi: 10.1002/jcph.819
+  pmid: '27557937'
+- id: kroot-2009
+  type: Referenzdaten
+  citation: Kroot JJ, Hendriks JC, Laarakkers CM, et al. (Pre)analytical imprecision, between-subject variability, and daily variations in serum and urine hepcidin. implications for clinical studies. Anal Biochem 2009;389(2):124-129
+  doi: 10.1016/j.ab.2009.03.039
+  pmid: '19341701'
+- id: moretti-2015
+  type: RCT
+  citation: Moretti D, Goede JS, Zeder C, et al. Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women. Blood 2015;126(17):1981-1989
+  doi: 10.1182/blood-2015-05-642223
+  pmid: '26289639'
+- id: stoffel-2017
+  type: RCT
+  citation: Stoffel NU, Cercamondi CI, Brittenham G, et al. Iron absorption from oral iron supplements given on consecutive versus alternate days and as single morning doses versus twice-daily split dosing in iron-depleted women. two open-label, randomised controlled trials. Lancet Haematol 2017;4(11):e524-e533
+  doi: 10.1016/S2352-3026(17)30182-5
+  pmid: '29032957'
+- id: camaschella-2015
+  type: Review
+  citation: Camaschella C. Iron-deficiency anemia. N Engl J Med 2015;372(19):1832-1843
+  doi: 10.1056/NEJMra1401038
+  pmid: '25946282'
+- id: weiss-2005
+  type: Review
+  citation: Weiss G, Goodnough LT. Anemia of chronic disease. N Engl J Med 2005;352(10):1011-1023
+  doi: 10.1056/NEJMra041809
+  pmid: '15758012'
+- id: tsung-1975
+  type: Referenzdaten
+  citation: Tsung SH, Rosenthal WA, Milewski KA. Immunological measurement of transferrin compared with chemical measurement of total iron-binding capacity. Clin Chem 1975;21(8):1063-1066
+  pmid: '1137910'

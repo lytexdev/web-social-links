@@ -1,0 +1,206 @@
+slug: basophile
+name: Basophile Granulozyten
+abbreviations:
+  - BASO
+  - BA
+synonyms:
+  - Basophile
+  - basophile Zellen
+  - absolute Basophilenzahl
+  - basophils
+  - absolute basophil count
+englishName: Basophils
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: cellsGiga
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 0.01
+    high: 0.09
+    unit: 10^9/l
+    condition: Messung auf Beckman-Coulter-Analysatoren
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, auf Sysmex-Geräten 0,01 bis 0,07 und auf Abbott-Geräten 0,01 bis 0,13 x 10^9/l
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+summary: >-
+  Basophile sind die kleinste Leukozytenpopulation und liegen mit rund 0,5 Prozent der Leukozyten
+  an der Nachweisgrenze der Automaten. Die Referenzbereiche unterscheiden sich zwischen
+  Analysatoren um mehr als das Doppelte, weshalb Einzelwerte kaum interpretierbar sind.
+  Diagnostisch relevant ist vor allem eine anhaltende Basophilie als Hinweis auf eine
+  myeloproliferative Neoplasie.
+metaDescription: Basophile Granulozyten im Blutbild, analysatorabhängige Referenzbereiche, Basophilie bei myeloproliferativen Erkrankungen.
+physiology: >-
+  Basophile wurden 1879 von Paul Ehrlich beschrieben und stellen die seltenste
+  Granulozytenpopulation der Säugetiere dar. Ihre Seltenheit und ihre phänotypische Ähnlichkeit
+  zu Mastzellen haben dazu geführt, dass sie lange klinisch und experimentell übersehen wurden
+  (**Siracusa 2013**).
+
+  Sie entstehen im Knochenmark aus myeloischen Vorläufern, tragen den hochaffinen
+  IgE-Rezeptor FcεRI und setzen bei Aktivierung Histamin, Leukotrien C4 und Zytokine frei. Anders
+  als Mastzellen zirkulieren sie im Blut und wandern erst bei Bedarf ins Gewebe. Neuere
+  genetische Arbeiten zeigen, dass sie in lymphatisches Gewebe einwandern und dort unter
+  bestimmten Umständen mit anderen Immunzellen kooperieren, um Typ-2-Zytokinantworten zu
+  optimieren, also eine eigene und nicht redundante Funktion haben (**Siracusa 2013**).
+
+  Für die Laborinterpretation folgt daraus wenig. Die funktionelle Bedeutung der Basophilen liegt
+  im Gewebe und in ihrer Aktivierbarkeit, nicht in ihrer Blutkonzentration. Letztere ist bei
+  allergischen Erkrankungen typischerweise normal.
+mechanism: >-
+  **Methodische Grenze.** Mit einem Median um 0,03 bis 0,06 x 10^9/l liegt die Basophilenzahl
+  so niedrig, dass einzelne Zellen im Zählvolumen den Wert bestimmen. In der nationalen
+  Multicenterstudie zeigte ein Panel frisch präparierter Vollblutproben eine
+  herstellerabhängige Verschiebung, weshalb getrennte Referenzbereiche für drei Gerätefamilien
+  ausgewiesen wurden, nämlich 0,01 bis 0,07, 0,01 bis 0,09 und 0,01 bis 0,13 x 10^9/l
+  (**Ozarda 2017**). Die obere Grenze unterscheidet sich damit um fast das Doppelte, je nachdem
+  welches Gerät gemessen hat.
+
+  **Basophilie als hämatologisches Signal.** Die praktisch wichtigste Konstellation ist eine
+  anhaltende Basophilie zusammen mit Leukozytose und unreifen myeloischen Vorstufen, die an eine
+  chronische myeloische Leukämie oder eine andere myeloproliferative Neoplasie denken lässt. Hier
+  ist die Blutzahl tatsächlich informativ, weil der Anstieg klonal bedingt ist und nicht
+  reaktiv.
+
+  **Körperlage.** In der kontrollierten Lagewechselserie gehörten die Basophilen zu den
+  Parametern, die vom Liegen zum Stehen klinisch relevant anstiegen (**Lima-Oliveira 2017**). Bei
+  einer Population, deren gesamter Referenzbereich wenige Hundertstel umfasst, ist das ein
+  erheblicher relativer Effekt.
+
+  **Allergie.** Eine akute allergische Reaktion senkt die Blutzahl eher, weil Zellen aktiviert
+  werden und ins Gewebe wandern. Für die Diagnostik IgE-vermittelter Reaktionen wird nicht die
+  Zahl, sondern die Aktivierbarkeit im Basophilenaktivierungstest genutzt, also ein funktioneller
+  Test und kein Blutbildparameter.
+halfLife: >-
+  Eine belastbare Angabe zur Lebensdauer und Verweildauer der Basophilen im Blut liegt mir nicht
+  vor. Praktisch relevant ist, dass der Parameter so niedrig und so methodenabhängig ist, dass
+  Veränderungen zwischen zwei Messungen in der Regel keine biologische Information tragen, solange
+  sie innerhalb des Referenzbereichs liegen.
+highCauses:
+  - text: Chronische myeloische Leukämie und andere myeloproliferative Neoplasien
+    mechanism: Klonale Granulopoese mit Basophilenbeteiligung, typisch zusammen mit Leukozytose und unreifen Vorstufen
+    frequency: selten
+  - text: Entnahme im Stehen
+    mechanism: Plasmavolumenverschiebung mit messbarem Effekt auch auf die Basophilen
+    frequency: häufig
+  - text: Hypothyreose
+    mechanism: Assoziation in der Literatur beschrieben, Mechanismus nicht geklärt
+    frequency: gelegentlich
+  - text: Chronisch entzündliche und allergische Erkrankungen
+    mechanism: Zytokingetriebene Basophilopoese, der Anstieg ist meist gering und unspezifisch
+    frequency: gelegentlich
+  - text: Analysatorwechsel
+    mechanism: Herstellerabhängige Verschiebung, die obere Referenzgrenze unterscheidet sich zwischen Geräten um fast das Doppelte
+    frequency: häufig
+lowCauses:
+  - text: Akute allergische Reaktion
+    mechanism: Aktivierung und Auswanderung ins Gewebe, die Blutzahl fällt vorübergehend
+    frequency: gelegentlich
+  - text: Glukokortikoide
+    mechanism: Wie bei den Eosinophilen ein rascher Abfall, hier nicht mit einer Primärquelle belegt
+    frequency: häufig
+  - text: Akuter Stress und Infektion
+    mechanism: Endogener Glukokortikoideffekt
+    frequency: häufig
+  - text: Zählstatistik an der Nachweisgrenze
+    mechanism: Bei einem Referenzbereich von wenigen Hundertstel ist ein Wert von Null kein Befund
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine belastbaren Daten zu einer Tagesrhythmik. Wichtiger sind Körperlage und Gerätetyp
+  trainingPause: Keine spezifischen Daten. Da Belastung endogenes Kortisol erhöht, ist ein vorübergehender Abfall plausibel, aber nicht belegt
+  interferences:
+    - Die Zählung liegt an der Nachweisgrenze, einzelne Zellen im Messvolumen bestimmen das Ergebnis
+    - Analysatoren verschiedener Hersteller liefern systematisch verschiedene Werte
+    - Lange Standzeit der Probe verschlechtert die automatisierte Differenzierung
+    - Prozentangaben ohne Gesamtleukozytenzahl sind nicht interpretierbar
+confounders:
+  - Analysatortyp des Labors
+  - Körperlage bei der Entnahme
+  - Glukokortikoide
+  - Akuter Infekt
+  - Standzeit der Probe
+pedTrtContext: >-
+  Für Androgene ist kein Effekt auf die Basophilen belegt, und bei einem Parameter, dessen
+  methodische Streuung größer ist als jeder plausible biologische Effekt, wäre er mit
+  Routinemessungen auch nicht nachweisbar. Die aktuelle Übersichtsarbeit hält Androgenwirkungen
+  auf weiße Blutzellen generell für ungeklärt (**Warren 2022**). Im Monitoring ist die
+  Basophilenzahl nur dann von Interesse, wenn sie zusammen mit Leukozytose und unreifen Vorstufen
+  erhöht ist, weil dann eine myeloproliferative Erkrankung geprüft werden muss, bevor ein hoher
+  [Hämatokrit](/guides/blutwerte/haematokrit) dem Androgen zugeschrieben wird.
+capillary:
+  fingerprick: ungeeignet
+  tasso: ungeeignet
+  note: >-
+    Bei einer Population, deren Referenzbereich wenige Hundertstel umfasst und die schon venös
+    herstellerabhängig um fast das Doppelte differiert (**Ozarda 2017**), ist eine Kapillarmessung
+    nicht sinnvoll interpretierbar. In der Untersuchung aufeinanderfolgender Tropfen eines
+    Fingerstichs wurde nur ein dreiteiliges Differentialblutbild ausgewertet, Basophile also nicht
+    eigenständig berichtet (**Bond 2015**). Der Parameter ist in dieser Matrix kein tragfähiger
+    Befund.
+clusterWith:
+  - leukozyten
+  - neutrophile
+  - lymphozyten
+  - monozyten
+  - eosinophile
+  - thrombozyten
+  - tsh
+figures: []
+tags: []
+pitfalls:
+  - Ein Basophilenwert von Null ist kein Befund, sondern Zählstatistik
+  - Die Referenzbereiche unterscheiden sich zwischen Analysatoren um fast das Doppelte
+  - Für allergische Fragen ist nicht die Zahl, sondern die Aktivierbarkeit im Funktionstest relevant
+  - Diagnostisch bedeutsam ist eine anhaltende Basophilie zusammen mit Leukozytose und unreifen Vorstufen
+  - Prozentangaben ohne Gesamtleukozytenzahl sind irreführend
+  - Ein Wert aus einer Entnahme im Stehen liegt relativ deutlich höher
+evidenceSummary: >-
+  **Grad B** für die Referenzintervalle und ihre Analysatorabhängigkeit. Die
+  Multicenterstudie musste für Basophile drei getrennte, herstellerspezifische Bereiche
+  ausweisen, nachdem ein Panel frischer Vollblutproben eine gerätebedingte Verschiebung gezeigt
+  hatte. Das ist der belastbarste Befund zu diesem Parameter.
+
+  **Grad B** für die eigenständige, nicht redundante Funktion der Basophilen in
+  Typ-2-Immunantworten, zusammengefasst in einer Übersichtsarbeit, die sich auf genetische
+  Modelle und Humandaten stützt und bestehende Kontroversen ausdrücklich benennt.
+
+  **Grad B** für die Lageabhängigkeit, belegt in einer kontrollierten Serie an 19 Probanden.
+
+  **Grad C** für die Basophilie als Hinweis auf myeloproliferative Neoplasien. Der Zusammenhang
+  ist hämatologisches Standardwissen, in dieser Datei aber nicht mit einer Primärquelle
+  quantifiziert.
+
+  **Grad C** für die Assoziation mit Hypothyreose und für den Abfall unter Glukokortikoiden, die
+  hier nicht belegt sind.
+
+  **Grad D** für jede Verwendung der Basophilenzahl als eigenständigen Marker für allergische
+  Aktivität oder als Verlaufsparameter in der Routine.
+evidence: C
+faq:
+  - question: Ich habe null Basophile, ist das schlimm?
+    answer: Nein. Der gesamte Referenzbereich umfasst wenige Hundertstel, und ein Wert von Null ist eine Folge der Zählstatistik und kein Befund.
+  - question: Zeigen Basophile eine Allergie an?
+    answer: Nicht über die Zahl. Bei akuter allergischer Reaktion fällt sie eher, weil Zellen aktiviert werden und ins Gewebe wandern. Für IgE-vermittelte Fragen wird die Aktivierbarkeit in einem Funktionstest gemessen.
+  - question: Wann sind Basophile relevant?
+    answer: Wenn sie anhaltend erhöht sind, zusammen mit Leukozytose und unreifen myeloischen Vorstufen. Diese Konstellation lenkt auf eine chronische myeloische Leukämie oder eine andere myeloproliferative Neoplasie.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - siracusa-2013
+  - lima-oliveira-2017
+  - warren-2022
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: highCauses
+    note: Häufigkeit und Höhe der Basophilie bei chronischer myeloischer Leukämie mit einer Primärquelle belegen
+  - field: highCauses
+    note: Assoziation zwischen Hypothyreose und Basophilie mit einer Primärquelle belegen oder streichen
+  - field: lowCauses
+    note: Abfall der Basophilen unter Glukokortikoiden mit einer Primärquelle belegen
+  - field: halfLife
+    note: Lebensdauer und Verweildauer der Basophilen im Blut mit einer Primärquelle belegen

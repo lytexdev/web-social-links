@@ -1,0 +1,159 @@
+slug: nuechtern-insulin
+name: Nüchtern-Insulin
+abbreviations:
+  - FI
+  - FINS
+synonyms:
+  - Nüchterninsulin
+  - Insulin nüchtern
+  - basales Insulin
+  - Insulinresistenz Blutwert
+  - fasting insulin
+englishName: Fasting insulin
+category: glukose
+matrix: Serum
+tube: Serum, Hämolyse vermeiden, Probe zügig zentrifugieren und kühlen
+conversion: insulin
+ranges:
+  - sex: all
+    low: 12
+    unit: µU/ml
+    type: risiko
+    label: 75. Perzentile in einer spanischen Stichprobe ohne Glukosestörung, dort als Grenze für Insulinresistenz verwendet, assay- und populationsabhängig
+    evidence: C
+    sourceIds:
+      - ascaso-2003
+summary: >-
+  Nüchtern-Insulin zeigt, wie viel Insulin nötig ist, um die nächtliche Glukoseabgabe der Leber zu bremsen. Bei
+  beginnender Insulinresistenz steigt es oft Jahre bevor die Nüchtern-Glukose auffällig wird. Der Wert ist aber stark
+  assayabhängig, und es gibt keinen allgemein gültigen Grenzwert. Sinnvoll ist er vor allem zusammen mit der
+  Nüchtern-Glukose als [HOMA-Index](/guides/blutwerte/homa-index) und im Verlauf im gleichen Labor.
+metaDescription: Nüchtern-Insulin als früher Marker der Insulinresistenz, fehlende universelle Grenzwerte, Assayunterschiede, HOMA und Präanalytik.
+physiology: >-
+  Im Fastenzustand reguliert ein niedriger, pulsatiler Insulinspiegel die hepatische Glukoseproduktion und die Lipolyse.
+  Bei hepatischer und muskulärer Insulinresistenz braucht es mehr Insulin für dieselbe Hemmung, die Betazelle
+  kompensiert, und die Glukose bleibt zunächst normal. Erst wenn die Kompensation nachlässt, steigt die
+  Nüchtern-Glukose. Das ist der Grund, warum Nüchtern-Insulin früher reagiert als Glukose und HbA1c.
+
+  Peripheres Insulin ist dabei nur der Teil, den die Leber beim ersten Durchgang nicht aufgenommen hat, nach Jones und
+  Hattersley rund die Hälfte in wechselndem Ausmaß. Eine verminderte hepatische Clearance hebt den peripheren Spiegel
+  ohne Mehrsekretion.
+mechanism: >-
+  **Kein universeller Grenzwert.** Ascaso nutzte in einer kleinen spanischen Stichprobe die 75. Perzentile von 12 mU/l
+  als Grenze für Insulinresistenz. Solche Grenzen sind Perzentile einer bestimmten Population mit einem bestimmten
+  Assay. Weil kommerzielle Assays sich um den Faktor zwei unterscheiden (**Manley 2007**), lässt sich kein Wert aus
+  einer Studie direkt auf das eigene Labor übertragen.
+
+  **Gegen den Goldstandard.** Insulinresistenz wird im Labor indirekt geschätzt. Der hyperinsulinämische
+  euglykämische Clamp ist der Referenzstandard. Bonora fand für den HOMA-Index, der Nüchtern-Insulin und
+  Nüchtern-Glukose kombiniert, eine Korrelation von r = -0,82 mit der Clamp-Glukoseaufnahme. Das ist für Gruppen gut,
+  für Einzelpersonen bleibt eine relevante Streuung.
+
+  **Präanalytik.** Hämolyse senkt den Wert (**Garinet 2014**), eine nicht eingehaltene Nüchternphase hebt ihn stark,
+  weil Insulin eine Halbwertszeit von wenigen Minuten hat und unmittelbar auf Nahrung reagiert.
+halfLife: >-
+  3 bis 5 Minuten (**Jones 2013**). Der Nüchternwert ist ein Mittel über pulsatile Sekretion, Einzelwerte schwanken,
+  eine Wiederholung vor einer Bewertung ist sinnvoll.
+highCauses:
+  - text: Insulinresistenz bei viszeraler Adipositas, metabolischem Syndrom, Fettleber
+    mechanism: Kompensatorische Mehrsekretion bei verminderter Insulinwirkung
+    frequency: häufig
+  - text: Polyzystisches Ovarsyndrom
+    mechanism: Insulinresistenz, die über Hyperinsulinämie die ovarielle Androgenproduktion verstärkt
+    frequency: gelegentlich
+  - text: Wachstumshormon, Glukokortikoide
+    mechanism: Insulinantagonismus an Leber und Muskel
+    frequency: gelegentlich
+  - text: Nicht eingehaltene Nüchternphase
+    mechanism: Nahrung stimuliert die Sekretion innerhalb von Minuten
+    frequency: häufig
+  - text: Exogenes Insulin
+    mechanism: Wird vom Assay miterfasst
+    frequency: gelegentlich
+lowCauses:
+  - text: Hohe Insulinsensitivität bei Trainierten und Schlanken
+    mechanism: Geringer Insulinbedarf für die Hemmung der hepatischen Glukoseabgabe
+    frequency: häufig
+  - text: Betazellversagen bei Typ-1- oder fortgeschrittenem Typ-2-Diabetes
+    mechanism: Die Sekretion reicht nicht mehr, die Glukose steigt
+    frequency: gelegentlich
+  - text: Hämolysierte Probe
+    mechanism: Proteolytischer Abbau in der Probe
+    frequency: häufig
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Morgens nach mindestens acht Stunden ohne Kalorienzufuhr, auch keine Milch im Kaffee
+  trainingPause: Am Vortag keine erschöpfende Einheit, am Morgen keine Belastung vor der Entnahme
+  interferences:
+    - Hämolyse senkt den Wert
+    - Biotin kann biotinbasierte Assays stören
+    - Assays verschiedener Hersteller unterscheiden sich bis um den Faktor zwei
+confounders:
+  - Länge der Nüchternphase
+  - Labormethode und Umrechnungsfaktor
+  - Schlafmangel und akuter Stress
+  - Glukokortikoide, Wachstumshormon
+  - Starke Kalorienrestriktion oder Überernährung in den Tagen davor
+pedTrtContext: >-
+  Nüchtern-Insulin ist im Monitoring ein früher Marker für Insulinresistenz, etwa unter Wachstumshormon (**Møller
+  2009**), und reagiert schneller als HbA1c, das unter gesteigerter Erythropoese zusätzlich falsch niedrig sein kann.
+  Unter exogener Insulinzufuhr ist der Wert nicht verwertbar, dann ist [C-Peptid](/guides/blutwerte/c-peptid) der
+  Marker der eigenen Sekretion.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Insulin ist hämolyseempfindlich, und kapillare Entnahmen hämolysieren häufiger. Eine Validierung gegen venöses
+    Serum wurde für diesen Guide nicht ausgewertet.
+clusterWith:
+  - insulin
+  - nuechtern-glukose
+  - homa-index
+  - c-peptid
+  - hba1c
+  - triglyceride
+  - hdl-cholesterin
+  - gpt
+  - shbg
+calculators:
+  - homa
+figures:
+  - glukose-insulin
+tags:
+  - longevity
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Es gibt keinen universellen Grenzwert, Literaturgrenzen gelten nur für Assay und Population der jeweiligen Studie
+  - Ein Kaffee mit Milch reicht, um den Wert zu verfälschen
+  - Hämolyse senkt den Wert
+  - Ein Einzelwert schwankt, vor einer Bewertung wiederholen
+  - Unter Insulinzufuhr ist der Wert nicht interpretierbar
+evidenceSummary: >-
+  **Grad B** dafür, dass Nüchtern-Insulin und daraus abgeleitete Indizes Insulinresistenz auf Gruppenebene gut
+  abbilden (Bonora, Korrelation mit dem Clamp r = -0,82).
+
+  **Grad C** für jeden Grenzwert. Die verbreiteten Zahlen sind Perzentile einzelner Populationen mit einzelnen Assays,
+  ohne Harmonisierung und ohne Outcome-Validierung. Die Assaydifferenz bis zum Faktor zwei macht sie nicht
+  übertragbar.
+evidence: C
+faq:
+  - question: Welcher Nüchtern-Insulinwert ist normal?
+    answer: Es gibt keinen universellen Wert. Laborbereiche gelten für den eigenen Assay. Studiengrenzen wie 12 µU/ml sind Perzentile einzelner Stichproben.
+  - question: Warum Insulin messen, wenn der Zucker normal ist?
+    answer: Weil Insulinresistenz zuerst durch Mehrsekretion kompensiert wird. Die Glukose bleibt normal, während das Insulin bereits steigt.
+  - question: Was ist besser, Insulin allein oder HOMA?
+    answer: HOMA bezieht die Glukose ein und ist besser validiert, übernimmt aber alle Assayprobleme des Insulins.
+sources:
+  - ascaso-2003
+  - manley-2007
+  - bonora-2000
+  - jones-2013
+  - garinet-2014
+  - moller-2009
+  - li-2017
+  - livingstone-2002
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Den Einfluss einer verminderten hepatischen Insulinclearance auf das periphere Nüchtern-Insulin mit einer Primärquelle belegen

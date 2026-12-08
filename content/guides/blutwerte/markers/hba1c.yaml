@@ -1,0 +1,276 @@
+slug: hba1c
+name: HbA1c
+abbreviations:
+  - HbA1c
+  - A1c
+  - A1C
+  - GHb
+synonyms:
+  - Langzeitzucker
+  - Blutzuckergedächtnis
+  - glykiertes Hämoglobin
+  - Glykohämoglobin
+  - Zuckergedächtnis
+  - hemoglobin A1c
+englishName: Glycated haemoglobin A1c
+category: glukose
+matrix: Vollblut
+tube: EDTA-Vollblut, bei manchen Methoden auch Hämolysat aus Lithium-Heparin
+conversion: hba1c
+ranges:
+  - sex: all
+    high: 5.6
+    unit: '%'
+    type: referenz
+    label: Nicht-diabetischer Bereich nach den ADA-Standards
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 5.7
+    high: 6.4
+    unit: '%'
+    type: klinische-schwelle
+    label: Prädiabetes nach den ADA-Standards
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 39
+    high: 47
+    unit: mmol/mol
+    type: klinische-schwelle
+    label: Prädiabetes in IFCC-Einheiten
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 6.5
+    unit: '%'
+    type: klinische-schwelle
+    label: Diabetesdiagnose nach den ADA-Standards, Bestätigung durch eine zweite Messung erforderlich
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 48
+    unit: mmol/mol
+    type: klinische-schwelle
+    label: Diabetesdiagnose in IFCC-Einheiten
+    evidence: A
+    sourceIds:
+      - ada-2026
+summary: >-
+  HbA1c ist der Anteil des Hämoglobins, an dessen Beta-Kette Glukose nichtenzymatisch gebunden hat. Der Wert
+  integriert die Glukoseexposition über die Lebensdauer der zirkulierenden Erythrozyten, hängt damit aber genauso
+  vom Erythrozytenumsatz ab wie vom Blutzucker. Eisenmangel verschiebt ihn nach oben, Hämolyse, Blutverlust,
+  Erythropoetin und fortgeschrittene Nierenerkrankung nach unten. Bei gestörtem Umsatz oder Hämoglobinvarianten
+  ist er als Diagnosekriterium ungeeignet.
+metaDescription: HbA1c hängt von Glukose und Erythrozytenumsatz ab. Schwellen 5,7 und 6,5 Prozent, Störfaktoren, eAG-Umrechnung und Alternativen.
+physiology: >-
+  Glukose bildet mit dem N-terminalen Valin der Beta-Kette des Hämoglobins zunächst ein labiles Aldimin, das sich
+  über eine Amadori-Umlagerung in ein stabiles Ketoamin umwandelt. Diese Reaktion ist nichtenzymatisch und
+  praktisch irreversibel, die Reaktionsgeschwindigkeit ist der Glukosekonzentration proportional. Da der
+  Erythrozyt keinen Kern hat und das gebildete HbA1c nicht abbauen kann, akkumuliert es über die Lebenszeit der
+  Zelle.
+
+  Daraus folgt die doppelte Abhängigkeit des Markers: HbA1c ist ein Produkt aus mittlerer Glukosekonzentration und
+  mittlerem Erythrozytenalter. Jüngere Erythrozytenpopulationen tragen weniger Glykierung, ältere mehr. Die
+  Gewichtung ist nicht gleichmäßig über die Lebensdauer verteilt, die letzten Wochen vor der Messung wiegen
+  schwerer als die ersten. Die Referenzmethode der IFCC quantifiziert das glykierte N-terminale Hexapeptid nach
+  proteolytischem Verdau und gibt das Ergebnis als mmol HbA1c je mol Gesamthämoglobin an, die NGSP-Prozentangabe
+  wird daraus über eine Masterformel abgeleitet und ist keine einfache Multiplikation.
+mechanism: >-
+  Jede Störung des Erythrozytenumsatzes verschiebt HbA1c gegen den tatsächlichen Blutzucker.
+
+  **Falsch hoch** wird der Wert, wenn Erythrozyten länger zirkulieren oder die Population im Mittel älter ist. Das
+  systematische Review von English über die Wirkung von Anämie und Erythrozytenindizes zeigt für Eisenmangel mit
+  und ohne Anämie einen Anstieg des HbA1c ohne begleitenden Anstieg der Glukoseparameter. In der NHANES-Analyse
+  von Kim war Eisenmangel bei Frauen mit einer höheren Wahrscheinlichkeit für HbA1c über 5,5 Prozent verbunden
+  (Odds Ratio 1,39), nicht aber für Werte über 6,5 Prozent. Die Verschiebung findet also im Bereich der
+  Prädiabetesschwelle statt und kann dort eine Fehlklassifikation erzeugen.
+
+  **Falsch niedrig** wird der Wert, wenn Erythrozyten früher ersetzt werden: bei Hämolyse jeder Ursache, nach
+  Blutverlust oder Transfusion, unter Erythropoetin oder Eisentherapie mit Retikulozytose, bei Splenomegalie und
+  in der Schwangerschaft. Bei fortgeschrittener Nierenerkrankung und Dialyse wirken mehrere Mechanismen in die
+  gleiche Richtung, unter anderem verkürzte Erythrozytenlebensdauer und Therapie mit Erythropoese-stimulierenden
+  Substanzen. Die ADA-Standards nennen Anämie, Behandlung mit Erythropoetin, Dialyse und HIV-Therapie als
+  Situationen, in denen die Diagnose über Plasmaglukose gestellt werden soll, und listen veränderten
+  Erythrozytenumsatz durch Anämie, Eisenstatus, Splenektomie, Blutverlust, Transfusion und Hämolyse als
+  Störgröße.
+
+  **Hämoglobinvarianten** wirken anders. HbS, HbC, HbE und HbD sowie erhöhtes HbF verändern je nach Methode das
+  Chromatogramm oder die Antikörperbindung. Ionenaustauschchromatographie, Immunoassay, kapillare Elektrophorese
+  und enzymatische Verfahren sind unterschiedlich anfällig, und die Richtung des Fehlers ist nicht vorhersagbar.
+  Die ADA-Standards halten fest, dass manche Assays von Varianten beeinflusst werden, und verweisen auf
+  Plasmaglukose als Kriterium.
+
+  **Alternativen** greifen nicht auf Hämoglobin zu. Fruktosamin misst die glykierten Serumproteine, überwiegend
+  Albumin, und deckt damit zwei bis drei Wochen ab. Es ist unabhängig vom Erythrozytenumsatz, aber abhängig vom
+  Albuminumsatz und deshalb bei Nephrotischem Syndrom, Lebererkrankung und Proteinverlust verschoben. Glykiertes
+  Albumin ist die spezifischere Variante davon. Beide sind nicht zur Diagnosestellung validiert, sondern zur
+  Verlaufsbeurteilung, wenn HbA1c nicht verwendbar ist.
+
+  **eAG**, die geschätzte mittlere Glukose, stammt aus der A1c-Derived-Average-Glucose-Studie von Nathan. Die dort
+  publizierte Regression lautet eAG in mg/dl gleich 28,7 mal A1c minus 46,7 und in mmol/l gleich 1,5944 mal A1c
+  minus 2,5944. Ein HbA1c von 6,5 Prozent entspricht damit rund 140 mg/dl. Die Beziehung ist ein Populationsmittel
+  mit erheblicher individueller Streuung und keine Umrechnung im Sinne einer Einheitenkonversion.
+halfLife: >-
+  HbA1c hat keine Halbwertszeit im pharmakokinetischen Sinn, es verschwindet mit der Zelle, die es trägt. Die
+  Lebensdauer menschlicher Erythrozyten liegt bei rund 120 Tagen, die effektive Integrationszeit des HbA1c ist
+  kürzer, weil die jüngste Vergangenheit stärker gewichtet wird. Nach einer Änderung der Stoffwechsellage braucht
+  der Wert deshalb mehrere Wochen bis zum neuen Gleichgewicht, und eine Kontrolle nach weniger als etwa acht
+  Wochen zeigt den Effekt nur teilweise.
+highCauses:
+  - text: Chronische Hyperglykämie bei Prädiabetes und Diabetes
+    mechanism: Höhere Glukosekonzentration beschleunigt die nichtenzymatische Glykierung proportional
+    frequency: häufig
+  - text: Eisenmangel mit und ohne Anämie
+    mechanism: Verschiebung der Erythrozytenpopulation zu höherem mittlerem Alter, Anstieg des HbA1c ohne Anstieg der Glukose
+    frequency: häufig
+  - text: Splenektomie
+    mechanism: Wegfall des Abbauorts verlängert die Zirkulationszeit der Erythrozyten
+    frequency: selten
+  - text: Hämoglobinvarianten und erhöhtes HbF, methodenabhängig
+    mechanism: Fehlzuordnung von Peaks in der Chromatographie oder veränderte Antikörperbindung, Richtung des Fehlers nicht vorhersagbar
+    frequency: gelegentlich
+  - text: Urämie mit Carbamylierung des Hämoglobins
+    mechanism: Carbamyliertes Hämoglobin eluiert in manchen chromatographischen Verfahren im HbA1c-Bereich
+    frequency: gelegentlich
+  - text: Alkoholismus und schwere Hypertriglyceridämie bei einzelnen Methoden
+    mechanism: Interferenz der Messung, nicht Veränderung der Glykierung
+    frequency: selten
+lowCauses:
+  - text: Hämolyse jeder Ursache
+    mechanism: Verkürzte Erythrozytenlebensdauer verringert die Glykierungszeit je Zelle
+    frequency: gelegentlich
+  - text: Akuter oder chronischer Blutverlust
+    mechanism: Ersatz durch junge Erythrozyten senkt das mittlere Zellalter
+    frequency: häufig
+  - text: Therapie mit Erythropoese-stimulierenden Substanzen
+    mechanism: Starke Retikulozytose verschiebt die Population zu jungen Zellen
+    frequency: gelegentlich
+  - text: Fortgeschrittene Nierenerkrankung und Dialyse
+    mechanism: Verkürzte Erythrozytenlebensdauer, Blutverluste im Dialysekreislauf und begleitende Erythropoetintherapie
+    frequency: häufig
+  - text: Beginn einer Eisen- oder Vitamin-B12-Substitution bei vorbestehendem Mangel
+    mechanism: Einsetzende Erythropoese bringt viele junge Zellen in Umlauf
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Plasmavolumenexpansion und erhöhter Erythrozytenumsatz, die ADA nennt Schwangerschaft als Situation für Plasmaglukosekriterien
+    frequency: häufig
+  - text: Transfusion
+    mechanism: Fremderythrozyten tragen die Glykierung ihres Spenders und verdünnen die eigene
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Beliebig, HbA1c zeigt keine Tagesrhythmik und reagiert nicht auf die letzte Mahlzeit
+  interferences:
+    - Hämoglobinvarianten wirken je nach Methode unterschiedlich, bei auffälligem Chromatogramm gibt das Labor einen Hinweis
+    - Carbamyliertes Hämoglobin bei Urämie und acetyliertes Hämoglobin bei hoher Salicylatzufuhr können in einzelnen Verfahren mitlaufen
+    - Stark erhöhtes HbF verschiebt den Wert methodenabhängig
+    - Labile Glykierungsprodukte werden von modernen Verfahren abgetrennt, bei älteren Methoden nicht immer
+confounders:
+  - Eisenmangel, auch ohne Anämie
+  - Jede Form der Anämie, Richtung je nach Ursache
+  - Blutspende oder Transfusion in den letzten drei Monaten
+  - Beginn einer Eisen- oder B12-Substitution in den letzten Wochen
+  - Fortgeschrittene Nierenerkrankung
+  - Schwangerschaft
+  - Ethnische Unterschiede in der Glykierungsrate bei gleicher Glukoseexposition
+pedTrtContext: >-
+  Alles, was die Erythropoese stimuliert, senkt HbA1c ohne Änderung des Blutzuckers. Exogene Androgene und
+  Erythropoese-stimulierende Substanzen erhöhen Hämatokrit und Retikulozytenzahl, das mittlere Erythrozytenalter
+  sinkt, und HbA1c fällt. Wird zur Hämatokritsenkung Blut abgenommen, verstärkt sich der Effekt. Ein unauffälliges
+  HbA1c sagt in dieser Konstellation wenig über die Glukosetoleranz, zumal Wachstumshormon und hohe Kalorienzufuhr
+  die Insulinsensitivität in die andere Richtung verschieben. Aussagekräftiger sind dann
+  [Nüchtern-Glukose](/guides/blutwerte/nuechtern-glukose),
+  [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin) und der
+  [HOMA-Index](/guides/blutwerte/homa-index), bei fraglichem HbA1c zusätzlich ein umsatzunabhängiger Marker.
+capillary:
+  fingerprick: gut
+  tasso: unklar
+  note: >-
+    HbA1c wird aus Vollblut gemessen, was eine kapillare Entnahme methodisch naheliegend macht, und
+    Point-of-Care-Geräte arbeiten seit langem mit Fingerbeerenblut. Die ADA-Standards lassen HbA1c zur Diagnose nur
+    aus einem Verfahren zu, das nach NGSP zertifiziert und auf die IFCC-Referenz standardisiert ist, womit die
+    Eignung an das konkrete Gerät gebunden ist und nicht an die Entnahmeart. Für venös gewonnene Proben ist das der
+    Standardweg, für Tasso-Systeme liegt mir keine Vergleichsstudie vor.
+clusterWith:
+  - glukose
+  - nuechtern-glukose
+  - insulin
+  - nuechtern-insulin
+  - homa-index
+  - c-peptid
+  - ferritin
+  - haemoglobin
+  - mcv
+  - rdw
+  - erythrozyten
+calculators:
+  - eag
+figures:
+  - erythrozyten-lebenszyklus
+  - glukose-insulin
+tags:
+  - longevity
+pitfalls:
+  - HbA1c misst Glukoseexposition und Erythrozytenumsatz gleichzeitig, bei gestörtem Umsatz ist es kein Glukosemarker
+  - Eisenmangel hebt HbA1c vor allem im Bereich um 5,5 bis 6 Prozent und kann so eine Prädiabetesklassifikation erzeugen
+  - Prozent nach NGSP und mmol/mol nach IFCC gehen über eine Masterformel mit Offset auseinander, eine reine Multiplikation ist falsch
+  - eAG ist ein Populationsmittel aus einer Regressionsgleichung, nicht die eigene mittlere Glukose
+  - Eine Kontrolle früher als etwa acht Wochen nach einer Umstellung zeigt den Effekt nur teilweise
+  - Hämoglobinvarianten können den Wert in beide Richtungen verschieben, das Labor erkennt sie nicht bei jeder Methode
+  - Zur Diagnose ist nur ein standardisiertes Verfahren zugelassen, Geräte ohne NGSP-Zertifizierung taugen nur zur Orientierung
+evidenceSummary: >-
+  **Grad A** für die diagnostischen Schwellen. Die ADA-Standards von 2026 nennen 6,5 Prozent oder 48 mmol/mol für
+  Diabetes und 5,7 bis 6,4 Prozent oder 39 bis 47 mmol/mol für Prädiabetes, jeweils mit Bestätigungsmessung. Die
+  Standardisierung auf die IFCC-Referenzmethode ist durch das Referenzsystem von Hoelzel belegt, die
+  NGSP-Prozentwerte sind daraus über eine definierte Masterformel abgeleitet.
+
+  **Grad A** für die Abhängigkeit vom Erythrozytenumsatz als Prinzip und für die daraus abgeleitete Empfehlung,
+  bei Anämie, Erythropoetintherapie, Dialyse, Hämoglobinvarianten und Schwangerschaft die Diagnose über
+  Plasmaglukose zu stellen. Das ist Leitlinienkonsens.
+
+  **Grad B** für die Größenordnung der Verschiebung durch Eisenmangel. Das systematische Review von English
+  findet zwölf verwertbare Arbeiten mit konsistenter Richtung, bemängelt aber ausdrücklich die dünne Datenlage zu
+  Art und Ausmaß der jeweiligen Anämie. Die NHANES-Analyse von Kim quantifiziert den Effekt an der 5,5-Prozent-
+  Schwelle bei Frauen, findet ihn an der 6,5-Prozent-Schwelle nicht.
+
+  **Grad B** für die eAG-Gleichung. Sie stammt aus einer prospektiven Kohorte mit kontinuierlicher und
+  kapillarer Glukosemessung, die Streuung um die Regression ist individuell relevant.
+
+  **Grad C** für die Richtung des Effekts bei Vitamin-B12-Mangel. Mechanistisch wäre bei verlängerter Lebensdauer
+  makrozytärer Erythrozyten ein höherer Wert zu erwarten, das systematische Review von English weist für Anämien
+  ohne Eisenmangel jedoch eher niedrigere HbA1c-Werte aus. Die Datenlage ist widersprüchlich und wird hier nicht
+  geglättet.
+evidence: A
+faq:
+  - question: Ab welchem HbA1c liegt ein Diabetes vor?
+    answer: Ab 6,5 Prozent oder 48 mmol/mol, bestätigt durch eine zweite Messung. Zwischen 5,7 und 6,4 Prozent oder 39 und 47 mmol/mol spricht die ADA von Prädiabetes.
+  - question: Kann Eisenmangel den HbA1c verfälschen?
+    answer: Ja, nach oben. Bei Eisenmangel mit und ohne Anämie steigt HbA1c ohne begleitenden Glukoseanstieg, in NHANES vor allem im Bereich um 5,5 bis 6 Prozent. Ein Grenzwert knapp über der Prädiabetesschwelle gehört bei niedrigem Ferritin hinterfragt.
+  - question: Was ist der Unterschied zwischen HbA1c und eAG?
+    answer: eAG rechnet den HbA1c mit der Regression aus der ADAG-Studie in eine mittlere Glukose um, in mg/dl 28,7 mal A1c minus 46,7. Das ist ein Populationsmittel, die eigene Kurve kann davon abweichen.
+  - question: Was taugt, wenn HbA1c nicht verwertbar ist?
+    answer: Plasmaglukose, nüchtern oder im Glukosetoleranztest, ist dann das Diagnosekriterium. Für die Verlaufsbeurteilung kommen Fruktosamin oder glykiertes Albumin infrage, die unabhängig vom Erythrozytenumsatz sind, aber vom Albuminumsatz abhängen.
+sources:
+  - ada-2026
+  - nathan-2008
+  - hoelzel-2004
+  - english-2015
+  - kim-2010
+  - radin-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: lowCauses
+    note: Die oft zitierte Senkung des HbA1c bei fortgeschrittener Nierenerkrankung unabhängig von Erythropoetin mit einer eigenen Primärquelle belegen, die ADA-Standards nennen Dialyse nur als Situation für Plasmaglukosekriterien
+  - field: highCauses
+    note: Richtung und Ausmaß des Effekts bei Vitamin-B12-Mangel bleiben offen. Eine Primärquelle suchen, die B12-Mangel getrennt von anderen makrozytären Anämien untersucht
+  - field: halfLife
+    note: Die Gewichtung der letzten Wochen innerhalb der Integrationszeit (häufig als rund 50 Prozent für den letzten Monat angegeben) ist hier nicht mit einer Primärquelle belegt
+  - field: capillary
+    note: Vergleichsstudie für HbA1c aus Tasso-Entnahme gegen venöses EDTA-Vollblut suchen
+  - field: mechanism
+    note: Die Angaben zur Fruktosamin-Abdeckung von zwei bis drei Wochen und zur Albuminabhängigkeit stammen aus der Übersicht von Radin, eine Primärquelle zur Kinetik wäre belastbarer

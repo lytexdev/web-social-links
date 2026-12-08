@@ -1,0 +1,195 @@
+slug: mchc
+name: MCHC
+abbreviations:
+  - MCHC
+  - HbK
+synonyms:
+  - mittlere korpuskuläre Hämoglobinkonzentration
+  - Hämoglobinkonzentration der Erythrozyten
+  - mean corpuscular haemoglobin concentration
+englishName: Mean corpuscular haemoglobin concentration
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+units:
+  - symbol: g/dl
+    system: konventionell
+    factorToBase: 10
+  - symbol: g/l
+    system: SI
+    factorToBase: 1
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 319
+    high: 350
+    unit: g/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Teilkollektiv eines Herstellers, weil das MCHC analysatorabhängig ist
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+summary: >-
+  Das MCHC ist die Hämoglobinkonzentration innerhalb der Erythrozyten, berechnet aus Hämoglobin
+  und Hämatokrit. Sein Wertebereich ist eng, weil die Zelle physikalisch nicht beliebig viel
+  Hämoglobin lösen kann. Diagnostisch ist es vor allem ein Plausibilitäts- und Artefaktdetektor:
+  Ein hohes MCHC entsteht fast immer durch Messstörungen oder eine Sphärozytose, nicht durch eine
+  echte Überladung.
+metaDescription: MCHC als Hämoglobinkonzentration in der Erythrozyte, enger Referenzbereich, Artefakte und Sphärozytose, Abgrenzung zu MCV und MCH.
+physiology: >-
+  Das MCHC ergibt sich als Quotient aus Hämoglobinkonzentration des Vollbluts und Hämatokrit und
+  beschreibt damit die Hämoglobinkonzentration im Zellinneren. Anders als MCV und MCH ist es
+  physikalisch nach oben begrenzt: Oberhalb von etwa 370 g/l nähert sich Hämoglobin seiner
+  Löslichkeitsgrenze, die Viskosität im Zellinneren steigt stark an, und die Zelle verliert ihre
+  Verformbarkeit.
+
+  Deshalb ist der Referenzbereich des MCHC der engste aller Erythrozytenindizes, und deshalb ist
+  ein deutlich erhöhter Wert in der Praxis meistens kein biologischer Befund. Die Zelle reguliert
+  ihren Wassergehalt über Kalium-, Chlorid- und Wassertransporter, Defekte dieser Transportwege
+  sind die wenigen Zustände, in denen das MCHC tatsächlich steigt oder fällt.
+
+  Weil das MCHC aus Hämoglobin und Hämatokrit berechnet wird und der Hämatokrit selbst aus
+  Zellzahl und MCV entsteht, trägt es die Fehler aller drei Ausgangsgrößen.
+mechanism: >-
+  **Artefaktdetektor.** Ein MCHC über dem Referenzbereich hat typischerweise eine von zwei
+  Ursachen. Entweder ist das Hämoglobin falsch hoch, etwa durch Lipämie, Hyperbilirubinämie oder
+  starke Leukozytose, die die photometrische Messung trüben. Oder der Hämatokrit ist falsch
+  niedrig, etwa weil Kälteagglutinine Erythrozyten verklumpen lassen und der Analysator Aggregate
+  als einzelne Zellen zählt. In beiden Fällen ist das MCHC der erste Hinweis, dass Hämoglobin,
+  Zellzahl oder Zellvolumen der Probe nicht stimmen.
+
+  **Echte Erhöhung.** Biologisch kommt ein hohes MCHC bei der hereditären Sphärozytose vor, bei
+  der Membrandefekte zu Oberflächenverlust und Zelldehydratation führen, und bei anderen
+  dehydrierenden Membranopathien. Eine zweite Situation ist die Probenaustrocknung bei
+  unzureichend gefüllten Röhrchen.
+
+  **Niedriges MCHC.** Es entsteht bei schwerem Eisenmangel und bei Thalassämien, wenn die
+  Hämoglobinbeladung so weit zurückfällt, dass auch die Konzentration im Zellinneren sinkt. In der
+  Reihenfolge der Veränderungen ist das MCHC der späteste Index, nach RDW, MCH und MCV. Ein
+  isoliert niedriges MCHC bei normalem MCV und MCH ist eher ein Messproblem als ein Befund.
+
+  **Zeitabhängigkeit.** Schwellen die Zellen in EDTA, steigt das MCV, der berechnete Hämatokrit
+  steigt mit, und das MCHC sinkt rechnerisch, ohne dass sich im Blut etwas geändert hätte. Eine
+  Verlaufsbeurteilung des MCHC über verschiedene Labore oder Transportzeiten ist deshalb kaum
+  belastbar.
+halfLife: >-
+  Für das MCHC gibt es keine eigene Zeitkonstante. Echte Änderungen folgen dem Austausch des
+  Erythrozytenpools über Wochen bis Monate. Alles, was sich von einer Messung zur nächsten
+  deutlich ändert, ist in der Regel präanalytisch oder analytisch verursacht.
+highCauses:
+  - text: Lipämie, Hyperbilirubinämie oder starke Leukozytose
+    mechanism: Trübung der photometrischen Hämoglobinmessung, der Zähler des Quotienten ist zu hoch
+    frequency: gelegentlich
+  - text: Kälteagglutinine
+    mechanism: Erythrozytenaggregate werden als einzelne Zellen gezählt, Zellzahl und Hämatokrit fallen, das MCHC steigt
+    frequency: selten
+  - text: Hereditäre Sphärozytose und andere dehydrierende Membranopathien
+    mechanism: Oberflächenverlust und gestörter Kationentransport führen zu echter Zelldehydratation
+    frequency: selten
+  - text: Unzureichend gefülltes oder lange offen gelagertes Röhrchen
+    mechanism: Verdunstung konzentriert die Probe
+    frequency: gelegentlich
+  - text: Schwere Hämolyse in der Probe
+    mechanism: Freies Hämoglobin im Plasma wird mitgemessen, während die zugehörigen Zellen fehlen
+    frequency: gelegentlich
+lowCauses:
+  - text: Schwerer Eisenmangel
+    mechanism: Die Hämoglobinbeladung fällt so weit, dass auch die intrazelluläre Konzentration sinkt, der späteste der Erythrozytenindizes
+    frequency: gelegentlich
+  - text: Thalassämien
+    mechanism: Verminderte Globinkettensynthese mit stark hypochromen Zellen
+    frequency: gelegentlich
+  - text: Verzögerte Messung mit Zellschwellung
+    mechanism: Steigendes MCV erhöht den berechneten Hämatokrit und senkt das MCHC rechnerisch
+    frequency: häufig
+  - text: Überhydratation der Zellen bei seltenen Membrandefekten
+    mechanism: Gestörter Kationentransport in die andere Richtung, etwa bei Stomatozytose
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Keine Tagesrhythmik. Eine Nüchternentnahme ist nur deshalb sinnvoll, weil Lipämie nach fettreicher Mahlzeit die Hämoglobinmessung und damit das MCHC verfälschen kann
+  trainingPause: Keine direkte Trainingsabhängigkeit, weil Volumeneffekte Hämoglobin und Hämatokrit gleichsinnig verschieben und sich im Quotienten kürzen
+  interferences:
+    - Lipämie nach fettreicher Mahlzeit erhöht das MCHC
+    - Kälteagglutinine erhöhen es über eine falsch niedrige Zellzahl, Erwärmen der Probe auf 37 Grad Celsius korrigiert das
+    - Zellschwellung bei verzögerter Messung senkt es
+    - Das MCHC gehörte in der Multicenterstudie zu den Parametern mit analysatorabhängiger Verschiebung, weshalb der Referenzbereich dort nur für ein Herstellerkollektiv angegeben wurde
+confounders:
+  - Zeit zwischen Entnahme und Messung
+  - Füllstand des Röhrchens
+  - Letzte Mahlzeit, besonders fettreich
+  - Analysatortyp des Labors
+  - Transport und Lagerungstemperatur der Probe
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Das MCHC trägt die Fehler von Hämoglobin, Zellzahl und Zellvolumen gleichzeitig und hat
+    zugleich den engsten Referenzbereich aller Erythrozytenindizes. Genau diese Kombination macht
+    es für Kapillarproben unbrauchbar: Bei aufeinanderfolgenden Tropfen eines Fingerstichs lagen
+    die Variationskoeffizienten für Hämoglobin und Zellparameter deutlich über den venösen
+    Kontrollen, und erst ab 60 bis 100 µl glichen sich die Schwankungen aus (**Bond 2015**). Dazu
+    kommt, dass eine Kapillarprobe häufiger teilgeronnen, gequetscht oder unvollständig gefüllt
+    ist, was alle drei Eingangsgrößen in unterschiedliche Richtungen verschiebt.
+clusterWith:
+  - mcv
+  - mch
+  - rdw
+  - haemoglobin
+  - erythrozyten
+  - haematokrit
+  - ferritin
+  - ldh
+  - bilirubin
+figures:
+  - erythrozyten-lebenszyklus
+tags: []
+pitfalls:
+  - Ein hohes MCHC ist fast immer ein Artefakt und kein biologischer Befund
+  - Lipämie, Hämolyse und Kälteagglutinine sind die drei häufigsten Gründe für ein erhöhtes MCHC
+  - Eine verzögert gemessene Probe hat ein falsch niedriges MCHC, weil das MCV gestiegen ist
+  - Das MCHC ist der späteste Index beim Eisenmangel, als Suchtest ist es unbrauchbar
+  - Der Referenzbereich ist analysatorabhängig, Verläufe über verschiedene Labore sind nicht belastbar
+  - Die Angaben g/dl und g/l unterscheiden sich um den Faktor 10, eine Verwechslung ergibt scheinbar absurde Werte
+evidenceSummary: >-
+  **Grad B** für das Referenzintervall. Die Multicenterstudie musste für das MCHC
+  herstellerspezifische Bereiche ausweisen, weil ein Panel frisch präparierter Vollblutproben eine
+  analysatorabhängige Verschiebung zeigte. Der hier angegebene Bereich gilt für das
+  Beckman-Coulter-Teilkollektiv und ist deshalb nicht allgemein übertragbar.
+
+  **Grad B** für die Rolle als Artefaktdetektor. Die Mechanismen über Lipämie, Hämolyse und
+  Kälteagglutinine sind in der Laboratoriumsmedizin etabliert, in dieser Datei aber nicht mit
+  quantitativen Primärquellen je Störgröße belegt.
+
+  **Grad C** für die Angabe einer Löslichkeitsgrenze um 370 g/l und für die Mechanismen der
+  dehydrierenden Membranopathien. Beides ist mechanistisch plausibel und hier nicht primär
+  belegt.
+
+  **Grad D** für jede Verwendung des MCHC als eigenständigen Screeningparameter. Es gibt keinen
+  Hinweis darauf, dass das MCHC über MCV, MCH und RDW hinaus diagnostische Information liefert,
+  abgesehen vom Artefakthinweis und vom Verdacht auf Sphärozytose.
+evidence: C
+faq:
+  - question: Mein MCHC ist erhöht, ist das gefährlich?
+    answer: In der Regel nicht. Weit häufiger als eine echte Zelldehydratation sind Messstörungen durch Lipämie, Hämolyse in der Probe oder Kälteagglutinine. Eine Wiederholung aus frischem, korrekt gefülltem Material klärt das meistens.
+  - question: Was bedeutet ein niedriges MCHC?
+    answer: Entweder eine verzögert gemessene Probe mit geschwollenen Zellen oder einen fortgeschrittenen Eisenmangel beziehungsweise eine Thalassämie. Das MCHC verändert sich dabei als letzter der Erythrozytenindizes.
+  - question: Brauche ich das MCHC überhaupt?
+    answer: Als Suchtest nein. Sein Nutzen liegt darin, unplausible Blutbilder zu erkennen und bei hohen Werten an eine Sphärozytose zu denken.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - kujovich-2016
+  - bond-2015
+  - lippi-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Löslichkeitsgrenze von Hämoglobin im Erythrozyten um 370 g/l und die Viskositätsfolgen mit einer Primärquelle belegen
+  - field: highCauses
+    note: Ausmaß der MCHC-Erhöhung durch Lipämie, Hämolyse und Kälteagglutinine jeweils mit einer quantitativen Primärquelle belegen
+  - field: highCauses
+    note: Sensitivität und Spezifität eines erhöhten MCHC für die hereditäre Sphärozytose mit einer Primärquelle belegen
+  - field: capillary
+    note: Vergleichsstudie für MCHC aus Kapillarblut gegen venöses EDTA-Vollblut suchen, bisher nur aus der Fehlerfortpflanzung abgeleitet

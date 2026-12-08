@@ -1,0 +1,322 @@
+slug: tsh
+name: TSH
+abbreviations:
+  - TSH
+  - hTSH
+  - TSH basal
+synonyms:
+  - Thyreotropin
+  - thyreoideastimulierendes Hormon
+  - Schilddrüsenwert
+  - Thyreotropes Hormon
+  - thyroid stimulating hormone
+englishName: Thyroid stimulating hormone
+category: schilddruese
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, je nach Assay
+units:
+  - symbol: mU/l
+    system: SI
+    factorToBase: 1
+  - symbol: µIU/ml
+    system: konventionell
+    factorToBase: 1
+    conversionNote: Zahlenwertgleich mit mU/l, weil beide Angaben dieselbe Einheit in anderer Schreibweise sind. Die Kalibrierung erfolgt gegen internationale WHO-Standards, Assays verschiedener Hersteller sind dennoch nicht vollständig austauschbar
+ranges:
+  - sex: all
+    low: 0.45
+    high: 4.49
+    unit: mU/l
+    type: referenz
+    label: Bereich, der in der Individualdatenanalyse der Thyroid Studies Collaboration als euthyreot definiert wurde
+    evidence: A
+    sourceIds:
+      - asvold-2015
+  - sex: all
+    ageMin: 20
+    ageMax: 29
+    high: 3.56
+    unit: mU/l
+    type: referenz
+    label: 97,5. Perzentile in NHANES III bei Personen ohne Schilddrüsenerkrankung
+    evidence: A
+    sourceIds:
+      - surks-2007
+  - sex: all
+    ageMin: 80
+    high: 7.49
+    unit: mU/l
+    type: referenz
+    label: 97,5. Perzentile in NHANES III in der Altersgruppe ab 80 Jahren
+    evidence: A
+    sourceIds:
+      - surks-2007
+  - sex: all
+    high: 2.5
+    unit: mU/l
+    type: referenz
+    label: Vorgeschlagene engere Obergrenze, unter der nach Angaben der National Academy of Clinical Biochemistry über 95 Prozent der Normalpersonen liegen. Umstritten
+    evidence: C
+    sourceIds:
+      - wartofsky-2005
+  - sex: all
+    low: 7
+    high: 9.9
+    unit: mU/l
+    type: risiko
+    label: Erhöhtes Risiko für KHK-Mortalität, Hazard Ratio 1,42 gegenüber euthyreoten Personen
+    evidence: B
+    sourceIds:
+      - rodondi-2010
+  - sex: all
+    low: 10
+    high: 19.9
+    unit: mU/l
+    type: risiko
+    label: Erhöhtes Risiko für KHK-Ereignisse, Hazard Ratio 1,89, und für KHK-Mortalität, Hazard Ratio 1,58
+    evidence: B
+    sourceIds:
+      - rodondi-2010
+summary: >-
+  TSH reagiert auf Änderungen von freiem T4 überproportional, weshalb es empfindlicher ist als die Hormone selbst,
+  die es steuert. Dieselbe Empfindlichkeit macht es anfällig: Tageszeit, Fasten, akute Krankheit,
+  Glukokortikoide, Biotin und Makro-TSH verschieben den Wert, ohne dass sich die Schilddrüsenfunktion ändert. Die
+  Debatte um die Obergrenze von 4,0 gegenüber 2,5 mU/l ist nicht entschieden, altersadaptierte Perzentilen
+  verschieben sie zusätzlich nach oben.
+metaDescription: TSH, log-lineare Kopplung an fT4, Zirkadianik, Biotin und Makro-TSH, Grenzwertdebatte 4,0 gegen 2,5 und altersadaptierte Bereiche.
+physiology: >-
+  TSH ist ein Glykoproteinhormon aus der Adenohypophyse, das die Jodaufnahme, die Thyreoglobulinsynthese und die
+  Freisetzung von T4 und T3 stimuliert. Die Sekretion folgt TRH aus dem Hypothalamus und wird von freiem T4 und
+  lokal daraus deiodiniertem T3 negativ zurückgekoppelt, wobei die Rückkopplung in der Hypophyse selbst über die
+  Deiodinase 2 läuft.
+
+  Die Beziehung zwischen TSH und freiem T4 ist nicht linear, sondern annähernd log-linear: Eine kleine Abnahme von
+  fT4 erzeugt eine mehrfache Zunahme von TSH. Die Analyse von Hadlow über 152 261 Messpaare zeigt, dass selbst diese
+  Beschreibung vereinfacht: Der Zusammenhang lässt sich besser durch zwei überlappende sigmoide Kurven mit
+  Wendepunkten bei fT4-Werten von 7 und 21 pmol/l abbilden. Innerhalb des Referenzbereichs von fT4 war der
+  TSH-Median bei Männern höher als bei Frauen und stieg mit dem Alter, am höchsten ab 80 Jahren, während bei
+  manifester Hypothyreose die TSH-Antwort bei Jüngeren stärker ausfiel als bei Älteren. Der Verstärkungsfaktor ist
+  also selbst keine Konstante.
+mechanism: >-
+  **Zirkadiane Rhythmik.** TSH hat ein nächtliches Maximum in den frühen Morgenstunden und ein Minimum am späten
+  Nachmittag. Die Übersicht von Surks hält fest, dass der Zeitpunkt der Blutentnahme deshalb bedeutsam ist, dass
+  frühmorgendliche Werte höher liegen als spätere, und dass Schlafmangel, intensive Belastung sowie Nacht- und
+  Spätschichtarbeit den Effekt verstärken. Dazu kommt eine erhebliche intraindividuelle Streuung über Monate. Ein
+  einzelner Wert knapp über der Obergrenze ist damit vor allem eine Aufforderung zur Wiederholung unter gleichen
+  Bedingungen.
+
+  **Fasten, Krankheit und Glukokortikoide.** Energierestriktion senkt TSH. In einer kontrollierten Untersuchung an
+  normalgewichtigen Frauen während eines viertägigen Fastens fiel das 24-Stunden-Mittel des TSH in der Placebogruppe
+  deutlich stärker als unter physiologischer Leptinsubstitution, was den Leptinabfall als Signalweg
+  wahrscheinlich macht. Bei akuter und kritischer Krankheit entsteht das Bild des Non-Thyroidal-Illness-Syndroms mit
+  niedrigem T3, niedrigem oder niedrig normalem T4 und einem TSH im Normbereich oder leicht darunter, in der
+  Langzeitphase getragen von einer Suppression des hypothalamischen TRH. Diese Konstellation ist keine Hypothyreose
+  und wird nicht wie eine behandelt.
+
+  **Analytische Störgrößen.** Die Übersicht von Favresse systematisiert sechs Interferenzmuster:
+  Makro-TSH, Biotin, Antistreptavidin- und Antiruthenium-Antikörper, Autoantikörper gegen Schilddrüsenhormone und
+  heterophile Antikörper. In den von den Autoren ausgewerteten über 150 publizierten Fällen führte mindestens die
+  Hälfte der dokumentierten Interferenzen zu Fehldiagnose oder falscher Behandlung. Bei hochdosiertem Biotin zeigte
+  die Untersuchung von Li, dass nach 10 mg täglich über sieben Tage 9 von 23 biotinylierten Assays betroffen waren,
+  kompetitive Formate eher falsch hoch und Sandwich-Formate eher falsch niedrig, Letzteres ist das Format der
+  TSH-Bestimmung.
+
+  **Makro-TSH** ist TSH im Komplex mit Immunglobulin, meist Anti-TSH-Autoantikörpern der Klasse IgG. In der Kohorte
+  von Hattori mit 681 Personen mit subklinischer Hypothyreose fand sich Makro-TSH bei 1,62 Prozent. Es ist
+  biologisch kaum aktiv, erzeugt aber ein erhöhtes Messsignal. Der Verdacht entsteht, wenn der durch
+  Polyethylenglykol präzipitierbare Anteil über 90 Prozent liegt und TSH über 10 mU/l steht, die Bestätigung
+  erfolgt über Gelfiltrationschromatographie.
+
+  **Die Grenzwertdebatte** ist in der Literatur offen geführt. Wartofsky und Dickey argumentieren, dass die
+  bisherigen Referenzpopulationen mit nicht erkannter Autoimmunthyreoiditis kontaminiert waren, dass über 95
+  Prozent der Normalpersonen unter 2,5 mU/l liegen und dass ein mittlerer Wert von 1,18 mU/l bei Personen mit
+  sehr niedriger Thyreoiditisprävalenz dem wahren Mittel entspricht. Surks und Kollegen halten dem entgegen, dass
+  in der NHANES-III-Referenzgruppe zusätzliche 9,7 Prozent der Bevölkerung neu als subklinisch hypothyreot
+  klassifiziert würden, dass ein Teil davon keine Schilddrüsenerkrankung hat und dass die meisten Personen mit
+  Antikörpern gegen die thyreoidale Peroxidase ohnehin TSH unter 2,5 mU/l aufweisen. Die Altersabhängigkeit
+  verstärkt das Argument: Die 97,5. Perzentile steigt von 3,56 mU/l bei 20- bis 29-Jährigen auf 7,49 mU/l ab 80
+  Jahren, und 70 Prozent der älteren Personen mit TSH über 4,5 mU/l lagen innerhalb ihres altersspezifischen
+  Bereichs.
+
+  Die Outcome-Daten entscheiden die Frage nicht in Richtung einer Absenkung. Die
+  Individualdatenanalysen der Thyroid Studies Collaboration zeigen: Innerhalb des Bereichs von 0,45 bis 4,49 mU/l
+  war je 1 mU/l höherem TSH keine erhöhte KHK-Mortalität (Hazard Ratio 0,97) und kein erhöhtes KHK-Ereignisrisiko
+  (1,00) nachweisbar, bei 55 412 Personen aus 14 Kohorten. Die Autoren schließen daraus ausdrücklich, dass ein
+  erhöhtes KHK-Risiko kein Argument für eine Absenkung der Obergrenze ist. Oberhalb des Referenzbereichs findet
+  dieselbe Gruppe dagegen einen klaren Gradienten, der erst ab 7 mU/l und deutlich ab 10 mU/l signifikant wird,
+  bei 55 287 Personen aus 11 Kohorten. Eine NHANES-Analyse von Inoue findet daneben eine erhöhte
+  Gesamtmortalität bereits im obersten Drittel des Referenzbereichs von 1,96 bis 5,60 mU/l (Hazard Ratio 1,36)
+  gegenüber dem mittleren Drittel, was der Befundlage der großen Kohortenanalysen widerspricht und nicht
+  geglättet werden soll. Gleichzeitig zeigt die britische Datenbankanalyse von Taylor, dass die Behandlungsschwelle
+  in der Praxis längst sinkt und nach fünf Jahren 5,8 Prozent der Behandelten ein TSH unter 0,1 mU/l aufwiesen.
+halfLife: >-
+  Für zirkulierendes TSH wird eine Halbwertszeit im Bereich von etwa einer Stunde angegeben, was hier nicht mit
+  einer Primärquelle belegt ist. Praktisch wichtiger ist die Trägheit des Regelkreises: Nach einer Änderung der
+  peripheren Hormonlage oder einer Dosisänderung erreicht TSH erst nach etwa sechs bis acht Wochen ein neues
+  Gleichgewicht, weshalb Kontrollen davor den Effekt unterschätzen.
+highCauses:
+  - text: Primäre Hypothyreose, meist Autoimmunthyreoiditis
+    mechanism: Fehlende Hemmung durch fT4 steigert die TSH-Sekretion überproportional
+    frequency: häufig
+  - text: Subklinische Hypothyreose
+    mechanism: Teilkompensierte Funktionsstörung mit erhöhtem TSH bei noch normalem fT4
+    frequency: häufig
+  - text: Höheres Alter ohne Krankheit
+    mechanism: Verschiebung der Verteilung nach oben, die 97,5. Perzentile verdoppelt sich von der dritten zur neunten Lebensdekade
+    frequency: häufig
+  - text: Entnahme in den frühen Morgenstunden
+    mechanism: Zirkadianes Maximum, Messartefakt und nicht Befund
+    frequency: häufig
+  - text: Makro-TSH
+    mechanism: Komplexbildung mit Anti-TSH-IgG erzeugt ein hohes Messsignal bei niedriger biologischer Aktivität, Prävalenz bei subklinischer Hypothyreose 1,62 Prozent
+    frequency: selten
+  - text: Erholungsphase nach schwerer Krankheit
+    mechanism: Rebound der TRH- und TSH-Sekretion nach Aufhebung der zentralen Suppression
+    frequency: gelegentlich
+  - text: Jodmangel und Jodexzess
+    mechanism: Verminderte Hormonsynthese beziehungsweise Hemmung der Freisetzung mit kompensatorischem TSH-Anstieg
+    frequency: gelegentlich
+  - text: Unzureichend substituierte Hypothyreose oder schlechte Einnahmetreue
+    mechanism: Zu geringes fT4-Angebot, bei sprunghafter Einnahme auch widersprüchliche Konstellationen aus hohem TSH und hohem fT4
+    frequency: häufig
+  - text: Heterophile Antikörper
+    mechanism: Brückenbildung im Sandwich-Assay ohne Analyt
+    frequency: selten
+lowCauses:
+  - text: Hyperthyreose jeder Ursache
+    mechanism: Überschuss an fT4 und fT3 unterdrückt die TSH-Sekretion, bei manifester Form bis unter die Nachweisgrenze
+    frequency: häufig
+  - text: Überdosierte Hormonsubstitution
+    mechanism: Iatrogene Suppression der Achse
+    frequency: häufig
+  - text: Fasten und starkes Energiedefizit
+    mechanism: Leptinabfall mit Verringerung der TSH-Sekretion, in der Fastenuntersuchung durch Leptinsubstitution teilweise verhindert
+    frequency: häufig
+  - text: Akute und kritische Krankheit
+    mechanism: Non-Thyroidal-Illness-Syndrom mit Suppression von hypothalamischem TRH, TSH normal bis niedrig trotz niedriger peripherer Hormone
+    frequency: häufig
+  - text: Glukokortikoidzufuhr in höherer Dosis und Dopaminagonisten
+    mechanism: Hemmung der TSH-Sekretion auf hypothalamisch-hypophysärer Ebene
+    frequency: gelegentlich
+  - text: Hypophysenvorderlappeninsuffizienz
+    mechanism: Ausfall der thyreotropen Zellen, TSH niedrig oder niedrig normal bei niedrigem fT4
+    frequency: selten
+  - text: Erstes Schwangerschaftstrimester
+    mechanism: Humanes Choriongonadotropin wirkt schwach am TSH-Rezeptor und senkt TSH
+    frequency: häufig
+  - text: Hochdosiertes Biotin als Interferenz
+    mechanism: Blockade der Streptavidin-Biotin-Kopplung, im Sandwich-Format falsch niedrig
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens, aber konsistent. Das zirkadiane Maximum liegt in den frühen Morgenstunden, das Minimum am späten Nachmittag. Verlaufsmessungen gehören auf dieselbe Tageszeit, weil sonst die Rhythmik mit dem Effekt verwechselt wird
+  trainingPause: Intensive Belastung und Schlafmangel verstärken die Rhythmik und verschieben einzelne Werte, die Übersicht von Surks nennt beides als Einflussgröße. Eine quantifizierte Vorgabe zur Pause existiert nicht
+  interferences:
+    - Hochdosiertes Biotin verschiebt biotinylierte Sandwich-Assays nach unten, eine Pause von mindestens zwei Tagen vor der Messung ist in der Literatur gängige Empfehlung und sollte mit dem Labor abgesprochen werden
+    - Makro-TSH erzeugt falsch hohe Werte, Verdacht bei PEG-präzipitierbarem Anteil über 90 Prozent
+    - Heterophile Antikörper, Antistreptavidin- und Antiruthenium-Antikörper verschieben in beide Richtungen
+    - Assays verschiedener Hersteller sind nicht vollständig harmonisiert, Verläufe gehören ins gleiche Labor
+confounders:
+  - Tageszeit der Entnahme
+  - Fasten oder starkes Energiedefizit in den Tagen davor
+  - Akuter Infekt oder stationäre Behandlung
+  - Glukokortikoide, Dopaminagonisten, Amiodaron, Lithium
+  - Biotinhaltige Supplemente
+  - Schwangerschaft und Trimester
+  - Alter, besonders ab 70 Jahren
+  - Zeitabstand zur letzten Einnahme eines Schilddrüsenhormonpräparats
+pedTrtContext: >-
+  Starkes Energiedefizit in Diätphasen senkt TSH und T3 über den Leptinabfall, ohne dass eine
+  Schilddrüsenerkrankung vorliegt. Der Befund gehört in diesem Kontext zusammen mit
+  [fT3](/guides/blutwerte/ft3) und [fT4](/guides/blutwerte/ft4) gelesen, ein niedriges fT3 bei niedrigem oder
+  normalem TSH ist die erwartbare Anpassung und kein Hinweis auf eine Substitutionsindikation. Glukokortikoide
+  senken TSH zusätzlich. Biotin ist in Supplementen für Haut und Haare verbreitet und oft hoch dosiert, was die
+  Messung verfälscht, und zwar bei TSH nach unten und bei manchen Hormonen nach oben, sodass Konstellationen
+  entstehen, die wie eine Hyperthyreose aussehen.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    TSH aus Trockenblut ist im Neugeborenenscreening etabliert, für die Beurteilung erwachsener Befunde liegt mir
+    keine Validierungsstudie aus Kapillarblut gegen venöses Serum vor, die hier zitiert werden könnte. Die
+    Einstufung bleibt deshalb offen. Erschwerend kommt hinzu, dass die Präanalytik bei TSH schwerer wiegt als die
+    Matrix: Ohne feste Tageszeit und ohne Wiederholung ist ein Grenzwertbefund unabhängig von der Entnahmeart nicht
+    belastbar.
+clusterWith:
+  - ft4
+  - ft3
+  - rt3
+figures:
+  - hpt-achse
+  - zirkadian
+tags: []
+pitfalls:
+  - Ein einzelner grenzwertiger TSH-Wert rechtfertigt keine Diagnose, die intraindividuelle Streuung über Monate ist erheblich
+  - TSH ohne fT4 ist nicht interpretierbar, erst beide zusammen trennen subklinische von manifester Störung und zentrale von primärer
+  - Werte sind nur bei gleicher Tageszeit vergleichbar, das Maximum liegt in den frühen Morgenstunden
+  - Bei akuter Krankheit entsteht das Non-Thyroidal-Illness-Syndrom, das keine Hypothyreose ist
+  - Biotinhaltige Supplemente senken TSH im Sandwich-Assay und können eine Hyperthyreose vortäuschen
+  - Ein hohes TSH ohne passende Klinik und ohne fT4-Abfall kann Makro-TSH sein, nachweisbar über PEG-Präzipitation
+  - Altersadaptierte Perzentilen liegen deutlich höher, bei über 80-Jährigen bei 7,49 mU/l gegenüber 3,56 mU/l bei 20- bis 29-Jährigen
+  - mU/l und µIU/ml sind zahlenwertgleich, eine Umrechnung gibt es nicht
+  - Nach einer Dosisänderung braucht die Achse etwa sechs bis acht Wochen bis zum neuen Gleichgewicht
+evidenceSummary: >-
+  **Grad A** für die nichtlineare Kopplung an fT4 und für die Alters- und Geschlechtsabhängigkeit. Die Datenbasis
+  von Hadlow mit über 150 000 Messpaaren ist groß, methodisch sauber beschrieben und wurde in der Form von zwei
+  sigmoiden Kurven mathematisch modelliert.
+
+  **Grad A** für die altersabhängige Verschiebung der Referenzverteilung, belegt an der NHANES-III-Referenzgruppe
+  mit über 14 000 Personen und getrennt nach Antikörperstatus.
+
+  **Grad A** für die analytischen Interferenzen als Phänomen, mit systematischer Übersicht und
+  Detektionsalgorithmus, und **Grad B** für die Häufigkeitsangaben, die auf Fallserien und Einzelkohorten beruhen.
+  Für Makro-TSH liegt eine Prävalenzschätzung aus einer Kohorte vor.
+
+  **Grad A bis B** für die Risikogradienten oberhalb des Referenzbereichs. Die Individualdatenanalyse mit 55 287
+  Personen aus 11 Kohorten zeigt steigende KHK-Ereignis- und KHK-Mortalitätsraten ab etwa 7 mU/l, besonders ab 10
+  mU/l, während die Gesamtmortalität bei subklinischer Hypothyreose nicht erhöht war.
+
+  **Widersprüchlich und damit höchstens Grad C** ist die Frage der Obergrenze. Für 2,5 mU/l spricht die
+  Verteilungsargumentation, dagegen sprechen die altersadaptierten Perzentilen und die Individualdatenanalyse aus
+  14 Kohorten, die innerhalb von 0,45 bis 4,49 mU/l keinen KHK-Zusammenhang findet. Eine NHANES-Analyse findet
+  dagegen eine erhöhte Gesamtmortalität im obersten Drittel des Referenzbereichs. Die Evidenz ist nicht
+  konsistent, eine abgesenkte Obergrenze ist derzeit nicht durch Outcome-Daten gedeckt, und die AACE- und
+  ATA-Leitlinie stellt die Behandlungsentscheidung bei TSH unter 10 mU/l ausdrücklich in den Einzelfall.
+evidence: A
+faq:
+  - question: Ist mein TSH von 3,5 mU/l schon zu hoch?
+    answer: Nach den gängigen Referenzbereichen nicht, und bei 20- bis 29-Jährigen liegt die 97,5. Perzentile bei 3,56 mU/l, im höheren Alter deutlich darüber. Die Individualdatenanalyse aus 14 Kohorten findet innerhalb von 0,45 bis 4,49 mU/l keinen Zusammenhang mit koronarer Herzkrankheit. Entscheidend sind Verlauf, fT4 und Antikörper, nicht ein einzelner Wert.
+  - question: Warum schwankt mein TSH zwischen zwei Messungen so stark?
+    answer: Weil TSH einer Tagesrhythmik mit nächtlichem Maximum folgt, auf Fasten, Schlafmangel und Krankheit reagiert und auch bei gleicher Tageszeit über Monate erheblich streut. Verlaufswerte gehören auf dieselbe Uhrzeit und ins gleiche Labor.
+  - question: Kann Biotin aus einem Haarsupplement meinen TSH-Wert verfälschen?
+    answer: Ja. Hochdosiertes Biotin blockiert die Streptavidin-Biotin-Kopplung vieler Immunoassays. TSH wird im Sandwich-Format gemessen und fällt dadurch falsch niedrig aus, was zusammen mit falsch hohen Hormonwerten eine Hyperthyreose vortäuschen kann.
+  - question: Was ist Makro-TSH?
+    answer: TSH im Komplex mit Antikörpern, meist IgG. Es ist biologisch kaum wirksam, erzeugt aber ein hohes Messsignal. Bei subklinischer Hypothyreose lag die Prävalenz in einer Kohorte bei 1,62 Prozent, der Nachweis läuft über PEG-Präzipitation und Gelfiltration.
+sources:
+  - hadlow-2013
+  - surks-2007
+  - surks-2005
+  - wartofsky-2005
+  - rodondi-2010
+  - asvold-2015
+  - inoue-2020
+  - taylor-2014
+  - hattori-2015
+  - favresse-2018
+  - li-2017
+  - garber-2012
+  - fliers-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Die Fastenuntersuchung mit Leptinsubstitution ist hier über die Darstellung in der Sekundärliteratur eingeordnet, die Primärquelle (Studie an normalgewichtigen Frauen über ein viertägiges Fasten) sollte als eigene Quelle aufgenommen und das Ausmaß des TSH-Abfalls direkt belegt werden
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von zirkulierendem TSH und für die sechs bis acht Wochen bis zum Gleichgewicht nach Dosisänderung suchen
+  - field: preanalytics.timeOfDay
+    note: Quantitative Primärquelle für die Amplitude der TSH-Rhythmik über 24 Stunden ergänzen, Surks 2005 beschreibt die Richtung, nicht das Ausmaß
+  - field: preanalytics.interferences
+    note: Die Empfehlung einer Biotinpause von mindestens zwei Tagen ist nicht mit einer Primärquelle belegt, Li 2017 zeigt nur die Interferenz nach sieben Tagen Einnahme
+  - field: lowCauses
+    note: Hemmung der TSH-Sekretion durch Glukokortikoide und Dopaminagonisten jeweils mit einer eigenen Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für TSH aus Kapillarblut oder Trockenblut bei Erwachsenen gegen venöses Serum suchen, ohne Beleg bleibt die Eignung offen

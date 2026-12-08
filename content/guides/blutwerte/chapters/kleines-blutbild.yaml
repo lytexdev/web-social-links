@@ -1,0 +1,206 @@
+slug: kleines-blutbild
+kind: uebersicht
+title: Kleines Blutbild
+keywords:
+  - kleines Blutbild
+  - Blutbild
+  - CBC
+  - complete blood count
+  - Hämogramm
+  - rote Blutwerte
+  - Blutbild Werte verstehen
+  - Erythrozytenindizes
+category: blutbild
+summary: >-
+  Das kleine Blutbild umfasst Erythrozyten, Hämoglobin, Hämatokrit, die daraus berechneten Indizes
+  MCV, MCH, MCHC und RDW sowie Leukozyten und Thrombozyten. Fast alle diese Werte sind
+  Konzentrationen und hängen damit vom Plasmavolumen ab, und die Indizes sind Rechenwerte, die die
+  Fehler ihrer Eingangsgrößen erben. Wer das Blutbild liest, liest deshalb zuerst Volumen und
+  Methodik und erst dann Biologie.
+metaDescription: Kleines Blutbild verstehen, Konzentration gegen Masse, Erythrozytenindizes als Rechenwerte, Anämieabklärung und typische Fehlerquellen.
+sections:
+  - id: was-gemessen-wird
+    title: Was tatsächlich gemessen wird
+    body: >-
+      Ein Hämatologieanalysator misst wenige Größen direkt und berechnet den Rest. Direkt gemessen
+      werden die Zellzahlen, das mittlere Zellvolumen und die Hämoglobinkonzentration des
+      Vollbluts. Alles andere folgt daraus.
+
+      | Parameter | Herkunft |
+      |---|---|
+      | [Erythrozyten](/guides/blutwerte/erythrozyten) | gezählt |
+      | [Hämoglobin](/guides/blutwerte/haemoglobin) | photometrisch gemessen |
+      | [MCV](/guides/blutwerte/mcv) | gemessen als Mittelwert der Zellvolumina |
+      | [RDW](/guides/blutwerte/rdw) | Streuungsmaß derselben Volumenverteilung |
+      | [Hämatokrit](/guides/blutwerte/haematokrit) | berechnet aus Zellzahl und MCV |
+      | [MCH](/guides/blutwerte/mch) | berechnet aus Hämoglobin und Zellzahl |
+      | [MCHC](/guides/blutwerte/mchc) | berechnet aus Hämoglobin und Hämatokrit |
+      | [Leukozyten](/guides/blutwerte/leukozyten) | gezählt |
+      | [Thrombozyten](/guides/blutwerte/thrombozyten) | gezählt |
+      | [MPV](/guides/blutwerte/mpv) | gemessen als Mittelwert der Plättchenvolumina |
+
+      Daraus folgen zwei praktische Regeln. Erstens erbt jeder Rechenwert die Fehler seiner
+      Eingangsgrößen, weshalb ein unplausibles MCHC auf ein Problem bei Hämoglobin, Zellzahl oder
+      Zellvolumen hinweist. Zweitens verschiebt eine Zellschwellung in der Probe das MCV und
+      damit den berechneten Hämatokrit und das MCHC, ohne dass sich im Blut etwas geändert hat.
+  - id: konzentration-gegen-masse
+    title: Konzentration gegen Masse
+    body: >-
+      Erythrozyten, Hämoglobin und Hämatokrit sind Konzentrationen. Sie sagen nichts darüber, wie
+      viele Zellen oder wie viel Hämoglobin der Körper insgesamt hat, sondern nur, wie das
+      Verhältnis zum aktuellen Plasmavolumen aussieht.
+
+      Die Größenordnung ist erheblich. In einer kontrollierten Untersuchung an 19 Probanden fiel
+      das Plasmavolumen um 3,4 Prozent beim Wechsel vom Liegen zum Sitzen, um 9,7 Prozent vom
+      Sitzen zum Stehen und um 14,1 Prozent vom Liegen zum Stehen. Entsprechend stiegen in der
+      parallelen Blutbildarbeit derselben Gruppe Hämoglobin, Hämatokrit, Erythrozyten,
+      Leukozyten, Neutrophile, Lymphozyten, Basophile, Thrombozyten und das MPV klinisch relevant
+      an, sobald im Stehen statt im Liegen entnommen wurde.
+
+      Zwei Konsequenzen für die Interpretation:
+
+      - Ein Wert an einer Entscheidungsgrenze, etwa ein Hämatokrit um 54 Prozent unter
+        Androgentherapie, gehört unter standardisierten Bedingungen wiederholt, bevor daraus eine
+        Konsequenz folgt
+      - Bei Ausdauertrainierten läuft der Effekt umgekehrt. Die Plasmavolumenexpansion senkt alle
+        Konzentrationen und erzeugt eine dilutionale Pseudoanämie, die sich nach drei bis fünf
+        Tagen ohne Training zurückbildet. Dass die Masse die eigentliche Zielgröße ist, zeigt der
+        Vergleich von Eliteläufern, bei denen kenianische und deutsche Athleten mit 14,2 und 14,0
+        g je kg Körpergewicht praktisch dieselbe relative Hämoglobinmasse hatten
+  - id: anaemie-lesen
+    title: Anämie in vier Schritten lesen
+    body: >-
+      **Schritt 1: Ist es überhaupt eine Anämie?** Die WHO-Leitlinie von 2024 nennt als Schwellen
+      134,9 g/l für Männer und 119,7 g/l für nicht schwangere Frauen zwischen 18 und 65 Jahren,
+      beides gepoolte 5. Perzentilen aus 18 internationalen Datensätzen gesunder Referenzkollektive.
+      Im ersten Trimester einer Schwangerschaft liegt die Schwelle bei 110,3 g/l. Für Personen
+      über 65 Jahre reichten die Daten nicht aus. Die untere Referenzgrenze eines Labors kann
+      deutlich darunter liegen, in der hier verwendeten Multicenterstudie etwa bei 110 g/l für
+      Frauen. Beutler und Waalen haben das Grundproblem früh benannt: Ohne Vorwerte entscheidet die
+      Verteilung einer Bevölkerung darüber, wer als anämisch gilt, und eine Perzentile sagt nichts
+      über die Sauerstoffversorgung des Einzelnen.
+
+      **Schritt 2: Volumen oder Masse?** Vor jeder Ursachensuche steht die Frage, ob
+      Hydratation, Körperlage oder Trainingszustand den Wert erklären.
+
+      **Schritt 3: Welche Zellgröße?** Das MCV teilt in mikrozytär, normozytär und makrozytär.
+      Mikrozytär führt zu Eisenmangel, Thalassämie-Merkmal und Entzündungsanämie, makrozytär ab
+      etwa 100 fl zu Alkohol, Vitamin-B12- und Folatmangel, Medikamenten, Hypothyreose,
+      Lebererkrankung und Myelodysplasie.
+
+      **Schritt 4: Wie homogen?** Das RDW zeigt, ob eine oder zwei Populationen zirkulieren. Es
+      steigt beim Eisenmangel früher als das MCV fällt, und es steigt unter beginnender Therapie
+      weiter, weil neue normale Zellen neben alten kleinen entstehen. Ein normales RDW bei
+      Mikrozytose macht ein Thalassämie-Merkmal wahrscheinlicher, beweist es aber nicht. Die
+      publizierten Diskriminanzformeln aus MCV, Zellzahl und RDW widersprechen sich in ihrer
+      Trennschärfe je nach untersuchter Bevölkerung, eine Arbeit findet RDW-Parameter als schwache
+      Diskriminatoren mit Überlegenheit der Retikulozytenindizes, eine andere für einen
+      RDW-basierten Index eine Fläche unter der Kurve von 0,963.
+  - id: stoerfaktoren
+    title: Störfaktoren, die das ganze Blutbild betreffen
+    body: >-
+      **Rauchen** ist der stärkste dauerhafte Störfaktor. In der niederländischen EPIC-Teilkohorte
+      mit 16 254 Personen lagen bei Rauchern dosisabhängig die Leukozyten 6 bis 19 Prozent,
+      Neutrophile 7 bis 24, Lymphozyten 4 bis 14, Monozyten 3 bis 9, Thrombozyten 1 bis 5, MCV 0,4
+      bis 2, Hämoglobin und Hämatokrit 0,3 bis 4 und MCH 0,8 bis 2 Prozent höher. Nach dem
+      Rauchstopp waren die meisten Werte innerhalb von zwei Jahren normal, Lymphozyten und
+      Monozyten erst nach zwei bis fünf Jahren.
+
+      **Höhe** erhöht Hämoglobin und Hämatokrit über eine echte Mehrproduktion. Eine Meta-Analyse
+      findet rund 1 g/dl je 1000 Höhenmeter in den Anden und rund 0,6 g/dl je 1000 m in anderen
+      Regionen. Eine Folgearbeit aus 32 Ländern zeigt regionale Unterschiede und bei Kindern
+      durchweg geringere Anstiege, in einer Region sogar einen negativen Gradienten. Ein einziger
+      regionsunabhängiger Korrekturfaktor ist damit nicht gedeckt.
+
+      **Standzeit und Analysator.** Erythrozyten und Thrombozyten schwellen in EDTA, weshalb MCV,
+      berechneter Hämatokrit, MCHC und besonders das MPV von der Zeit bis zur Messung abhängen.
+      Für das MPV wird eine Messung 120 Minuten nach der Punktion empfohlen, und Zitratblut ergibt
+      rund 1 fl kleinere Werte als EDTA. In der Multicenterstudie zu Referenzintervallen mussten
+      für Basophile, MCHC, RDW und MPV herstellerspezifische Bereiche ausgewiesen werden, beim MPV
+      von 5,8 bis 12,7 fl über drei Gerätefamilien. Verläufe gehören deshalb in dasselbe Labor.
+  - id: kapillarblut
+    title: Was Kapillarblut leistet und was nicht
+    body: >-
+      Für aufeinanderfolgende Tropfen aus einem einzigen Fingerstich lag der Variationskoeffizient
+      gegenüber venösen Kontrollen für Hämoglobin bis zu 3,4-fach höher, für Leukozyten bis zu
+      5,7-fach, für Lymphozyten bis zu 3-fach, für Granulozyten bis zu 7,7-fach und für
+      Thrombozyten bis zu 4-fach. Mit einem Hämoglobinometer gemessen war die Streuung für
+      Hämoglobin bis zu 5-fach höher. Erst ab einem Probenvolumen von 60 bis 100 µl lagen die
+      Schwankungen innerhalb der Gerätevariabilität.
+
+      Dazu kommt die Methodenfrage. In einer Untersuchung an 896 gepaarten venösen Proben lag die
+      mit einem tragbaren Hämoglobinometer geschätzte Anämieprävalenz bei 36,3 gegenüber 41,6
+      Prozent mit dem Laboranalysator, die Sensitivität betrug 74,8 Prozent und war bei
+      Übergewicht und erhöhtem CRP deutlich schlechter.
+
+      Praktische Einordnung je Parameter:
+
+      - Hämoglobin, Hämatokrit, Erythrozyten, Leukozyten und Lymphozyten sind aus ausreichend
+        großen Kapillarproben zur Orientierung brauchbar, für Entscheidungen an Grenzwerten nicht
+      - Thrombozyten und MPV sind in Kapillarproben unbrauchbar, weil Gewebsthromboplastin aus der
+        Stichstelle die Plättchen aktiviert und Aggregate eine Thrombozytopenie vortäuschen
+      - MCHC und Basophile sind in dieser Matrix kein tragfähiger Befund, weil ihre
+        Referenzbereiche eng und gerätespezifisch sind
+  - id: typische-fehlschluesse
+    title: Typische Fehlschlüsse
+    body: >-
+      - Eine Konzentration für eine Masse zu nehmen. Hämoglobin, Hämatokrit und Erythrozytenzahl
+        beschreiben ein Verhältnis zum Plasmavolumen
+      - Prozentangaben im Differentialblutbild ohne die Gesamtleukozytenzahl zu lesen. Nur
+        Absolutzahlen sind interpretierbar
+      - Eine isolierte Thrombozytopenie für eine Erkrankung zu halten, bevor eine
+        EDTA-abhängige Pseudothrombozytopenie ausgeschlossen ist, die etwa 0,1 Prozent der
+        Bevölkerung betrifft
+      - Ein erhöhtes MCHC biologisch zu deuten, obwohl es fast immer durch Lipämie, Hämolyse oder
+        Kälteagglutinine entsteht
+      - Ein Blutbild direkt nach Belastung, Aufregung oder langem Stehen als Status zu lesen
+      - Werte verschiedener Labore zu vergleichen, obwohl Basophile, MCHC, RDW und MPV
+        gerätespezifische Referenzbereiche haben
+      - Ein normales Hämoglobin als Ausschluss eines Eisenmangels zu nehmen, obwohl der Speicher
+        längst leer sein kann
+markers:
+  - erythrozyten
+  - haemoglobin
+  - haematokrit
+  - mcv
+  - mch
+  - mchc
+  - rdw
+  - leukozyten
+  - thrombozyten
+  - mpv
+figures:
+  - zentrifuge
+  - erythrozyten-lebenszyklus
+  - eisenstoffwechsel
+evidence: B
+sources:
+  - ozarda-2017
+  - wu-2015
+  - braat-2024
+  - pasricha-2024
+  - beutler-2006
+  - lippi-2015
+  - lima-oliveira-2017
+  - shaskey-2000
+  - prommer-2010
+  - vantiel-2002
+  - gassmann-2019
+  - mairbaurl-2023
+  - kaferle-2009
+  - kujovich-2016
+  - saboor-2021
+  - al-numan-2021
+  - salvagno-2015
+  - lance-2010
+  - lippi-2012
+  - bond-2015
+  - fothergill-2023
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.was-gemessen-wird
+    note: Herstellerdokumentation oder Primärquelle dafür ergänzen, welche Parameter moderne Analysatoren messen und welche sie berechnen, bisher aus der Methodenliteratur abgeleitet
+  - field: sections.anaemie-lesen
+    note: Anämieschwellen für Personen über 65 Jahre fehlen in Braat 2024, Ersatzquelle suchen
+  - field: sections.kapillarblut
+    note: Validierungsdaten für Kapillarblut je Einzelparameter gegen venöses EDTA-Vollblut suchen, bisher nur die Tropfenvariabilität und ein Methodenvergleich an venösen Proben

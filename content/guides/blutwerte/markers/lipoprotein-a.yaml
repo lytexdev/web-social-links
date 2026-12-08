@@ -1,0 +1,247 @@
+slug: lipoprotein-a
+name: Lipoprotein(a)
+abbreviations:
+  - Lp(a)
+  - Lpa
+  - LP little a
+  - apo(a)
+synonyms:
+  - Lipoprotein klein a
+  - Lp-klein-a
+  - Apolipoprotein(a)
+  - genetisches Cholesterin
+  - lipoprotein little a
+englishName: Lipoprotein(a)
+category: lipide
+matrix: Serum
+tube: Serum oder EDTA-Plasma, keine Nüchternheit nötig
+conversion: lipoproteinA
+ranges:
+  - sex: all
+    high: 30
+    unit: mg/dl
+    type: risiko
+    label: Ausschlussbereich nach EAS-Konsens, kein relevantes Lp(a)-bedingtes Zusatzrisiko
+    evidence: A
+    sourceIds:
+      - kronenberg-2022
+  - sex: all
+    high: 75
+    unit: nmol/l
+    type: risiko
+    label: Ausschlussbereich nach EAS-Konsens in molaren Einheiten
+    evidence: A
+    sourceIds:
+      - kronenberg-2022
+  - sex: all
+    low: 50
+    unit: mg/dl
+    type: risiko
+    label: Einschlussbereich nach EAS-Konsens, Lp(a) trägt relevant zum Risiko bei. Zwischen 30 und 50 mg/dl Grauzone
+    evidence: A
+    sourceIds:
+      - kronenberg-2022
+  - sex: all
+    low: 125
+    unit: nmol/l
+    type: risiko
+    label: Einschlussbereich nach EAS-Konsens in molaren Einheiten. Zwischen 75 und 125 nmol/l Grauzone
+    evidence: A
+    sourceIds:
+      - kronenberg-2022
+  - sex: all
+    low: 180
+    unit: mg/dl
+    type: risiko
+    label: Lebenszeitrisiko ähnlich einer unbehandelten heterozygoten familiären Hypercholesterinämie
+    evidence: B
+    sourceIds:
+      - kronenberg-2022
+  - sex: all
+    low: 430
+    unit: nmol/l
+    type: risiko
+    label: Lebenszeitrisiko ähnlich einer unbehandelten heterozygoten familiären Hypercholesterinämie, molare Angabe
+    evidence: B
+    sourceIds:
+      - kronenberg-2022
+summary: >-
+  Lp(a) ist ein LDL-ähnliches Partikel, an dessen ApoB ein zweites Protein, Apo(a), gebunden ist. Der Spiegel ist
+  zu über 90 Prozent genetisch festgelegt, ab dem Kindesalter weitgehend stabil und durch Lebensstil kaum
+  veränderbar. Hohes Lp(a) ist ein kausaler Risikofaktor für Atherosklerose und Aortenklappenstenose, auch bei
+  niedrigem LDL-C. Der EAS-Konsens empfiehlt, Lp(a) bei jedem Erwachsenen mindestens einmal zu messen.
+metaDescription: Lp(a) ist genetisch festgelegt und kausal für Atherosklerose. EAS-Schwellen 30 und 50 mg/dl bzw. 75 und 125 nmol/l, einmal im Leben messen.
+physiology: >-
+  Lp(a) besteht aus einem LDL-artigen Kern mit einem ApoB-100, an das über eine Disulfidbrücke Apo(a) gebunden
+  ist. Apo(a) ist dem Plasminogen verwandt und enthält eine variable Zahl von Kringle-IV-Typ-2-Wiederholungen.
+  Wenige Wiederholungen ergeben kleine Isoformen, die effizienter sezerniert werden und mit deutlich höheren
+  Spiegeln einhergehen. Diese Längenvariation erklärt je nach Ethnie etwa 30 bis 70 Prozent der Unterschiede,
+  zusammen mit funktionellen Varianten im LPA-Gen über 80 Prozent. Bei Kamstrup lag das mittlere Lp(a) im Quartil
+  mit den wenigsten Wiederholungen bei 56 mg/dl, im Quartil mit den meisten bei 15 mg/dl.
+
+  Die Spannweite reicht nach dem EAS-Konsens von unter 0,1 bis über 300 mg/dl (unter 0,2 bis 750 nmol/l). Das
+  LPA-Gen ist ab dem zweiten Lebensjahr voll exprimiert, Erwachsenenwerte werden meist mit etwa fünf Jahren
+  erreicht. Frauen liegen im Mittel 5 bis 10 Prozent höher, die Menopause ändert wenig. In der UK Biobank stieg
+  der Median von chinesischen über weiße und südasiatische zu schwarzen Teilnehmern (16, 19, 31 und 75 nmol/l).
+  Gebildet wird Lp(a) ausschließlich in der Leber, der Abbau erfolgt überwiegend hepatisch, die beteiligten
+  Rezeptoren sind nicht geklärt.
+
+  **Einheiten.** mg/dl gibt die Masse des ganzen Partikels an, nmol/l die Zahl der Partikel. Weil die Masse mit
+  der Isoformgröße variiert, empfiehlt der EAS-Konsens keinen festen Umrechnungsfaktor. 2 bis 2,5 nmol/l je mg/dl
+  ist nur eine grobe Schätzung. Deshalb stehen die Schwellen hier in beiden Einheiten getrennt.
+mechanism: >-
+  Lp(a) wirkt über drei Wege: Wie LDL dringt es als ApoB-Partikel in die Gefäßwand ein und lagert Cholesterin ab.
+  Es trägt oxidierte Phospholipide, die Entzündung in Gefäßwand und Aortenklappe fördern. Und es begünstigt die
+  Verkalkung der Aortenklappe. Eine Wirkung auf venöse Thrombosen oder die Fibrinolyse stützen die aktuellen Daten
+  nach dem EAS-Konsens nicht.
+
+  **Kausalität.** Clarke fand im LPA-Locus die stärkste genetische Assoziation mit koronarer Herzkrankheit. Träger
+  von zwei oder mehr risikoerhöhenden Varianten hatten eine Odds Ratio von 2,57, und nach Adjustierung für den
+  Lp(a)-Spiegel verschwand der Effekt des Genotyps, das Risiko läuft also über den Spiegel. Kamstrup zeigte in
+  Kopenhagen eine Hazard Ratio von 2,6 für Myokardinfarkt oberhalb der 95. Perzentile gegenüber unterhalb der 22.
+  Perzentile und für genetisch erhöhtes Lp(a) eine Hazard Ratio von 1,22 je Verdopplung.
+
+  **Schwellen und Kontinuum.** Das Risiko steigt kontinuierlich, schon unterhalb der üblichen Grenzen. Der
+  EAS-Konsens setzt pragmatisch unter 30 mg/dl beziehungsweise 75 nmol/l als Ausschluss und über 50 mg/dl
+  beziehungsweise 125 nmol/l als Einschluss, mit einer Grauzone dazwischen. Ein Lp(a) von 100 mg/dl (etwa 250
+  nmol/l) verdoppelt das Risiko ungefähr, unabhängig vom Ausgangsrisiko, und über 180 mg/dl (430 nmol/l) entspricht
+  das Lebenszeitrisiko einer unbehandelten heterozygoten familiären Hypercholesterinämie. Der absolute
+  Zusatzrisiko-Effekt ist umso größer, je höher das übrige Risiko ist.
+
+  **Konsequenz.** Eine zugelassene Lp(a)-senkende Therapie gab es zum Zeitpunkt des Konsenses nicht. Der Konsens
+  empfiehlt deshalb, bei hohem Lp(a) die übrigen Risikofaktoren früher und intensiver zu behandeln, vor allem
+  LDL-C. In FOURIER war der absolute Nutzen der PCSK9-Hemmung bei Lp(a) über 50 mg/dl größer (2,41 gegenüber 1,41
+  Prozent). Statine können Lp(a) leicht anheben, der Nutzen überwiegt nach dem Konsens trotzdem. Lp(a)-Cholesterin
+  steckt im LDL-C, siehe [LDL-Cholesterin](/guides/blutwerte/ldl-cholesterin) und
+  [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b).
+highCauses:
+  - text: Genetische Veranlagung mit wenigen Kringle-IV-Typ-2-Wiederholungen
+    mechanism: Kleine Apo(a)-Isoformen werden effizienter sezerniert, der Spiegel ist zu über 90 Prozent genetisch bestimmt
+    frequency: häufig
+  - text: Nephrotisches Syndrom und Peritonealdialyse
+    mechanism: Proteinverlust stimuliert die hepatische Lp(a)-Synthese, der EAS-Konsens nennt eine drei- bis fünffache Erhöhung beim nephrotischen Syndrom
+    frequency: selten
+  - text: Chronische Nierenerkrankung und Hämodialyse
+    mechanism: Verminderter Abbau, vor allem bei Trägern großer Isoformen
+    frequency: gelegentlich
+  - text: Hypothyreose
+    mechanism: Erhöhung, die unter Hormonersatz um 5 bis 20 Prozent zurückgeht
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Etwa Verdopplung nach den im EAS-Konsens zitierten Daten
+    frequency: gelegentlich
+  - text: Wachstumshormontherapie
+    mechanism: Etwa Verdopplung unter Therapie nach dem EAS-Konsens
+    frequency: selten
+  - text: Ersatz gesättigter Fette durch Kohlenhydrate oder ungesättigte Fette
+    mechanism: Anstieg um etwa 10 bis 15 Prozent, Mechanismus nicht geklärt
+    frequency: häufig
+  - text: Chronisch entzündliche Erkrankungen
+    mechanism: Interleukin-6 steigert die LPA-Expression, der Effekt ist in Bevölkerungsstudien klein
+    frequency: gelegentlich
+  - text: Statine
+    mechanism: Möglicher leichter Anstieg, die Studienlage ist heterogen
+    frequency: häufig
+lowCauses:
+  - text: Genetische Veranlagung mit vielen Kringle-IV-Typ-2-Wiederholungen
+    mechanism: Große Apo(a)-Isoformen werden im endoplasmatischen Retikulum zurückgehalten und abgebaut
+    frequency: häufig
+  - text: Anabole Steroide
+    mechanism: Bei Hartgens fiel Lp(a) unter mehreren Steroiden deutlich und unter Nandrolondecanoat moderat, bei gleichzeitig ungünstigem ApoB und ApoA1
+    frequency: gelegentlich
+  - text: Schwere Lebererkrankung
+    mechanism: Lp(a) wird ausschließlich hepatisch gebildet
+    frequency: gelegentlich
+  - text: Hyperthyreose
+    mechanism: Absenkung, nach thyreostatischer Therapie Anstieg um 20 bis 25 Prozent
+    frequency: gelegentlich
+  - text: Postmenopausaler Hormonersatz
+    mechanism: Abfall um etwa 25 Prozent nach dem EAS-Konsens
+    frequency: gelegentlich
+  - text: Tocilizumab
+    mechanism: Blockade des Interleukin-6-Rezeptors senkt Lp(a) um etwa 30 bis 40 Prozent
+    frequency: selten
+  - text: Kohlenhydratarme Ernährung mit hohem Anteil gesättigter Fette
+    mechanism: Abfall um etwa 15 Prozent, ohne dass sich damit das übrige Lipidprofil verbessert
+    frequency: gelegentlich
+  - text: Schwere akute Erkrankung wie Sepsis oder großflächige Verbrennung
+    mechanism: Absenkung in der akuten Phase
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Nach dem EAS-Konsens hat Fasten keinen Einfluss, körperliche Aktivität keinen oder nur minimalen. Eine einmalige
+    Messung im Erwachsenenalter reicht für die meisten, weil der Spiegel genetisch stabil ist. Wiederholungen sind
+    bei Nierenerkrankung, Schilddrüsenstörung, Schwangerschaft oder Assaywechsel sinnvoll
+  interferences:
+    - Polyklonale Assays reagieren auf die Kringle-Wiederholungen und über- oder unterschätzen je nach Isoformgröße
+    - Zwischen mg/dl und nmol/l gibt es keinen festen Umrechnungsfaktor, der Bereich 2 bis 2,5 ist nur eine Schätzung
+    - Lp(a)-Cholesterin steckt in jedem gemessenen oder berechneten LDL-C
+confounders:
+  - Akute schwere Erkrankung, die Lp(a) senkt
+  - Nierenerkrankung oder Proteinurie
+  - Schilddrüsenfunktionsstörung
+  - Schwangerschaft
+  - Assaywechsel zwischen zwei Messungen
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für Lp(a) aus Kapillarblut oder Trockenblut gegen venöses Serum vor. Weil
+    schon venöse Assays isoformabhängig abweichen, bleibt die Einstufung offen.
+clusterWith:
+  - apolipoprotein-b
+  - ldl-cholesterin
+  - non-hdl-cholesterin
+  - hs-crp
+  - apolipoprotein-a1
+  - egfr
+  - tsh
+figures:
+  - lipoproteine
+tags:
+  - longevity
+pitfalls:
+  - Werte in mg/dl und nmol/l nicht mit einem festen Faktor ineinander umrechnen, Schwellen in der Einheit des Befunds lesen
+  - Ein normales LDL-C schließt ein hohes Lp(a) nicht aus, und hohes Lp(a) erhöht scheinbar das LDL-C
+  - Ein schlechtes Ansprechen des LDL-C auf Statine kann ein Hinweis auf hohes Lp(a) sein
+  - Lebensstil verändert Lp(a) kaum, ein Abfall unter Steroiden oder sehr fettreicher Ernährung bedeutet kein günstigeres Gesamtrisiko
+  - Die Grauzone zwischen 30 und 50 mg/dl ist nur im Kontext der übrigen Risikofaktoren interpretierbar
+  - Den Assaynamen im Befund notieren, Wechsel zwischen Laboren erzeugen scheinbare Veränderungen
+evidenceSummary: >-
+  **Grad A** für die kausale Rolle von Lp(a) bei Atherosklerose und Aortenklappenstenose: Genetik (Clarke,
+  Kamstrup), große Kohorten und der EAS-Konsens von 2022 stimmen überein.
+
+  **Grad A** für die Empfehlung, Lp(a) einmal im Leben zu messen, und für die pragmatischen Schwellen 30 und 50
+  mg/dl beziehungsweise 75 und 125 nmol/l als Konsens. Die Schwellen sind Vereinfachungen eines kontinuierlichen
+  Risikos und wegen der Assayunterschiede methodenabhängig.
+
+  **Grad B** für die Gleichsetzung von über 180 mg/dl mit dem Risiko einer familiären Hypercholesterinämie, die
+  auf Modellrechnungen beruht.
+
+  **Unbekannt** ist, ob eine gezielte Senkung von Lp(a) Ereignisse verhindert. Die Outcome-Studien mit
+  spezifischen Lp(a)-Senkern waren zum Zeitpunkt des Konsenses nicht abgeschlossen. Die nicht genetischen
+  Einflüsse in Ursachen und Tabelle beruhen nach dem Konsens selbst auf begrenzten Daten.
+evidence: A
+faq:
+  - question: Wie oft sollte man Lp(a) messen?
+    answer: Für die meisten Erwachsenen einmal, weil der Spiegel zu über 90 Prozent genetisch festgelegt ist. Der EAS-Konsens empfiehlt diese Einmalmessung für alle Erwachsenen.
+  - question: Ab welchem Wert ist Lp(a) erhöht?
+    answer: Über 50 mg/dl beziehungsweise 125 nmol/l trägt Lp(a) nach dem EAS-Konsens relevant zum Risiko bei, unter 30 mg/dl beziehungsweise 75 nmol/l nicht. Dazwischen liegt eine Grauzone.
+  - question: Kann man Lp(a) durch Ernährung oder Sport senken?
+    answer: Kaum. Sport hat keinen relevanten Effekt, Ernährungsumstellungen verschieben den Spiegel um etwa 10 bis 15 Prozent. Der Konsens empfiehlt stattdessen, die übrigen Risikofaktoren intensiver zu behandeln.
+  - question: Wie rechnet man mg/dl in nmol/l um?
+    answer: Exakt gar nicht, weil die Masse je Partikel von der Isoform abhängt. 2 bis 2,5 nmol/l je mg/dl ist nach dem EAS-Konsens nur eine grobe Schätzung.
+sources:
+  - kronenberg-2022
+  - clarke-2009
+  - kamstrup-2009
+  - hartgens-2004
+lastReviewed: '2026-12-07'
+verify:
+  - field: evidenceSummary
+    note: Stand der Outcome-Studien mit spezifischen Lp(a)-Senkern (etwa Lp(a)HORIZON mit Pelacarsen) nach 2022 prüfen und die Aussage zur Therapie aktualisieren
+  - field: mechanism
+    note: Die FOURIER-Zahlen 2,41 und 1,41 Prozent stammen aus dem Volltext des EAS-Konsenses, die Originalpublikation wurde nicht gelesen
+  - field: lowCauses
+    note: Der Lp(a)-Abfall unter Steroiden bei Hartgens ist in U/l angegeben und nicht in mg/dl oder nmol/l umrechenbar, Größenordnung in einer zweiten Quelle prüfen

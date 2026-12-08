@@ -1,0 +1,166 @@
+slug: referenz-vs-optimal
+kind: methodik
+title: Referenzbereich, Optimalbereich und Cluster-Prinzip
+keywords:
+  - Referenzbereich
+  - Referenzintervall
+  - Normalwert
+  - Normbereich
+  - Optimalbereich
+  - optimaler Wert
+  - Perzentile
+  - CLSI EP28
+  - C28-A3
+  - Partitionierung
+  - Entscheidungsgrenze
+  - Cut-off
+  - biologische Variation
+  - Reference Change Value
+  - Evidenzgrad
+category: methodik
+summary: >-
+  Ein Referenzbereich beschreibt, wo 95 Prozent einer als gesund ausgewählten Bevölkerung liegen, er ist keine
+  Grenze zwischen gesund und krank und kein Ziel. Klinische Entscheidungsgrenzen stammen aus Outcome-Studien,
+  Optimalbereiche brauchen eine eigene Begründung. Dieser Guide trennt die drei Typen konsequent, bewertet jede
+  Angabe mit einem Evidenzgrad und liest Marker im Verbund statt einzeln.
+metaDescription: Wie Referenzbereiche nach CLSI entstehen, warum sie kein Gesundheitsziel sind, wann Optimalbereiche begründbar sind und was die Evidenzgrade A bis D bedeuten.
+sections:
+  - id: entstehung
+    title: Wie ein Referenzintervall entsteht
+    body: >-
+      Grundlage ist die Leitlinie C28-A3 von CLSI und IFCC, *Defining, Establishing, and Verifying Reference
+      Intervals in the Clinical Laboratory*. Der Ablauf ist eine Kette: Referenzindividuen werden über Fragebogen und
+      Ausschlusskriterien ausgewählt, ihre Werte bilden eine Verteilung, aus der die Grenzen berechnet werden. Die
+      untere Grenze ist die 2,5. Perzentile, die obere die 97,5. Perzentile. Damit liegen per Konstruktion 5 Prozent
+      der Gesunden außerhalb und werden als auffällig markiert (**Ozarda 2016**).
+
+
+      Die Leitlinie empfiehlt mindestens 120 Referenzpersonen je Gruppe, damit die Konfidenzintervalle der Grenzen
+      berechnet werden können. Ein Labor kann einen fremden Bereich übernehmen, wenn von 20 eigenen Referenzproben
+      höchstens zwei außerhalb liegen. Die meisten Labore leiten ihre Bereiche also nicht selbst ab, sondern
+      übernehmen sie vom Hersteller und prüfen sie stichprobenartig (**Ozarda 2016**).
+
+
+      Dazu kommen indirekte Verfahren, die Bereiche statistisch aus Routinedaten eines Labors schätzen. Sie sind
+      günstiger, kontrollieren aber weder Präanalytik noch Gesundheitszustand der Personen so streng wie die direkte
+      Methode.
+  - id: partitionierung
+    title: Partitionierung nach Alter, Geschlecht und Zyklus
+    body: >-
+      Ob ein gemeinsamer Bereich reicht oder getrennte Bereiche nötig sind, entscheidet die Partitionierung. Das
+      verbreitetste Verfahren nach Harris und Boyd vergleicht Mittelwerte und Standardabweichungen der Untergruppen,
+      neuere Ansätze setzen am Anteil der Untergruppe außerhalb der gemeinsamen Grenzen an. Lahti schlägt vor, bei
+      mehr als 4,1 Prozent außerhalb einer gemeinsamen Grenze zu trennen und bei weniger als 3,2 Prozent zu
+      kombinieren (**Lahti 2002**). Für nicht normalverteilte Daten nutzt die IFCC das Verhältnis der
+      Standardabweichungen, ab etwa 0,3 wird eine Trennung erwogen. Alter und Geschlecht gelten als Mindestanforderung
+      (**Ozarda 2016**).
+
+
+      Deshalb trägt jeder Bereich in diesem Guide die Angaben `sex`, Alter und bei Frauen die Zyklusphase, wo die
+      Quelle das hergibt. Ein Ferritin- oder Testosteronbereich ohne diese Angaben ist kaum interpretierbar.
+  - id: kein-gesundheitsziel
+    title: Warum ein Referenzbereich kein Gesundheitsziel ist
+    body: >-
+      Ein Referenzbereich ist **deskriptiv**: Er sagt, was in der Stichprobe häufig war, nicht, was gut ist. Drei
+      Gründe machen das praktisch relevant.
+
+
+      **Die Population ist nicht gesund im Sinne des Ziels.** Wer in einer Bevölkerung mit verbreiteter
+      Insulinresistenz oder hohem LDL-Cholesterin die mittleren 95 Prozent beschreibt, schreibt diese Verbreitung in
+      den Bereich hinein. Für Lipide gibt es deshalb Entscheidungsgrenzen statt Referenzbereichen.
+
+
+      **Der Bereich ist für das Individuum zu breit.** Ist die Schwankung innerhalb einer Person klein gegenüber der
+      Streuung zwischen Personen, ein Verhältnis unter 0,6, deckt der eigene Wertebereich nur einen kleinen Teil des
+      Populationsbereichs ab. Eine relevante Veränderung kann dann innerhalb des Referenzbereichs stattfinden, ohne
+      dass sie markiert wird. Erst bei einem Verhältnis über 1,4 überdeckt die eigene Schwankung den Bereich
+      weitgehend (**Ozarda 2016**). Für solche Marker zählt der Verlauf gegen den eigenen Ausgangswert, beurteilt mit
+      dem Reference Change Value aus analytischer und biologischer Variation (**Sandberg 2023**).
+
+
+      **Referenzbereich und Entscheidungsgrenze sind verschiedene Dinge.** Klinische Entscheidungsgrenzen stammen aus
+      Studien zu Diagnose oder Outcome, etwa ROC-Analysen oder Kohorten, und sagen, ab wann sich eine Handlung lohnt.
+      Die C28-A3-Leitlinie verlangt, im Befund klar zu kennzeichnen, welche der beiden Angaben gemeint ist
+      (**Ozarda 2016**). Das [PSA](/guides/blutwerte/psa) zeigt den Unterschied deutlich: Auch unterhalb des
+      historischen Cut-offs von 4 ng/ml findet sich in Biopsiestudien ein relevanter Anteil von Karzinomen.
+  - id: optimalbereiche
+    title: Wann ein Optimalbereich begründbar ist
+    body: >-
+      Optimalbereiche sind der Bereich dieses Guides mit der größten Missbrauchsgefahr. Viele kursierende Zielwerte
+      sind aus dem oberen Drittel eines Referenzbereichs, aus Einzelbeobachtungen oder aus Marketing abgeleitet. Ein
+      Optimalbereich ist hier nur zulässig, wenn er eine angegebene **Basis** hat, und er erhält einen Grad A oder B
+      nur, wenn diese Basis aus Leitlinie, Meta-Analyse, randomisierter Studie oder Kohorte mit harten Endpunkten
+      stammt.
+
+
+      Begründbar sind Optimalbereiche in drei Situationen:
+
+      - Eine Interventionsstudie hat ein Ziel gegen ein anderes geprüft, etwa Lipidzielwerte in kardiovaskulären
+      Endpunktstudien
+
+      - Kohorten zeigen eine stabile Dosis-Wirkungs-Beziehung mit einem Plateau, und Mendelsche Randomisierung stützt
+      die Kausalität
+
+      - Ein Korridor liegt zwischen einer belegten Mangelschwelle und einer belegten Schadensschwelle, dann aber
+      ausdrücklich als Ableitung mit Grad C, wie beim [Ferritin](/guides/blutwerte/ferritin)
+
+
+      Wo keine dieser Bedingungen erfüllt ist, gibt der Guide keinen Optimalbereich an und benennt die Lücke.
+      Widersprüchliche Evidenz wird dargestellt und nicht geglättet.
+  - id: evidenzgrade
+    title: Evidenzgrade A bis D
+    body: >-
+      | Grad | Bedeutung | Typische Grundlage |
+
+      |---|---|---|
+
+      | A | konsistente Evidenz, Leitlinienkonsens | mehrere randomisierte Studien oder große Kohorten mit übereinstimmendem Ergebnis, Leitlinie |
+
+      | B | solide, aber eingeschränkt | einzelne gute Studien oder Kohorten, Leitlinienempfehlung mit Einschränkung |
+
+      | C | mechanistisch plausibel | inkonsistente oder begrenzte Humandaten, Ableitungen aus mehreren Endpunkten |
+
+      | D | nicht gedeckt | marketinggetrieben, Evidenz fehlt oder widerspricht |
+
+
+      Der Grad gilt für die einzelne Aussage, nicht für den Marker als Ganzes. Ein Marker kann für seine Rolle in der
+      Diagnostik Grad A und für einen kursierenden Zielwert Grad D haben.
+  - id: cluster-prinzip
+    title: Das Cluster-Prinzip
+    body: >-
+      Kaum ein Marker ist allein interpretierbar. Ferritin braucht CRP und Transferrinsättigung, weil Entzündung und
+      Speicher in dieselbe Richtung ziehen. Testosteron braucht SHBG, LH und die Uhrzeit. GOT und GPT brauchen die
+      Creatinkinase, sonst wird ein Trainingseffekt zur Leberdiagnose. TSH braucht fT4, weil die Beziehung zwischen
+      beiden nicht linear ist.
+
+
+      Jede Markerseite nennt deshalb unter *Cluster* die Werte, mit denen sie gemeinsam gelesen wird, die
+      [Muster](/guides/blutwerte/muster) übersetzen typische Kombinationen in Interpretationen, und das
+      [Netzwerk](/guides/blutwerte/netzwerk) zeigt die Verbindungen. Ein einzelner Wert außerhalb des Bereichs ist
+      ein Anlass zur Einordnung im Verbund, kein Befund.
+markers:
+  - ferritin
+  - crp
+  - transferrinsaettigung
+  - testosteron
+  - shbg
+  - lh
+  - got
+  - gpt
+  - creatinkinase
+  - tsh
+  - ft4
+  - ldl-cholesterin
+  - apolipoprotein-b
+  - psa
+figures: []
+evidence: A
+sources:
+  - ozarda-2016
+  - lahti-2002
+  - sandberg-2023
+  - thompson-2004
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.entstehung
+    note: Bezeichnung des aktuellen CLSI-Dokuments prüfen, C28-A3 wird inzwischen als EP28-A3c geführt. Primärdokument nicht über PubMed abrufbar

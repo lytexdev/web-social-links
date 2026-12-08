@@ -1,0 +1,172 @@
+slug: sti-panel
+kind: uebersicht
+title: STI-Panel
+keywords:
+  - STI
+  - STD
+  - Geschlechtskrankheiten
+  - sexuell übertragbare Infektionen
+  - HIV-Test
+  - Syphilis
+  - Lues
+  - Hepatitis B
+  - Hepatitis C
+  - Chlamydien
+  - Gonorrhö
+  - Tripper
+  - diagnostisches Fenster
+  - Fensterphase
+  - NAAT
+  - PCR
+  - Abstrich
+category: sonstiges
+summary: >-
+  Ein STI-Panel kombiniert Blutserologie für HIV, Syphilis und Hepatitis B und C mit Nukleinsäuretests aus Urin
+  oder Abstrichen für Chlamydien und Gonorrhö. Jeder Test hat ein diagnostisches Fenster, in dem eine frische
+  Infektion noch nicht nachweisbar ist. Ein negativer Befund gilt deshalb immer nur für Expositionen, die lange
+  genug zurückliegen, und nur für die getesteten Körperstellen.
+metaDescription: STI-Panel im Überblick, HIV, Syphilis, Hepatitis B und C, Chlamydien und Gonorrhö, Probenmaterial und diagnostische Fenster.
+sections:
+  - id: aufbau
+    title: Was ein Panel enthält
+    body: >-
+      | Erreger | Test | Matrix | Was er nachweist |
+
+      |---|---|---|---|
+
+      | HIV | Antigen-Antikörper-Kombinationstest, bei Verdacht auf frische Infektion HIV-RNA | Serum oder Plasma | p24-Antigen und Antikörper, RNA direkt |
+
+      | Syphilis | treponemaler und nichttreponemaler Test im Algorithmus | Serum | Antikörper gegen *T. pallidum* und gegen Lipoidantigene |
+
+      | Hepatitis B | HBsAg, Anti-HBc, Anti-HBs | Serum | Virusprotein, durchgemachte Infektion, Immunität |
+
+      | Hepatitis C | Anti-HCV, bei positivem Befund HCV-RNA | Serum | Antikörper, dann aktive Virämie |
+
+      | Chlamydien und Gonorrhö | Nukleinsäureamplifikation (NAAT) | Urin oder Abstrich | Erreger-DNA oder -RNA am Ort der Infektion |
+
+
+      Die Tabelle zeigt den grundsätzlichen Unterschied: Blutserologie misst die Immunantwort oder zirkulierende
+      Virusbestandteile, die NAAT für Chlamydien und Gonorrhö den Erreger an der Schleimhaut. Ein Bluttest kann eine
+      Chlamydieninfektion nicht ausschließen.
+  - id: hiv
+    title: HIV
+    body: >-
+      Labortests der vierten Generation erkennen gleichzeitig p24-Antigen und Antikörper. Die CDC-Leitlinie empfiehlt
+      einen laborbasierten Kombinationstest als ersten Test. Heimtests auf Antikörperbasis erkennen eine akute
+      Infektion nicht, und ein negativer Kombinationstest bedeutet nicht, dass auch HIV-RNA bestimmt wurde
+      (**Workowski 2021**).
+
+
+      Delaney hat das Fenster für 20 zugelassene Immunoassays aus Längsschnittproben geschätzt. Die 99. Perzentile
+      des Fensters, also die Zeit, nach der praktisch alle Infektionen reaktiv sind, lag bei 44 Tagen für
+      Laborkombinationstests und bei 65 Tagen für den Western Blot (**Delaney 2017**). Ein negativer Labortest mehr
+      als 44 Tage nach dem letzten Risiko ist damit weitgehend aussagekräftig, ein früherer nicht.
+  - id: syphilis
+    title: Syphilis
+    body: >-
+      Die Serologie kombiniert zwei Testtypen. **Treponemale Tests** erkennen Antikörper gegen *T. pallidum* und
+      bleiben meist lebenslang positiv, auch nach erfolgreicher Behandlung. **Nichttreponemale Tests** wie RPR
+      erfassen Antikörper gegen Lipoidantigene, ihr Titer folgt der Krankheitsaktivität und dient der
+      Therapiekontrolle. Erst beide zusammen trennen eine unbehandelte von einer ausgeheilten Infektion. Labore
+      beginnen entweder klassisch mit dem nichttreponemalen Test oder im umgekehrten Algorithmus mit einem
+      automatisierten treponemalen Immunoassay (**Papp 2024**).
+
+
+      Der Primäraffekt erscheint meist etwa drei Wochen nach Exposition, die Inkubationszeit reicht von 10 bis 90
+      Tagen. Bis Antikörper in beiden Testtypen reaktiv werden, kann es nach der Primärinfektion bis zu zwei Wochen
+      dauern, nichttreponemale Tests können in der frühen Primärphase noch negativ sein (**Papp 2024**). Bei sehr
+      hohen Titern kann ein Prozoneneffekt den nichttreponemalen Test falsch negativ machen, das ist im Screening aber
+      selten. Syphilis nimmt besonders bei Männern, die Sex mit Männern haben, wieder zu (**Peeling 2017**).
+  - id: hepatitis-b
+    title: Hepatitis B
+    body: >-
+      Drei Marker beantworten drei Fragen. **HBsAg** zeigt eine bestehende Infektion, akut oder chronisch.
+      **Anti-HBc** zeigt, dass jemals eine Infektion stattgefunden hat, IgM-Anti-HBc spricht für eine frische
+      Infektion. **Anti-HBs** entsteht nach ausgeheilter Infektion und ist der einzige Marker nach Impfung. HBsAg und
+      Anti-HBc ohne IgM-Anti-HBc bedeuten eine chronische Infektion (**Workowski 2021**).
+
+
+      Die Inkubationszeit von der Exposition bis zu Symptomen liegt zwischen 6 Wochen und 6 Monaten
+      (**Workowski 2021**). Wann HBsAg im Mittel nachweisbar wird, ist hier noch nicht mit einer Quelle belegt.
+      Für Leser mit Impfung ist Anti-HBs allein ein erwarteter Befund und kein Infektionshinweis.
+  - id: hepatitis-c
+    title: Hepatitis C
+    body: >-
+      HCV-RNA ist bereits 1 bis 2 Wochen nach Exposition nachweisbar. Antikörper folgen nach 4 bis 10 Wochen und
+      sind 6 Monate nach Exposition bei etwa 97 Prozent nachweisbar (**Schillie 2020**). Das Screening läuft deshalb
+      zweistufig: Antikörpertest, bei positivem Ergebnis HCV-RNA, um eine aktive von einer ausgeheilten Infektion zu
+      trennen.
+
+
+      Antikörper bleiben nach spontaner Ausheilung und nach erfolgreicher Therapie positiv. Wer ein fortbestehendes
+      Risiko hat, wird deshalb nur noch über HCV-RNA auf eine Reinfektion getestet. Bei HIV-Infektion und
+      ungeklärter Lebererkrankung ist HCV-RNA auch bei negativem Antikörpertest sinnvoll, weil ein kleiner Teil keine
+      Antikörper bildet (**Workowski 2021**). Die CDC empfiehlt mindestens einmal im Leben ein HCV-Screening für alle
+      Erwachsenen (**Schillie 2020**).
+  - id: chlamydien-gonorrhoe
+    title: Chlamydien und Gonorrhö
+    body: >-
+      Nukleinsäureamplifikationstests sind für beide Erreger in Sensitivität, Spezifität und Transport allen anderen
+      Verfahren überlegen und das Standardverfahren (**CDC 2014**). Das Probenmaterial entscheidet über die
+      Aussagekraft:
+
+      - Männer: Erststrahlurin
+
+      - Frauen: Vaginalabstrich, selbst oder ärztlich entnommen
+
+      - Rektum und Rachen: eigener Abstrich, wenn Exposition an dieser Stelle möglich war
+
+
+      Ein negativer Urintest sagt nichts über eine rektale oder pharyngeale Infektion. Bei Männern, die Sex mit
+      Männern haben, sollen extragenitale Abstriche routinemäßig erwogen werden, selbst entnommene Rektalabstriche
+      sind gleichwertig. Nach positivem Befund und Behandlung wird nach drei Monaten erneut getestet, bei
+      pharyngealer Gonorrhö ist ein Kontrolltest nach 7 bis 14 Tagen vorgesehen (**Workowski 2021**).
+
+
+      Für die NAAT selbst gibt es kein klassisches serologisches Fenster, weil sie den Erreger direkt erfasst. Wie
+      früh nach Exposition die Erregerlast für einen positiven Befund ausreicht, ist hier noch nicht mit einer Quelle
+      belegt.
+  - id: zeitplan
+    title: Diagnostische Fenster im Überblick
+    body: >-
+      | Test | frühester Nachweis | sicher aussagekräftig ab |
+
+      |---|---|---|
+
+      | HIV-Kombinationstest im Labor | assayabhängig | 44 Tage als 99. Perzentile (**Delaney 2017**) |
+
+      | Syphilis-Serologie | bis zu 2 Wochen nach Primärinfektion | Wiederholung nach 4 bis 6 Wochen und 3 Monaten nach Risiko (**Workowski 2021**) |
+
+      | HCV-RNA | 1 bis 2 Wochen (**Schillie 2020**) | |
+
+      | Anti-HCV | 4 bis 10 Wochen | bei 97 Prozent nach 6 Monaten (**Schillie 2020**) |
+
+      | Hepatitis B | nicht belegt | nicht belegt |
+
+      | Chlamydien und Gonorrhö per NAAT | nicht belegt | nicht belegt |
+
+
+      Die Wiederholungszeitpunkte für Syphilis stammen aus der Empfehlung nach sexueller Gewalt, für HIV sieht sie
+      Kontrollen nach 6 Wochen und 3 Monaten vor (**Workowski 2021**). Praktisch heißt das: Ein Panel kurz nach einem
+      Risiko beantwortet vor allem, ob eine ältere Infektion besteht. Für das konkrete Ereignis braucht es eine
+      Wiederholung nach Ablauf der Fenster.
+markers: []
+figures: []
+evidence: A
+sources:
+  - workowski-2021
+  - delaney-2017
+  - papp-2024
+  - peeling-2017
+  - schillie-2020
+  - cdc-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.hepatitis-b
+    note: Zeitpunkt des HBsAg-Nachweises nach Exposition und Fenster für Anti-HBc mit einer Leitlinie oder Primärquelle belegen, etwa der AASLD-Guidance 2018 (Terrault, PMID 29405329)
+  - field: sections.chlamydien-gonorrhoe
+    note: Frühester sicherer NAAT-Nachweis nach Exposition für Chlamydien und Gonorrhö mit einer Primärquelle belegen
+  - field: sections.hiv
+    note: Abweichende Fensterangaben der deutschen oder europäischen Empfehlungen (DAIG, IUSTI) prüfen und gegebenenfalls ergänzen
+  - field: sections.aufbau
+    note: Die Angaben gelten nach CDC-Empfehlungen aus den USA. Deutsche Leitlinien (Deutsche STI-Gesellschaft, RKI) auf Abweichungen in Testalgorithmen prüfen

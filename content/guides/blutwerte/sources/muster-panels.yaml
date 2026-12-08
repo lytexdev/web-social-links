@@ -1,0 +1,99 @@
+- id: simundic-2018
+  type: Leitlinie
+  citation: Simundic AM, Bölenius K, Cadamuro J, et al. Joint EFLM-COLABIOCLI Recommendation for venous blood sampling. Clin Chem Lab Med 2018;56(12):2015-2038
+  doi: 10.1515/cclm-2018-0602
+  pmid: '30004902'
+- id: simundic-2014
+  type: Review
+  citation: Simundic AM, Cornes M, Grankvist K, et al. Standardization of collection requirements for fasting samples. For the Working Group on Preanalytical Phase (WG-PA) of the European Federation of Clinical Chemistry and Laboratory Medicine (EFLM). Clin Chim Acta 2014;432:33-37
+  doi: 10.1016/j.cca.2013.11.008
+  pmid: '24269503'
+- id: nordestgaard-2016
+  type: Leitlinie
+  citation: Nordestgaard BG, Langsted A, Mora S, et al. Fasting is not routinely required for determination of a lipid profile. A joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine. Eur Heart J 2016;37(25):1944-1958
+  doi: 10.1093/eurheartj/ehw152
+  pmid: '27122601'
+- id: pettersson-2008
+  type: Kohorte
+  citation: Pettersson J, Hindorf U, Persson P, et al. Muscular exercise can cause highly pathological liver function tests in healthy men. Br J Clin Pharmacol 2008;65(2):253-259
+  doi: 10.1111/j.1365-2125.2007.03001.x
+  pmid: '17764474'
+- id: ross-2016
+  type: Leitlinie
+  citation: Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26(10):1343-1421
+  doi: 10.1089/thy.2016.0229
+  pmid: '27521067'
+- id: persani-2019
+  type: Review
+  citation: Persani L, Cangiano B, Bonomi M. The diagnosis and management of central hypothyroidism in 2018. Endocr Connect 2019;8(2):R44-R54
+  doi: 10.1530/EC-18-0515
+  pmid: '30645189'
+- id: devalia-2014
+  type: Leitlinie
+  citation: Devalia V, Hamilton MS, Molloy AM, British Committee for Standards in Haematology. Guidelines for the diagnosis and treatment of cobalamin and folate disorders. Br J Haematol 2014;166(4):496-513
+  doi: 10.1111/bjh.12959
+  pmid: '24942828'
+- id: kaferle-2009
+  type: Review
+  citation: Kaferle J, Strzoda CE. Evaluation of macrocytosis. Am Fam Physician 2009;79(3):203-208
+  pmid: '19202968'
+- id: meng-2015
+  type: Review
+  citation: Meng QH, Wagar EA. Pseudohyperkalemia. A new twist on an old phenomenon. Crit Rev Clin Lab Sci 2015;52(2):45-55
+  doi: 10.3109/10408363.2014.966898
+  pmid: '25319088'
+- id: saleh-anaraki-2022
+  type: Review
+  citation: Saleh-Anaraki K, Jain A, Wilcox CS, Pourafshar N. Pseudohyperkalemia. Three Cases and a Review of Literature. Am J Med 2022;135(7):e150-e154
+  doi: 10.1016/j.amjmed.2022.01.036
+  pmid: '35398330'
+- id: don-1990
+  type: Mechanistisch
+  citation: Don BR, Sebastian A, Cheitlin M, et al. Pseudohyperkalemia caused by fist clenching during phlebotomy. N Engl J Med 1990;322(18):1290-1292
+  doi: 10.1056/NEJM199005033221806
+  pmid: '2325722'
+- id: spasovski-2014
+  type: Leitlinie
+  citation: Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170(3):G1-G47
+  doi: 10.1530/EJE-13-1020
+  pmid: '24569125'
+- id: glavinovic-2022
+  type: Review
+  citation: Glavinovic T, Thanassoulis G, de Graaf J, et al. Physiological Bases for the Superiority of Apolipoprotein B Over Low-Density Lipoprotein Cholesterol and Non-High-Density Lipoprotein Cholesterol as a Marker of Cardiovascular Risk. J Am Heart Assoc 2022;11(20):e025858
+  doi: 10.1161/JAHA.122.025858
+  pmid: '36216435'
+- id: sniderman-2014
+  type: Review
+  citation: Sniderman AD, Lamarche B, Contois JH, de Graaf J. Discordance analysis and the Gordian Knot of LDL and non-HDL cholesterol versus apoB. Curr Opin Lipidol 2014;25(6):461-467
+  doi: 10.1097/MOL.0000000000000127
+  pmid: '25340478'
+- id: stricker-2006
+  type: Referenzdaten
+  citation: Stricker R, Eberhart R, Chevailler MC, et al. Establishment of detailed reference values for luteinizing hormone, follicle stimulating hormone, estradiol, and progesterone during different phases of the menstrual cycle on the Abbott ARCHITECT analyzer. Clin Chem Lab Med 2006;44(7):883-887
+  doi: 10.1515/CCLM.2006.160
+  pmid: '16776638'
+- id: pope-2014
+  type: Review
+  citation: Pope HG, Wood RI, Rogol A, et al. Adverse health consequences of performance-enhancing drugs. An Endocrine Society scientific statement. Endocr Rev 2014;35(3):341-375
+  doi: 10.1210/er.2013-1058
+  pmid: '24423981'
+- id: estrella-2025
+  type: Meta-Analyse
+  citation: Estrella MM, Ballew SH, Sang Y, et al. Discordance in Creatinine- and Cystatin C-Based eGFR and Clinical Outcomes. A Meta-Analysis. JAMA 2025;334(21):1915-1926
+  doi: 10.1001/jama.2025.17578
+  pmid: '41202182'
+- id: wang-2023
+  type: Kohorte
+  citation: Wang Y, Adingwupu OM, Shlipak MG, et al. Discordance Between Creatinine-Based and Cystatin C-Based Estimated GFR. Interpretation According to Performance Compared to Measured GFR. Kidney Med 2023;5(10):100710
+  doi: 10.1016/j.xkme.2023.100710
+  pmid: '37753251'
+- id: carrero-2023
+  type: Kohorte
+  citation: Carrero JJ, Fu EL, Sang Y, et al. Discordances Between Creatinine- and Cystatin C-Based Estimated GFR and Adverse Clinical Outcomes in Routine Clinical Practice. Am J Kidney Dis 2023;82(5):534-542
+  doi: 10.1053/j.ajkd.2023.04.002
+  pmid: '37354936'
+- id: pearson-2003
+  type: Leitlinie
+  citation: Pearson TA, Mensah GA, Alexander RW, et al. Markers of inflammation and cardiovascular disease. Application to clinical and public health practice. A statement for healthcare professionals from the Centers for Disease Control and Prevention and the American Heart Association. Circulation 2003;107(3):499-511
+  doi: 10.1161/01.cir.0000052939.59093.45
+  pmid: '12551878'

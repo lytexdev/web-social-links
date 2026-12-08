@@ -1,0 +1,182 @@
+slug: cholinesterase
+name: Cholinesterase
+abbreviations:
+  - CHE
+  - ChE
+  - BChE
+  - PChE
+synonyms:
+  - Butyrylcholinesterase
+  - Pseudocholinesterase
+  - Serumcholinesterase
+  - butyrylcholinesterase
+  - Lebersyntheseparameter
+englishName: Butyrylcholinesterase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, Lithium-Heparin-Plasma ist bei den meisten Systemen zugelassen
+conversion: enzyme
+ranges: []
+summary: >-
+  Die Serumcholinesterase wird in der Leber gebildet und ins Blut abgegeben. Anders als die Transaminasen zeigt
+  sie keinen Zellschaden an, sondern die Syntheseleistung, und fällt bei Zirrhose mit dem Krankheitsstadium. Bei
+  Fettleber und Übergewicht liegt sie oft hoch. Ein normaler Wert sagt deshalb nur, dass die Synthese erhalten
+  ist, nicht dass die Leber gesund ist.
+metaDescription: Cholinesterase als Syntheseparameter der Leber, Abfall bei Zirrhose mit dem Stadium, Anstieg bei Fettleber und Übergewicht.
+physiology: >-
+  Im Blut gibt es zwei Cholinesterasen. Die Acetylcholinesterase sitzt an Synapsen und auf Erythrozyten. Die im
+  Labor als CHE bestimmte Butyrylcholinesterase, auch Pseudocholinesterase genannt, wird dagegen in Hepatozyten
+  synthetisiert und ins Plasma sezerniert. Ihre physiologische Rolle ist nicht vollständig geklärt, sie
+  hydrolysiert Cholinester und eine Reihe von Fremdstoffen mit Esterbindung.
+
+  Weil die Aktivität im Serum aus der laufenden Synthese der Leber stammt, verhält sie sich ähnlich wie Albumin:
+  Sie fällt, wenn funktionsfähige Lebermasse verloren geht, und reagiert kaum auf einen akuten Zellschaden als
+  solchen. Damit ergänzt sie die Schadensmarker um eine Funktionsachse.
+mechanism: >-
+  **Syntheseleistung.** In einer Untersuchung an 60 Patienten mit Zirrhose, 20 mit chronischer Hepatitis und 20
+  Gesunden fiel die Aktivität von Child-Pugh-Stadium A über B nach C signifikant ab. Schon im Stadium A lag sie
+  niedriger als bei Gesunden und bei chronischer Hepatitis, und sie korrelierte mit dem Child-Pugh- und dem
+  MELD-Score (**Temel 2015**). Die Autoren sehen CHE als mögliches Werkzeug zur Abgrenzung von Hepatitis und
+  Zirrhose, betonen aber, dass verlässliche Grenzwerte noch fehlen.
+
+  **Fettleber.** In die andere Richtung verschiebt sich CHE bei metabolischer Belastung. In einer Untersuchung an
+  64 Patienten mit Steatose war der Quotient aus Butyrylcholinesterase und HDL-Cholesterin deutlich höher als bei
+  Kontrollen und korrelierte mit dem Fettleberindex (**Turecký 2021**). Ein normaler oder hoher Wert schließt
+  eine Lebererkrankung also nicht aus.
+
+  **Entzündung.** Wie Albumin gehört CHE zu den Proteinen, deren Serumspiegel bei systemischer Entzündung sinken.
+  Für Albumin ist der Mechanismus gut beschrieben, nämlich Kapillarleck, größeres Verteilungsvolumen und kürzere
+  Halbwertszeit trotz gesteigerter Synthese (**Soeters 2019**). Ob CHE denselben Weg nimmt, ist hier nicht
+  belegt.
+
+  **Zwei Achsen lesen.** In der Praxis ergibt sich eine einfache Ordnung:
+
+  - Transaminasen hoch, CHE normal, also Zellschaden bei erhaltener Funktion
+  - CHE niedrig, Albumin niedrig, Bilirubin erhöht, also fortgeschrittener Funktionsverlust, typisch für Zirrhose
+  - CHE niedrig bei sonst normalen Leberwerten, also an genetische Variante, Enzymhemmung oder Mangelernährung
+    denken
+  - CHE hoch mit hohen Triglyceriden und hoher GGT, also metabolische Konstellation mit Steatose
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für die Butyrylcholinesterase liegt hier nicht vor. Praktisch relevant ist,
+  dass sich ein Abfall der Syntheseleistung über Wochen entwickelt und CHE deshalb ein träger Verlaufsmarker ist,
+  der akute Ereignisse kaum abbildet.
+highCauses:
+  - text: Fettleber, Übergewicht und metabolisches Syndrom
+    mechanism: Bei Steatose war der Quotient aus Butyrylcholinesterase und HDL-Cholesterin erhöht und korrelierte mit dem Fettleberindex, die Aktivität steigt also mit der metabolischen Belastung
+    frequency: häufig
+  - text: Hypertriglyzeridämie und Diabetes mellitus Typ 2
+    mechanism: Enge Kopplung an den Lipid- und Kohlenhydratstoffwechsel der Leber
+    frequency: häufig
+  - text: Nephrotisches Syndrom
+    mechanism: Gesteigerte hepatische Proteinsynthese als Reaktion auf den renalen Eiweißverlust
+    frequency: selten
+lowCauses:
+  - text: Zirrhose und fortgeschrittene chronische Lebererkrankung
+    mechanism: Verlust funktionsfähiger Hepatozyten, der Abfall folgt dem Child-Pugh-Stadium und korreliert mit dem MELD-Score
+    frequency: gelegentlich
+  - text: Akutes Leberversagen
+    mechanism: Einbruch der Syntheseleistung, parallel fallen Albumin und Gerinnungsfaktoren
+    frequency: selten
+  - text: Hemmung durch Organophosphate oder Carbamate
+    mechanism: Irreversible oder reversible Blockade des aktiven Zentrums, die Aktivität dient in der Toxikologie als Surrogatmarker der Vergiftung
+    frequency: selten
+  - text: Genetische Varianten mit verminderter Aktivität
+    mechanism: Im Alltag stumm, fällt meist erst durch eine verlängerte Wirkung von Muskelrelaxanzien und Lokalanästhetika vom Estertyp auf
+    frequency: selten
+  - text: Mangelernährung, Kachexie und schwere katabole Zustände
+    mechanism: Fehlende Substrate und Priorität anderer Syntheseleistungen, ähnlich dem Verhalten von Albumin
+    frequency: gelegentlich
+  - text: Systemische Entzündung, Sepsis und größere Operationen
+    mechanism: Umstellung des hepatischen Syntheseprogramms zugunsten der Akute-Phase-Proteine
+    frequency: gelegentlich
+  - text: Schwangerschaft und Estrogenzufuhr
+    mechanism: Physiologische Abnahme der Aktivität, kein Hinweis auf eine Lebererkrankung
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben
+  trainingPause: Ein Einfluss von Krafttraining auf die Cholinesterase ist nicht beschrieben. Weil CHE meist im Leberpanel mit den Transaminasen bestimmt wird, gilt für das Panel eine Woche Pause
+  interferences:
+    - Methoden unterscheiden sich im Substrat, Werte verschiedener Labore sind nicht direkt vergleichbar
+    - Viele Labore berichten in kU/l, das entspricht 1000 U/l
+confounders:
+  - Körpergewicht, Triglyceride und Insulinresistenz
+  - Ernährungszustand und Eiweißzufuhr
+  - Akute Entzündung
+  - Schwangerschaft und hormonelle Kontrazeption
+  - Genetische Varianten des Enzyms
+pedTrtContext: >-
+  Die Cholinesterase ist in diesem Kontext der Gegenpol zu den Transaminasen. Krafttraining und Androgenzufuhr
+  heben [GOT](/guides/blutwerte/got) und [GPT](/guides/blutwerte/gpt) über Muskel und Leber, sagen aber nichts
+  über die Syntheseleistung. Bleibt CHE zusammen mit [Albumin](/guides/blutwerte/albumin) und
+  [Bilirubin](/guides/blutwerte/bilirubin) normal, spricht das gegen einen relevanten Funktionsverlust, auch wenn
+  die Transaminasen erhöht sind. Zu beachten ist die Gegenrichtung: Bei Fettleber, hohen Triglyceriden und
+  Insulinresistenz liegt CHE oft hoch, sodass eine metabolisch belastete Leber einen scheinbar guten
+  Syntheseparameter liefert. Daten zum Verhalten unter oralen 17-alpha-alkylierten Substanzen liegen mir nicht
+  vor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: Für die Cholinesterase aus Kapillar- oder Tasso-Proben liegt mir keine Validierungsstudie gegen venöses Serum vor, die hier zitiert werden könnte. Die Eignung bleibt offen.
+clusterWith:
+  - albumin
+  - bilirubin
+  - gpt
+  - got
+  - ggt
+  - triglyceride
+  - hdl-cholesterin
+  - crp
+figures:
+  - leberzonierung
+tags:
+  - trt-ped
+pitfalls:
+  - Ein normaler oder hoher Wert schließt eine Lebererkrankung nicht aus, bei Fettleber liegt CHE oft hoch
+  - CHE ist kein Schadensmarker, sie zeigt Syntheseleistung und reagiert träge
+  - Ein niedriger Wert ohne Lebererkrankung kann eine genetische Variante, eine Enzymhemmung oder Mangelernährung bedeuten
+  - Werte verschiedener Labore sind wegen unterschiedlicher Substrate nicht direkt vergleichbar
+  - Einheiten in kU/l und U/l unterscheiden sich um den Faktor 1000
+evidenceSummary: >-
+  **Grad B** für den Abfall bei fortgeschrittener Lebererkrankung und die Korrelation mit Child-Pugh- und
+  MELD-Score. Die Evidenz stammt aus einer Untersuchung mit 100 Teilnehmern und klar getrennten Gruppen, ist aber
+  eine Einzelstudie, und die Autoren benennen das Fehlen belastbarer Grenzwerte selbst.
+
+  **Grad C** für den Anstieg bei Fettleber. Die Arbeit untersucht 64 Patienten und berichtet den Quotienten aus
+  Butyrylcholinesterase und HDL-Cholesterin, nicht die CHE als Einzelgröße mit Grenzwerten.
+
+  **Grad C** für alle übrigen hier genannten Ursachen. Richtung und Mechanismus sind in der Laboratoriumsmedizin
+  etabliert, in diesem Text aber nicht je einzeln mit einer Primärquelle belegt, siehe die offenen Punkte.
+
+  Ein Zielbereich oder Optimalwert existiert nicht und wäre bei einem Parameter, der in beide Richtungen von
+  nicht hepatischen Faktoren bewegt wird, auch nicht sinnvoll.
+evidence: C
+faq:
+  - question: Was bedeutet eine niedrige Cholinesterase?
+    answer: Meist eine eingeschränkte Syntheseleistung der Leber, etwa bei Zirrhose, wo der Abfall dem Child-Pugh-Stadium folgt. Ohne Lebererkrankung kommen genetische Varianten, Mangelernährung, schwere Entzündung und die Hemmung durch Organophosphate infrage.
+  - question: Warum ist meine Cholinesterase erhöht?
+    answer: Hohe Werte passen zu Fettleber, Übergewicht, hohen Triglyceriden und Insulinresistenz. Ein hoher Wert ist also kein Zeichen einer besonders leistungsfähigen Leber.
+  - question: Ersetzt die Cholinesterase die Transaminasen?
+    answer: Nein, sie messen Verschiedenes. Transaminasen zeigen Zellschaden, die Cholinesterase zeigt Syntheseleistung. Erst beide Achsen zusammen mit Albumin und Bilirubin ergeben ein Bild.
+sources:
+  - temel-2015
+  - turecky-2021
+  - jungermann-1996
+  - kwo-2017
+  - soeters-2019
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervall für die Butyrylcholinesterase aus einer zitierbaren Quelle ergänzen, die Angaben sind substrat- und methodenabhängig, Temel 2015 nennt nach eigener Aussage keine verlässlichen Grenzwerte
+  - field: highCauses
+    note: Nephrotisches Syndrom, Diabetes und Hypertriglyzeridämie als Ursachen hoher Werte je mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Schwangerschaft, Estrogenzufuhr, Mangelernährung und systemische Entzündung als Ursachen niedriger Werte je mit einer Primärquelle belegen
+  - field: mechanism
+    note: Quelle für die Butyrylcholinesterase-Aktivität als Surrogatmarker bei Organophosphatvergiftung ergänzen, in Betracht kommt Brvar 2018 (PMID 29557685, doi 10.1080/15563650.2018.1446532), die Quelle ist bisher nicht im Register angelegt
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit der Butyrylcholinesterase suchen
+  - field: capillary
+    note: Validierungsstudie für die Cholinesterase aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen
+  - field: pedTrtContext
+    note: Daten zum Verhalten der Cholinesterase unter oralen 17-alpha-alkylierten Androgenen suchen, bisher liegt dazu keine zitierbare Arbeit vor

@@ -1,0 +1,218 @@
+- id: nemeth-2004
+  type: Mechanistisch
+  citation: Nemeth E, Rivera S, Gabayan V, et al. IL-6 mediates hypoferremia of inflammation by inducing the synthesis of the iron regulatory hormone hepcidin. J Clin Invest 2004;113(9):1271-1276
+  doi: 10.1172/JCI20945
+  pmid: '15124018'
+- id: thurnham-2010
+  type: Meta-Analyse
+  citation: Thurnham DI, McCabe LD, Haldar S, et al. Adjusting plasma ferritin concentrations to remove the effects of subclinical inflammation in the assessment of iron deficiency. a meta-analysis. Am J Clin Nutr 2010;92(3):546-555
+  doi: 10.3945/ajcn.2010.29284
+  pmid: '20610634'
+- id: namaste-2017
+  type: Meta-Analyse
+  citation: Namaste SM, Rohner F, Huang J, et al. Adjusting ferritin concentrations for inflammation. Biomarkers Reflecting Inflammation and Nutritional Determinants of Anemia (BRINDA) project. Am J Clin Nutr 2017;106(Suppl 1):359S-371S
+  doi: 10.3945/ajcn.116.141762
+  pmid: '28615259'
+- id: ko-2020
+  type: Leitlinie
+  citation: Ko CW, Siddique SM, Patel A, et al. AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia. Gastroenterology 2020;159(3):1085-1094
+  doi: 10.1053/j.gastro.2020.06.046
+  pmid: '32810434'
+- id: garcia-casal-2021
+  type: Meta-Analyse
+  citation: Garcia-Casal MN, Pasricha SR, Martinez RX, et al. Serum or plasma ferritin concentration as an index of iron deficiency and overload. Cochrane Database Syst Rev 2021;5(5):CD011817
+  doi: 10.1002/14651858.CD011817.pub2
+  pmid: '34028001'
+- id: who-ferritin-2020
+  type: Leitlinie
+  citation: World Health Organization. WHO guideline on use of ferritin concentrations to assess iron status in individuals and populations. Genf, 2020
+  url: https://www.who.int/publications/i/item/9789240000124
+- id: easl-2022
+  type: Leitlinie
+  citation: European Association for the Study of the Liver. EASL Clinical Practice Guidelines on haemochromatosis. J Hepatol 2022;77(2):479-502
+  doi: 10.1016/j.jhep.2022.03.033
+  pmid: '35662478'
+- id: ellervik-2014
+  type: Kohorte
+  citation: Ellervik C, Marott JL, Tybjaerg-Hansen A, et al. Total and cause-specific mortality by moderately and markedly increased ferritin concentrations. general population study and metaanalysis. Clin Chem 2014;60(11):1419-1428
+  doi: 10.1373/clinchem.2014.229013
+  pmid: '25156997'
+- id: shoji-2017
+  type: Kohorte
+  citation: Shoji T, Niihata K, Fukuma S, et al. Both low and high serum ferritin levels predict mortality risk in hemodialysis patients without inflammation. Clin Exp Nephrol 2017;21(4):685-693
+  doi: 10.1007/s10157-016-1317-1
+  pmid: '27503345'
+- id: moksnes-2022
+  type: Meta-Analyse
+  citation: Moksnes MR, Graham SE, Wu KH, et al. Genome-wide meta-analysis of iron status biomarkers and the effect of iron on all-cause mortality in HUNT. Commun Biol 2022;5(1):591
+  doi: 10.1038/s42003-022-03529-z
+  pmid: '35710628'
+- id: kowdley-2012
+  type: Kohorte
+  citation: Kowdley KV, Belt P, Wilson LA, et al. Serum ferritin is an independent predictor of histologic severity and advanced fibrosis in patients with nonalcoholic fatty liver disease. Hepatology 2012;55(1):77-85
+  doi: 10.1002/hep.24706
+  pmid: '21953442'
+- id: sim-2019
+  type: Review
+  citation: Sim M, Garvican-Lewis LA, Cox GR, et al. Iron considerations for the athlete. a narrative review. Eur J Appl Physiol 2019;119(7):1463-1478
+  doi: 10.1007/s00421-019-04157-y
+  pmid: '31055680'
+- id: cable-2012
+  type: Kohorte
+  citation: Cable RG, Glynn SA, Kiss JE, et al. Iron deficiency in blood donors. the REDS-II Donor Iron Status Evaluation (RISE) study. Transfusion 2012;52(4):702-711
+  doi: 10.1111/j.1537-2995.2011.03401.x
+  pmid: '22023513'
+- id: brindle-2019
+  type: Referenzdaten
+  citation: Brindle E, Lillis L, Barney R, et al. Measurement of micronutrient deficiency associated biomarkers in dried blood spots using a multiplexed immunoarray. PLoS One 2019;14(1):e0210212
+  doi: 10.1371/journal.pone.0210212
+  pmid: '30620768'
+- id: mach-2020
+  type: Leitlinie
+  citation: Mach F, Baigent C, Catapano AL, et al. 2019 ESC/EAS Guidelines for the management of dyslipidaemias. lipid modification to reduce cardiovascular risk. Eur Heart J 2020;41(1):111-188
+  doi: 10.1093/eurheartj/ehz455
+  pmid: '31504418'
+- id: mach-2025
+  type: Leitlinie
+  citation: Mach F, Koskinas KC, Roeters van Lennep JE, et al. 2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias. Eur Heart J 2025;46(42):4359-4378
+  doi: 10.1093/eurheartj/ehaf190
+  pmid: '40878289'
+- id: ference-2019
+  type: Kohorte
+  citation: Ference BA, Kastelein JJP, Ray KK, et al. Association of Triglyceride-Lowering LPL Variants and LDL-C-Lowering LDLR Variants With Risk of Coronary Heart Disease. JAMA 2019;321(4):364-373
+  doi: 10.1001/jama.2018.20045
+  pmid: '30694319'
+- id: sniderman-2019
+  type: Review
+  citation: Sniderman AD, Thanassoulis G, Glavinovic T, et al. Apolipoprotein B Particles and Cardiovascular Disease. A Narrative Review. JAMA Cardiol 2019;4(12):1287-1295
+  doi: 10.1001/jamacardio.2019.3780
+  pmid: '31642874'
+- id: johannesen-2021
+  type: Kohorte
+  citation: Johannesen CDL, Mortensen MB, Langsted A, Nordestgaard BG. Apolipoprotein B and Non-HDL Cholesterol Better Reflect Residual Risk Than LDL Cholesterol in Statin-Treated Patients. J Am Coll Cardiol 2021;77(11):1439-1450
+  doi: 10.1016/j.jacc.2021.01.027
+  pmid: '33736827'
+- id: thompson-1989
+  type: RCT
+  citation: Thompson PD, Cullinane EM, Sady SP, et al. Contrasting effects of testosterone and stanozolol on serum lipoprotein levels. JAMA 1989;261(8):1165-1168
+  pmid: '2915439'
+- id: hartgens-2004
+  type: RCT
+  citation: Hartgens F, Rietjens G, Keizer HA, et al. Effects of androgenic-anabolic steroids on apolipoproteins and lipoprotein (a). Br J Sports Med 2004;38(3):253-259
+  doi: 10.1136/bjsm.2003.000199
+  pmid: '15155420'
+- id: ada-2026
+  type: Leitlinie
+  citation: American Diabetes Association Professional Practice Committee. 2. Diagnosis and Classification of Diabetes. Standards of Care in Diabetes 2026. Diabetes Care 2026;49(Suppl 1):S27-S49
+  doi: 10.2337/dc26-S002
+  pmid: '41358893'
+- id: english-2015
+  type: Review
+  citation: English E, Idris I, Smith G, et al. The effect of anaemia and abnormalities of erythrocyte indices on HbA1c analysis. a systematic review. Diabetologia 2015;58(7):1409-1421
+  doi: 10.1007/s00125-015-3599-3
+  pmid: '25994072'
+- id: kim-2010
+  type: Kohorte
+  citation: Kim C, Bullard KM, Herman WH, Beckles GL. Association between iron deficiency and A1C levels among adults without diabetes in the National Health and Nutrition Examination Survey, 1999-2006. Diabetes Care 2010;33(4):780-785
+  doi: 10.2337/dc09-0836
+  pmid: '20067959'
+- id: radin-2014
+  type: Review
+  citation: Radin MS. Pitfalls in hemoglobin A1c measurement. when results may be misleading. J Gen Intern Med 2014;29(2):388-394
+  doi: 10.1007/s11606-013-2595-x
+  pmid: '24002631'
+- id: bhasin-2018
+  type: Leitlinie
+  citation: Bhasin S, Brito JP, Cunningham GR, et al. Testosterone Therapy in Men With Hypogonadism. An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2018;103(5):1715-1744
+  doi: 10.1210/jc.2018-00229
+  pmid: '29562364'
+- id: travison-2017
+  type: Kohorte
+  citation: Travison TG, Vesper HW, Orwoll E, et al. Harmonized Reference Ranges for Circulating Testosterone Levels in Men of Four Cohort Studies in the United States and Europe. J Clin Endocrinol Metab 2017;102(4):1161-1173
+  doi: 10.1210/jc.2016-2935
+  pmid: '28324103'
+- id: rosner-2007
+  type: Leitlinie
+  citation: Rosner W, Auchus RJ, Azziz R, et al. Position statement. Utility, limitations, and pitfalls in measuring testosterone. an Endocrine Society position statement. J Clin Endocrinol Metab 2007;92(2):405-413
+  doi: 10.1210/jc.2006-1864
+  pmid: '17090633'
+- id: brambilla-2009
+  type: Kohorte
+  citation: Brambilla DJ, Matsumoto AM, Araujo AB, McKinlay JB. The effect of diurnal variation on clinical measurement of serum testosterone and other sex hormone levels in men. J Clin Endocrinol Metab 2009;94(3):907-913
+  doi: 10.1210/jc.2008-1902
+  pmid: '19088162'
+- id: caronia-2013
+  type: Kohorte
+  citation: Caronia LM, Dwyer AA, Hayden D, et al. Abrupt decrease in serum testosterone levels after an oral glucose load in men. implications for screening for hypogonadism. Clin Endocrinol (Oxf) 2013;78(2):291-296
+  doi: 10.1111/j.1365-2265.2012.04486.x
+  pmid: '22804876'
+- id: rasmussen-2016
+  type: Kohorte
+  citation: Rasmussen JJ, Selmer C, Oestergren PB, et al. Former Abusers of Anabolic Androgenic Steroids Exhibit Decreased Testosterone Levels and Hypogonadal Symptoms Years after Cessation. a Case-Control Study. PLoS One 2016;11(8):e0161208
+  doi: 10.1371/journal.pone.0161208
+  pmid: '27532478'
+- id: hadlow-2013
+  type: Referenzdaten
+  citation: Hadlow NC, Rothacker KM, Wardrop R, et al. The relationship between TSH and free T4 in a large population is complex and nonlinear and differs by age and sex. J Clin Endocrinol Metab 2013;98(7):2936-2943
+  doi: 10.1210/jc.2012-4223
+  pmid: '23671314'
+- id: surks-2007
+  type: Referenzdaten
+  citation: Surks MI, Hollowell JG. Age-specific distribution of serum thyrotropin and antithyroid antibodies in the US population. implications for the prevalence of subclinical hypothyroidism. J Clin Endocrinol Metab 2007;92(12):4575-4582
+  doi: 10.1210/jc.2007-1499
+  pmid: '17911171'
+- id: wartofsky-2005
+  type: Review
+  citation: Wartofsky L, Dickey RA. The evidence for a narrower thyrotropin reference range is compelling. J Clin Endocrinol Metab 2005;90(9):5483-5488
+  doi: 10.1210/jc.2005-0455
+  pmid: '16148345'
+- id: surks-2005
+  type: Review
+  citation: Surks MI, Goswami G, Daniels GH. The thyrotropin reference range should remain unchanged. J Clin Endocrinol Metab 2005;90(9):5489-5496
+  doi: 10.1210/jc.2005-0170
+  pmid: '16148346'
+- id: rodondi-2010
+  type: Meta-Analyse
+  citation: Rodondi N, den Elzen WPJ, Bauer DC, et al. Subclinical hypothyroidism and the risk of coronary heart disease and mortality. JAMA 2010;304(12):1365-1374
+  doi: 10.1001/jama.2010.1361
+  pmid: '20858880'
+- id: asvold-2015
+  type: Meta-Analyse
+  citation: Asvold BO, Vatten LJ, Bjoero T, et al. Thyroid function within the normal range and risk of coronary heart disease. an individual participant data analysis of 14 cohorts. JAMA Intern Med 2015;175(6):1037-1047
+  doi: 10.1001/jamainternmed.2015.0930
+  pmid: '25893284'
+- id: inoue-2020
+  type: Kohorte
+  citation: Inoue K, Ritz B, Brent GA, et al. Association of Subclinical Hypothyroidism and Cardiovascular Disease With Mortality. JAMA Netw Open 2020;3(2):e1920745
+  doi: 10.1001/jamanetworkopen.2019.20745
+  pmid: '32031647'
+- id: hattori-2015
+  type: Kohorte
+  citation: Hattori N, Ishihara T, Yamagami K, Shimatsu A. Macro TSH in patients with subclinical hypothyroidism. Clin Endocrinol (Oxf) 2015;83(6):923-930
+  doi: 10.1111/cen.12643
+  pmid: '25388002'
+- id: favresse-2018
+  type: Review
+  citation: Favresse J, Burlacu MC, Maiter D, Gruson D. Interferences With Thyroid Function Immunoassays. Clinical Implications and Detection Algorithm. Endocr Rev 2018;39(5):830-850
+  doi: 10.1210/er.2018-00119
+  pmid: '29982406'
+- id: li-2017
+  type: RCT
+  citation: Li D, Radulescu A, Shrestha RT, et al. Association of Biotin Ingestion With Performance of Hormone and Nonhormone Assays in Healthy Adults. JAMA 2017;318(12):1150-1160
+  doi: 10.1001/jama.2017.13705
+  pmid: '28973622'
+- id: garber-2012
+  type: Leitlinie
+  citation: Garber JR, Cobin RH, Gharib H, et al. Clinical practice guidelines for hypothyroidism in adults. cosponsored by the American Association of Clinical Endocrinologists and the American Thyroid Association. Thyroid 2012;22(12):1200-1235
+  doi: 10.1089/thy.2012.0205
+  pmid: '22954017'
+- id: fliers-2015
+  type: Review
+  citation: Fliers E, Bianco AC, Langouche L, Boelen A. Thyroid function in critically ill patients. Lancet Diabetes Endocrinol 2015;3(10):816-825
+  doi: 10.1016/S2213-8587(15)00225-9
+  pmid: '26071885'
+- id: taylor-2014
+  type: Kohorte
+  citation: Taylor PN, Iqbal A, Minassian C, et al. Falling threshold for treatment of borderline elevated thyrotropin levels, balancing benefits and risks. evidence from a large community-based study. JAMA Intern Med 2014;174(1):32-39
+  doi: 10.1001/jamainternmed.2013.11312
+  pmid: '24100714'

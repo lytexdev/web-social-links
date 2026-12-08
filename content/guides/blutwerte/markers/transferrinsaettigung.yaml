@@ -1,0 +1,206 @@
+slug: transferrinsaettigung
+name: Transferrinsättigung
+abbreviations:
+  - TSAT
+  - TfS
+  - TS
+synonyms:
+  - Transferrin-Sättigung
+  - Eisensättigung
+  - Sättigung des Transferrins
+  - transferrin saturation
+englishName: Transferrin saturation
+category: eisen
+matrix: berechnet
+tube: Berechnet aus Serumeisen und Transferrin derselben Probe, morgens nüchtern
+units:
+  - symbol: '%'
+    system: konventionell
+    factorToBase: 1
+ranges:
+  - sex: m
+    low: 50
+    unit: '%'
+    condition: zusammen mit Ferritin über 300 µg/l
+    type: klinische-schwelle
+    label: Provisorische Eisenüberladung bei Männern und postmenopausalen Frauen
+    evidence: A
+    sourceIds:
+      - easl-2022
+  - sex: f
+    low: 45
+    unit: '%'
+    condition: zusammen mit Ferritin über 200 µg/l
+    type: klinische-schwelle
+    label: Provisorische Eisenüberladung bei prämenopausalen Frauen
+    evidence: A
+    sourceIds:
+      - easl-2022
+  - sex: all
+    high: 20
+    unit: '%'
+    condition: bei Herzinsuffizienz, zusammen mit Ferritin 100 bis 299 µg/l
+    type: klinische-schwelle
+    label: Eisenmangel nach der ESC-Leitlinie zur Herzinsuffizienz
+    evidence: B
+    sourceIds:
+      - mcdonagh-2021
+summary: >-
+  Die Transferrinsättigung gibt an, welcher Anteil der Eisenbindungsplätze des Transferrins besetzt ist. Sie ist der
+  wichtigste Marker, wenn Ferritin durch Entzündung verfälscht ist, und das erste Signal einer Eisenüberladung. Weil sie
+  aus Serumeisen berechnet wird, erbt sie dessen Tagesgang und die Empfindlichkeit für Mahlzeiten und Eisentabletten.
+metaDescription: Transferrinsättigung aus Eisen und Transferrin, Formel mit 25,1, Schwellen für Überladung und Mangel, Ferritin-CRP-TSAT-Matrix, Präanalytik.
+physiology: >-
+  Jedes Transferrinmolekül trägt bis zu zwei Eisenatome. Die Sättigung beschreibt das Verhältnis aus transportiertem
+  Eisen und Bindungskapazität und damit das Angebot für die Erythropoese: Fällt sie, bekommen Erythroblasten über den
+  Transferrinrezeptor zu wenig Eisen, auch wenn der Speicher noch Eisen enthält, etwa bei Entzündung
+  (**Camaschella 2015**). Steigt sie, ist Transferrin zunehmend besetzt, und bei sehr hoher Sättigung entsteht nicht an
+  Transferrin gebundenes Eisen, das Leber, Herz und endokrine Organe belädt (**EASL 2022**).
+mechanism: >-
+  Die Berechnung lautet **TSAT (%) = Serumeisen (µmol/l) / (Transferrin (g/l) × 25,1) × 100**, wobei 25,1 die
+  Eisenbindungskapazität in µmol je Gramm Transferrin ist. Der [Rechner](/guides/blutwerte/rechner) nutzt diesen
+  Faktor. Alternativ rechnen Labore mit direkt gemessener TIBC; die Ergebnisse sind nicht exakt deckungsgleich
+  (**Tsung 1975**).
+
+
+  In der **Ferritin-CRP-TSAT-Matrix** übernimmt die Sättigung die Rolle, die Ferritin bei Entzündung nicht erfüllen
+  kann, siehe [Ferritin](/guides/blutwerte/ferritin):
+
+
+  - Ferritin niedrig, TSAT niedrig, CRP normal: absoluter Eisenmangel
+  - Ferritin normal oder hoch, TSAT niedrig, CRP erhöht: funktioneller Eisenmangel bei Entzündung, Hepcidin blockiert die Freisetzung (**Weiss 2005**)
+  - Ferritin hoch, TSAT hoch, CRP normal: Verdacht auf Eisenüberladung, nach EASL ab 45 Prozent bei Frauen vor der Menopause und 50 Prozent bei Männern (**EASL 2022**)
+  - Ferritin hoch, TSAT normal, CRP normal: metabolisches Syndrom, Fettleber oder Alkohol wahrscheinlicher als Überladung
+
+
+  Die ESC-Leitlinie zur Herzinsuffizienz definiert Eisenmangel als Ferritin unter 100 µg/l oder Ferritin 100 bis
+  299 µg/l mit TSAT unter 20 Prozent und nutzt die Sättigung damit ausdrücklich für die Grauzone, in der Ferritin
+  allein nicht entscheidet (**McDonagh 2021**).
+halfLife: >-
+  Die Transferrinsättigung hat keine eigene Halbwertszeit, sie folgt dem Serumeisen, das nach intravenöser Gabe mit
+  einer Halbwertszeit von 1,2 bis 2 Stunden aus dem Plasma verschwindet (**Pratt 2017**). Der Wert schwankt deshalb
+  innerhalb eines Tages, während Transferrin im Nenner stabil bleibt.
+highCauses:
+  - text: Eisentablette oder eisenreiche Mahlzeit vor der Entnahme
+    mechanism: Serumeisen steigt für Stunden, Transferrin bleibt gleich, die Sättigung steigt rechnerisch
+    frequency: häufig
+  - text: Hereditäre Hämochromatose
+    mechanism: Hepcidinmangel, ungebremste Resorption. Die erhöhte TSAT ist das früheste Laborzeichen und geht dem Ferritinanstieg voraus
+    frequency: selten
+  - text: Ineffektive Erythropoese, Transfusionen, Hämolyse
+    mechanism: Supprimiertes Hepcidin und vermehrter Eisenumsatz in Makrophagen
+    frequency: selten
+  - text: Akuter Leberzellschaden
+    mechanism: Eisenfreisetzung aus Hepatozyten bei gleichzeitig verminderter Transferrinsynthese
+    frequency: gelegentlich
+lowCauses:
+  - text: Absoluter Eisenmangel
+    mechanism: Wenig Eisen im Zähler, kompensatorisch viel Transferrin im Nenner
+    frequency: häufig
+  - text: Entzündung und Infekt
+    mechanism: Hepcidin senkt Serumeisen innerhalb von Stunden, die Sättigung fällt auch bei vollen Speichern
+    frequency: häufig
+  - text: Östrogene und Schwangerschaft
+    mechanism: Mehr Transferrin im Nenner senkt die Sättigung rechnerisch
+    frequency: häufig
+  - text: Entnahme am Nachmittag oder Abend
+    mechanism: Tagesgang des Serumeisens
+    frequency: häufig
+  - text: Gesteigerte Erythropoese unter Testosteron oder Erythropoetin
+    mechanism: Erhöhte Eisenaufnahme ins Knochenmark, der Transportpool leert sich schneller
+    frequency: gelegentlich
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Morgens nüchtern und im Verlauf zur gleichen Uhrzeit, weil das Serumeisen im Zähler einen ausgeprägten Tagesgang hat
+  trainingPause: Nach harten Einheiten senkt die Hepcidinantwort das Serumeisen. Keine intensive Belastung am Vortag
+  interferences:
+    - Eisenpräparate in den 24 Stunden vor der Entnahme erhöhen die TSAT direkt
+    - Hämolyse erhöht Serumeisen und damit die TSAT
+    - Gemischte Berechnung aus Transferrin und direkt gemessener TIBC ergibt leicht verschiedene Werte
+confounders:
+  - Uhrzeit und Nüchternheit
+  - Eisenpräparate und intravenöses Eisen
+  - CRP und akute Infekte
+  - Orale Kontrazeptiva und Schwangerschaft
+  - Training am Vortag
+pedTrtContext: >-
+  Unter Testosteron fallen Hepcidin und Ferritin in den ersten Monaten, der lösliche Transferrinrezeptor steigt als
+  Zeichen vermehrter Eisenverwertung (**Bachman 2014**). Die TSAT kann dabei in beide Richtungen gehen: Die geöffnete
+  Resorption hebt sie, der Verbrauch der Erythropoese senkt sie. Eine fallende TSAT bei steigendem Hämatokrit und
+  fallendem Ferritin spricht für einen Engpass der Eisenversorgung, häufig verstärkt durch Aderlässe oder
+  Blutspenden. Eine hohe TSAT mit hohem Ferritin in dieser Situation ist dagegen nicht durch die Androgene erklärt und
+  gehört nach EASL abgeklärt.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Die TSAT ist ein berechneter Wert. Ihre Eignung hängt an Serumeisen und Transferrin aus derselben Kapillarprobe,
+    für beide liegt keine hier zitierbare Validierung vor. Die Hämolyseempfindlichkeit des Serumeisens überträgt sich
+    direkt auf die TSAT.
+clusterWith:
+  - eisen
+  - transferrin
+  - ferritin
+  - crp
+  - haemoglobin
+  - haematokrit
+  - mcv
+  - gpt
+calculators:
+  - tsat
+figures:
+  - eisenstoffwechsel
+  - zirkadian
+  - akute-phase
+tags:
+  - kraftsport
+  - trt-ped
+  - frauen-hormone
+pitfalls:
+  - Eine hohe TSAT nach dem Frühstück oder nach einer Eisentablette ist kein Hinweis auf Überladung, Wiederholung nüchtern am Morgen
+  - Eine niedrige TSAT bei hohem CRP ist kein Beweis für leere Speicher
+  - Die EASL-Schwellen gelten nur zusammen mit erhöhtem Ferritin
+  - Unter Pille oder in der Schwangerschaft liegt die TSAT rechnerisch tiefer
+  - Werte aus Transferrin und aus direkter TIBC sind nicht exakt vergleichbar
+evidenceSummary: >-
+  **Grad A** für die Schwellen der Eisenüberladung in Kombination mit Ferritin nach der EASL-Leitlinie
+  (**EASL 2022**).
+
+
+  **Grad B** für TSAT unter 20 Prozent als Mangelkriterium in der Ferritin-Grauzone. Die ESC verwendet diese Definition
+  für Herzinsuffizienz (**McDonagh 2021**); auf Gesunde ohne Herzinsuffizienz ist sie nicht validiert übertragen.
+
+
+  **Grad B** für die Präanalytik: Die Tagesschwankung des Serumeisens ist unter Placebo dokumentiert (**Pratt 2017**),
+  die Hepcidinantwort auf orales Eisen in Isotopenstudien (**Moretti 2015**).
+
+
+  **Offen** ist die Primärquelle für den Rechenfaktor 25,1 µmol Eisen je Gramm Transferrin. Er ist in der Laborpraxis
+  verbreitet und im Rechner hinterlegt, hier aber noch nicht gegen eine Primärquelle geprüft.
+evidence: B
+faq:
+  - question: Wie berechnet man die Transferrinsättigung?
+    answer: Serumeisen in µmol/l geteilt durch Transferrin in g/l mal 25,1, das Ergebnis mal 100. Beide Werte müssen aus derselben Nüchternprobe stammen.
+  - question: Ab welcher Transferrinsättigung besteht Verdacht auf Hämochromatose?
+    answer: Nach der EASL-Leitlinie ab über 45 Prozent bei Frauen vor der Menopause und über 50 Prozent bei Männern, jeweils zusammen mit erhöhtem Ferritin. Ein einzelner hoher Wert nach dem Frühstück reicht nicht.
+  - question: Ist eine niedrige TSAT immer Eisenmangel?
+    answer: Nein. Entzündung senkt Serumeisen und damit die TSAT auch bei vollen Speichern. CRP und Ferritin entscheiden, ob ein absoluter oder ein funktioneller Mangel vorliegt.
+sources:
+  - easl-2022
+  - mcdonagh-2021
+  - camaschella-2015
+  - weiss-2005
+  - tsung-1975
+  - pratt-2017
+  - moretti-2015
+  - bachman-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Faktor 25,1 µmol Eisenbindung je g Transferrin mit einer Primärquelle belegen, Tsung 1975 nennt im Abstract nur, dass ein Umrechnungsfaktor bestimmt wurde. Gleicher offener Punkt wie im Rechner tsat
+  - field: ranges
+    note: ESC-Definition des Eisenmangels bei Herzinsuffizienz (Ferritin unter 100 µg/l oder 100 bis 299 µg/l mit TSAT unter 20 Prozent) im Volltext von McDonagh 2021 bestätigen
+  - field: highCauses
+    note: Aussage, dass die TSAT bei Hämochromatose vor dem Ferritin steigt, mit dem Volltext der EASL-Leitlinie belegen
+  - field: ranges
+    note: Eine klassische Mangelschwelle der TSAT ohne Herzinsuffizienz (häufig 16 Prozent) mit Quelle ergänzen

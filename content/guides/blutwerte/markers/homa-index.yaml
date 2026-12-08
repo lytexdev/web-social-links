@@ -1,0 +1,178 @@
+slug: homa-index
+name: HOMA-Index
+abbreviations:
+  - HOMA-IR
+  - HOMA
+  - HOMA-B
+  - HOMA2
+synonyms:
+  - Homeostasis Model Assessment
+  - Insulinresistenz-Index
+  - HOMA-Wert
+  - Insulinresistenz berechnen
+  - QUICKI
+englishName: Homeostasis model assessment of insulin resistance
+category: glukose
+matrix: berechnet
+units:
+  - symbol: Index
+    system: konventionell
+    factorToBase: 1
+    conversionNote: Dimensionslos, berechnet aus Nüchtern-Glukose und Nüchtern-Insulin
+ranges:
+  - sex: all
+    low: 2.05
+    unit: Index
+    type: risiko
+    label: Grenze aus metabolischem Syndrom in der spanischen EPIRCE-Studie, bei nichtdiabetischen Männern 1,85, nur für diese Population und diesen Assay
+    evidence: C
+    sourceIds:
+      - gayoso-diz-2013
+  - sex: all
+    low: 2.6
+    unit: Index
+    type: risiko
+    label: 75. Perzentile einer kleinen spanischen Stichprobe ohne Glukosestörung
+    evidence: C
+    sourceIds:
+      - ascaso-2003
+  - sex: all
+    low: 3.46
+    unit: Index
+    type: risiko
+    label: 90. Perzentile der EPIRCE-Bevölkerung, zeigt, wie stark die Grenze von der Methode der Festlegung abhängt
+    evidence: C
+    sourceIds:
+      - gayoso-diz-2013
+summary: >-
+  Der HOMA-Index schätzt Insulinresistenz aus einem einzigen Nüchternwertpaar von Glukose und Insulin. Er korreliert
+  auf Gruppenebene gut mit dem Clamp, übernimmt aber alle Assayprobleme des Insulins. Grenzwerte sind
+  populationsabhängig und reichen in der Literatur von unter 2 bis über 3,5. Am aussagekräftigsten ist der Verlauf mit
+  derselben Labormethode.
+metaDescription: HOMA-IR aus Nüchtern-Glukose und Insulin, Formel, Validierung gegen den Clamp, warum es keine universellen Grenzwerte gibt.
+physiology: >-
+  Im Nüchternzustand stehen hepatische Glukoseabgabe und insulinabhängige Aufnahme im Gleichgewicht. Das Modell von
+  Matthews beschreibt dieses Gleichgewicht aus physiologischen Dosis-Wirkungs-Kurven von Leber, Muskel und Betazelle.
+  Aus einem gemessenen Paar von Glukose und Insulin lässt sich so zurückrechnen, welche Kombination aus
+  Insulinresistenz und Betazellfunktion es erzeugt.
+mechanism: >-
+  **Formel.** Die verbreitete Näherung lautet HOMA-IR gleich Nüchtern-Glukose in mg/dl mal Nüchtern-Insulin in µU/ml
+  geteilt durch 405, gleichwertig Glukose in mmol/l mal Insulin geteilt durch 22,5. HOMA-B schätzt die
+  Betazellfunktion als 360 mal Insulin geteilt durch Glukose in mg/dl minus 63 (**Matthews 1985**). QUICKI ist eine
+  logarithmische Variante aus denselben Werten (**Katz 2000**). Der Rechner hier liefert alle drei.
+
+  **Näherung und Modell.** Wallace und Matthews betonen, dass die einfache Formel eine Näherung des
+  Computermodells HOMA2 ist und dass die beiden nicht dieselben Zahlen liefern. HOMA eignet sich für Kohorten und
+  epidemiologische Fragen, als Einzelmessung der Betazellfunktion nennen sie es ungeeignet. Unter Insulintherapie ist
+  HOMA nicht valide.
+
+  **Validierung.** Bonora fand bei 115 Personen eine Korrelation von r = -0,82 mit der Glukoseaufnahme im Clamp,
+  ähnlich bei Männern und Frauen, Jüngeren und Älteren, Schlanken und Übergewichtigen.
+
+  **Grenzwerte.** In der spanischen EPIRCE-Studie mit 2459 Erwachsenen fällt die Grenze von 3,46, wenn man die 90.
+  Perzentile nimmt, auf 2,05, wenn man sie am metabolischen Syndrom ausrichtet. Bei nichtdiabetischen Frauen hängt sie
+  zusätzlich vom Alter ab. Ascaso kommt in einer kleinen Stichprobe auf 2,6. Weil Insulinassays sich um den Faktor zwei
+  unterscheiden (**Manley 2007**), verschiebt sich jeder dieser Werte mit der Labormethode.
+halfLife: >-
+  Als berechneter Index ohne eigene Kinetik. Er erbt die Schwankung des Insulins, das eine Halbwertszeit von wenigen
+  Minuten hat. Ein Mittel aus zwei Messungen ist stabiler als ein Einzelwert.
+highCauses:
+  - text: Insulinresistenz bei viszeraler Adipositas, Fettleber, metabolischem Syndrom
+    mechanism: Höheres Insulin bei normaler oder erhöhter Glukose
+    frequency: häufig
+  - text: Wachstumshormon, Glukokortikoide
+    mechanism: Insulinantagonismus an Leber und Muskel
+    frequency: gelegentlich
+  - text: Nicht eingehaltene Nüchternphase
+    mechanism: Postprandiales Insulin und Glukose verletzen die Modellannahme eines Gleichgewichts
+    frequency: häufig
+  - text: Insulinassay mit hoher Kalibrierung
+    mechanism: Methodische Verschiebung ohne biologische Ursache
+    frequency: häufig
+lowCauses:
+  - text: Hohe Insulinsensitivität bei Trainierten
+    mechanism: Geringer Insulinbedarf im Nüchternzustand
+    frequency: häufig
+  - text: Hämolysierte Insulinprobe
+    mechanism: Falsch niedriges Insulin senkt den Index
+    frequency: gelegentlich
+  - text: Betazellversagen
+    mechanism: Niedriges Insulin bei hoher Glukose, HOMA-IR unterschätzt dann die Resistenz
+    frequency: gelegentlich
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Morgens nüchtern, Glukose und Insulin aus derselben Entnahme
+  trainingPause: Am Vortag keine erschöpfende Einheit, am Morgen keine Belastung
+  interferences:
+    - Alle Störungen des Insulinassays gehen direkt in den Index ein
+    - Glukoseverlust im Röhrchen senkt den Index
+    - Die Formel setzt Insulin in µU/ml voraus, pmol/l müssen vorher umgerechnet werden
+confounders:
+  - Insulinassay und Umrechnungsfaktor
+  - Röhrchentyp für die Glukose
+  - Länge der Nüchternphase
+  - Schlafmangel, Stress, Infekt
+  - Insulintherapie
+pedTrtContext: >-
+  HOMA reagiert auf Insulinresistenz durch Wachstumshormon (**Møller 2009**) früher als Glukose und HbA1c und ist
+  deshalb im Monitoring nützlicher. Unter exogenem Insulin ist der Index nicht valide. Für Verläufe gilt: gleiches
+  Labor, gleiche Nüchternbedingungen, gleiche Trainingsphase.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Der Index braucht ein venöses Plasmaglukosepaar mit gesicherter Glykolysehemmung und ein hämolysefreies Insulin.
+    Kapillarglukose aus Messgeräten ist nicht diagnostisch, für Tasso fehlt die Glykolysehemmung.
+clusterWith:
+  - nuechtern-glukose
+  - nuechtern-insulin
+  - insulin
+  - c-peptid
+  - hba1c
+  - triglyceride
+  - hdl-cholesterin
+  - hs-crp
+calculators:
+  - homa
+  - tg-hdl
+figures:
+  - glukose-insulin
+tags:
+  - longevity
+  - kraftsport
+pitfalls:
+  - Es gibt keinen universellen Grenzwert, in der Literatur reichen sie von unter 2 bis über 3,5
+  - Die einfache Formel und HOMA2 liefern verschiedene Zahlen
+  - Insulin in pmol/l direkt eingesetzt ergibt einen sechsfach zu hohen Wert
+  - Unter Insulintherapie ist HOMA nicht valide
+  - HOMA-B als Einzelmessung der Betazellfunktion ist nicht empfohlen
+  - Ein Laborwechsel kann den Index verschieben, ohne dass sich etwas geändert hat
+evidenceSummary: >-
+  **Grad B** für die Validität auf Gruppenebene. Bonora belegt die Korrelation mit dem Clamp über verschiedene
+  Untergruppen, Wallace ordnet die geeigneten und ungeeigneten Anwendungen ein.
+
+  **Grad C** für alle Grenzwerte. Sie stammen aus einzelnen Populationen und hängen von der Methode der Festlegung
+  ab, wie EPIRCE mit 3,46 gegen 2,05 in derselben Bevölkerung zeigt. Eine Outcome-Validierung einer festen Grenze für
+  Einzelpersonen gibt es nicht, und die Insulinassays sind nicht harmonisiert.
+evidence: B
+faq:
+  - question: Ab welchem HOMA-Wert liegt eine Insulinresistenz vor?
+    answer: Einen universellen Wert gibt es nicht. Studien nennen je nach Population und Methode Grenzen zwischen etwa 1,9 und 3,5. Aussagekräftiger ist der Verlauf im gleichen Labor.
+  - question: Wie berechnet man HOMA-IR?
+    answer: Nüchtern-Glukose in mg/dl mal Nüchtern-Insulin in µU/ml geteilt durch 405, oder Glukose in mmol/l mal Insulin geteilt durch 22,5.
+  - question: Ist HOMA so gut wie ein Clamp?
+    answer: Für Gruppen korreliert HOMA gut mit dem Clamp (r = -0,82). Für Einzelpersonen bleibt eine deutliche Unsicherheit.
+sources:
+  - matthews-1985
+  - katz-2000
+  - wallace-2004
+  - bonora-2000
+  - gayoso-diz-2013
+  - ascaso-2003
+  - manley-2007
+  - moller-2009
+  - jones-2013
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Den Divisor 22,5 für Glukose in mmol/l und die HOMA-B-Formel im Volltext von Matthews 1985 bestätigen, die Werte entsprechen der Implementierung des Rechners

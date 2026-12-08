@@ -1,1 +1,372 @@
-[]
+- slug: immunoassay
+  term: Immunoassay
+  definition: Messverfahren, das einen Analyten über die Bindung an spezifische Antikörper erfasst und das Signal über Enzyme, Lumineszenz oder Fluoreszenz ausliest. Schnell und automatisierbar, aber anfällig für Kreuzreaktionen und Antikörperinterferenzen.
+  related:
+    - lc-ms-ms
+    - biotin-interferenz
+    - heterophile-antikoerper
+- slug: sandwich-assay
+  term: Sandwich-Assay
+  definition: Immunoassay, bei dem der Analyt zwischen einem Fang- und einem Nachweisantikörper gebunden wird. Das Signal steigt mit der Konzentration, Störungen der Kopplung ergeben meist falsch niedrige Werte.
+  related:
+    - immunoassay
+    - kompetitiver-assay
+- slug: kompetitiver-assay
+  term: kompetitiver Assay
+  definition: Immunoassay für kleine Moleküle, bei dem Analyt und markierter Tracer um dieselben Bindungsstellen konkurrieren. Das Signal fällt mit steigender Konzentration, Störungen der Kopplung ergeben meist falsch hohe Werte.
+  related:
+    - immunoassay
+    - sandwich-assay
+- slug: lc-ms-ms
+  term: LC-MS/MS
+  definition: Flüssigchromatographie mit Tandem-Massenspektrometrie, die Moleküle nach Trennung über Masse und Fragmentmuster identifiziert. Referenzverfahren für Steroidhormone, besonders bei niedrigen Konzentrationen.
+  related:
+    - immunoassay
+    - testosteron
+    - estradiol
+- slug: gleichgewichtsdialyse
+  term: Gleichgewichtsdialyse
+  definition: Referenzmethode für freie Hormonfraktionen, bei der die freie Fraktion über eine semipermeable Membran ins Gleichgewicht diffundiert und dort gemessen wird.
+  related:
+    - testosteron
+    - shbg
+- slug: praeanalytik
+  term: Präanalytik
+  definition: Alle Schritte vor der eigentlichen Messung, von der Vorbereitung der Person über Entnahme und Transport bis zur Probenaufbereitung. Hier entsteht der größte Teil der Laborfehler.
+  related:
+    - praeanalytik
+    - probenmatrix
+- slug: haemolyse
+  term: Hämolyse
+  definition: Zerstörung von Erythrozyten mit Freisetzung ihres Inhalts in Serum oder Plasma. In der Probe entstanden erhöht sie vor allem Kalium, LDH und GOT, im Körper ist sie ein eigener Befund.
+  related:
+    - kalium
+    - ldh
+    - got
+    - kapillar-vs-venoes
+- slug: serum
+  term: Serum
+  definition: Flüssiger Überstand nach abgelaufener Gerinnung. Enthält kein Fibrinogen, dafür Stoffe, die Thrombozyten und Zellen während der Gerinnung freisetzen.
+  related:
+    - plasma
+    - probenmatrix
+- slug: plasma
+  term: Plasma
+  definition: Flüssiger Überstand einer ungerinnbar gemachten Blutprobe nach Zentrifugation. Enthält alle Gerinnungsfaktoren.
+  related:
+    - serum
+    - antikoagulans
+    - probenmatrix
+- slug: antikoagulans
+  term: Antikoagulans
+  definition: Zusatz im Röhrchen, der die Gerinnung verhindert, etwa EDTA, Heparin oder Citrat. Die Wahl bestimmt, welche Analyte gemessen werden können und welche verfälscht werden.
+  related:
+    - plasma
+    - probenmatrix
+- slug: edta
+  term: EDTA
+  definition: Ethylendiamintetraessigsäure, ein Kalziumchelator und Standardzusatz für das Blutbild. Gelangt EDTA in andere Röhrchen, wirken Kalium falsch hoch und Kalzium und Magnesium falsch niedrig.
+  related:
+    - kalium
+    - kalzium
+    - probenmatrix
+- slug: glykolyse
+  term: Glykolyse
+  definition: Abbau von Glukose durch Zellen. In einer ungetrennten Probe läuft sie weiter und senkt den gemessenen Glukosewert, bis Zellen abgetrennt oder durch Zusätze gehemmt sind.
+  related:
+    - glukose
+    - probenmatrix
+- slug: pseudohyperkaliaemie
+  term: Pseudohyperkaliämie
+  definition: Falsch hohes Kalium durch Freisetzung aus Zellen in der Probe, etwa bei Thrombozytose, Hämolyse oder Faustpumpen. Plasmakalium oder eine korrekte Neuabnahme klärt.
+  related:
+    - kalium
+    - thrombozyten
+    - haemolyse
+- slug: kapillarblut
+  term: Kapillarblut
+  definition: Blut aus Fingerbeere, Ohrläppchen oder Oberarm, ein Gemisch aus arteriolärem und venösem Blut mit Anteilen von Gewebeflüssigkeit. Nicht automatisch mit venösem Serum vergleichbar.
+  related:
+    - kapillar-vs-venoes
+    - dried-blood-spot
+- slug: dried-blood-spot
+  term: Dried Blood Spot
+  definition: Auf Filterpapier oder einem Volumensammler getrockneter Vollbluttropfen. Stabil im Versand, aber abhängig vom Hämatokrit und von der Umrechnung auf Serumwerte.
+  related:
+    - kapillar-vs-venoes
+    - haematokrit-effekt
+- slug: haematokrit-effekt
+  term: Hämatokrit-Effekt
+  definition: Abhängigkeit eines Trockenblutergebnisses vom Hämatokrit, weil dieser Viskosität und Ausbreitung des Tropfens im Papier bestimmt. Führt bei Teilstanzungen zu systematischem Bias.
+  related:
+    - dried-blood-spot
+    - haematokrit
+- slug: plasmavolumen
+  term: Plasmavolumen
+  definition: Flüssiger Anteil des Blutvolumens. Verschiebungen durch Haltung, Hydratation, Training oder Schwangerschaft ändern die Konzentration von Zellen und großen Molekülen, ohne dass sich ihre Menge ändert.
+  related:
+    - haematokrit
+    - albumin
+    - praeanalytik
+- slug: stauzeit
+  term: Stauzeit
+  definition: Dauer, für die der Stauschlauch vor der Punktion liegt. Längere Stauung konzentriert Proteine und proteingebundene Stoffe und verändert Kalium.
+  related:
+    - praeanalytik
+    - albumin
+    - kalzium
+- slug: biotin-interferenz
+  term: Biotin-Interferenz
+  definition: Störung von Immunoassays mit Streptavidin-Biotin-Kopplung durch hochdosiertes Biotin. Sandwich-Assays fallen falsch niedrig, kompetitive Assays falsch hoch aus.
+  related:
+    - immunoassay
+    - tsh
+    - ft4
+    - praeanalytik
+- slug: heterophile-antikoerper
+  term: Heterophile Antikörper
+  definition: Körpereigene Antikörper, die Tierantikörper eines Immunoassays binden und so Fang- und Nachweisantikörper ohne Analyt verbrücken können. Ergebnis sind meist falsch hohe Werte.
+  related:
+    - immunoassay
+    - sandwich-assay
+- slug: makroprolaktin
+  term: Makroprolaktin
+  definition: Komplex aus Prolaktin und Immunglobulin G mit langer Verweildauer und geringer biologischer Wirkung. Erhöht den gemessenen Prolaktinwert, ohne eine echte Hyperprolaktinämie anzuzeigen.
+  related:
+    - prolaktin
+    - immunoassay
+- slug: referenzintervall
+  term: Referenzintervall
+  definition: Bereich zwischen der 2,5. und 97,5. Perzentile einer ausgewählten gesunden Referenzpopulation. Beschreibt Häufigkeit, nicht Gesundheit, 5 Prozent der Gesunden liegen per Konstruktion außerhalb.
+  related:
+    - referenz-vs-optimal
+    - perzentile
+    - entscheidungsgrenze
+- slug: entscheidungsgrenze
+  term: Entscheidungsgrenze
+  definition: Schwellenwert aus Diagnose- oder Outcome-Studien, ab dem eine bestimmte Handlung empfohlen ist, etwa HbA1c 6,5 Prozent für Diabetes. Nicht mit dem Referenzintervall zu verwechseln.
+  related:
+    - referenz-vs-optimal
+    - referenzintervall
+    - hba1c
+- slug: optimalbereich
+  term: Optimalbereich
+  definition: Zielkorridor, der über den Referenzbereich hinaus auf Outcome-Daten oder Mechanismen gestützt wird. In diesem Guide nur mit angegebener Basis und Evidenzgrad.
+  related:
+    - referenz-vs-optimal
+    - referenzintervall
+- slug: perzentile
+  term: Perzentile
+  definition: Wert, unterhalb dessen ein bestimmter Prozentsatz einer Verteilung liegt. Die 97,5. Perzentile ist der Wert, den 97,5 Prozent der Stichprobe nicht überschreiten.
+  related:
+    - referenzintervall
+- slug: partitionierung
+  term: Partitionierung
+  definition: Aufteilung eines Referenzintervalls nach Untergruppen wie Alter, Geschlecht oder Zyklusphase, wenn sich deren Verteilungen relevant unterscheiden.
+  related:
+    - referenzintervall
+    - referenz-vs-optimal
+- slug: variationskoeffizient
+  term: Variationskoeffizient
+  definition: Standardabweichung geteilt durch den Mittelwert, meist in Prozent angegeben. Macht die Streuung von Messwerten unterschiedlicher Größenordnung vergleichbar.
+  related:
+    - biologische-variation
+- slug: biologische-variation
+  term: biologische Variation
+  definition: Natürliche Schwankung eines Markers innerhalb einer Person über die Zeit und zwischen Personen. Bestimmt, wie aussagekräftig ein Populationsbereich für den Einzelnen ist.
+  related:
+    - variationskoeffizient
+    - reference-change-value
+- slug: reference-change-value
+  term: Reference Change Value
+  definition: Kleinste Differenz zwischen zwei Messungen derselben Person, die mit einer gewählten Wahrscheinlichkeit über analytische und biologische Schwankung hinausgeht.
+  related:
+    - biologische-variation
+    - referenz-vs-optimal
+- slug: sensitivitaet
+  term: Sensitivität
+  definition: Anteil der tatsächlich Erkrankten, die ein Test als positiv erkennt. Hohe Sensitivität macht einen negativen Befund aussagekräftig.
+  related:
+    - spezifitaet
+- slug: spezifitaet
+  term: Spezifität
+  definition: Anteil der tatsächlich Gesunden, die ein Test als negativ einstuft. Hohe Spezifität macht einen positiven Befund aussagekräftig.
+  related:
+    - sensitivitaet
+- slug: diagnostisches-fenster
+  term: diagnostisches Fenster
+  definition: Zeitraum zwischen Infektion und dem Zeitpunkt, ab dem ein Test sie zuverlässig nachweist. Ein negativer Befund innerhalb des Fensters schließt eine frische Infektion nicht aus.
+  related:
+    - sti-panel
+- slug: naat
+  term: NAAT
+  definition: Nukleinsäureamplifikationstest, etwa PCR, der Erbgut eines Erregers direkt vervielfältigt und nachweist. Standard für Chlamydien und Gonorrhö aus Urin oder Abstrich.
+  related:
+    - sti-panel
+- slug: halbwertszeit
+  term: Halbwertszeit
+  definition: Zeit, in der die Konzentration eines Stoffes im Blut auf die Hälfte fällt. Bestimmt, wie schnell ein Marker auf eine Änderung reagiert und wann ein Steady State erreicht ist.
+  related:
+    - trough
+    - psa
+- slug: trough
+  term: Trough
+  definition: Talspiegel, also die niedrigste Konzentration eines Wirkstoffs unmittelbar vor der nächsten Gabe. Bei Injektionen mit Esterintervall bestimmt der Abnahmezeitpunkt, ob Trough, Peak oder Mitte gemessen wird.
+  related:
+    - testosteron
+    - halbwertszeit
+- slug: steady-state
+  term: Steady State
+  definition: Zustand, in dem Zufuhr und Elimination eines Stoffes im Gleichgewicht sind und der Spiegel nur noch periodisch schwankt. Wird nach etwa vier bis fünf Halbwertszeiten erreicht.
+  related:
+    - halbwertszeit
+    - trough
+- slug: shbg
+  term: SHBG
+  definition: Sexualhormonbindendes Globulin aus der Leber, das Testosteron und Estradiol mit hoher Affinität bindet. Bestimmt, welcher Anteil der Gesamtkonzentration frei verfügbar ist.
+  related:
+    - shbg
+    - testosteron
+    - estradiol
+- slug: freier-androgenindex
+  term: freier Androgenindex
+  definition: Quotient aus Gesamttestosteron und SHBG mal 100. Bei Frauen gebräuchlich, beim Mann für die Abschätzung des freien Testosterons ungeeignet.
+  related:
+    - testosteron
+    - shbg
+- slug: hpg-achse
+  term: HPG-Achse
+  definition: Hypothalamus-Hypophysen-Gonaden-Achse, bei der GnRH die Ausschüttung von LH und FSH steuert, die wiederum Testosteron, Estradiol und Spermatogenese regulieren. Sexualsteroide hemmen die Achse über negatives Feedback.
+  related:
+    - lh
+    - fsh
+    - testosteron
+    - estradiol
+- slug: hpt-achse
+  term: HPT-Achse
+  definition: Hypothalamus-Hypophysen-Schilddrüsen-Achse, bei der TRH die TSH-Ausschüttung steuert und TSH die Bildung von T4 und T3. Die freien Hormone hemmen die Achse über negatives Feedback.
+  related:
+    - tsh
+    - ft4
+    - ft3
+- slug: negatives-feedback
+  term: negatives Feedback
+  definition: Regelprinzip, bei dem ein Endprodukt seine eigene Bildung über übergeordnete Signale hemmt. Grund, warum exogene Hormone die körpereigene Produktion unterdrücken.
+  related:
+    - hpg-achse
+    - hpt-achse
+- slug: aromatase
+  term: Aromatase
+  definition: Enzym, das Testosteron in Estradiol und Androstendion in Estron umwandelt, vor allem im Fettgewebe. Seine Aktivität verbindet Androgen- und Estrogenspiegel.
+  related:
+    - estradiol
+    - estron
+    - testosteron
+- slug: 5-alpha-reduktase
+  term: 5-alpha-Reduktase
+  definition: Enzym, das Testosteron in das stärker wirksame Dihydrotestosteron umwandelt, unter anderem in Prostata und Haarfollikel. Seine Hemmung senkt PSA etwa um die Hälfte.
+  related:
+    - psa
+    - testosteron
+- slug: hepcidin
+  term: Hepcidin
+  definition: Peptidhormon der Leber, das den Eisenexporter Ferroportin abbaut und so Eisenaufnahme und Eisenfreisetzung aus Makrophagen blockiert. Wird durch Eisenüberschuss und Interleukin-6 hochreguliert.
+  related:
+    - ferritin
+    - eisen
+    - interleukin-6
+- slug: akute-phase-protein
+  term: Akute-Phase-Protein
+  definition: Plasmaprotein, dessen Konzentration bei Entzündung unter dem Einfluss von Zytokinen wie Interleukin-6 steigt oder fällt. Beispiele sind CRP und Ferritin als positive, Albumin und Transferrin als negative Vertreter.
+  related:
+    - crp
+    - ferritin
+    - albumin
+    - transferrin
+- slug: hba1c-glykierung
+  term: Glykierung
+  definition: Nicht enzymatische Bindung von Glukose an Proteine. Am Hämoglobin entsteht so HbA1c, dessen Anteil die mittlere Glukose über die Lebensdauer der Erythrozyten abbildet.
+  related:
+    - hba1c
+    - glukose
+- slug: egfr
+  term: eGFR
+  definition: Geschätzte glomeruläre Filtrationsrate, berechnet aus Kreatinin, Cystatin C oder beiden zusammen mit Alter und Geschlecht. Muskelmasse und Kreatinzufuhr verfälschen die kreatininbasierte Schätzung.
+  related:
+    - egfr
+    - kreatinin
+    - cystatin-c
+- slug: insulinresistenz
+  term: Insulinresistenz
+  definition: Verminderte Wirkung von Insulin an Muskel, Leber und Fettgewebe, die durch höhere Insulinspiegel kompensiert wird. Lange bevor die Glukose steigt, zeigt sie sich an Insulin, HOMA-Index und Triglyceriden.
+  related:
+    - nuechtern-insulin
+    - homa-index
+    - triglyceride
+- slug: lipoprotein
+  term: Lipoprotein
+  definition: Partikel aus Lipiden und Apolipoproteinen, das Cholesterin und Triglyceride im Blut transportiert. Atherogene Partikel tragen je ein Apolipoprotein B.
+  related:
+    - apolipoprotein-b
+    - ldl-cholesterin
+    - lipoprotein-a
+- slug: mendelsche-randomisierung
+  term: Mendelsche Randomisierung
+  definition: Auswertungsmethode, die genetische Varianten als natürlich zufällig verteilte Instrumente nutzt, um kausale Effekte eines Markers auf ein Outcome abzuschätzen. Weniger anfällig für Confounding als klassische Kohorten, aber an eigene Annahmen gebunden.
+  related:
+    - referenz-vs-optimal
+- slug: confounding
+  term: Confounding
+  definition: Verzerrung, bei der ein dritter Faktor sowohl Marker als auch Outcome beeinflusst und so einen Zusammenhang vortäuscht oder verdeckt.
+  related:
+    - mendelsche-randomisierung
+- slug: meta-analyse
+  term: Meta-Analyse
+  definition: Statistische Zusammenfassung mehrerer Studien zur selben Frage. Ihre Aussagekraft hängt von Qualität und Vergleichbarkeit der eingeschlossenen Studien ab.
+  related:
+    - referenz-vs-optimal
+- slug: rct
+  term: randomisierte kontrollierte Studie
+  definition: Studie, in der die Teilnehmer zufällig einer Intervention oder Kontrolle zugeteilt werden. Stärkster Einzelnachweis für Kausalität.
+  related:
+    - meta-analyse
+- slug: zirkadian
+  term: zirkadian
+  definition: Einem etwa 24-stündigen Rhythmus folgend. Viele Hormone, etwa Testosteron, Cortisol und TSH, schwanken zirkadian, deshalb zählt die Uhrzeit der Entnahme.
+  related:
+    - praeanalytik
+    - testosteron
+    - tsh
+- slug: haematokrit
+  term: Hämatokrit
+  definition: Anteil der Erythrozyten am Blutvolumen. Steigt unter Androgenen und Erythropoese-stimulierenden Substanzen und verschiebt Trockenblutmessungen.
+  related:
+    - haematokrit
+    - haematokrit-effekt
+    - haemoglobin
+- slug: erythropoese
+  term: Erythropoese
+  definition: Bildung roter Blutkörperchen im Knochenmark, gesteuert vor allem durch Erythropoetin aus der Niere und durch die Eisenverfügbarkeit.
+  related:
+    - haemoglobin
+    - haematokrit
+    - ferritin
+- slug: first-pass
+  term: First-Pass
+  definition: Verstoffwechselung eines oral aufgenommenen Wirkstoffs in Darmwand und Leber, bevor er den Kreislauf erreicht. Bestimmt die Bioverfügbarkeit und die Leberbelastung oraler Präparate.
+  related:
+    - gpt
+    - got
+- slug: freie-fraktion
+  term: freie Fraktion
+  definition: Anteil eines Hormons, der nicht an Transportproteine gebunden ist und damit ins Gewebe übertreten kann. Wird bei Testosteron und Schilddrüsenhormonen gemessen oder berechnet.
+  related:
+    - shbg
+    - testosteron
+    - ft4
+- slug: prozoneneffekt
+  term: Prozoneneffekt
+  definition: Falsch negatives oder zu niedriges Ergebnis bei extrem hohen Analyt- oder Antikörperkonzentrationen, weil die Bindungsverhältnisse aus dem Gleichgewicht geraten. Verdünnung der Probe deckt ihn auf.
+  related:
+    - immunoassay
+    - sti-panel

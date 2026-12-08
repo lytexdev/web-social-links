@@ -1,0 +1,266 @@
+slug: lymphozyten
+name: Lymphozyten
+abbreviations:
+  - LYM
+  - ALC
+  - LYMPH
+synonyms:
+  - absolute Lymphozytenzahl
+  - Lymphozytenzahl
+  - lymphocytes
+  - absolute lymphocyte count
+englishName: Lymphocytes
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: cellsGiga
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 1.21
+    high: 3.77
+    unit: 10^9/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    high: 1.5
+    unit: 10^9/l
+    type: risiko
+    label: Relative Lymphopenie, bei 20,1 Prozent der US-Bevölkerung vorhanden, Hazard Ratio 1,3 für Gesamtmortalität
+    evidence: B
+    sourceIds:
+      - zidar-2019
+  - sex: all
+    high: 1
+    unit: 10^9/l
+    type: risiko
+    label: Schwere Lymphopenie, bei 3,0 Prozent vorhanden, Hazard Ratio 1,8 für Gesamtmortalität
+    evidence: B
+    sourceIds:
+      - zidar-2019
+summary: >-
+  Lymphozyten zirkulieren zwischen Blut, Lymphknoten und Gewebe, deshalb misst die Blutzahl eine
+  Verteilung und keinen Immunstatus. Sie fällt unter Glukokortikoiden, akutem Stress und in den
+  Stunden nach intensiver Belastung. Eine dauerhafte Lymphopenie ist in großen Kohorten unabhängig
+  mit erhöhter Sterblichkeit assoziiert, besonders in Kombination mit hohem
+  [RDW](/guides/blutwerte/rdw) und erhöhtem CRP.
+metaDescription: Lymphozyten im Blutbild, Referenzbereich, Lymphopenie und Sterblichkeit, Umverteilung nach Training und unter Glukokortikoiden.
+physiology: >-
+  Die Lymphozytenzahl im Blut summiert T-Zellen, B-Zellen und natürliche Killerzellen. Anders als
+  bei den Neutrophilen ist das Blut hier kein Durchgangsweg zum Gewebe, sondern Teil eines
+  kontinuierlichen Kreislaufs zwischen Blut, Lymphknoten, Milz und peripherem Gewebe. Nur ein
+  kleiner Bruchteil der Gesamtlymphozytenzahl des Körpers befindet sich zu einem gegebenen
+  Zeitpunkt im Blut.
+
+  Daraus folgt der wichtigste Interpretationssatz: Eine veränderte Blutkonzentration bedeutet
+  zuerst eine veränderte Verteilung. Die Steuerung dieser Verteilung läuft über
+  Adhäsionsmoleküle und Chemokinrezeptoren, deren Expression durch Katecholamine,
+  Glukokortikoide und Entzündungsmediatoren verändert wird.
+
+  Bemerkenswert ist die Spannweite der Lebensdauer. Naive und Gedächtniszellen können Jahre
+  persistieren, Effektorzellen nur Tage. Eine Lymphopenie kann deshalb sowohl eine akute
+  Umverteilung als auch den Verlust eines langlebigen Kompartiments bedeuten, und das Blutbild
+  unterscheidet beides nicht.
+mechanism: >-
+  **Umverteilung nach Belastung.** Während der Belastung steigt die Lymphozytenzahl, ein bis zwei
+  Stunden danach fällt sie deutlich ab. Diese Senke galt über Jahrzehnte als offenes Fenster für
+  Infektionen. Die Neubewertung von Campbell und Turner argumentiert, dass der Abfall eine
+  zeitlich begrenzte und reversible Umverteilung in peripheres Gewebe darstellt, die eine erhöhte
+  Immunüberwachung bedeutet und keine Suppression. Die Autoren halten zudem fest, dass die
+  Evidenz für ein erhöhtes Infektrisiko nach intensiver Belastung begrenzt ist
+  (**Campbell 2018**). Für die Laborinterpretation heißt das: Ein niedriger Wert zwei Stunden nach
+  dem Training ist ein Zeitpunktartefakt.
+
+  **Glukokortikoide** senken die Lymphozytenzahl und heben gleichzeitig die Neutrophilen. Die
+  Summe im Blutbild kann dabei steigen, während die Lymphozyten halbiert sind. Der Effekt ist
+  einer der Hauptgründe, weshalb die
+  [Neutrophilen-Lymphozyten-Ratio](/guides/blutwerte/nlr) unter Steroiden nicht als
+  Entzündungsmarker taugt.
+
+  **Körperlage.** Vom Liegen zum Stehen stiegen in einer kontrollierten Serie auch die
+  Lymphozyten klinisch relevant an (**Lima-Oliveira 2017**). Die Richtung ist hier dieselbe wie
+  bei allen Konzentrationen, weil das Plasmavolumen fällt.
+
+  **Rauchen** erhöht die Lymphozyten dosisabhängig um 4 bis 14 Prozent, und von allen
+  Blutbildparametern brauchen Lymphozyten und Monozyten nach dem Rauchstopp am längsten bis zur
+  Normalisierung, nämlich zwei bis fünf Jahre (**Van Tiel 2002**).
+
+  **Prognostische Bedeutung.** In der NHANES-Auswertung von Zidar mit 31 178 Teilnehmern lag eine
+  relative Lymphopenie unter 1,5 x 10^9/l bei 20,1 Prozent und eine schwere Lymphopenie unter
+  1,0 x 10^9/l bei 3,0 Prozent vor. Die alters- und geschlechtsadjustierten Hazard Ratios für
+  Gesamtmortalität betrugen 1,3 beziehungsweise 1,8, und zwar sowohl für kardiovaskuläre als auch
+  für andere Ursachen. Entscheidend ist die Kombination: Zusammen mit erhöhtem RDW und erhöhtem
+  CRP reichte die Zehnjahresmortalität je nach Risikoprofil von 3,8 bis 62,1 Prozent, und ein
+  Hochrisikoprofil war mit einer Hazard Ratio von 3,2 verbunden. Siebzigjährige mit niedrigem
+  Risikoprofil hatten eine bessere Zehnjahresüberlebensrate als zehn Jahre jüngere Personen mit
+  Hochrisikoprofil (**Zidar 2019**). Das ist eine Assoziation, keine Kausalität, und eine
+  Intervention auf die Lymphozytenzahl existiert nicht.
+halfLife: >-
+  Es gibt keine einheitliche Halbwertszeit, weil die Population aus kurzlebigen Effektorzellen und
+  langlebigen Gedächtniszellen besteht. Praktisch relevant sind drei Zeitskalen: Minuten bis
+  Stunden für die stress- und belastungsbedingte Umverteilung, Tage bis Wochen für die Erholung
+  nach einem Virusinfekt und Monate bis Jahre für die Rückbildung einer durch Medikamente oder
+  Bestrahlung verursachten Lymphopenie.
+highCauses:
+  - text: Virusinfektionen, besonders infektiöse Mononukleose
+    mechanism: Klonale Expansion reaktiver T-Zellen, im Ausstrich atypische Lymphozyten
+    frequency: häufig
+  - text: Unmittelbar nach körperlicher Belastung
+    mechanism: Katecholaminvermittelte Mobilisierung, vor allem natürlicher Killerzellen
+    frequency: häufig
+  - text: Entnahme im Stehen
+    mechanism: Plasmavolumenverschiebung, die Zellkonzentration steigt
+    frequency: häufig
+  - text: Rauchen
+    mechanism: Dosisabhängige Erhöhung um 4 bis 14 Prozent, Rückbildung erst nach zwei bis fünf Jahren
+    frequency: häufig
+  - text: Chronische lymphatische Leukämie und andere lymphoproliferative Erkrankungen
+    mechanism: Klonale Proliferation, typisch sind eine über Monate steigende Zahl und ein monomorphes Zellbild
+    frequency: selten
+  - text: Zustand nach Splenektomie
+    mechanism: Wegfall des Milzkompartiments
+    frequency: gelegentlich
+lowCauses:
+  - text: Glukokortikoide
+    mechanism: Umverteilung und Apoptose lymphatischer Zellen, gleichzeitig Neutrophilie
+    frequency: häufig
+  - text: Ein bis zwei Stunden nach intensiver Belastung
+    mechanism: Reversible Umverteilung in peripheres Gewebe, keine Suppression
+    frequency: häufig
+  - text: Akute Virusinfektion in der Frühphase
+    mechanism: Margination und Gewebsrekrutierung
+    frequency: häufig
+  - text: Akuter Stress, Operation, Trauma
+    mechanism: Endogene Kortisolausschüttung mit derselben Wirkung wie exogene Steroide
+    frequency: häufig
+  - text: Chronische Erkrankungen, Niereninsuffizienz, Herzinsuffizienz, Tumorerkrankungen
+    mechanism: Mehrere Wege, unter anderem chronische Entzündung und gestörte Lymphopoese
+    frequency: häufig
+  - text: Immunsuppressive und zytostatische Therapie, Bestrahlung
+    mechanism: Direkte Depletion, die Erholung dauert Monate bis Jahre
+    frequency: gelegentlich
+  - text: Alkoholkonsum und Energiedefizit
+    mechanism: Mehrere Mechanismen, unter anderem Kortisolanstieg und direkte Knochenmarkwirkung
+    frequency: gelegentlich
+  - text: Angeborene und erworbene Immundefekte
+    mechanism: Verminderte Produktion oder gezielter Verlust einzelner Subpopulationen, die Gesamtzahl ist dafür ein unempfindlicher Marker
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Eine Tagesrhythmik mit höheren Werten in der Nacht ist beschrieben, hier aber nicht primär belegt. Praktisch entscheidend sind Ruhe, Körperlage und der Abstand zur letzten Belastung
+  trainingPause: Ein bis zwei Stunden nach intensiver Belastung ist der Wert am niedrigsten. Für eine Statusbestimmung ist ein Tag ohne erschöpfende Belastung sinnvoll, eine standardisierte Vorgabe existiert nicht
+  interferences:
+    - Lange Standzeit der Probe verschlechtert die automatisierte Differenzierung
+    - Atypische oder blastäre Zellen werden von Analysatoren teilweise falsch zugeordnet, der Ausstrich entscheidet
+    - Entnahme nach langem Stehen erhöht den Wert
+    - Prozentangaben ohne Gesamtleukozytenzahl sind nicht interpretierbar
+confounders:
+  - Glukokortikoide in jeder Form
+  - Zeitpunkt relativ zur letzten Trainingseinheit
+  - Akuter Stress
+  - Körperlage
+  - Rauchen
+  - Virusinfekt in den letzten Wochen
+  - Alkoholkonsum
+  - Immunsuppressive Medikation
+pedTrtContext: >-
+  Für Androgene ist eine klinisch relevante Wirkung auf Lymphozyten nicht belegt, die Frage gilt in
+  der aktuellen Übersichtsarbeit als offen (**Warren 2022**). Entscheidend sind im PED-Umfeld die
+  Begleitfaktoren. Glukokortikoide, die in manchen Protokollen mitgeführt werden, senken die
+  Lymphozyten und heben die Neutrophilen, was zusammen eine deutlich erhöhte
+  [Neutrophilen-Lymphozyten-Ratio](/guides/blutwerte/nlr) ohne Entzündung erzeugt. Hohe
+  Trainingsumfänge, Energiedefizit in Diätphasen und Schlafmangel wirken in dieselbe Richtung.
+  Wer eine Lymphopenie in diesem Kontext bewertet, braucht Angaben zu Steroiden, zur letzten
+  Belastung und zur Energiebilanz, sonst ist der Wert nicht zuzuordnen.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Für Lymphozyten war der Variationskoeffizient aufeinanderfolgender Tropfen eines
+    Fingerstichs bis zu 3-fach höher als in venösen Kontrollen, damit günstiger als bei
+    Granulozyten mit bis zu 7,7-fach, aber deutlich schlechter als venös. Ab 60 bis 100 µl
+    Probenvolumen lagen die Schwankungen innerhalb der Gerätevariabilität (**Bond 2015**). Eine
+    Kapillarprobe kann eine Größenordnung liefern, für die Beurteilung einer Lymphopenie an der
+    Grenze von 1,0 oder 1,5 x 10^9/l ist eine venöse Probe die belastbarere Grundlage.
+clusterWith:
+  - leukozyten
+  - neutrophile
+  - monozyten
+  - eosinophile
+  - basophile
+  - nlr
+  - rdw
+  - crp
+  - hs-crp
+  - haemoglobin
+calculators:
+  - nlr
+figures:
+  - akute-phase
+tags:
+  - kraftsport
+  - longevity
+  - trt-ped
+pitfalls:
+  - Die Blutzahl misst eine Verteilung, nur ein kleiner Teil der Lymphozyten des Körpers ist im Blut
+  - Ein niedriger Wert ein bis zwei Stunden nach dem Training ist eine Umverteilung und keine Immunschwäche
+  - Glukokortikoide senken die Lymphozyten und heben die Neutrophilen, das verschiebt jede abgeleitete Ratio
+  - Prozentangaben ohne Gesamtleukozytenzahl führen regelmäßig zu Fehldeutungen
+  - Die Gesamtzahl ist ein unempfindlicher Marker für Immundefekte, dafür braucht es die Subpopulationen
+  - Rauchen erhöht die Zahl, und die Normalisierung nach dem Rauchstopp dauert Jahre
+  - Die Assoziation einer Lymphopenie mit Sterblichkeit ist robust, ein kausaler Zusammenhang ist nicht gezeigt
+evidenceSummary: >-
+  **Grad B** für die Assoziation der Lymphopenie mit Sterblichkeit. Die Grundlage ist eine
+  Auswertung von 31 178 Teilnehmern einer repräsentativen US-Erhebung mit zwölf Jahren
+  Nachbeobachtung und konsistenten Hazard Ratios von 1,3 für eine relative und 1,8 für eine
+  schwere Lymphopenie, zusätzlich additiv zu RDW und CRP. Es handelt sich um eine retrospektive
+  Kohortenauswertung, und eine Intervention auf den Marker wurde nie geprüft.
+
+  **Grad B** für das Referenzintervall aus einer CLSI-konformen Multicenterstudie ohne
+  erforderliche Geschlechtstrennung.
+
+  **Grad B** für die belastungsbedingte Umverteilung und ihre Neubewertung. Die Zellzahlverläufe
+  sind in vielen Arbeiten konsistent, die Deutung als Umverteilung statt Suppression ist gut
+  begründet, beruht aber auf einer Neuinterpretation vorhandener Daten und nicht auf einer
+  eigenen Interventionsstudie.
+
+  **Grad B** für den Raucheffekt und seine langsame Rückbildung über zwei bis fünf Jahre, belegt
+  in einer Querschnittskohorte mit über 16 000 Personen.
+
+  **Grad C** für die Darstellung der Glukokortikoidwirkung, die hier nicht mit Primärquellen
+  belegt ist, und für die Tagesrhythmik.
+evidence: B
+faq:
+  - question: Was bedeutet eine niedrige Lymphozytenzahl?
+    answer: Zuerst an den Zeitpunkt denken. Glukokortikoide, akuter Stress, ein Virusinfekt und die ersten Stunden nach intensivem Training senken den Wert. Besteht die Lymphopenie über Wochen ohne solche Erklärung, gehört sie abgeklärt, auch weil sie in Kohorten mit höherer Sterblichkeit einhergeht.
+  - question: Schwächt Sport mein Immunsystem?
+    answer: Nach aktueller Deutung nicht. Der Abfall der Lymphozyten ein bis zwei Stunden nach Belastung ist eine zeitlich begrenzte Umverteilung in das Gewebe, und die Evidenz für ein erhöhtes Infektrisiko nach intensiver Belastung ist begrenzt.
+  - question: Was sagt die Lymphozytenzahl über mein Immunsystem?
+    answer: Wenig. Sie zählt T-Zellen, B-Zellen und natürliche Killerzellen zusammen, und nur ein kleiner Teil der Lymphozyten des Körpers ist im Blut. Für Fragen zum Immundefekt braucht es die Subpopulationen.
+  - question: Welche Kombination ist prognostisch relevant?
+    answer: Lymphopenie zusammen mit hohem RDW und erhöhtem CRP. In der NHANES-Auswertung reichte die Zehnjahresmortalität je nach Kombination dieser drei Marker von 3,8 bis 62,1 Prozent.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - zidar-2019
+  - campbell-2018
+  - rowbottom-2000
+  - lima-oliveira-2017
+  - vantiel-2002
+  - heidt-2014
+  - warren-2022
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Mechanismen der Glukokortikoid-Lymphopenie, also Umverteilung und Apoptose, jeweils mit einer Primärquelle belegen
+  - field: physiology
+    note: Anteil der im Blut befindlichen Lymphozyten an der Gesamtzahl des Körpers mit einer Primärquelle belegen
+  - field: preanalytics.timeOfDay
+    note: Tagesrhythmik der Lymphozytenzahl mit einer Primärquelle belegen oder die Aussage streichen
+  - field: lowCauses
+    note: Effekt von Energiedefizit und Schlafmangel auf die Lymphozytenzahl mit Primärquellen belegen

@@ -1,0 +1,252 @@
+- id: pepys-2003
+  type: Review
+  citation: Pepys MB, Hirschfield GM. C-reactive protein. a critical update. J Clin Invest 2003;111(12):1805-1812
+  doi: 10.1172/JCI18921
+  pmid: '12813013'
+- id: vigushin-1993
+  type: Mechanistisch
+  citation: Vigushin DM, Pepys MB, Hawkins PN. Metabolic and scintigraphic studies of radioiodinated human C-reactive protein in health and disease. J Clin Invest 1993;91(4):1351-1357
+  doi: 10.1172/JCI116336
+  pmid: '8473487'
+- id: gabay-1999
+  type: Review
+  citation: Gabay C, Kushner I. Acute-phase proteins and other systemic responses to inflammation. N Engl J Med 1999;340(6):448-454
+  doi: 10.1056/NEJM199902113400607
+  pmid: '9971870'
+- id: sproston-2018
+  type: Review
+  citation: Sproston NR, Ashworth JJ. Role of C-Reactive Protein at Sites of Inflammation and Infection. Front Immunol 2018;9:754
+  doi: 10.3389/fimmu.2018.00754
+  pmid: '29706967'
+- id: macy-1997
+  type: Referenzdaten
+  citation: Macy EM, Hayes TE, Tracy RP. Variability in the measurement of C-reactive protein in healthy subjects. implications for reference intervals and epidemiological applications. Clin Chem 1997;43(1):52-58
+  pmid: '8990222'
+- id: kaptoge-2010
+  type: Meta-Analyse
+  citation: Emerging Risk Factors Collaboration, Kaptoge S, Di Angelantonio E, et al. C-reactive protein concentration and risk of coronary heart disease, stroke, and mortality. an individual participant meta-analysis. Lancet 2010;375(9709):132-140
+  doi: 10.1016/S0140-6736(09)61717-7
+  pmid: '20031199'
+- id: ridker-2008
+  type: RCT
+  citation: Ridker PM, Danielson E, Fonseca FA, et al. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein. N Engl J Med 2008;359(21):2195-2207
+  doi: 10.1056/NEJMoa0807646
+  pmid: '18997196'
+- id: ridker-2017
+  type: RCT
+  citation: Ridker PM, Everett BM, Thuren T, et al. Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease. N Engl J Med 2017;377(12):1119-1131
+  doi: 10.1056/NEJMoa1707914
+  pmid: '28845751'
+- id: arnett-2019
+  type: Leitlinie
+  citation: Arnett DK, Blumenthal RS, Albert MA, et al. 2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease. Circulation 2019;140(11):e596-e646
+  doi: 10.1161/CIR.0000000000000678
+  pmid: '30879355'
+- id: kasapis-2005
+  type: Review
+  citation: Kasapis C, Thompson PD. The effects of physical activity on serum C-reactive protein and inflammatory markers. a systematic review. J Am Coll Cardiol 2005;45(10):1563-1569
+  doi: 10.1016/j.jacc.2004.12.077
+  pmid: '15893167'
+- id: fedewa-2017
+  type: Meta-Analyse
+  citation: Fedewa MV, Hathaway ED, Ward-Ritacco CL. Effect of exercise training on C reactive protein. a systematic review and meta-analysis of randomised and non-randomised controlled trials. Br J Sports Med 2017;51(8):670-676
+  doi: 10.1136/bjsports-2016-095999
+  pmid: '27445361'
+- id: selvin-2007
+  type: Review
+  citation: Selvin E, Paynter NP, Erlinger TP. The effect of weight loss on C-reactive protein. a systematic review. Arch Intern Med 2007;167(1):31-39
+  doi: 10.1001/archinte.167.1.31
+  pmid: '17210875'
+- id: waskiewicz-2025
+  type: Review
+  citation: Waskiewicz Z, Mukhambet Z, Azerbayev D, Bondarev S. Inflammatory Response to Ultramarathon Running. A Review of IL-6, CRP, and TNF-alpha. Int J Mol Sci 2025;26(13):6317
+  doi: 10.3390/ijms26136317
+  pmid: '40650093'
+- id: niemela-2016
+  type: Kohorte
+  citation: Niemelä M, Kangastupa P, Niemelä O, et al. Acute Changes in Inflammatory Biomarker Levels in Recreational Runners Participating in a Marathon or Half-Marathon. Sports Med Open 2016;2(1):21
+  doi: 10.1186/s40798-016-0045-0
+  pmid: '27747777'
+- id: cauci-2008
+  type: Kohorte
+  citation: Cauci S, Di Santolo M, Culhane JF, et al. Effects of third-generation oral contraceptives on high-sensitivity C-reactive protein and homocysteine in young women. Obstet Gynecol 2008;111(4):857-864
+  doi: 10.1097/AOG.0b013e31816a2476
+  pmid: '18378744'
+- id: tanaka-2014
+  type: Review
+  citation: Tanaka T, Narazaki M, Kishimoto T. IL-6 in inflammation, immunity, and disease. Cold Spring Harb Perspect Biol 2014;6(10):a016295
+  doi: 10.1101/cshperspect.a016295
+  pmid: '25190079'
+- id: pedersen-2008
+  type: Review
+  citation: Pedersen BK, Febbraio MA. Muscle as an endocrine organ. focus on muscle-derived interleukin-6. Physiol Rev 2008;88(4):1379-1406
+  doi: 10.1152/physrev.90100.2007
+  pmid: '18923185'
+- id: fischer-2006
+  type: Review
+  citation: Fischer CP. Interleukin-6 in acute exercise and training. what is the biological relevance? Exerc Immunol Rev 2006;12:6-33
+  pmid: '17201070'
+- id: steensberg-2000
+  type: Mechanistisch
+  citation: Steensberg A, van Hall G, Osada T, et al. Production of interleukin-6 in contracting human skeletal muscles can account for the exercise-induced increase in plasma interleukin-6. J Physiol 2000;529(Pt 1):237-242
+  doi: 10.1111/j.1469-7793.2000.00237.x
+  pmid: '11080265'
+- id: mohamed-ali-1997
+  type: Mechanistisch
+  citation: Mohamed-Ali V, Goodrick S, Rawesh A, et al. Subcutaneous adipose tissue releases interleukin-6, but not tumor necrosis factor-alpha, in vivo. J Clin Endocrinol Metab 1997;82(12):4196-4200
+  doi: 10.1210/jcem.82.12.4450
+  pmid: '9398739'
+- id: said-2021
+  type: Meta-Analyse
+  citation: Said EA, Al-Reesi I, Al-Shizawi N, et al. Defining IL-6 levels in healthy individuals. A meta-analysis. J Med Virol 2021;93(6):3915-3924
+  doi: 10.1002/jmv.26654
+  pmid: '33155686'
+- id: nilsonne-2016
+  type: Meta-Analyse
+  citation: Nilsonne G, Lekander M, Akerstedt T, Axelsson J, Ingre M. Diurnal Variation of Circulating Interleukin-6 in Humans. A Meta-Analysis. PLoS One 2016;11(11):e0165799
+  doi: 10.1371/journal.pone.0165799
+  pmid: '27832117'
+- id: swerdlow-2012
+  type: Meta-Analyse
+  citation: Interleukin-6 Receptor Mendelian Randomisation Analysis (IL6R MR) Consortium, Swerdlow DI, Holmes MV, et al. The interleukin-6 receptor as a target for prevention of coronary heart disease. a mendelian randomisation analysis. Lancet 2012;379(9822):1214-1224
+  doi: 10.1016/S0140-6736(12)60110-X
+  pmid: '22421340'
+- id: sacks-2023
+  type: Leitlinie
+  citation: Sacks DB, Arnold M, Bakris GL, et al. Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus. Clin Chem 2023;69(8):808-868
+  doi: 10.1093/clinchem/hvad080
+  pmid: '37473453'
+- id: bruns-2009
+  type: Review
+  citation: Bruns DE, Knowler WC. Stabilization of glucose in blood samples. why it matters. Clin Chem 2009;55(5):850-852
+  doi: 10.1373/clinchem.2009.126037
+  pmid: '19282352'
+- id: gambino-2009
+  type: Mechanistisch
+  citation: Gambino R, Piscitelli J, Ackattupathil TA, et al. Acidification of blood is superior to sodium fluoride alone as an inhibitor of glycolysis. Clin Chem 2009;55(5):1019-1021
+  doi: 10.1373/clinchem.2008.121707
+  pmid: '19282354'
+- id: chan-1989
+  type: Mechanistisch
+  citation: Chan AY, Swaminathan R, Cockram CS. Effectiveness of sodium fluoride as a preservative of glucose in blood. Clin Chem 1989;35(2):315-317
+  pmid: '2914384'
+- id: fobker-2014
+  type: Mechanistisch
+  citation: Fobker M. Stability of glucose in plasma with different anticoagulants. Clin Chem Lab Med 2014;52(7):1057-1060
+  doi: 10.1515/cclm-2013-1049
+  pmid: '24633752'
+- id: kuwa-2001
+  type: Mechanistisch
+  citation: Kuwa K, Nakayama T, Hoshino T, Tominaga M. Relationships of glucose concentrations in capillary whole blood, venous whole blood and venous plasma. Clin Chim Acta 2001;307(1-2):187-192
+  doi: 10.1016/s0009-8981(01)00426-0
+  pmid: '11369356'
+- id: dorazio-2005
+  type: Leitlinie
+  citation: D'Orazio P, Burnett RW, Fogh-Andersen N, et al. Approved IFCC recommendation on reporting results for blood glucose (abbreviated). Clin Chem 2005;51(9):1573-1576
+  doi: 10.1373/clinchem.2005.051979
+  pmid: '16120945'
+- id: marliss-2002
+  type: Review
+  citation: Marliss EB, Vranic M. Intense exercise has unique effects on both insulin release and its roles in glucoregulation. implications for diabetes. Diabetes 2002;51(Suppl 1):S271-S283
+  doi: 10.2337/diabetes.51.2007.s271
+  pmid: '11815492'
+- id: moller-2009
+  type: Review
+  citation: Møller N, Jørgensen JO. Effects of growth hormone on glucose, lipid, and protein metabolism in human subjects. Endocr Rev 2009;30(2):152-177
+  doi: 10.1210/er.2008-0027
+  pmid: '19240267'
+- id: kelly-2013
+  type: Review
+  citation: Kelly DM, Jones TH. Testosterone. a metabolic hormone in health and disease. J Endocrinol 2013;217(3):R25-R45
+  doi: 10.1530/JOE-12-0455
+  pmid: '23378050'
+- id: cryer-2009
+  type: Leitlinie
+  citation: Cryer PE, Axelrod L, Grossman AB, et al. Evaluation and management of adult hypoglycemic disorders. an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2009;94(3):709-728
+  doi: 10.1210/jc.2008-1410
+  pmid: '19088155'
+- id: duckworth-1998
+  type: Review
+  citation: Duckworth WC, Bennett RG, Hamel FG. Insulin degradation. progress and potential. Endocr Rev 1998;19(5):608-624
+  doi: 10.1210/edrv.19.5.0349
+  pmid: '9793760'
+- id: manley-2007
+  type: Referenzdaten
+  citation: Manley SE, Stratton IM, Clark PM, Luzio SD. Comparison of 11 human insulin assays. implications for clinical investigation and research. Clin Chem 2007;53(5):922-932
+  doi: 10.1373/clinchem.2006.077784
+  pmid: '17363420'
+- id: garinet-2014
+  type: Mechanistisch
+  citation: Garinet S, Fellahi S, Marlin G, et al. Differential interferences of hemoglobin and hemolysis on insulin assay with the Abbott Architect-Ci8200 immunoassay. Clin Biochem 2014;47(6):445-447
+  doi: 10.1016/j.clinbiochem.2014.01.026
+  pmid: '24486652'
+- id: ip-2012
+  type: Kohorte
+  citation: Ip EJ, Barnett MJ, Tenerowicz MJ, Perry PJ. Weightlifting's risky new trend. a case series of 41 insulin users. Curr Sports Med Rep 2012;11(4):176-179
+  doi: 10.1249/JSR.0b013e31825da97f
+  pmid: '22777326'
+- id: wallace-2004
+  type: Review
+  citation: Wallace TM, Levy JC, Matthews DR. Use and abuse of HOMA modeling. Diabetes Care 2004;27(6):1487-1495
+  doi: 10.2337/diacare.27.6.1487
+  pmid: '15161807'
+- id: bonora-2000
+  type: Kohorte
+  citation: Bonora E, Targher G, Alberiche M, et al. Homeostasis model assessment closely mirrors the glucose clamp technique in the assessment of insulin sensitivity. studies in subjects with various degrees of glucose tolerance and insulin sensitivity. Diabetes Care 2000;23(1):57-63
+  doi: 10.2337/diacare.23.1.57
+  pmid: '10857969'
+- id: gayoso-diz-2013
+  type: Kohorte
+  citation: Gayoso-Diz P, Otero-González A, Rodriguez-Alvarez MX, et al. Insulin resistance (HOMA-IR) cut-off values and the metabolic syndrome in a general adult population. effect of gender and age. EPIRCE cross-sectional study. BMC Endocr Disord 2013;13:47
+  doi: 10.1186/1472-6823-13-47
+  pmid: '24131857'
+- id: ascaso-2003
+  type: Kohorte
+  citation: Ascaso JF, Pardo S, Real JT, et al. Diagnosing insulin resistance by simple quantitative methods in subjects with normal glucose metabolism. Diabetes Care 2003;26(12):3320-3325
+  doi: 10.2337/diacare.26.12.3320
+  pmid: '14633821'
+- id: jones-2013
+  type: Review
+  citation: Jones AG, Hattersley AT. The clinical utility of C-peptide measurement in the care of patients with diabetes. Diabet Med 2013;30(7):803-817
+  doi: 10.1111/dme.12159
+  pmid: '23413806'
+- id: leighton-2017
+  type: Review
+  citation: Leighton E, Sainsbury CA, Jones GC. A Practical Review of C-Peptide Testing in Diabetes. Diabetes Ther 2017;8(3):475-487
+  doi: 10.1007/s13300-017-0265-4
+  pmid: '28484968'
+- id: polonsky-1984
+  type: Review
+  citation: Polonsky KS, Rubenstein AH. C-peptide as a measure of the secretion and hepatic extraction of insulin. Pitfalls and limitations. Diabetes 1984;33(5):486-494
+  doi: 10.2337/diab.33.5.486
+  pmid: '6373457'
+- id: wu-2016
+  type: Mechanistisch
+  citation: Wu ZQ, Lu J, Xu HG. Hemolysis Affects C-Peptide Immunoassay. J Clin Lab Anal 2016;30(6):1232-1235
+  doi: 10.1002/jcla.22008
+  pmid: '27231209'
+- id: banks-2013
+  type: Leitlinie
+  citation: Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis 2012. revision of the Atlanta classification and definitions by international consensus. Gut 2013;62(1):102-111
+  doi: 10.1136/gutjnl-2012-302779
+  pmid: '23100216'
+- id: tenner-2024
+  type: Leitlinie
+  citation: Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines. Management of Acute Pancreatitis. Am J Gastroenterol 2024;119(3):419-437
+  doi: 10.14309/ajg.0000000000002645
+  pmid: '38857482'
+- id: ismail-2017
+  type: Review
+  citation: Ismail OZ, Bhayana V. Lipase or amylase for the diagnosis of acute pancreatitis? Clin Biochem 2017;50(18):1275-1280
+  doi: 10.1016/j.clinbiochem.2017.07.003
+  pmid: '28720341'
+- id: steinberg-2017
+  type: RCT
+  citation: Steinberg WM, Rosenstock J, Wadden TA, et al. Impact of Liraglutide on Amylase, Lipase, and Acute Pancreatitis in Participants With Overweight/Obesity and Normoglycemia, Prediabetes, or Type 2 Diabetes. Secondary Analyses of Pooled Data From the SCALE Clinical Development Program. Diabetes Care 2017;40(7):839-848
+  doi: 10.2337/dc16-2684
+  pmid: '28473337'
+- id: livingstone-2002
+  type: Review
+  citation: Livingstone C, Collison M. Sex steroids and insulin resistance. Clin Sci (Lond) 2002;102(2):151-166
+  doi: 10.1042/cs1020151
+  pmid: '11834135'

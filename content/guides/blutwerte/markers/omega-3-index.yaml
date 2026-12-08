@@ -1,0 +1,188 @@
+slug: omega-3-index
+name: Omega-3-Index
+abbreviations:
+  - O3I
+  - EPA+DHA
+  - HS-Omega-3-Index
+synonyms:
+  - Omega-3-Fettsäuren im Blut
+  - Fischöl-Status
+  - EPA und DHA in Erythrozyten
+  - Fettsäureprofil Erythrozyten
+  - omega-3 index
+englishName: Omega-3 Index
+category: lipide
+matrix: Erythrozyten
+tube: EDTA-Vollblut oder getrockneter Blutstropfen, Analyse der Erythrozytenmembran per Gaschromatographie
+units:
+  - symbol: '%'
+    system: konventionell
+    factorToBase: 1
+    conversionNote: Anteil von EPA und DHA an allen Fettsäuren der Erythrozytenmembran
+ranges:
+  - sex: all
+    high: 4
+    unit: '%'
+    type: risiko
+    label: Zone mit dem höchsten beobachteten Risiko für koronaren Tod nach Harris und von Schacky
+    evidence: C
+    sourceIds:
+      - harris-2004
+  - sex: all
+    low: 4
+    high: 8
+    unit: '%'
+    type: risiko
+    label: Zwischenbereich nach Harris und von Schacky
+    evidence: C
+    sourceIds:
+      - harris-2004
+  - sex: all
+    low: 8
+    unit: '%'
+    type: optimal
+    basis: Vorgeschlagene Zielzone aus Beobachtungsdaten zu koronarem Tod, nicht in randomisierten Studien als Therapieziel geprüft
+    label: Zielzone nach Harris und von Schacky, strittig, weil ein Nutzen des Ansteuerns nicht belegt ist
+    evidence: C
+    sourceIds:
+      - harris-2004
+summary: >-
+  Der Omega-3-Index ist der Anteil von EPA und DHA an allen Fettsäuren der Erythrozytenmembran in Prozent. Er
+  spiegelt die Zufuhr der letzten Monate und schwankt kaum mit der letzten Mahlzeit. In Kohorten gehen höhere Werte
+  mit geringerer Gesamt- und Herz-Kreislauf-Sterblichkeit einher. Ob es nützt, den Index mit Präparaten gezielt
+  anzuheben, ist nicht belegt, große randomisierte Studien mit Fischöl waren überwiegend neutral.
+metaDescription: Omega-3-Index als EPA und DHA in Erythrozyten, Schwellen 4 und 8 Prozent, Kohortendaten und die ernüchternde Studienlage zu Fischöl.
+physiology: >-
+  EPA (Eicosapentaensäure) und DHA (Docosahexaensäure) werden als Phospholipide in Zellmembranen eingebaut, wo sie
+  Fluidität, Ionenkanäle und die Bildung von Eicosanoiden und Resolvinen beeinflussen. Sie stammen beim Menschen
+  ganz überwiegend aus der Nahrung, vor allem aus fettem Seefisch.
+
+  Harris und von Schacky schlugen 2004 vor, den Anteil von EPA plus DHA an den Fettsäuren der
+  Erythrozytenmembran als Risikofaktor zu nutzen. Die Erythrozytenmembran integriert die Zufuhr über die
+  Lebensdauer der Zellen und ist weniger anfällig für kurzfristige Schwankungen als Plasma. Die Messung erfolgt
+  gaschromatographisch und ist zwischen Laboren nur vergleichbar, wenn dieselbe Methode verwendet wird.
+
+  **Typische Werte.** In der Analyse von Jackson lag der mittlere Index bei 4,87 Prozent in einer kleinen
+  Ernährungsstudie und bei 5,99 Prozent unter 3458 Selbsttestern, von denen etwa die Hälfte Präparate nahm. Wer
+  zwei Fischmahlzeiten pro Woche ohne Präparat aß, erreichte nur zu 10 Prozent einen Index von 8 Prozent oder mehr,
+  ohne Fisch und Präparat zu 2 Prozent, mit mindestens drei Fischmahlzeiten plus Präparat zu 44 Prozent. Die
+  Autoren dieser und mehrerer weiterer Arbeiten zum Index sind mit einem Labor verbunden, das den Test kommerziell
+  anbietet.
+mechanism: >-
+  **Kohorten.** In der Framingham Offspring Cohort mit 2500 Teilnehmern hatte das höchste Quintil (über 6,8
+  Prozent) gegenüber dem niedrigsten (unter 4,2 Prozent) ein um 34 Prozent geringeres Sterberisiko und ein um 39
+  Prozent geringeres Risiko für Herz-Kreislauf-Ereignisse. Die gepoolte Analyse von 17 Kohorten mit 42 466
+  Personen und 15 720 Todesfällen fand im höchsten gegenüber dem niedrigsten Quintil langkettiger Omega-3-Fettsäuren
+  ein um 15 bis 18 Prozent geringeres Sterberisiko. Diese Daten sind konsistent, aber beobachtend: Fischverzehr
+  geht mit Bildung, Einkommen und weiteren Gesundheitsfaktoren einher, die sich nicht vollständig herausrechnen
+  lassen.
+
+  **Randomisierte Studien.** VITAL gab 25 871 Personen in der Primärprävention 1 g Omega-3 täglich, ohne Effekt
+  auf den primären Endpunkt (Hazard Ratio 0,92, Konfidenzintervall 0,80 bis 1,06). Myokardinfarkte waren als
+  sekundärer Endpunkt seltener (0,72). ASCEND mit 15 480 Diabetikern sah ebenfalls keinen Effekt (Rate Ratio 0,97).
+  REDUCE-IT senkte mit 4 g gereinigtem EPA-Ethylester bei statinbehandelten Personen mit erhöhten Triglyceriden den
+  kombinierten Endpunkt deutlich (Hazard Ratio 0,75), STRENGTH mit 4 g eines EPA-DHA-Gemischs gegen Maisöl nicht
+  (0,99). Der Widerspruch ist ungeklärt, diskutiert werden die Substanz, die Dosis und die Kontrollsubstanz.
+
+  **Vorhofflimmern.** Die Meta-Analyse von Gencer über sieben Outcome-Studien mit 81 210 Patienten fand unter
+  Omega-3-Präparaten ein um 25 Prozent höheres Risiko für Vorhofflimmern, bei mehr als 1 g täglich eine Hazard
+  Ratio von 1,49 und je zusätzlichem Gramm 1,11. Auch in REDUCE-IT wurden mehr Patienten wegen Vorhofflimmerns
+  stationär behandelt (3,1 gegenüber 2,1 Prozent).
+
+  Für die Interpretation folgt daraus: Ein niedriger Index ist ein Hinweis auf geringe Zufuhr und in Kohorten ein
+  Risikomarker. Ein hoher Index durch Präparate ist nicht dasselbe wie ein hoher Index durch eine fischreiche
+  Ernährung, und hohe Dosen haben einen dokumentierten Nachteil.
+halfLife: >-
+  Der Index folgt der Erneuerung der Erythrozyten und reagiert deshalb über Wochen bis Monate, nicht über Tage. Eine
+  Kontrolle kurz nach Beginn einer Supplementierung zeigt noch nicht das neue Gleichgewicht.
+highCauses:
+  - text: Regelmäßiger Verzehr fetter Seefische
+    mechanism: Jede höhere Kategorie des Fischverzehrs ging bei Jackson mit 0,50 bis 0,65 Prozentpunkten höherem Index einher
+    frequency: häufig
+  - text: Einnahme von EPA- und DHA-Präparaten
+    mechanism: Supplementierung war bei Jackson mit einem um 2,2 Prozentpunkte höheren Index verbunden
+    frequency: häufig
+lowCauses:
+  - text: Wenig oder kein Fisch in der Ernährung
+    mechanism: EPA und DHA stammen fast vollständig aus der Nahrung, die körpereigene Synthese aus Alpha-Linolensäure ist gering
+    frequency: häufig
+  - text: Vegane oder vegetarische Ernährung ohne Algenöl
+    mechanism: Keine direkte Zufuhr langkettiger Omega-3-Fettsäuren
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Weil Erythrozytenmembranen die Zufuhr über ihre Lebensdauer integrieren, spielen Tageszeit und letzte Mahlzeit
+    praktisch keine Rolle
+  interferences:
+    - Labore messen unterschiedlich, Werte aus Plasma, Vollblut oder Erythrozyten sind nicht direkt vergleichbar
+    - Die Schwellen 4 und 8 Prozent beziehen sich auf die Erythrozytenmethode, auf der sie entwickelt wurden
+confounders:
+  - Kurz zurückliegender Beginn oder Abbruch einer Supplementierung
+  - Erythrozytenlebensdauer verändernde Zustände wie Hämolyse oder kürzliche Transfusion
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Der Index wird kommerziell häufig aus einem getrockneten Blutstropfen der Fingerbeere bestimmt, auch die
+    Selbsttester bei Jackson nutzten dieses Verfahren. Eine Vergleichsstudie zwischen Trockenblut und venöser
+    Erythrozytenanalyse liegt mir nicht vor, deshalb bleibt die Einstufung formal offen.
+clusterWith:
+  - triglyceride
+  - apolipoprotein-b
+  - hs-crp
+  - ldl-cholesterin
+  - erythrozyten
+figures: []
+tags:
+  - longevity
+pitfalls:
+  - Der Index ist kein Therapieziel aus randomisierten Studien, die Schwellen 4 und 8 Prozent stammen aus Beobachtungsdaten
+  - Werte aus Plasma, Vollblut und Erythrozyten oder aus verschiedenen Laboren nicht gegeneinander vergleichen
+  - Hohe Dosen Omega-3 erhöhen das Risiko für Vorhofflimmern, ein höherer Index ist also nicht automatisch besser
+  - Kontrollen frühestens nach einigen Monaten, weil der Index der Erythrozytenerneuerung folgt
+  - Der positive Effekt von REDUCE-IT gilt für gereinigtes EPA in hoher Dosis bei erhöhten Triglyceriden, nicht für Fischöl allgemein
+evidenceSummary: >-
+  **Grad B** für den Index als Marker der Zufuhr und als Risikomarker in Kohorten: Framingham und die gepoolte
+  Analyse von 17 Kohorten zeigen konsistent niedrigere Sterblichkeit bei höheren Werten. Confounding durch
+  Lebensstil und sozioökonomische Faktoren bleibt möglich.
+
+  **Grad C** für die Schwellen 4 und 8 Prozent. Sie wurden 2004 aus wenigen Studien zu koronarem Tod abgeleitet
+  und nie prospektiv als Zielwerte geprüft. Ein Teil der Folgearbeiten stammt von Autoren mit Verbindung zum
+  Testanbieter.
+
+  **Grad C bis D** für das gezielte Anheben des Index mit Präparaten. VITAL, ASCEND und STRENGTH waren neutral,
+  REDUCE-IT positiv mit einer speziellen Substanz und strittiger Kontrolle, und die Meta-Analyse von Gencer zeigt
+  mehr Vorhofflimmern. Eine Studie, die eine index-gesteuerte Supplementierung gegen eine Kontrolle prüft, fehlt.
+evidence: C
+faq:
+  - question: Welcher Omega-3-Index ist gut?
+    answer: Harris und von Schacky schlugen 8 Prozent oder mehr als Zielzone und 4 Prozent oder weniger als Risikozone vor. Das beruht auf Beobachtungsdaten, nicht auf Interventionsstudien.
+  - question: Reichen zwei Fischmahlzeiten pro Woche?
+    answer: Für einen Index von 8 Prozent meist nicht. Bei Jackson erreichten nur 10 Prozent derjenigen mit zwei Fischmahlzeiten ohne Präparat diesen Wert.
+  - question: Schützt Fischöl vor Herzinfarkt?
+    answer: In großen randomisierten Studien wie VITAL und ASCEND nicht für den primären Endpunkt. REDUCE-IT war mit hochdosiertem, gereinigtem EPA positiv, STRENGTH mit einem EPA-DHA-Gemisch nicht.
+  - question: Hat ein hoher Omega-3-Index Nachteile?
+    answer: Hohe Dosen von Präparaten erhöhen das Risiko für Vorhofflimmern, nach Gencer bei mehr als 1 g täglich um etwa die Hälfte.
+sources:
+  - harris-2004
+  - harris-2018
+  - harris-2021
+  - jackson-2019
+  - manson-2019-omega3
+  - ascend-2018
+  - bhatt-2019
+  - nicholls-2020
+  - gencer-2021
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Kinetik des Index nach Beginn einer Supplementierung (Zeit bis zum neuen Gleichgewicht) ergänzen
+  - field: capillary
+    note: Validierungsstudie Trockenblut gegen venöse Erythrozytenanalyse suchen und Einstufung anpassen
+  - field: lowCauses
+    note: Geringe Umwandlung von Alpha-Linolensäure zu EPA und DHA und niedrige Werte bei veganer Ernährung mit Primärquelle belegen
+  - field: physiology
+    note: Die Angabe zur Verbindung der Autoren mit dem Testanbieter beruht auf den Affiliationen in PubMed bei Harris 2018 und Jackson 2019, Interessenkonflikterklärungen im Volltext prüfen
+  - field: mechanism
+    note: Kontrollsubstanz von REDUCE-IT (Mineralöl) im Volltext von Bhatt 2019 bestätigen, das Abstract nennt nur Placebo

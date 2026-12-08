@@ -1,0 +1,239 @@
+slug: vitamin-d
+name: Vitamin D (25-OH-Vitamin D)
+abbreviations:
+  - 25-OH-D
+  - 25(OH)D
+  - 25-OH-D3
+  - 1,25(OH)2D
+  - VDBP
+synonyms:
+  - 25-Hydroxyvitamin D
+  - Calcidiol
+  - Calcifediol
+  - Cholecalciferol
+  - Vitamin D3
+  - Sonnenvitamin
+  - Vitamin-D-Spiegel
+  - Vitamin-D-Mangel
+  - 25-hydroxyvitamin D
+englishName: 25-hydroxyvitamin D
+category: vitamine
+matrix: Serum
+tube: Serum oder Plasma, gemessen wird das 25-hydroxylierte Speicherprodukt und nicht das aktive Hormon
+conversion: vitaminD
+ranges:
+  - sex: all
+    high: 20
+    unit: ng/ml
+    type: klinische-schwelle
+    label: Mangel nach der Endocrine-Society-Leitlinie von 2011
+    evidence: B
+    sourceIds:
+      - holick-2011
+      - charoenngam-2019
+  - sex: all
+    low: 21
+    high: 29
+    unit: ng/ml
+    type: klinische-schwelle
+    label: Insuffizienz nach der Endocrine Society 2011, strittig und vom IOM sowie von der Endocrine-Society-Leitlinie 2024 nicht übernommen
+    evidence: C
+    sourceIds:
+      - holick-2011
+      - charoenngam-2019
+      - rosen-2012
+  - sex: all
+    low: 50
+    unit: nmol/l
+    type: klinische-schwelle
+    label: Nach dem IOM ausreichend für den Knochenbedarf von mindestens 97,5 Prozent der Bevölkerung
+    evidence: B
+    sourceIds:
+      - ross-2011
+  - sex: all
+    low: 125
+    unit: nmol/l
+    type: risiko
+    label: Oberhalb dieses Werts sieht das IOM Anlass zur Sorge über Nebenwirkungen, ohne nachgewiesenen Zusatznutzen
+    evidence: C
+    sourceIds:
+      - ross-2011
+  - sex: all
+    low: 750
+    unit: nmol/l
+    type: risiko
+    label: Bereich, ab dem nach pharmakokinetischen Daten eine Vitamin-D-Intoxikation mit Hyperkalzämie zu erwarten ist
+    evidence: B
+    sourceIds:
+      - jones-2008
+summary: >-
+  Gemessen wird 25-Hydroxyvitamin D, die Speicher- und Transportform, nicht das aktive Hormon. Wo ein Mangel
+  beginnt, ist nicht geklärt: Die Endocrine Society nannte 2011 30 ng/ml als Ziel, das IOM hält 20 ng/ml (50 nmol/l)
+  für ausreichend, und die Endocrine-Society-Leitlinie von 2024 rät von der Routinetestung Gesunder ganz ab. Große
+  Supplementierungsstudien bei nicht selektierten Erwachsenen zeigen keinen Nutzen für Krebs, Herz-Kreislauf,
+  Frakturen oder Mortalität.
+metaDescription: 25-OH-Vitamin D, Grenzwerte von Endocrine Society und IOM im Widerspruch, VITAL und D-Health ohne Endpunktnutzen, Leitlinie 2024 gegen Routinetests.
+physiology: >-
+  Vitamin D3 entsteht in der Haut aus 7-Dehydrocholesterol unter UVB-Strahlung oder wird als D3 oder D2 mit der
+  Nahrung aufgenommen. Die Leber hydroxyliert es an Position 25 zu **25-Hydroxyvitamin D**, das an das
+  Vitamin-D-bindende Protein gekoppelt zirkuliert. Erst die 1-alpha-Hydroxylierung, überwiegend in der Niere, erzeugt
+  das Hormon **1,25-Dihydroxyvitamin D**, den Liganden des nukleären Vitamin-D-Rezeptors. Seine Hauptwirkung ist
+  indirekt skelettal: Es steigert die intestinale Kalzium- und Phosphataufnahme und hält damit das Kalzium-Phosphat-
+  Produkt für die Mineralisation aufrecht (**Bouillon 2019**).
+
+
+  25-OH-D eignet sich als Statusmarker, weil es Hautsynthese, Nahrung und Supplemente integriert und eine lange
+  Halbwertszeit hat. Das IOM nennt es den nützlichsten Expositionsmarker, betont aber, dass er kein validierter
+  Wirkungsmarker ist (**Ross 2011**).
+mechanism: >-
+  Die renale 1-alpha-Hydroxylierung wird über Parathormon, Kalzium und Phosphat geregelt und nicht primär über das
+  Substratangebot. Deshalb sagt 1,25(OH)2D nichts über den Vitamin-D-Status: Bei Mangel steigt Parathormon, das die
+  Hormonbildung hochhält, während 25-OH-D bereits fällt. Das IOM beschreibt 1,25(OH)2D ausdrücklich als komplexen
+  endokrinen Parameter, der von Kalzium, Parathormon und Nierenfunktion abhängt (**Ross 2011**).
+
+
+  Toxizität entsteht nach der pharmakokinetischen Übersicht von Jones nicht primär über 1,25(OH)2D. Die führenden
+  Hypothesen sind, dass 25-OH-D in pharmakologischer Konzentration den Rezeptor direkt aktiviert oder dass die
+  Summe der Metaboliten das aktive Hormon aus dem Bindungsprotein verdrängt und seine freie Fraktion erhöht
+  (**Jones 2008**).
+
+
+  Das Bindungsprotein selbst verschiebt die Interpretation: In der HANDLS-Kohorte hatten schwarze Amerikaner
+  deutlich niedrigeres Gesamt-25-OH-D (15,6 gegenüber 25,8 ng/ml) und niedrigeres Bindungsprotein, aber ein gleich
+  hohes geschätztes bioverfügbares 25-OH-D und eine höhere Knochendichte. Polymorphismen im Gen des
+  Bindungsproteins erklärten 79,4 Prozent der Varianz des Bindungsproteins (**Powe 2013**). Ein niedriger
+  Gesamtwert ist also nicht in jeder Population derselbe Befund.
+halfLife: >-
+  25-OH-D3 hat eine Halbwertszeit von rund 15 Tagen, das aktive 1,25(OH)2D3 von rund 15 Stunden, und Vitamin D
+  selbst verbleibt wegen seiner Fettlöslichkeit mit einer Halbwertszeit von rund zwei Monaten im Körper (**Jones
+  2008**). Nach einer Änderung der Zufuhr ist ein neuer Gleichgewichtswert daher erst nach mehreren Halbwertszeiten,
+  also nach Wochen bis Monaten, zu erwarten.
+highCauses:
+  - text: Supplementierung, vor allem hochdosiert oder in großen Einzeldosen
+    mechanism: Dosisabhängiger Anstieg. In D-Health lag 25-OH-D unter 60 000 IE monatlich bei 115 nmol/l gegenüber 77 nmol/l unter Placebo
+    frequency: häufig
+  - text: Starke UVB-Exposition im Sommer
+    mechanism: Kutane Synthese aus 7-Dehydrocholesterol, saisonaler Gipfel im Spätsommer
+    frequency: häufig
+  - text: Vitamin-D-Intoxikation durch Fehldosierung oder fehlerhaft hergestellte Präparate
+    mechanism: 25-OH-D über 750 nmol/l mit Hyperkalzämie, getragen von 25-OH-D und anderen Metaboliten, nicht von 1,25(OH)2D
+    frequency: selten
+lowCauses:
+  - text: Geringe Sonnenexposition, hohe Breitengrade, Winter, dunkle Hautpigmentierung
+    mechanism: Weniger kutane Synthese. Das IOM leitete seine Zufuhrempfehlungen deshalb unter Annahme minimaler Sonnenexposition ab
+    frequency: häufig
+  - text: Adipositas
+    mechanism: Sequestrierung des fettlöslichen Vitamins im Fettgewebe, vom IOM als zentraler Störfaktor genannt
+    frequency: häufig
+  - text: Malabsorption bei Zöliakie, chronisch entzündlichen Darmerkrankungen, exokriner Pankreasinsuffizienz oder nach bariatrischer Operation
+    mechanism: Vitamin D wird wie andere fettlösliche Vitamine mizellär resorbiert
+    frequency: gelegentlich
+  - text: Genetisch niedriges Vitamin-D-bindendes Protein
+    mechanism: Niedrigerer Gesamtwert bei gleichem bioverfügbarem Anteil, also ein Messartefakt des Gesamtwerts und kein Mangel
+    frequency: gelegentlich
+  - text: Schwere Leber- oder Nierenerkrankung
+    mechanism: Verminderte 25-Hydroxylierung in der Leber und Verlust von Bindungsprotein, bei Niereninsuffizienz vor allem gestörte Bildung von 1,25(OH)2D
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Wegen der Halbwertszeit von rund zwei Wochen ohne relevante Tagesrhythmik. Entscheidend ist die Jahreszeit, nicht die Uhrzeit
+  interferences:
+    - Immunoassays und LC-MS/MS liefern nicht dieselben Werte, das Vitamin D Standardization Program verlangt höchstens 10 Prozent Variationskoeffizient und 5 Prozent mittleren Bias gegen die Referenzmethode
+    - Assays, die nur 25-OH-D3 erfassen, unterschätzen den Gesamtwert bei Einnahme von Vitamin D2
+    - Biotin in hoher Dosis kann biotinylierte kompetitive Immunoassays verfälschen
+confounders:
+  - Jahreszeit und Breitengrad, Verläufe nur zur gleichen Jahreszeit vergleichen
+  - Supplementeinnahme in den Wochen vor der Messung
+  - Körperfettanteil
+  - Genetisch unterschiedliches Vitamin-D-bindendes Protein
+  - Wechsel zwischen Laboren oder Messmethoden
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Trockenblutmessungen von 25-OH-D per LC-MS/MS werden kommerziell angeboten, eine Validierungsstudie gegen
+    venöses Serum, die hier zitiert werden könnte, liegt nicht vor. Die Eignung bleibt offen, bis eine solche Arbeit
+    ausgewertet ist.
+clusterWith:
+  - kalzium
+  - alkalische-phosphatase
+  - magnesium
+  - kreatinin
+  - egfr
+calculators:
+  - units
+figures:
+  - testmodalitaeten
+tags:
+  - longevity
+pitfalls:
+  - 1,25(OH)2D ist kein Statusmarker, bei Mangel ist es durch sekundären Hyperparathyreoidismus oft normal oder hoch
+  - Die Grenzen 20 ng/ml und 30 ng/ml stammen aus zwei Gremien mit verschiedener Fragestellung, kein Laborbereich löst diesen Widerspruch
+  - ng/ml und nmol/l unterscheiden sich um den Faktor 2,5, verwechselte Einheiten erzeugen scheinbare Mängel oder Überdosierungen
+  - Ein Winterwert und ein Sommerwert sind nicht vergleichbar
+  - Werte über 125 nmol/l sind kein Zeichen besserer Versorgung, sondern ein Bereich ohne belegten Nutzen
+evidenceSummary: >-
+  **Grad A** für die Rolle von 25-OH-D als Expositionsmarker und für den Zusammenhang von schwerem Mangel mit
+  Rachitis und Osteomalazie.
+
+
+  **Widerspruch bei den Grenzwerten, nicht aufgelöst.** Die Endocrine Society definierte 2011 Mangel unter
+  20 ng/ml, Insuffizienz bei 21 bis 29 ng/ml und Suffizienz bei 30 bis 100 ng/ml und empfahl die Testung bei
+  Risikopersonen (**Holick 2011**). Das IOM hält 20 ng/ml (50 nmol/l) für ausreichend für mindestens 97,5 Prozent
+  der Bevölkerung, 16 ng/ml (40 nmol/l) für den Medianbedarf, sieht über 30 ng/ml keinen konsistenten Zusatznutzen
+  und hält die Prävalenz des Mangels in Nordamerika wegen zu hoher Cut-offs für überschätzt (**Ross 2011**).
+  Mitglieder des IOM-Komitees widersprachen der Endocrine Society 2012 ausdrücklich bei Zielwerten, Mangeldefinition
+  und Risikogruppen (**Rosen 2012**). Die Endocrine Society selbst rät in ihrer Leitlinie von 2024 von der
+  Routinetestung auf 25-OH-D in allen untersuchten Gruppen ab, auch bei Adipositas und dunkler Haut, weil keine
+  Studie einen Nutzen der Testung zeigt und kein Zielwert für Krankheitsprävention belegt ist. Empirische
+  Supplementierung empfiehlt sie für 1- bis 18-Jährige, über 75-Jährige, Schwangere und Hochrisiko-Prädiabetes,
+  gegen Dosen über der Zufuhrempfehlung bei gesunden Erwachsenen unter 75 Jahren (**Demay 2024**). Die Grenzen
+  von 2011 sind damit von der eigenen Fachgesellschaft nicht mehr gedeckt, aber auch nicht durch neue ersetzt.
+
+
+  **Grad A gegen extraskelettalen Nutzen bei nicht selektierten Erwachsenen.** VITAL randomisierte 25 871 Personen
+  ab 50 beziehungsweise 55 Jahren auf 2000 IE täglich oder Placebo, über median 5,3 Jahre ohne Effekt auf Krebs
+  (Hazard Ratio 0,96) oder schwere kardiovaskuläre Ereignisse (0,97) (**Manson 2019**) und ohne Effekt auf
+  Frakturen (0,98), auch nicht in Untergruppen nach Ausgangswert (**LeBoff 2022**). D-Health randomisierte 21 315
+  Australier ab 60 Jahren auf 60 000 IE monatlich: Gesamtmortalität 1,04, Krebsmortalität 1,15, nach Ausschluss der
+  ersten zwei Jahre explorativ 1,24 (**Neale 2022**). Beide Studien schlossen keine Personen mit Mangel gezielt ein,
+  der Ausgangswert lag überwiegend im ausreichenden Bereich. Für Menschen mit echtem Mangel beantworten sie die Frage
+  nicht.
+
+
+  **Grad C** für jeden Optimalbereich. Beobachtungsstudien mit 40 bis 60 ng/ml als günstigstem Bereich stehen den
+  randomisierten Daten gegenüber, in denen ein höherer Spiegel keinen Endpunkt verbessert.
+evidence: B
+faq:
+  - question: Ab wann habe ich einen Vitamin-D-Mangel?
+    answer: Das hängt davon ab, welches Gremium man fragt. Unter 20 ng/ml (50 nmol/l) gilt nach Endocrine Society 2011 als Mangel, nach IOM liegt ab 20 ng/ml eine ausreichende Versorgung vor. Die Zone von 21 bis 29 ng/ml ist der eigentliche Streitpunkt.
+  - question: Sollte ich meinen Vitamin-D-Spiegel regelmäßig messen lassen?
+    answer: Die Endocrine-Society-Leitlinie von 2024 rät bei Gesunden ohne Indikation davon ab, weil kein Zielwert für Krankheitsprävention belegt ist. Indikationen sind etwa Malabsorption, Osteoporose oder Erkrankungen des Vitamin-D-Stoffwechsels.
+  - question: Ist mehr Vitamin D besser?
+    answer: Nicht belegt. VITAL und D-Health fanden bei Personen ohne Mangel keinen Nutzen für Krebs, Herz-Kreislauf, Frakturen oder Mortalität, und das IOM sieht ab 125 nmol/l Anlass zur Vorsicht.
+  - question: Wie lange dauert es, bis sich der Spiegel ändert?
+    answer: 25-OH-D hat eine Halbwertszeit von rund 15 Tagen. Ein neuer stabiler Wert stellt sich erst nach mehreren Halbwertszeiten ein, eine Kontrolle früher als nach zwei bis drei Monaten zeigt meist noch keinen Endwert.
+sources:
+  - holick-2011
+  - charoenngam-2019
+  - ross-2011
+  - rosen-2012
+  - demay-2024
+  - manson-2019
+  - leboff-2022
+  - neale-2022
+  - bouillon-2019
+  - jones-2008
+  - powe-2013
+  - sempos-2017
+  - li-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: capillary
+    note: Validierungsstudie für 25-OH-D aus Trockenblut oder Kapillarblut gegen venöses Serum per LC-MS/MS suchen
+  - field: lowCauses
+    note: Effekt schwerer Leber- und Nierenerkrankungen auf 25-OH-D mit einer Primärquelle belegen, bisher nur mechanistisch begründet
+  - field: preanalytics.interferences
+    note: Biotininterferenz für konkrete 25-OH-D-Assays prüfen, Li 2017 belegt Biotineffekte für biotinylierte Immunoassays allgemein
+  - field: evidenceSummary
+    note: Die Beobachtungsdaten zu 40 bis 60 ng/ml stammen aus der Übersicht von Charoenngam 2019, die Primärkohorten sind nicht einzeln geprüft

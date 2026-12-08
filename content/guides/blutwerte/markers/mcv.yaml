@@ -1,0 +1,240 @@
+slug: mcv
+name: MCV
+abbreviations:
+  - MCV
+  - MZV
+synonyms:
+  - mittleres korpuskuläres Volumen
+  - mittleres Erythrozytenvolumen
+  - Zellvolumen
+  - mean corpuscular volume
+  - mean cell volume
+englishName: Mean corpuscular volume
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden, weil Erythrozyten in EDTA über die Zeit schwellen
+units:
+  - symbol: fl
+    system: SI
+    factorToBase: 1
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 77.2
+    high: 95.7
+    unit: fl
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    low: 100
+    unit: fl
+    type: klinische-schwelle
+    label: Makrozytose, übliche Definitionsgrenze in der Abklärungsliteratur
+    evidence: B
+    sourceIds:
+      - kaferle-2009
+summary: >-
+  Das MCV ist das mittlere Erythrozytenvolumen und die erste Weggabelung der Anämiediagnostik. Es
+  trennt mikrozytäre Ursachen wie Eisenmangel, Thalassämie-Merkmal und Entzündungsanämie von
+  makrozytären wie Alkohol, Vitamin-B12- oder Folatmangel und Myelodysplasie. Als Mittelwert
+  verdeckt es Mischbilder, die erst das [RDW](/guides/blutwerte/rdw) sichtbar macht.
+metaDescription: MCV als mittleres Erythrozytenvolumen, Referenzbereich, Mikrozytose und Makrozytose, Ursachen bei Alkohol, B12 und Folat.
+physiology: >-
+  Das MCV ist der Mittelwert der Einzelzellvolumina, die der Analysator impedanz- oder
+  streulichtbasiert misst. Das Volumen der reifen Zelle wird im Knochenmark festgelegt: Die Zahl
+  der Teilungen der erythroiden Vorläufer bestimmt, wie klein die Zelle am Ende ist, und die
+  Hämoglobinbeladung liefert den Anreiz zur letzten Teilung.
+
+  Daraus folgen die beiden Grundmechanismen. Reicht Eisen oder Globin nicht aus, wird weniger
+  Hämoglobin gebildet, die Zelle teilt sich zusätzlich und wird klein. Ist die DNA-Synthese
+  gestört, etwa bei Vitamin-B12- oder Folatmangel, bleibt die Kernreifung hinter der
+  Zytoplasmareifung zurück, es entstehen wenige große Zellen und eine ineffektive Erythropoese.
+mechanism: >-
+  **Mikrozytär.** Die drei häufigen Ursachen sind Eisenmangel, Thalassämie-Merkmal und
+  Entzündungsanämie, und sie lassen sich mit dem Blutbild allein nicht trennen
+  (**Kujovich 2016**). Hilfreich ist die Kombination: Beim Eisenmangel ist die Zellzahl niedrig
+  und das RDW hoch, beim Thalassämie-Merkmal ist die Zellzahl hoch und das RDW oft normal. Welche
+  Formel aus diesen Größen am besten trennt, ist nicht entschieden, siehe
+  [RDW](/guides/blutwerte/rdw).
+
+  **Makrozytär.** Ab 100 fl gilt üblicherweise eine Makrozytose. Die häufigsten Ursachen sind
+  Alkoholkonsum, Vitamin-B12- und Folatmangel sowie Medikamente, gefolgt von Hypothyreose,
+  Lebererkrankung und primären Knochenmarkstörungen wie Myelodysplasie. Der Ausstrich trennt
+  weiter: Makroovalozyten und hypersegmentierte Neutrophile sprechen für eine megaloblastäre
+  Reifungsstörung, ein nicht megaloblastäres Bild lenkt über die Retikulozytenzahl auf
+  Alkohol- und Medikamententoxizität oder auf Hämolyse und Blutung (**Kaferle 2009**).
+
+  **Alkohol** erhöht das MCV auch ohne Vitaminmangel. Der Effekt gilt als direkte Toxizität auf
+  die erythroide Reifung und ist der Grund, weshalb eine Makrozytose ohne Anämie häufig allein
+  durch Trinkgewohnheiten erklärt ist.
+
+  **Rauchen** verschiebt das MCV messbar nach oben, in der EPIC-Teilkohorte dosisabhängig um 0,4
+  bis 2 Prozent (**Van Tiel 2002**). Das ist klein, reicht aber aus, um eine grenzwertige
+  Mikrozytose zu verdecken.
+
+  **Retikulozyten** sind größer als reife Erythrozyten. Eine starke Retikulozytose, etwa nach
+  Beginn einer Eisentherapie oder bei Hämolyse, hebt das MCV und kann eine Mikrozytose
+  vortäuschend normalisieren.
+halfLife: >-
+  Das MCV ändert sich mit dem Austausch des Erythrozytenpools, also über Wochen bis Monate. Nach
+  Beginn einer Eisen- oder Vitamintherapie steigt zuerst die Retikulozytenzahl, das MCV folgt mit
+  Verzögerung, und bis sich ein Mischbild aus alten und neuen Zellen aufgelöst hat, vergehen bis
+  zu drei Monate. In dieser Phase ist das RDW der empfindlichere Marker.
+highCauses:
+  - text: Alkoholkonsum
+    mechanism: Direkte Toxizität auf die erythroide Reifung, auch ohne Vitaminmangel und ohne Anämie
+    frequency: häufig
+  - text: Vitamin-B12-Mangel
+    mechanism: Gestörte Methioninsynthase-Reaktion, dadurch Blockade der DNA-Synthese und megaloblastäre Reifung
+    frequency: häufig
+  - text: Folatmangel
+    mechanism: Fehlende Thymidinbereitstellung für die DNA-Synthese
+    frequency: gelegentlich
+  - text: Medikamente, die die DNA-Synthese hemmen
+    mechanism: Antifolate, Nukleosidanaloga und einige Antikonvulsiva greifen in dieselben Reifungsschritte ein
+    frequency: gelegentlich
+  - text: Retikulozytose bei Hämolyse oder nach Therapiebeginn
+    mechanism: Retikulozyten sind größer als reife Zellen und heben den Mittelwert
+    frequency: gelegentlich
+  - text: Hypothyreose
+    mechanism: Mechanismus nicht vollständig geklärt, die Assoziation ist in der Abklärungsliteratur etabliert
+    frequency: gelegentlich
+  - text: Lebererkrankung
+    mechanism: Veränderte Lipidzusammensetzung der Erythrozytenmembran
+    frequency: gelegentlich
+  - text: Myelodysplastisches Syndrom
+    mechanism: Klonale Reifungsstörung der Erythropoese, oft mit Dysplasiezeichen im Ausstrich
+    frequency: selten
+  - text: Verzögerte Messung der Probe
+    mechanism: Erythrozyten schwellen in EDTA über die Zeit, MCV und berechneter Hämatokrit steigen
+    frequency: gelegentlich
+lowCauses:
+  - text: Eisenmangel
+    mechanism: Begrenzte Hämsynthese führt zu zusätzlicher Teilung der Vorläufer, RDW steigt früher als das MCV fällt
+    frequency: häufig
+  - text: Thalassämie-Merkmal
+    mechanism: Verminderte Globinkettensynthese, typisch sind deutliche Mikrozytose bei normaler oder hoher Zellzahl und wenig erhöhtem RDW
+    frequency: gelegentlich
+  - text: Entzündungsanämie
+    mechanism: Hepcidinvermittelte Eisenrestriktion bei gefüllten Speichern, die Mikrozytose ist meist milder als beim echten Eisenmangel
+    frequency: häufig
+  - text: Sideroblastische Anämien und Bleiexposition
+    mechanism: Störung der Hämbiosynthese
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine Tagesrhythmik. Wichtiger ist die Zeit zwischen Entnahme und Messung, weil die Zellen in EDTA schwellen
+  trainingPause: Keine direkte Trainingsabhängigkeit. Indirekt verschiebt eine Retikulozytose nach hartem Training mit Hämolyseanteil den Wert leicht nach oben
+  interferences:
+    - Lagerung über Stunden erhöht das MCV und damit den berechneten Hämatokrit
+    - Kälteagglutinine erzeugen Zellaggregate, die als sehr große Zellen gezählt werden, das MCV steigt dann falsch an
+    - Starke Hyperglykämie lässt Zellen im isotonen Verdünnungsmedium schwellen
+    - Analysatoren verschiedener Hersteller sind für das MCV nicht harmonisiert, Verläufe gehören ins gleiche Labor
+confounders:
+  - Alkoholkonsum der letzten Wochen
+  - Rauchen
+  - Laufende Eisen- oder Vitamintherapie
+  - Transfusionen
+  - Zeit zwischen Entnahme und Messung
+  - Analysatortyp des Labors
+pedTrtContext: >-
+  Direkte Androgeneffekte auf das MCV sind nicht belegt. Relevant sind zwei indirekte Wege. Erstens
+  verbraucht die androgenstimulierte Erythropoese Speichereisen, und bei fallendem
+  [Ferritin](/guides/blutwerte/ferritin) kann sich eine eisenrestriktive Erythropoese mit
+  sinkendem MCV und steigendem RDW entwickeln, obwohl Hämoglobin und Hämatokrit hoch sind. Diese
+  Kombination aus hohem Hämatokrit und mikrozytären Zellen ist ein typisches Monitoringbild unter
+  TRT mit begleitenden Aderlässen. Zweitens verschiebt eine Retikulozytose unter laufender
+  Stimulation den Mittelwert nach oben. Beide Effekte sind mechanistisch plausibel, hier aber
+  nicht mit eigenen Primärquellen quantifiziert.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Das MCV ist ein Mittelwert aus derselben Zählung, deren Präzision bei kleinen Kapillarvolumina
+    schlechter ist, und reagiert zusätzlich auf Zeit und Temperatur bis zur Messung. In der
+    Untersuchung aufeinanderfolgender Tropfen eines Fingerstichs lagen die
+    Variationskoeffizienten für Zellparameter deutlich über den venösen Kontrollen, und
+    Schwankungen verschwanden erst ab 60 bis 100 µl Probenvolumen (**Bond 2015**). Eine
+    Validierungsstudie speziell für das MCV aus Kapillarblut gegen venöses EDTA-Vollblut liegt mir
+    nicht vor, deshalb bleibt die Eignung offen.
+clusterWith:
+  - mch
+  - mchc
+  - rdw
+  - haemoglobin
+  - erythrozyten
+  - haematokrit
+  - ferritin
+  - eisen
+  - transferrinsaettigung
+  - vitamin-b12
+  - folat
+  - homocystein
+  - ggt
+  - tsh
+figures:
+  - erythrozyten-lebenszyklus
+  - eisenstoffwechsel
+tags:
+  - longevity
+pitfalls:
+  - Das MCV ist ein Mittelwert, ein gemischtes Bild aus kleinen und großen Zellen kann normal aussehen
+  - Eine Makrozytose ohne Anämie ist häufig allein durch Alkohol erklärt
+  - Bei Mikrozytose trennt das Blutbild Eisenmangel, Thalassämie-Merkmal und Entzündungsanämie nicht, dafür braucht es Ferritin, Transferrinsättigung und CRP
+  - Rauchen hebt das MCV leicht und kann eine beginnende Mikrozytose verdecken
+  - Nach Beginn einer Eisentherapie kann das MCV durch Retikulozytose kurzzeitig steigen
+  - Eine spät gemessene Probe hat ein höheres MCV als eine frisch gemessene
+  - Werte verschiedener Analysatoren sind nicht austauschbar
+evidenceSummary: >-
+  **Grad A** für die Grundaufteilung in mikrozytäre und makrozytäre Anämien. Sie ist
+  Lehrbuchstandard und wird in jeder aktuellen Abklärungsübersicht gleich dargestellt.
+
+  **Grad B** für die Makrozytosegrenze von 100 fl und die Rangfolge der Ursachen. Beides stammt
+  aus Abklärungsübersichten und nicht aus einer Studie, die die Schwelle gegen Endpunkte geprüft
+  hätte. Die Grenze ist methodenabhängig, weil Analysatoren für das MCV nicht harmonisiert sind.
+
+  **Grad B** für das Referenzintervall aus der CLSI-konformen Multicenterstudie, in der für das
+  MCV keine Geschlechtstrennung erforderlich war.
+
+  **Grad B** für den Raucheffekt, belegt in einer Querschnittskohorte mit über 16 000 Personen.
+
+  **Grad C** für die Verwendung von Diskriminanzformeln aus MCV, Zellzahl und RDW zur Trennung von
+  Eisenmangel und Thalassämie-Merkmal. Die publizierten Formeln widersprechen sich in ihrer
+  Trennschärfe je nach untersuchter Population.
+
+  **Grad C** für die Darstellung der Androgeneffekte, die mechanistisch abgeleitet und nicht
+  eigenständig belegt sind.
+evidence: B
+faq:
+  - question: Was bedeutet ein hohes MCV?
+    answer: Zuerst an Alkohol, Vitamin-B12- und Folatmangel und Medikamente denken, danach an Hypothyreose, Lebererkrankung und eine Knochenmarkstörung. Eine Makrozytose ohne Anämie ist häufig und oft durch Trinkgewohnheiten erklärt.
+  - question: Was bedeutet ein niedriges MCV?
+    answer: Eisenmangel, Thalassämie-Merkmal oder Entzündungsanämie. Zur Unterscheidung gehören Ferritin, Transferrinsättigung und ein Entzündungsmarker dazu, bei hoher Zellzahl und wenig erhöhtem RDW ist ein Thalassämie-Merkmal wahrscheinlicher.
+  - question: Mein MCV ist normal, kann ich trotzdem einen Eisenmangel haben?
+    answer: Ja. Der Speicher leert sich zuerst, dann steigt das RDW, und erst danach fällt das MCV. Ein normales MCV schließt einen Eisenmangel nicht aus.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - kaferle-2009
+  - kujovich-2016
+  - saboor-2021
+  - al-numan-2021
+  - vantiel-2002
+  - bond-2015
+  - salvagno-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Primärquelle für die zusätzliche Teilung eisenmangelbedingt hypohämoglobinisierter Vorläufer ergänzen, bisher mechanistisch aus der Abklärungsliteratur abgeleitet
+  - field: mechanism
+    note: Ausmaß der MCV-Erhöhung durch Alkohol in Gramm pro Tag mit einer Primärquelle quantifizieren
+  - field: highCauses
+    note: Mechanismus der Makrozytose bei Hypothyreose mit einer Primärquelle belegen oder als unklar kennzeichnen
+  - field: preanalytics.interferences
+    note: Zeitverlauf des MCV-Anstiegs in EDTA mit einer Primärquelle belegen, analog zu den MPV-Daten von Lancé 2010
+  - field: pedTrtContext
+    note: Daten zur eisenrestriktiven Erythropoese unter Testosterontherapie mit MCV- und RDW-Verläufen suchen

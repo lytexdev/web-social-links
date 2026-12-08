@@ -1,0 +1,180 @@
+slug: kalzium
+name: Kalzium
+abbreviations:
+  - Ca
+  - Ca2+
+  - iCa
+  - Ca ion.
+synonyms:
+  - Calcium
+  - Serumkalzium
+  - Gesamtkalzium
+  - ionisiertes Kalzium
+  - korrigiertes Kalzium
+  - freies Kalzium
+  - calcium
+englishName: Calcium
+category: elektrolyte
+matrix: Serum
+tube: Serum für Gesamtkalzium, heparinisiertes Vollblut anaerob für ionisiertes Kalzium
+conversion: calcium
+ranges: []
+summary: >-
+  Im Serum liegt Kalzium zu einem Teil frei als biologisch aktives ionisiertes Kalzium, zum anderen an Albumin
+  gebunden und in Komplexen vor. Das übliche Gesamtkalzium hängt deshalb vom Albumin ab, und Formeln wie die nach
+  Payne versuchen das zu korrigieren. Mehrere große Vergleiche mit gemessenem ionisiertem Kalzium zeigen jedoch,
+  dass die Korrektur die Einstufung kaum verbessert und bei niedrigem Albumin, Nierenversagen und
+  Säure-Basen-Störungen sogar verschlechtert. Wo es darauf ankommt, ist ionisiertes Kalzium die Messgröße.
+metaDescription: Gesamtkalzium, albuminkorrigiertes und ionisiertes Kalzium im Vergleich. Wann die Payne-Formel versagt und was PTH und Vitamin D bewirken.
+physiology: >-
+  Über 99 Prozent des Körperkalziums liegen als Hydroxylapatit im Knochen. Das extrazelluläre Kalzium wird eng
+  reguliert, weil es Erregbarkeit von Nerv und Muskel, Gerinnung und Hormonsekretion steuert. Der
+  Kalzium-sensing-Rezeptor der Nebenschilddrüse misst das ionisierte Kalzium; fällt es, steigt PTH. PTH mobilisiert
+  Kalzium aus dem Knochen, steigert die distale tubuläre Rückresorption und die renale Bildung von
+  1,25-Dihydroxy-Vitamin D, das wiederum die intestinale Aufnahme erhöht.
+
+  Im Serum verteilt sich Kalzium auf drei Fraktionen: ionisiert, proteingebunden (überwiegend an Albumin) und an
+  Anionen wie Citrat, Phosphat und Bicarbonat komplexiert. Reguliert wird nur die ionisierte Fraktion. Ein
+  niedriges Albumin senkt das Gesamtkalzium, ohne das ionisierte Kalzium zu verändern. Der pH verschiebt die
+  Verteilung: Azidose löst Kalzium vom Albumin und erhöht die ionisierte Fraktion, Alkalose senkt sie.
+mechanism: >-
+  **Albuminkorrektur.** Die Formel nach Payne von 1973 addiert zum Gesamtkalzium einen Betrag proportional zur
+  Differenz des Albumins von einem Normwert, vereinfacht Kalzium in mmol/l plus 0,02 mal (40 minus Albumin in
+  g/l). Der Rechner auf dieser Seite bildet sie ab.
+
+  **Evidenz gegen die Korrektur.** Schon Ladenson zeigte 1978 an 459 Proben, dass keiner von 13 veröffentlichten
+  Algorithmen das freie Kalzium besser vorhersagte als das unkorrigierte Gesamtkalzium. Smith fand in über 13 000
+  Wertepaaren hospitalisierter Patienten eine Übereinstimmung der korrigierten Werte mit dem ionisierten Kalzium
+  von nur 56,9 Prozent, bei Albumin unter 3 g/dl war das unkorrigierte Gesamtkalzium besser. Pekar berichtet, dass
+  die Payne-Formel bei niedrigem Albumin oder pH-Störungen den Kalziumstatus in bis zu 80 Prozent der Fälle
+  überschätzt. In der bevölkerungsbasierten Analyse von Desgagnés mit 22 658 Patienten korrelierte unkorrigiertes
+  Gesamtkalzium enger mit ionisiertem Kalzium (R² 71,7 Prozent) als die vereinfachte Payne-Formel (68,9 Prozent).
+  Bei Dialysepatienten war die Übereinstimmung der korrigierten Werte nach Law noch schlechter.
+
+  **Konsequenz.** Bei normalem Albumin und gesunden Nieren ist Gesamtkalzium ausreichend und die Korrektur
+  ändert wenig. Bei niedrigem Albumin, Nierenerkrankung, Säure-Basen-Störung oder grenzwertigem Befund ist das
+  ionisierte Kalzium zu messen statt zu rechnen.
+
+  **Hyperkalzämie** entsteht überwiegend durch primären Hyperparathyreoidismus oder Malignome, seltener durch
+  Vitamin-D-Überdosierung, Thiazide oder Immobilisation. **Hypokalzämie** durch Vitamin-D-Mangel,
+  Hypoparathyreoidismus, Magnesiummangel oder Nierenerkrankung.
+highCauses:
+  - text: Primärer Hyperparathyreoidismus
+    mechanism: Autonome PTH-Sekretion mobilisiert Knochenkalzium und steigert die Rückresorption
+    frequency: gelegentlich
+  - text: Hohe Vitamin-D-Zufuhr
+    mechanism: Vermehrte intestinale Aufnahme über 1,25-Dihydroxy-Vitamin D
+    frequency: selten
+  - text: Thiaziddiuretika
+    mechanism: Gesteigerte distale tubuläre Kalziumrückresorption
+    frequency: gelegentlich
+  - text: Dehydratation und Hämokonzentration
+    mechanism: Höheres Albumin hebt das Gesamtkalzium
+    frequency: häufig
+  - text: Lange Stauung bei der Blutentnahme
+    mechanism: Hämokonzentration erhöht Albumin und proteingebundenes Kalzium
+    frequency: gelegentlich
+  - text: Malignome
+    mechanism: PTHrP-Sekretion oder Osteolyse
+    frequency: selten
+lowCauses:
+  - text: Niedriges Albumin
+    mechanism: Weniger gebundenes Kalzium, ionisiertes Kalzium meist normal
+    frequency: häufig
+  - text: Vitamin-D-Mangel
+    mechanism: Verminderte intestinale Aufnahme, sekundärer Hyperparathyreoidismus hält den Wert oft im Normbereich
+    frequency: gelegentlich
+  - text: Magnesiummangel
+    mechanism: Gehemmte PTH-Sekretion und PTH-Resistenz
+    frequency: gelegentlich
+  - text: Chronische Nierenerkrankung
+    mechanism: Verminderte Calcitriolbildung und Phosphatretention
+    frequency: gelegentlich
+  - text: Hypoparathyreoidismus, etwa nach Schilddrüsenoperation
+    mechanism: Fehlendes PTH
+    frequency: selten
+  - text: EDTA-Kontamination der Probe
+    mechanism: EDTA bindet Kalzium, falsch niedriger Wert
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens nüchtern
+  trainingPause: Keine intensive Belastung unmittelbar vor der Entnahme, weil sich pH und Laktat ändern
+  interferences:
+    - Lange Stauung erhöht durch Hämokonzentration das Gesamtkalzium
+    - EDTA-Kontamination aus einem vorher gefüllten Röhrchen senkt das Kalzium und erhöht das Kalium
+    - Ionisiertes Kalzium braucht eine anaerobe Probe, weil CO2-Verlust den pH erhöht und den Wert senkt
+confounders:
+  - Albumin
+  - Säure-Basen-Status
+  - Nierenfunktion
+  - Vitamin-D-Zufuhr
+  - Thiazide
+pedTrtContext: >-
+  Für Kraftsportler sind zwei Konstellationen häufig. Hochdosiertes Vitamin D ohne Kontrolle kann über gesteigerte
+  intestinale Aufnahme eine Hyperkalzämie erzeugen, und Dehydratation in Diätphasen hebt das Gesamtkalzium über
+  das Albumin. Diuretika wirken gegensätzlich: Thiazide erhöhen Kalzium, Schleifendiuretika senken es. Ein
+  grenzwertig hohes Kalzium gehört mit [Albumin](/guides/blutwerte/albumin),
+  [Vitamin D](/guides/blutwerte/vitamin-d) und PTH interpretiert. Zu direkten Wirkungen von Androgenen auf das
+  Serumkalzium liegt mir keine belastbare Humanstudie vor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Ionisiertes Kalzium wird am Blutgasgerät oft aus Kapillarblut gemessen, ist aber empfindlich für Luftkontakt
+    und Hämolyse. Für Gesamtkalzium aus Fingerprick oder Tasso gegen venöses Serum liegt mir keine
+    Vergleichsstudie vor.
+clusterWith:
+  - albumin
+  - vitamin-d
+  - magnesium
+  - kreatinin
+  - alkalische-phosphatase
+calculators:
+  - calcium-corrected
+  - units
+figures: []
+tags:
+  - kraftsport
+pitfalls:
+  - Albuminkorrigiertes Kalzium ist bei niedrigem Albumin, Nierenversagen und pH-Störungen unzuverlässig
+  - Unkorrigiertes Gesamtkalzium schneidet in Vergleichsstudien nicht schlechter ab als die Payne-Formel
+  - Ein normales Kalzium schließt Vitamin-D-Mangel nicht aus, PTH hält es lange stabil
+  - Lange Stauung erhöht das Gesamtkalzium
+  - Hypokalzämie mit Hypokaliämie kann auf einen Magnesiummangel zurückgehen
+evidenceSummary: >-
+  **Grad A** für die Regulation über PTH, Vitamin D und den Kalzium-sensing-Rezeptor und für die Verteilung auf
+  ionisierte, gebundene und komplexierte Fraktion.
+
+  **Grad B** für die Unzuverlässigkeit der Albuminkorrektur. Sie ist in mehreren großen Kohorten konsistent belegt
+  (Ladenson, Smith, Pekar, Law, Desgagnés), allerdings überwiegend an Klinikpatienten. Bei Gesunden mit normalem
+  Albumin ist der Unterschied zwischen korrigiertem und unkorrigiertem Wert klein und klinisch selten relevant.
+
+  Ein Referenzbereich mit geprüfter Primärquelle liegt hier nicht vor.
+evidence: B
+faq:
+  - question: Soll ich das korrigierte oder das gemessene Kalzium nehmen?
+    answer: Bei normalem Albumin macht es kaum einen Unterschied. Bei niedrigem Albumin, Nierenerkrankung oder Säure-Basen-Störung ist die Korrektur unzuverlässig, dann ist ionisiertes Kalzium zu messen.
+  - question: Kann Vitamin D das Kalzium zu hoch treiben?
+    answer: Ja, bei hoher Zufuhr über die gesteigerte Aufnahme im Darm. Dann sind Kalzium, 25-OH-Vitamin D und PTH gemeinsam zu beurteilen.
+  - question: Was ist ionisiertes Kalzium?
+    answer: Der freie, nicht an Protein gebundene Anteil, der biologisch wirkt und reguliert wird. Er wird am Blutgasgerät aus anaerober Probe gemessen.
+sources:
+  - payne-1973
+  - ladenson-1978
+  - smith-2018
+  - pekar-2020
+  - desgagnes-2025
+  - law-2021
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich für Gesamtkalzium und ionisiertes Kalzium bei Erwachsenen mit Primärquelle ergänzen
+  - field: mechanism
+    note: Ursprüngliche Regression von Payne 1973 im Volltext prüfen, die vereinfachte Form mit 0,02 je g/l Albumin stammt aus dem Abstract von Desgagnés 2025
+  - field: physiology
+    note: Anteil über 99 Prozent im Knochen, pH-Abhängigkeit der Albuminbindung und Rolle des Kalzium-sensing-Rezeptors mit einer Primärquelle belegen
+  - field: highCauses
+    note: Thiazid- und Vitamin-D-bedingte Hyperkalzämie sowie Ursachenverteilung mit einer Leitlinie oder Übersicht belegen
+  - field: preanalytics
+    note: pH-Anstieg durch CO2-Verlust und Senkung des ionisierten Kalziums bei aerober Probe mit einer Primärquelle belegen

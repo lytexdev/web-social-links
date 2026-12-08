@@ -1,0 +1,237 @@
+slug: ft3
+name: fT3
+abbreviations:
+  - fT3
+  - FT3
+  - T3
+  - TT3
+synonyms:
+  - freies Trijodthyronin
+  - Trijodthyronin
+  - free triiodothyronine
+  - aktives Schilddrüsenhormon
+englishName: Free triiodothyronine
+category: schilddruese
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, je nach Assay
+conversion: ft3
+ranges:
+  - sex: all
+    low: 3.63
+    high: 5.73
+    unit: pmol/l
+    type: referenz
+    label: Referenzintervall einer Bevölkerungsstichprobe aus Westchina, ermittelt an 717 Personen ohne Schilddrüsenbefund, mit signifikanten Unterschieden zwischen den Altersgruppen
+    evidence: B
+    sourceIds:
+      - cai-2016
+summary: >-
+  fT3 ist das rezeptoraktive Schilddrüsenhormon, entsteht aber überwiegend nicht in der Schilddrüse, sondern durch
+  Deiodinierung von T4 im Gewebe. Es ist deshalb kein Maß für die Schilddrüsenleistung, sondern für die
+  Stellung der peripheren Konversion. Energiedefizit, akute Krankheit und Intensivbehandlung senken fT3, ohne dass
+  eine Schilddrüsenerkrankung vorliegt. Immunoassays für fT3 sind von allen Schilddrüsenparametern am
+  störanfälligsten.
+metaDescription: fT3, periphere Deiodinierung, Low-T3 bei Kaloriendefizit und Krankheit, Immunoassay gegen LC-MS/MS, Einnahmezeitpunkt unter T3-Therapie.
+physiology: >-
+  Die Schilddrüse sezerniert vor allem T4. Das rezeptoraktive T3 entsteht überwiegend peripher, indem die
+  Deiodinasen 1 und 2 am äußeren Ring ein Jodatom entfernen. Der konkurrierende Weg über die Deiodinase 3 entfernt
+  ein Jodatom am inneren Ring und erzeugt das inaktive [rT3](/guides/blutwerte/rt3). Welcher Weg überwiegt,
+  entscheidet über das Verhältnis aus aktivem und inaktivem Metaboliten, und dieses Verhältnis ist reguliert, nicht
+  konstant.
+
+  Im Blut ist T3 an Transportproteine gebunden, mit geringerer Affinität als T4, sodass der freie Anteil relativ
+  höher liegt. Im Zellkern bindet T3 an die Thyreoidhormonrezeptoren und steuert Transkriptionsprogramme für
+  Grundumsatz, Thermogenese, Herzfrequenz, Lipolyse und Proteinumsatz. Für die Rückkopplung an die Hypophyse ist
+  nicht das zirkulierende T3 entscheidend, sondern das lokal aus fT4 gebildete, weshalb
+  [TSH](/guides/blutwerte/tsh) Änderungen von fT4 enger folgt als Änderungen von fT3.
+mechanism: >-
+  **Low-T3 bei Energiedefizit.** In der Kohorte von Fontana lagen 28 Personen mit langjähriger
+  Kalorienrestriktion bei einer Energieaufnahme von 1779 kcal täglich mit einem T3 von 73,6 ng/dl deutlich unter
+  einer altersgleichen Vergleichsgruppe mit westlicher Ernährung (91,0 ng/dl) und einer trainierenden Gruppe mit
+  gleichem Körperfettanteil (94,3 ng/dl), während Gesamt- und freies T4, rT3 und TSH zwischen den Gruppen
+  vergleichbar waren. Der Effekt war also an die Restriktion selbst gebunden und nicht an den Körperfettanteil.
+  Für die Interpretation heißt das: Ein niedriges fT3 bei normalem fT4 und normalem oder niedrigem TSH ist in
+  einer Diätphase die erwartbare Anpassung und kein Befund, der eine Schilddrüsendiagnose begründet.
+
+  **Low-T3 bei Krankheit.** Bei kritischer Krankheit entsteht dasselbe Muster aus anderer Ursache. In
+  Gewebeproben von 80 Intensivpatienten war die Deiodinase 1 in der Leber herunterreguliert und die Deiodinase 3
+  in Leber und Skelettmuskel induziert, obwohl sie dort bei Gesunden nicht vorkommt. Serum-T3 und das Verhältnis
+  T3 zu rT3 waren erniedrigt, rT3 war erhöht, und das Verhältnis korrelierte positiv mit der Deiodinase-1-Aktivität
+  in der Leber. Am stärksten ausgeprägt war die Veränderung bei Patienten mit schlechter Gewebeperfusion. Die
+  Übersicht von Fliers ordnet diese Konstellation als Non-Thyroidal-Illness-Syndrom ein, das nicht wie eine
+  Hypothyreose behandelt wird.
+
+  **Messprinzip.** fT3 liegt in noch niedrigerer Konzentration vor als fT4, und der Anteil des freien Hormons ist
+  klein. Welsh und Soldin zeigen, dass Immunoassays für T3, fT3 und fT4 falsch normale Werte liefern können, die
+  mit Ultrafiltration und LC-MS/MS unterhalb des Referenzbereichs liegen, und führen das auf Veränderungen der
+  Bindungsproteine zurück. Für fT3 ist die Diskrepanz besonders relevant, weil der Wert häufig genau dort zur
+  Entscheidung herangezogen wird, wo das Bindungsmilieu gestört ist.
+
+  **Unter T3-Zufuhr.** Oral zugeführtes Liothyronin erzeugt einen ausgeprägten Gipfel. In der kontrollierten
+  Untersuchung von Dumitrescu an zwölf gesunden Freiwilligen erreichte das Serum-T3 nach einer Einzeldosis sein
+  Maximum nach zwei Stunden und war nach 24 bis 36 Stunden auf den Ausgangswert zurückgekehrt. Ein fT3-Wert ohne
+  festgehaltenen Abstand zur letzten Einnahme ist unter T3-Zufuhr deshalb nicht interpretierbar, und zwei Werte
+  mit unterschiedlichem Abstand ergeben einen Scheinverlauf. Die ETA-Leitlinie stuft die Kombination von
+  Levothyroxin und Liothyronin als experimentelles Vorgehen ein und verlangt eine engmaschige Kontrolle, bei der
+  neben TSH und freiem T4 auch das Verhältnis von freiem T4 zu freiem T3 beurteilt wird. Die
+  ATA-Leitlinie kommt zu dem Schluss, dass Levothyroxin allein der Standard bleibt, weil für die Alternativen kein
+  konsistenter Vorteil bei Gesundheitsendpunkten belegt ist.
+halfLife: >-
+  Für T3 wird eine Halbwertszeit im Bereich von etwa einem Tag angegeben, was hier nicht mit einer Primärquelle
+  belegt ist. Konsistent dazu war in der Untersuchung von Dumitrescu das Serum-T3 nach einer oralen Einzeldosis
+  nach 24 bis 36 Stunden wieder auf dem Ausgangswert. Daraus folgt, dass fT3 unter T3-Zufuhr innerhalb eines Tages
+  stark schwankt, während [fT4](/guides/blutwerte/ft4) über Tage stabil bleibt.
+highCauses:
+  - text: Hyperthyreose jeder Ursache
+    mechanism: Überproduktion mit supprimiertem TSH, fT3 steigt oft stärker als fT4
+    frequency: häufig
+  - text: Entnahme wenige Stunden nach einer T3-Dosis
+    mechanism: Das Maximum liegt zwei Stunden nach oraler Einnahme, der Wert fällt über 24 bis 36 Stunden auf den Ausgangswert
+    frequency: häufig
+  - text: T3-dominante Autonomie oder frühe Phase einer Hyperthyreose
+    mechanism: Gesteigerte Konversion und bevorzugte T3-Sekretion
+    frequency: gelegentlich
+  - text: Hochdosiertes Biotin als Interferenz
+    mechanism: Blockade der Streptavidin-Biotin-Kopplung, im kompetitiven Format falsch hoch
+    frequency: gelegentlich
+  - text: Autoantikörper gegen Trijodthyronin
+    mechanism: Bindung des Analyten verschiebt das Messsignal methodenabhängig in beide Richtungen
+    frequency: selten
+lowCauses:
+  - text: Starkes Energiedefizit und langfristige Kalorienrestriktion
+    mechanism: Verschiebung der Deiodinierung, in der Kohorte von Fontana T3 um rund 20 Prozent niedriger bei unverändertem T4, rT3 und TSH
+    frequency: häufig
+  - text: Akute und kritische Krankheit
+    mechanism: Deiodinase 1 in der Leber herunterreguliert, Deiodinase 3 in Leber und Muskel induziert, T3 fällt und rT3 steigt
+    frequency: häufig
+  - text: Manifeste Hypothyreose
+    mechanism: Weniger Substrat für die Konversion, fT3 fällt später als fT4
+    frequency: häufig
+  - text: Entnahme im Trough unter T3-Zufuhr
+    mechanism: Kurze Halbwertszeit, der Wert vor der nächsten Gabe liegt deutlich unter dem Gipfel
+    frequency: häufig
+  - text: Glukokortikoidzufuhr
+    mechanism: Hemmung der Konversion und zentrale Suppression der Achse
+    frequency: gelegentlich
+  - text: Bindungsproteinstörung mit methodenabhängiger Unterschätzung
+    mechanism: Immunoassays können bei veränderten Bindungsproteinen falsch niedrige Werte liefern
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Morgens und konsistent. Unter Zufuhr von Liothyronin ist der Abstand zur letzten Einnahme die wichtigste
+    Angabe, weil das Maximum zwei Stunden nach der Dosis liegt und der Wert über 24 bis 36 Stunden abfällt
+  trainingPause: >-
+    Eine quantifizierte Vorgabe existiert nicht. Da fT3 auf Energieverfügbarkeit reagiert, verschieben eine harte
+    Einheit, ein Wettkampf und eine Phase mit starkem Defizit den Wert nach unten, ohne dass die Schilddrüse
+    betroffen ist
+  interferences:
+    - Immunoassays für fT3 sind von allen Schilddrüsenparametern am stärksten von Bindungsproteinen abhängig, Referenz ist Ultrafiltration mit LC-MS/MS
+    - Hochdosiertes Biotin verschiebt kompetitive Formate nach oben
+    - Autoantikörper gegen Schilddrüsenhormone verschieben das Messsignal
+    - Heterophile Antikörper erzeugen methodenabhängige Verschiebungen
+    - Assays verschiedener Hersteller sind nicht harmonisiert, Verläufe gehören ins gleiche Labor
+confounders:
+  - Energiebilanz der Tage und Wochen davor
+  - Akute Erkrankung, Fieber, Operation
+  - Abstand zur letzten Einnahme eines T3-haltigen Präparats
+  - Glukokortikoide und Amiodaron
+  - Biotinhaltige Supplemente
+  - Bindungsproteinstatus und Albuminkonzentration
+  - Verwendetes Assayformat
+pedTrtContext: >-
+  In Diätphasen mit starkem Defizit ist ein niedriges fT3 bei normalem [fT4](/guides/blutwerte/ft4) und normalem
+  oder niedrigem [TSH](/guides/blutwerte/tsh) der erwartbare Befund und nicht das Zeichen einer
+  Schilddrüsenstörung. Die Kohorte von Fontana zeigt, dass dieser Effekt an die Energierestriktion selbst gebunden
+  ist und nicht an einen niedrigen Körperfettanteil, denn die trainierende Vergleichsgruppe mit gleichem
+  Körperfettanteil hatte normale Werte. Wer in dieser Lage fT3 als Zielgröße behandelt, optimiert einen
+  Anpassungsparameter und nicht einen Krankheitsmarker.
+
+  Unter exogener T3-Zufuhr ist jeder Einzelwert vom Abstand zur letzten Einnahme bestimmt, mit einem Maximum nach
+  zwei Stunden und Rückkehr zum Ausgangswert nach 24 bis 36 Stunden. Verläufe sind nur bei gleichem Abstand
+  vergleichbar. Gleichzeitig wird TSH supprimiert, sodass die Achse nicht mehr als Kontrollinstanz dient. Die
+  ETA-Leitlinie bezeichnet die Kombinationsbehandlung als experimentell, die ATA-Leitlinie findet keinen
+  konsistenten Vorteil gegenüber Levothyroxin allein.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für fT3 aus Kapillarblut gegen venöses Serum vor. Erschwerend kommt hinzu,
+    dass fT3 unter allen Schilddrüsenparametern die größte Methodenabhängigkeit hat: Der freie Anteil wird aus
+    einem Bindungsgleichgewicht geschätzt, und Hämolyse oder veränderter Proteingehalt der Probe greifen genau
+    dort an. Die Einstufung bleibt offen.
+clusterWith:
+  - tsh
+  - ft4
+  - rt3
+calculators: []
+figures:
+  - hpt-achse
+  - trough-peak
+tags:
+  - kraftsport
+pitfalls:
+  - fT3 misst nicht die Schilddrüsenleistung, sondern die Stellung der peripheren Deiodinierung
+  - Ein niedriges fT3 im Kaloriendefizit ist eine Anpassung und kein Grund für eine Schilddrüsendiagnose
+  - Bei akuter Krankheit gehört ein niedriges fT3 zum Non-Thyroidal-Illness-Syndrom und wird nicht wie eine Hypothyreose behandelt
+  - Unter T3-Zufuhr ist der Wert ohne festgehaltenen Abstand zur Einnahme nicht interpretierbar, das Maximum liegt zwei Stunden danach
+  - Immunoassays für fT3 können falsch normale Werte liefern, die per Ultrafiltration mit LC-MS/MS unterhalb des Referenzbereichs liegen
+  - Biotin verschiebt fT3 nach oben und TSH nach unten und täuscht damit eine Hyperthyreose vor
+  - Das Verhältnis fT3 zu rT3 wird häufig gedeutet, ohne dass dafür validierte Grenzen existieren
+  - pmol/l und pg/ml unterscheiden sich um den Faktor 1,536
+evidenceSummary: >-
+  **Grad A** für die Herkunft des zirkulierenden T3 aus peripherer Deiodinierung und für die Regulation über die
+  drei Deiodinasen. Die Gewebeuntersuchung an Intensivpatienten verbindet Enzymaktivität, mRNA-Expression und
+  Serumwerte in derselben Population und ist mechanistisch belastbar.
+
+  **Grad B** für das Ausmaß des Low-T3 bei Energierestriktion. Die Arbeit von Fontana ist eine
+  Querschnittsuntersuchung mit 28 Personen je Gruppe, sorgfältig gematcht, aber klein und nicht randomisiert. Die
+  Richtung ist konsistent, die genaue Höhe des Abfalls ist es nicht.
+
+  **Grad A** für die Pharmakokinetik der oralen T3-Zufuhr, belegt in einer randomisierten, doppelblinden
+  Untersuchung mit Crossover-Design, allerdings an nur zwölf gesunden Freiwilligen.
+
+  **Grad A** für die Leitlinienaussage, dass Levothyroxin allein der Standard bleibt und Kombinationen
+  experimentell sind. Beide Leitlinien stützen sich auf systematische Reviews und finden keinen konsistenten
+  Vorteil bei Gesundheitsendpunkten.
+
+  **Grad B** für das Referenzintervall von 3,63 bis 5,73 pmol/l, ermittelt an 717 Referenzpersonen einer Region
+  mit hoher Jodzufuhr, mit signifikanten Altersunterschieden und einer Abweichung von den Herstellerangaben.
+
+  **Grad C** für jede Deutung des Verhältnisses von fT3 zu rT3 als eigenständige diagnostische Größe. Es gibt
+  dafür keine validierten Grenzwerte und keine Endpunktdaten.
+evidence: B
+faq:
+  - question: Mein fT3 ist in der Diät niedrig. Ist meine Schilddrüse krank?
+    answer: Ein niedriges fT3 bei normalem fT4 ist im Energiedefizit die erwartbare Anpassung. In einer Kohorte mit langjähriger Kalorienrestriktion lag T3 rund 20 Prozent unter der Vergleichsgruppe, während T4, rT3 und TSH unverändert waren, und eine trainierende Gruppe mit gleichem Körperfettanteil zeigte den Effekt nicht.
+  - question: Warum ist fT3 bei akuter Krankheit niedrig?
+    answer: Weil die Deiodinase 1 in der Leber herunterreguliert und die Deiodinase 3 in Leber und Muskel induziert wird. T3 fällt, rT3 steigt. Das ist das Non-Thyroidal-Illness-Syndrom und keine Hypothyreose.
+  - question: Wann messe ich fT3, wenn ich T3 einnehme?
+    answer: Immer mit demselben dokumentierten Abstand zur letzten Einnahme. Das Maximum liegt zwei Stunden nach einer oralen Dosis, nach 24 bis 36 Stunden ist der Ausgangswert erreicht. Zwei Messungen mit unterschiedlichem Abstand ergeben einen Scheinverlauf.
+  - question: Ist das Verhältnis fT3 zu rT3 aussagekräftig?
+    answer: Für die Beschreibung der Deiodinierung ja, als diagnostische Größe nein. Es existieren keine validierten Grenzwerte und keine Endpunktdaten, und beide Werte haben eine eigene Methodenabhängigkeit.
+sources:
+  - cai-2016
+  - fontana-2006
+  - peeters-2003
+  - welsh-2016
+  - dumitrescu-2022
+  - wiersinga-2012
+  - jonklaas-2014
+  - fliers-2015
+  - favresse-2018
+  - li-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von T3 suchen, die Angabe von etwa einem Tag ist hier nur indirekt über die Kinetik nach oraler Einzeldosis gestützt
+  - field: physiology
+    note: Den Anteil des peripher gebildeten T3 am zirkulierenden Gesamt-T3 quantitativ mit einer Primärquelle belegen
+  - field: highCauses
+    note: Autoantikörper gegen Trijodthyronin als Interferenzursache mit einer eigenen Primärquelle belegen
+  - field: lowCauses
+    note: Hemmung der Konversion durch Glukokortikoide mit einer eigenen Primärquelle belegen
+  - field: ranges
+    note: Ein deutsches oder europäisches Referenzintervall für fT3 ergänzen, Cai 2016 stammt aus einer chinesischen Kohorte mit hoher Jodzufuhr und zeigt Altersunterschiede
+  - field: capillary
+    note: Validierungsstudie für fT3 aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

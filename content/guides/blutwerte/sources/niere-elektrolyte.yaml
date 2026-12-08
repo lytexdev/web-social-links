@@ -1,0 +1,204 @@
+- id: preiss-2007
+  type: Mechanistisch
+  citation: Preiss DJ, Godber IM, Lamb EJ, Dalton RN, Gunn IR. The influence of a cooked-meat meal on estimated glomerular filtration rate. Ann Clin Biochem 2007;44(Pt 1):35-42
+  doi: 10.1258/000456307779595995
+  pmid: '17270090'
+- id: baxmann-2008
+  type: Kohorte
+  citation: Baxmann AC, Ahmed MS, Marques NC, et al. Influence of muscle mass and physical activity on serum and urinary creatinine and serum cystatin C. Clin J Am Soc Nephrol 2008;3(2):348-354
+  doi: 10.2215/CJN.02870707
+  pmid: '18235143'
+- id: stevens-2009
+  type: Kohorte
+  citation: Stevens LA, Schmid CH, Greene T, et al. Factors other than glomerular filtration rate affect serum cystatin C levels. Kidney Int 2009;75(6):652-660
+  doi: 10.1038/ki.2008.638
+  pmid: '19119287'
+- id: fricker-2003
+  type: Kohorte
+  citation: Fricker M, Wiesli P, Brändle M, Schwegler B, Schmid C. Impact of thyroid dysfunction on serum cystatin C. Kidney Int 2003;63(5):1944-1947
+  doi: 10.1046/j.1523-1755.2003.00925.x
+  pmid: '12675875'
+- id: zhai-2016
+  type: Kohorte
+  citation: Zhai JL, Ge N, Zhen Y, Zhao Q, Liu C. Corticosteroids significantly increase serum cystatin C concentration without affecting renal function in symptomatic heart failure. Clin Lab 2016;62(1-2):203-207
+  doi: 10.7754/clin.lab.2015.150701
+  pmid: '27012051'
+- id: wasen-2003
+  type: Kohorte
+  citation: Wasén E, Isoaho R, Mattila K, et al. Serum cystatin C in the aged. Relationships with health status. Am J Kidney Dis 2003;42(1):36-43
+  doi: 10.1016/s0272-6386(03)00406-2
+  pmid: '12830454'
+- id: grubb-2010
+  type: Referenzdaten
+  citation: Grubb A, Blirup-Jensen S, Lindström V, et al. First certified reference material for cystatin C in human serum ERM-DA471/IFCC. Clin Chem Lab Med 2010;48(11):1619-1621
+  doi: 10.1515/CCLM.2010.318
+  pmid: '21034257'
+- id: ceriotti-2008
+  type: Referenzdaten
+  citation: Ceriotti F, Boyd JC, Klein G, et al. Reference intervals for serum creatinine concentrations. Assessment of available data for global application. Clin Chem 2008;54(3):559-566
+  doi: 10.1373/clinchem.2007.099648
+  pmid: '18202155'
+- id: gualano-2008
+  type: RCT
+  citation: Gualano B, Ugrinowitsch C, Novaes RB, et al. Effects of creatine supplementation on renal function. A randomized, double-blind, placebo-controlled clinical trial. Eur J Appl Physiol 2008;103(1):33-40
+  doi: 10.1007/s00421-007-0669-3
+  pmid: '18188581'
+- id: lugaresi-2013
+  type: RCT
+  citation: Lugaresi R, Leme M, de Salles Painelli V, et al. Does long-term creatine supplementation impair kidney function in resistance-trained individuals consuming a high-protein diet? J Int Soc Sports Nutr 2013;10(1):26
+  doi: 10.1186/1550-2783-10-26
+  pmid: '23680457'
+- id: de-souza-2019
+  type: Meta-Analyse
+  citation: de Souza e Silva A, Pertille A, Reis Barbosa CG, et al. Effects of creatine supplementation on renal function. A systematic review and meta-analysis. J Ren Nutr 2019;29(6):480-489
+  doi: 10.1053/j.jrn.2019.05.004
+  pmid: '31375416'
+- id: de-guingand-2020
+  type: Meta-Analyse
+  citation: de Guingand DL, Palmer KR, Snow RJ, Davies-Tuck ML, Ellery SJ. Risk of adverse outcomes in females taking oral creatine monohydrate. A systematic review and meta-analysis. Nutrients 2020;12(6):1780
+  doi: 10.3390/nu12061780
+  pmid: '32549301'
+- id: herlitz-2010
+  type: Kohorte
+  citation: Herlitz LC, Markowitz GS, Farris AB, et al. Development of focal segmental glomerulosclerosis after anabolic steroid abuse. J Am Soc Nephrol 2010;21(1):163-172
+  doi: 10.1681/ASN.2009040450
+  pmid: '19917783'
+- id: ozkurt-2023
+  type: Kohorte
+  citation: Ozkurt S, Ozakin E, Gungor H, et al. Assessment of renal function of bodybuilders using anabolic androgenic steroids and diet supplements. Cureus 2023;15(8):e43058
+  doi: 10.7759/cureus.43058
+  pmid: '37680426'
+- id: poussel-2019
+  type: Kohorte
+  citation: Poussel M, Touzé C, Allado E, et al. Ultramarathon and renal function. Does exercise-induced acute kidney injury really exist in common conditions? Front Sports Act Living 2019;1:71
+  doi: 10.3389/fspor.2019.00071
+  pmid: '33344994'
+- id: murray-2023
+  type: Kohorte
+  citation: Murray JS, Williams CJ, Lendrem C, et al. Patient self-testing of kidney function at home, a prospective clinical feasibility study in kidney transplant recipients. Kidney Int Rep 2023;8(6):1170-1182
+  doi: 10.1016/j.ekir.2023.03.003
+  pmid: '37284676'
+- id: levey-2020
+  type: Leitlinie
+  citation: Levey AS, Eckardt KU, Dorman NM, et al. Nomenclature for kidney function and disease. Report of a Kidney Disease Improving Global Outcomes (KDIGO) Consensus Conference. Kidney Int 2020;97(6):1117-1129
+  doi: 10.1016/j.kint.2020.02.010
+  pmid: '32409237'
+- id: fitzgerald-2020
+  type: Leitlinie
+  citation: FitzGerald JD, Dalbeth N, Mikuls T, et al. 2020 American College of Rheumatology guideline for the management of gout. Arthritis Rheumatol 2020;72(6):879-895
+  doi: 10.1002/art.41247
+  pmid: '32390306'
+- id: richette-2017
+  type: Leitlinie
+  citation: Richette P, Doherty M, Pascual E, et al. 2016 updated EULAR evidence-based recommendations for the management of gout. Ann Rheum Dis 2017;76(1):29-42
+  doi: 10.1136/annrheumdis-2016-209707
+  pmid: '27457514'
+- id: choi-2008
+  type: Kohorte
+  citation: Choi HK, Curhan G. Soft drinks, fructose consumption, and the risk of gout in men. Prospective cohort study. BMJ 2008;336(7639):309-312
+  doi: 10.1136/bmj.39449.819271.BE
+  pmid: '18244959'
+- id: choi-2004
+  type: Kohorte
+  citation: Choi HK, Atkinson K, Karlson EW, Willett W, Curhan G. Alcohol intake and risk of incident gout in men. A prospective study. Lancet 2004;363(9417):1277-1281
+  doi: 10.1016/S0140-6736(04)16000-5
+  pmid: '15094272'
+- id: narang-2020
+  type: Kohorte
+  citation: Narang RK, Gamble G, Phipps-Green AJ, et al. Do serum urate-associated genetic variants influence gout risk in people taking diuretics? Analysis of the UK Biobank. J Rheumatol 2020;47(11):1704-1711
+  doi: 10.3899/jrheum.191005
+  pmid: '32007933'
+- id: lin-2012
+  type: Kohorte
+  citation: Lin CS, Lee WL, Hung YJ, et al. Prevalence of hyperuricemia and its association with antihypertensive treatment in hypertensive patients in Taiwan. Int J Cardiol 2012;156(1):41-46
+  doi: 10.1016/j.ijcard.2010.10.033
+  pmid: '21095025'
+- id: wang-2022
+  type: Kohorte
+  citation: Wang Y, Chen Z, Li J, et al. Development and validation of a simple equation to evaluate dietary protein intake using the blood urea nitrogen/serum creatinine ratio in patients with stage 3 chronic kidney disease. Int Urol Nephrol 2022;54(6):1279-1286
+  doi: 10.1007/s11255-021-02993-6
+  pmid: '34562197'
+- id: johnson-2001
+  type: Mechanistisch
+  citation: Johnson CM, Hughes KM. Pseudohyperkalemia secondary to postsplenectomy thrombocytosis. Am Surg 2001;67(2):168-170
+  pmid: '11243543'
+- id: clase-2020
+  type: Leitlinie
+  citation: Clase CM, Carrero JJ, Ellison DH, et al. Potassium homeostasis and management of dyskalemia in kidney diseases. Conclusions from a Kidney Disease Improving Global Outcomes (KDIGO) Controversies Conference. Kidney Int 2020;97(1):42-61
+  doi: 10.1016/j.kint.2019.09.018
+  pmid: '31706619'
+- id: hoorn-2017
+  type: Review
+  citation: Hoorn EJ, Zietse R. Diagnosis and treatment of hyponatremia. Compilation of the guidelines. J Am Soc Nephrol 2017;28(5):1340-1349
+  doi: 10.1681/ASN.2016101139
+  pmid: '28174217'
+- id: sterns-2015
+  type: Review
+  citation: Sterns RH. Disorders of plasma sodium. Causes, consequences, and correction. N Engl J Med 2015;372(1):55-65
+  doi: 10.1056/NEJMra1404489
+  pmid: '25551526'
+- id: adrogue-2000
+  type: Review
+  citation: Adrogué HJ, Madias NE. Hypernatremia. N Engl J Med 2000;342(20):1493-1499
+  doi: 10.1056/NEJM200005183422006
+  pmid: '10816188'
+- id: almond-2005
+  type: Kohorte
+  citation: Almond CS, Shin AY, Fortescue EB, et al. Hyponatremia among runners in the Boston Marathon. N Engl J Med 2005;352(15):1550-1556
+  doi: 10.1056/NEJMoa043901
+  pmid: '15829535'
+- id: hew-butler-2015
+  type: Leitlinie
+  citation: Hew-Butler T, Rosner MH, Fowkes-Godek S, et al. Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. Clin J Sport Med 2015;25(4):303-320
+  doi: 10.1097/JSM.0000000000000221
+  pmid: '26102445'
+- id: costello-2016
+  type: Review
+  citation: Costello RB, Elin RJ, Rosanoff A, et al. Perspective. The case for an evidence-based reference interval for serum magnesium. The time has come. Adv Nutr 2016;7(6):977-993
+  doi: 10.3945/an.116.012765
+  pmid: '28140318'
+- id: elin-2010
+  type: Review
+  citation: Elin RJ. Assessment of magnesium status for diagnosis and therapy. Magnes Res 2010;23(4):S194-S198
+  doi: 10.1684/mrh.2010.0213
+  pmid: '20736141'
+- id: srinutta-2019
+  type: Meta-Analyse
+  citation: Srinutta T, Chewcharat A, Takkavatakarn K, et al. Proton pump inhibitors and hypomagnesemia. A meta-analysis of observational studies. Medicine (Baltimore) 2019;98(44):e17788
+  doi: 10.1097/MD.0000000000017788
+  pmid: '31689852'
+- id: cheungpasitporn-2015
+  type: Meta-Analyse
+  citation: Cheungpasitporn W, Thongprayoon C, Kittanamongkolchai W, et al. Proton pump inhibitors linked to hypomagnesemia. A systematic review and meta-analysis of observational studies. Ren Fail 2015;37(7):1237-1241
+  doi: 10.3109/0886022X.2015.1057800
+  pmid: '26108134'
+- id: ladenson-1978
+  type: Kohorte
+  citation: Ladenson JH, Lewis JW, Boyd JC. Failure of total calcium corrected for protein, albumin, and pH to correctly assess free calcium status. J Clin Endocrinol Metab 1978;46(6):986-993
+  doi: 10.1210/jcem-46-6-986
+  pmid: '45478'
+- id: smith-2018
+  type: Kohorte
+  citation: Smith JD, Wilson S, Schneider HG. Misclassification of calcium status based on albumin-adjusted calcium. Studies in a tertiary hospital setting. Clin Chem 2018;64(12):1713-1722
+  doi: 10.1373/clinchem.2018.291377
+  pmid: '30352866'
+- id: pekar-2020
+  type: Kohorte
+  citation: Pekar JD, Grzych G, Durand G, et al. Calcium state estimation by total calcium. The evidence to end the never-ending story. Clin Chem Lab Med 2020;58(2):222-231
+  doi: 10.1515/cclm-2019-0568
+  pmid: '31473684'
+- id: desgagnes-2025
+  type: Kohorte
+  citation: Desgagnés N, King JA, Kline GA, et al. Use of albumin-adjusted calcium measurements in clinical practice. JAMA Netw Open 2025;8(1):e2455251
+  doi: 10.1001/jamanetworkopen.2024.55251
+  pmid: '39836424'
+- id: law-2021
+  type: Kohorte
+  citation: Law MM, Smith JD, Schneider HG, et al. Misclassification of calcium status in end-stage kidney disease using albumin-adjusted calcium levels. Nephrology (Carlton) 2021;26(9):725-732
+  doi: 10.1111/nep.13910
+  pmid: '34089212'
+- id: berend-2012
+  type: Review
+  citation: Berend K, van Hulsteijn LH, Gans ROB. Chloride. The queen of electrolytes? Eur J Intern Med 2012;23(3):203-211
+  doi: 10.1016/j.ejim.2011.11.013
+  pmid: '22385875'

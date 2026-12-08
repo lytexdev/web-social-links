@@ -1,0 +1,244 @@
+slug: triglyceride
+name: Triglyceride
+abbreviations:
+  - TG
+  - TAG
+  - TRIG
+synonyms:
+  - Neutralfette
+  - Blutfette
+  - Triacylglycerine
+  - Triglyzeride
+  - triglycerides
+  - Remnant-Cholesterin
+englishName: Triglycerides
+category: lipide
+matrix: Serum
+tube: Serum oder EDTA-Plasma, Nüchternheit nicht routinemäßig nötig
+conversion: triglycerides
+ranges:
+  - sex: all
+    high: 150
+    unit: mg/dl
+    condition: nüchtern abgenommene Probe
+    type: klinische-schwelle
+    label: Wünschenswerte Konzentration nach EAS/EFLM-Konsens, ab 150 mg/dl wird ein Nüchternbefund als auffällig markiert
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+  - sex: all
+    high: 175
+    unit: mg/dl
+    condition: nicht nüchtern abgenommene Probe
+    type: klinische-schwelle
+    label: Wünschenswerte Konzentration ohne Nüchternheit, ab 175 mg/dl auffällig
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+  - sex: all
+    low: 440
+    unit: mg/dl
+    condition: nicht nüchtern abgenommene Probe
+    type: klinische-schwelle
+    label: Ab hier Wiederholung nüchtern erwägen, weil die Lipidberechnung unzuverlässig wird
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+  - sex: all
+    low: 880
+    unit: mg/dl
+    type: risiko
+    label: Lebensbedrohlich wegen Pankreatitisrisiko, gesonderte Abklärung nach EAS/EFLM
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+summary: >-
+  Triglyceride sind die Transportform von Fettsäuren in Chylomikronen aus dem Darm und in VLDL aus der Leber. Der
+  Wert schwankt stärker als jeder andere Lipidparameter, steigt nach Mahlzeiten und Alkohol und ist eng an
+  Insulinresistenz gekoppelt. Kausal für Atherosklerose ist nach genetischen Daten nicht das Triglyceridmolekül,
+  sondern die Zahl und der Cholesteringehalt der triglyceridreichen ApoB-Partikel. Sehr hohe Werte sind vor allem
+  ein Pankreatitisrisiko.
+metaDescription: Triglyceride als Marker triglyceridreicher Lipoproteine, Nüchtern- und Nichtnüchternschwellen, Remnant-Cholesterin und Pankreatitisrisiko.
+physiology: >-
+  Nahrungsfett wird im Enterozyten zu Triglyceriden reverestert und mit ApoB-48 als Chylomikron in die Lymphe
+  abgegeben. Die Leber verpackt Triglyceride aus freien Fettsäuren, De-novo-Lipogenese und Remnant-Aufnahme mit
+  ApoB-100 in VLDL. An den Kapillaren von Muskel und Fettgewebe hydrolysiert die Lipoproteinlipase (LPL) die
+  Triglyceride, die Partikel schrumpfen zu Remnants, VLDL-Remnants werden über IDL weiter zu LDL abgebaut.
+  ApoC-III und ANGPTL3 hemmen die LPL, ApoC-II aktiviert sie.
+
+  Gemessen wird enzymatisch über Glycerin nach Lipolyse. Der Laborwert ist damit die Summe des Triglycerids in
+  allen Lipoproteinen und sagt nichts darüber, wie viele Partikel es trägt. Das Cholesterin in diesen
+  triglyceridreichen Partikeln heißt **Remnant-Cholesterin** und lässt sich ohne Zusatzkosten berechnen:
+  Gesamtcholesterin minus LDL-C minus HDL-C.
+mechanism: >-
+  Triglyceride selbst werden von Makrophagen in der Gefäßwand kaum gespeichert, Cholesterin schon. Die genetische
+  Analyse von Varbo mit 73 513 Personen aus Kopenhagen fand für eine Erhöhung des nicht nüchternen
+  Remnant-Cholesterins um 1 mmol/l eine kausale Odds Ratio von 2,8 für ischämische Herzkrankheit, unabhängig von
+  einem niedrigen HDL-C. Die Mendelsche Randomisierung von Ference zeigt zusätzlich, dass triglyceridsenkende
+  LPL-Varianten pro 10 mg/dl niedrigerem ApoB dasselbe Risiko senken wie LDL-senkende LDLR-Varianten. Das Risiko
+  folgt also der Zahl der ApoB-Partikel, und Triglyceride sind ein Zeiger auf einen Teil dieser Partikel. Die
+  Meta-Analyse der Emerging Risk Factors Collaboration mit 302 430 Personen sah nach Adjustierung für HDL-C und
+  Non-HDL-C keinen eigenständigen Effekt der Triglyceride auf koronare Ereignisse mehr (Hazard Ratio 0,99).
+
+  Für die Interpretation folgt daraus: Hohe Triglyceride sind ein Signal, ApoB oder Non-HDL-C anzusehen, weil
+  dann LDL-C die Partikelzahl unterschätzt. Sehr hohe Werte über 880 mg/dl sind ein anderes Problem. Dort sind die
+  Chylomikronen so zahlreich, dass das Pankreatitisrisiko im Vordergrund steht, nicht die Atherosklerose.
+
+  Die Frage, ob das Senken von Triglyceriden selbst Ereignisse verhindert, ist offen. REDUCE-IT senkte mit
+  hochdosiertem, gereinigtem EPA-Ethylester bei statinbehandelten Personen mit Triglyceriden von 135 bis 499 mg/dl
+  den kombinierten Endpunkt (Hazard Ratio 0,75), STRENGTH mit einem EPA-DHA-Gemisch nicht (Hazard Ratio 0,99).
+  Der Unterschied wird bis heute diskutiert, unter anderem wegen der Mineralöl-Kontrolle in REDUCE-IT gegenüber
+  Maisöl in STRENGTH. Die Triglyceridsenkung allein erklärt den Effekt in REDUCE-IT nicht.
+halfLife: >-
+  Chylomikronen werden innerhalb von Minuten lipolysiert, VLDL innerhalb von Stunden. Praktisch relevant ist der
+  postprandiale Verlauf: In der Copenhagen General Population Study stiegen Triglyceride nach üblichen Mahlzeiten
+  bis zu sechs Stunden lang an, im Maximum um 0,3 mmol/l (26 mg/dl).
+highCauses:
+  - text: Insulinresistenz, viszerale Adipositas, Typ-2-Diabetes
+    mechanism: Insulin hemmt normalerweise die Lipolyse im Fettgewebe und die VLDL-Sekretion. Bei Resistenz fluten freie Fettsäuren die Leber, die VLDL-Produktion steigt, die LPL-Aktivität sinkt
+    frequency: häufig
+  - text: Alkohol
+    mechanism: Ethanol steigert die hepatische Fettsäuresynthese und VLDL-Sekretion und hemmt die Fettsäureoxidation
+    frequency: häufig
+  - text: Mahlzeit in den Stunden vor der Abnahme
+    mechanism: Chylomikronen und gesteigerte VLDL-Produktion, maximaler mittlerer Anstieg 0,3 mmol/l nach üblichen Mahlzeiten
+    frequency: häufig
+  - text: Hohe Zufuhr von Zucker, besonders Fructose, und Kalorienüberschuss
+    mechanism: Fructose wird in der Leber ohne Regulation über die Phosphofructokinase in die De-novo-Lipogenese eingeschleust
+    frequency: häufig
+  - text: Hypothyreose, nephrotisches Syndrom, chronische Nierenerkrankung
+    mechanism: Verminderte LPL-Aktivität und Clearance, beim nephrotischen Syndrom zusätzlich gesteigerte hepatische Lipoproteinsynthese
+    frequency: gelegentlich
+  - text: Medikamente wie Glukokortikoide, orale Östrogene, Retinoide, Thiazide, Betablocker, Antipsychotika, Proteaseinhibitoren
+    mechanism: Gesteigerte VLDL-Produktion oder gehemmte Lipolyse je nach Substanz
+    frequency: gelegentlich
+  - text: Genetische Formen wie familiäres Chylomikronämie-Syndrom oder polygene Hypertriglyceridämie
+    mechanism: Defekte in LPL, APOC2, APOA5, GPIHBP1 oder LMF1 verhindern die Lipolyse, polygen addieren sich viele kleine Effekte
+    frequency: selten
+  - text: Wachstumshormon und Insulin als Substanzen im Leistungssport
+    mechanism: Wachstumshormon wirkt lipolytisch und erhöht den Fettsäurefluss zur Leber, die Datenlage zu Triglyceriden unter missbräuchlicher Anwendung ist dünn
+    frequency: selten
+lowCauses:
+  - text: Fasten, Kaloriendefizit, kohlenhydratarme Ernährung
+    mechanism: Geringere hepatische De-novo-Lipogenese und VLDL-Sekretion
+    frequency: häufig
+  - text: Ausdauertraining
+    mechanism: Gesteigerte LPL-Aktivität im Muskel beschleunigt die Lipolyse triglyceridreicher Partikel
+    frequency: häufig
+  - text: Hyperthyreose
+    mechanism: Gesteigerter Lipidumsatz und beschleunigte Clearance
+    frequency: gelegentlich
+  - text: Malabsorption und Mangelernährung
+    mechanism: Weniger Substrat für Chylomikronen und VLDL
+    frequency: gelegentlich
+  - text: Fibrate, Omega-3-Fettsäuren in hoher Dosis, Statine
+    mechanism: Fibrate aktivieren PPAR-alpha und die LPL, Omega-3-Fettsäuren senken die VLDL-Sekretion, Statine senken alle ApoB-Partikel
+    frequency: häufig
+  - text: Selektive Androgenrezeptormodulatoren
+    mechanism: LGD-4033 senkte in einer randomisierten Studie dosisabhängig Triglyceride, zusammen mit HDL-C, SHBG und Testosteron, die Werte kehrten nach dem Absetzen zurück
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Für die Risikobeurteilung reicht nach dem EAS/EFLM-Konsens eine Probe ohne Nüchternheit. Liegen Triglyceride
+    nicht nüchtern über 440 mg/dl (5 mmol/l), wird eine Nüchternwiederholung empfohlen. Für die Diagnose einer
+    Hypertriglyceridämie und für Verlaufskontrollen ist ein gleiches Regime wichtiger als das Regime selbst
+  trainingPause: Eine harte Einheit am Vortag kann Triglyceride über die gesteigerte LPL-Aktivität senken. Belastbare Angaben zur Dauer liegen nicht vor, sinnvoll ist eine Abnahme unter gewohnter Routine
+  interferences:
+    - Freies Glycerin, etwa bei Glycerin-haltigen Infusionen, wird von Assays ohne Glycerin-Leerwert als Triglycerid mitgemessen
+    - Starke Lipämie stört andere photometrische Bestimmungen der gleichen Probe
+    - Alkohol in den 24 bis 48 Stunden vor der Abnahme
+confounders:
+  - Letzte Mahlzeit in den sechs Stunden vor der Abnahme
+  - Alkoholkonsum am Vortag
+  - Akute Erkrankung, Infekt oder starke Gewichtsveränderung
+  - Schwangerschaft, in der Triglyceride physiologisch ansteigen
+  - Neu begonnene Medikamente mit Lipideffekt
+pedTrtContext: >-
+  Testosteron im Ersatzbereich verändert Triglyceride in der Regel wenig, die Hauptwirkung von Androgenen auf
+  Lipide läuft über HDL-C und LDL-C (siehe [HDL-Cholesterin](/guides/blutwerte/hdl-cholesterin)). In der
+  randomisierten Studie von Basaria senkte der SARM LGD-4033 Triglyceride dosisabhängig mit Rückkehr zum
+  Ausgangswert nach dem Absetzen. Ein niedriger Triglyceridwert unter einer solchen Substanz ist damit kein
+  Hinweis auf ein günstiges Lipidprofil, wenn HDL-C gleichzeitig fällt. Für die Gesamtbilanz der atherogenen
+  Partikel sind ApoB oder Non-HDL-C besser geeignet als Triglyceride.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    In der Validierung von Robert Lourdes an 203 Personen stimmte das Point-of-Care-Gerät CardioChek PA aus
+    Kapillarblut für Triglyceride mit einem ICC von 0,91 gut mit dem venösen Laborwert überein, deutlich besser als
+    für Gesamt- und HDL-Cholesterin. Das gilt für dieses Gerät und als Screening, nicht für Verlaufsentscheidungen.
+    Für Kapillarblut, das per Postversand im Labor gemessen wird, liegen mir keine Validierungsdaten vor.
+clusterWith:
+  - hdl-cholesterin
+  - ldl-cholesterin
+  - non-hdl-cholesterin
+  - apolipoprotein-b
+  - nuechtern-insulin
+  - homa-index
+  - hba1c
+  - ggt
+  - lipase
+calculators:
+  - ldl
+  - tg-hdl
+figures:
+  - lipoproteine
+  - glukose-insulin
+tags:
+  - longevity
+pitfalls:
+  - Triglyceride über 400 mg/dl machen die Friedewald-Rechnung für LDL-C ungültig, dann direkt gemessenes LDL-C oder ApoB nutzen
+  - Ein einzelner erhöhter Wert nach Frühstück oder Alkohol am Vorabend ist kein Befund, sondern eine Momentaufnahme
+  - Die Nüchternschwelle von 150 mg/dl gilt nicht für nicht nüchterne Proben, dort liegt sie bei 175 mg/dl
+  - Niedrige Triglyceride bei fallendem HDL-C unter Androgenen oder SARMs sind keine Entwarnung
+  - Normale Triglyceride schließen ein hohes ApoB nicht aus, sie machen eine Diskordanz nur weniger wahrscheinlich
+  - Die Senkung von Triglyceriden durch Omega-3-Präparate ist nicht mit gesenktem Ereignisrisiko gleichzusetzen
+evidenceSummary: >-
+  **Grad A** für die Schwellen: Der EAS/EFLM-Konsens von Nordestgaard legt 150 mg/dl nüchtern und 175 mg/dl nicht
+  nüchtern als wünschenswerte Grenze und 880 mg/dl als Pankreatitisschwelle fest, gestützt auf große Kohorten, in
+  denen nicht nüchterne Lipide das Risiko ebenso gut vorhersagen wie nüchterne.
+
+  **Grad A** für die Aussage, dass das Risiko über triglyceridreiche ApoB-Partikel und ihr Cholesterin läuft. Die
+  Mendelsche Randomisierung von Varbo für Remnant-Cholesterin und von Ference für LPL-Varianten zeigt einen
+  kausalen Effekt, der der Partikelzahl folgt. Pleiotrope Effekte der genetischen Instrumente können die Autoren
+  nicht vollständig ausschließen.
+
+  **Grad C** für Triglyceride als eigenständiges Therapieziel. Die Ergebnisse der Interventionsstudien sind
+  widersprüchlich: REDUCE-IT positiv, STRENGTH neutral, und Niacin senkte in AIM-HIGH die Triglyceride von 164 auf
+  122 mg/dl ohne jeden Effekt auf Ereignisse. Ob ein Effekt über Triglyceride, über EPA selbst oder über die Kontrollsubstanz entsteht,
+  ist ungeklärt.
+evidence: A
+faq:
+  - question: Muss ich für Triglyceride nüchtern sein?
+    answer: Für die Risikobeurteilung nicht. Der EAS/EFLM-Konsens akzeptiert nicht nüchterne Proben und markiert dann erst ab 175 mg/dl. Liegt der Wert nicht nüchtern über 440 mg/dl, wird eine Nüchternwiederholung empfohlen.
+  - question: Ab wann sind Triglyceride gefährlich?
+    answer: Für die Arterien zählt eher die Zahl der ApoB-Partikel, die Triglyceride sind dafür ein Hinweis. Über 880 mg/dl (10 mmol/l) steht das Risiko einer akuten Pankreatitis im Vordergrund.
+  - question: Was ist Remnant-Cholesterin?
+    answer: Das Cholesterin in triglyceridreichen Lipoproteinen, berechnet als Gesamtcholesterin minus LDL-C minus HDL-C. Genetische Studien zeigen für eine Erhöhung um 1 mmol/l eine kausale Odds Ratio von 2,8 für ischämische Herzkrankheit.
+sources:
+  - nordestgaard-2016
+  - langsted-2008
+  - varbo-2013
+  - ference-2019
+  - erfc-2009
+  - miller-2011
+  - bhatt-2019
+  - nicholls-2020
+  - basaria-2013
+  - langlois-2020
+  - friedewald-1972
+  - robert-lourdes-2024
+  - aim-high-2011
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Die Kontrollsubstanzen (Mineralöl in REDUCE-IT, Maisöl in STRENGTH) sind für STRENGTH im Abstract belegt, für REDUCE-IT nur als Placebo. Volltext von Bhatt 2019 prüfen
+  - field: highCauses
+    note: Die Liste der Medikamente und die genetischen Formen der Hypertriglyceridämie stammen aus dem Lehrbuchwissen. Mit dem AHA-Statement von Miller 2011 im Volltext abgleichen
+  - field: preanalytics.trainingPause
+    note: Primärquelle für die Senkung der Triglyceride nach einer einzelnen Trainingseinheit und deren Dauer suchen
+  - field: preanalytics.interferences
+    note: Größenordnung der Glycerin-Interferenz und Verbreitung von Assays mit Glycerin-Leerwert belegen
+  - field: highCauses
+    note: Effekt von Wachstumshormon auf Triglyceride im Missbrauchskontext mit einer Humanstudie belegen oder streichen

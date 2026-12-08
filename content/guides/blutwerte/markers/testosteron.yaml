@@ -1,0 +1,273 @@
+slug: testosteron
+name: Testosteron
+abbreviations:
+  - T
+  - TT
+  - FT
+  - cFT
+  - BAT
+synonyms:
+  - Gesamttestosteron
+  - freies Testosteron
+  - bioverfügbares Testosteron
+  - Testo
+  - total testosterone
+  - free testosterone
+englishName: Testosterone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz, morgens entnommen. Für Gleichgewichtsdialyse gelten die Vorgaben des durchführenden Labors
+conversion: testosterone
+ranges:
+  - sex: m
+    ageMin: 19
+    ageMax: 39
+    low: 264
+    high: 916
+    unit: ng/dl
+    type: referenz
+    label: Harmonisierter Bereich aus vier Kohorten, gesunde nicht adipöse Männer, 2,5. bis 97,5. Perzentile
+    evidence: A
+    sourceIds:
+      - travison-2017
+      - bhasin-2018
+  - sex: m
+    low: 350
+    high: 600
+    unit: ng/dl
+    condition: unter Substitution mit injizierbaren Estern, Messung in der Mitte des Injektionsintervalls
+    type: klinische-schwelle
+    label: Korridor, außerhalb dessen die Endocrine-Society-Leitlinie eine Anpassung vorsieht
+    evidence: A
+    sourceIds:
+      - bhasin-2018
+summary: >-
+  Diese Seite behandelt Gesamttestosteron, freies und bioverfügbares Testosteron zusammen, weil sie nur gemeinsam
+  interpretierbar sind. Gesamttestosteron schwankt zirkadian und fällt nach Glukosezufuhr, deshalb gilt die
+  Nüchternentnahme am Morgen und die Bestätigung an einem zweiten Tag. Bei veränderter SHBG-Konzentration trennt
+  erst das freie Testosteron, berechnet nach Vermeulen oder gemessen per Gleichgewichtsdialyse. Der freie
+  Androgenindex ist beim Mann dafür ungeeignet.
+metaDescription: Testosteron gesamt, frei und bioverfügbar, Entnahme morgens, LC-MS/MS, Vermeulen-Formel, harmonisierter Bereich 264 bis 916 ng/dl.
+physiology: >-
+  Testosteron wird beim Mann zu über 95 Prozent in den Leydig-Zellen gebildet, gesteuert durch LH aus der
+  Hypophyse, das selbst der pulsatilen GnRH-Sekretion des Hypothalamus folgt. Testosteron und sein Aromatisat
+  Estradiol hemmen GnRH und LH, der Kreis ist damit geschlossen. Im Zielgewebe wirkt Testosteron direkt am
+  Androgenrezeptor, nach 5-alpha-Reduktion als Dihydrotestosteron mit höherer Rezeptoraffinität und nach
+  Aromatisierung über Estrogenrezeptoren.
+
+  Im Blut liegt nur etwa ein bis zwei Prozent frei vor. Der größte Teil ist an SHBG gebunden, mit hoher Affinität
+  und damit praktisch nicht verfügbar, ein weiterer Teil locker an Albumin. Die Summe aus freiem und
+  albumingebundenem Anteil ist das bioverfügbare Testosteron. Entscheidend für die Interpretation: Gesamt- und
+  freies Testosteron laufen auseinander, sobald SHBG vom Mittel abweicht. SHBG ist erniedrigt bei Adipositas,
+  Insulinresistenz, Typ-2-Diabetes, Hypothyreose, Akromegalie, nephrotischem Syndrom und unter Glukokortikoid-
+  oder Androgenzufuhr, und erhöht bei Alter, Hyperthyreose, Lebererkrankung, HIV, Estrogenzufuhr und einigen
+  Antikonvulsiva.
+mechanism: >-
+  **Zirkadianik und Nüchternheit.** Bei Männern zwischen 30 und 40 Jahren liegen die Werte um 16 Uhr 20 bis 25
+  Prozent unter denen um 8 Uhr, bei 70-Jährigen beträgt der Unterschied noch rund 10 Prozent. In der Kohorte von
+  Brambilla hatten 17 Männer mindestens einen Wert unter 300 ng/dl am Nachmittag, aber normale Werte an allen drei
+  Vormittagen. Unabhängig davon senkt eine Glukosebelastung Testosteron akut: Nach 75 g Glukose fiel das
+  Gesamttestosteron in der Studie von Caronia um 25 Prozent, bei 15 Prozent der Männer mit normalem Ausgangswert
+  unter die hypogonadale Grenze, und zwar ohne kompensatorischen LH-Anstieg. Daraus folgt die Leitlinienvorgabe:
+  morgens, nüchtern, und die Diagnose erst nach einer zweiten Messung.
+
+  **Methodik.** Immunoassays für Gesamttestosteron sind im unteren Bereich und bei Frauen und Kindern unzuverlässig,
+  die Positionsbestimmung der Endocrine Society fordert Proficiency-Testing gegen bekannte Konzentrationen statt
+  Übereinstimmung mit derselben Methode. LC-MS/MS bietet die höhere Spezifität. Direkte analogbasierte
+  Immunoassays für freies Testosteron sollen nach der Leitlinie nicht verwendet werden, weil sie inakkurat sind,
+  Vermeulen zeigt, dass ihre Ergebnisse nur einen SHBG-abhängigen Bruchteil des dialysierbaren Anteils abbilden.
+
+  **Berechnung gegen Dialyse.** Vermeulen verglich Gleichgewichtsdialyse, Berechnung aus Gesamttestosteron und
+  immunoassayiertem SHBG, direkten Analogassay, freien Androgenindex und das nicht SHBG-gebundene Testosteron
+  über einen weiten SHBG-Bereich. Die berechneten Werte stimmten unter allen untersuchten Bedingungen praktisch mit
+  der Dialyse überein, mit Ausnahme der Schwangerschaft, in der Estradiol SHBG-Bindungsstellen besetzt und die
+  Berechnung zu niedrige Werte liefert. Der freie Androgenindex, also das Verhältnis aus Testosteron und SHBG,
+  variiert dagegen systematisch mit der SHBG-Konzentration und ist damit kein verlässlicher Index des
+  bioverfügbaren Testosterons. Beim Mann mit meist niedrigeren SHBG-Werten als bei hirsuten Frauen ist er für die
+  Beurteilung des Androgenstatus nicht geeignet, die Endocrine Society verlangt bei SHBG-Extremen die
+  Gleichgewichtsdialyse oder eine validierte Formel.
+
+  **Bereiche für freies Testosteron** werden hier bewusst nur im Text genannt und nicht als Bereichsfeld geführt:
+  Die Endocrine-Society-Leitlinie stellt ausdrücklich fest, dass ein harmonisierter Referenzbereich für freies
+  Testosteron nicht existiert. Jedes Labor bringt seinen eigenen Bereich mit, abhängig von Methode und
+  verwendeter Formel, und ein übergreifender Zahlenwert wäre eine Scheinpräzision.
+halfLife: >-
+  Für Testosteron selbst wird in der Literatur eine Eliminationshalbwertszeit im Bereich von Minuten bis etwa einer
+  Stunde angegeben, was hier nicht mit einer Primärquelle belegt ist. Praktisch relevanter ist die Kinetik der
+  Ester: Die Freisetzung aus dem Depot bestimmt den Verlauf über Tage bis Wochen und erzeugt das Muster aus Peak
+  und Trough, das jede Einzelmessung ohne Zeitangabe wertlos macht.
+highCauses:
+  - text: Exogene Androgenzufuhr
+    mechanism: Direkte Erhöhung des Serumspiegels, begleitet von supprimiertem LH und FSH, was die Unterscheidung zur endogenen Überproduktion erlaubt
+    frequency: gelegentlich
+  - text: Androgenproduzierende Tumoren von Hoden, Nebenniere oder Ovar
+    mechanism: Autonome Sekretion ohne Rückkopplung
+    frequency: selten
+  - text: Polyzystisches Ovarsyndrom bei Frauen
+    mechanism: Erhöhte ovarielle Androgenproduktion, meist bei erniedrigtem SHBG, sodass das freie Testosteron stärker erhöht ist als das Gesamttestosteron
+    frequency: häufig
+  - text: Erhöhtes SHBG ohne Androgenüberschuss
+    mechanism: Gesamttestosteron steigt, weil mehr Bindungsstellen vorhanden sind, das freie Testosteron bleibt normal
+    frequency: gelegentlich
+  - text: Kongenitale adrenale Hyperplasie
+    mechanism: Enzymdefekt leitet Vorstufen in den Androgenpfad um
+    frequency: selten
+lowCauses:
+  - text: Entnahme am Nachmittag statt am Morgen
+    mechanism: Zirkadiane Abnahme um 20 bis 25 Prozent bei jüngeren Männern, Messfehler und nicht Befund
+    frequency: häufig
+  - text: Nicht nüchterne Entnahme
+    mechanism: Glukosezufuhr senkt Gesamt- und freies Testosteron akut um rund 25 Prozent
+    frequency: häufig
+  - text: Adipositas und Insulinresistenz
+    mechanism: SHBG fällt, damit sinkt zuerst das Gesamttestosteron, während das freie Testosteron länger normal bleibt
+    frequency: häufig
+  - text: Primärer Hypogonadismus bei Hodenschaden
+    mechanism: Ausfall der Leydig-Zellfunktion mit kompensatorisch erhöhtem LH
+    frequency: gelegentlich
+  - text: Sekundärer Hypogonadismus bei Hypophysen- oder Hypothalamusstörung, Hyperprolaktinämie oder Opioidzufuhr
+    mechanism: Fehlende GnRH- oder LH-Stimulation, LH ist niedrig oder niedrig normal
+    frequency: gelegentlich
+  - text: Nach Absetzen exogener Androgene
+    mechanism: Die unterdrückte HPG-Achse erholt sich verzögert. In der Fall-Kontroll-Studie von Rasmussen lagen frühere Anwender im Median bei 14,4 nmol/l gegenüber 18,8 nmol/l bei Kontrollen, und 27 Prozent unter der Referenzgrenze, im Mittel 2,5 Jahre nach Beendigung
+    frequency: gelegentlich
+  - text: Akute Erkrankung, Operation, starker Schlafmangel und Energiedefizit
+    mechanism: Funktionelle Suppression der Achse auf hypothalamischer Ebene
+    frequency: häufig
+  - text: Glukokortikoidzufuhr
+    mechanism: Suppression von GnRH und LH sowie direkte Wirkung auf die Leydig-Zelle, zusätzlich Senkung von SHBG
+    frequency: gelegentlich
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Zwischen 7 und 10 Uhr, bei jüngeren Männern liegt der Nachmittagswert 20 bis 25 Prozent niedriger. Ein auffälliger Wert wird an einem zweiten Morgen bestätigt
+  trainingPause: Eine harte Einheit oder ein Wettkampf am Vortag verschiebt die Achse akut, ebenso Schlafmangel. Für eine Statusbestimmung sind zwei Tage ohne erschöpfende Belastung und eine normale Nacht sinnvoll, eine standardisierte Vorgabe dafür existiert nicht
+  interferences:
+    - Direkte analogbasierte Immunoassays für freies Testosteron sind inakkurat und nach Leitlinie nicht zu verwenden
+    - Immunoassays für Gesamttestosteron sind im unteren Messbereich und bei Frauen unzuverlässig, LC-MS/MS ist spezifischer
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+    - Berechnetes freies Testosteron hängt von der verwendeten Formel und den Bindungskonstanten ab, Werte verschiedener Rechner sind nicht austauschbar
+confounders:
+  - Uhrzeit der Entnahme
+  - Letzte Mahlzeit, besonders kohlenhydratreich
+  - SHBG-Konzentration und alles, was sie verschiebt
+  - Albuminkonzentration, die in die Berechnung des freien Anteils eingeht
+  - Schlafdauer und Schlafqualität der Nacht davor
+  - Akute Erkrankung oder Fieber
+  - Energiedefizit und starker Gewichtsverlust
+  - Alkoholkonsum am Vorabend
+pedTrtContext: >-
+  Unter Substitution mit injizierbaren Estern entsteht ein Sägezahnprofil aus Peak und Trough. Ohne standardisierten
+  Messzeitpunkt sind Verläufe nicht vergleichbar, deshalb schreibt die Endocrine-Society-Leitlinie für Enanthat und
+  Cypionat die Messung in der Mitte des Injektionsintervalls vor und sieht eine Anpassung vor, wenn dieser Wert
+  über 600 ng/dl oder unter 350 ng/dl liegt. Für Testosteronundecanoat wird am Ende des Intervalls unmittelbar vor
+  der nächsten Gabe gemessen, für transdermale Gele 2 bis 8 Stunden nach dem Auftragen und nach mindestens einer
+  Woche Anwendung. Ein Trough-Wert, der mit einem Peak-Wert aus einer früheren Kontrolle verglichen wird, erzeugt
+  Scheinverläufe.
+
+  Exogene Androgene unterdrücken LH und FSH und damit die endogene Produktion und die Spermatogenese, die Leitlinie
+  benennt die Hemmung der Spermatogenese ausdrücklich. [LH](/guides/blutwerte/lh) und
+  [FSH](/guides/blutwerte/fsh) sind deshalb die Marker, an denen sich exogene Zufuhr von endogener Überproduktion
+  unterscheiden lässt: hohes Testosteron bei supprimierten Gonadotropinen spricht für eine exogene Quelle. Nach dem
+  Absetzen erholt sich die Achse verzögert und teilweise unvollständig.
+
+  Für das Monitoring gehört der Hämatokrit dazu, weil Androgene die Erythropoese stimulieren. Die Leitlinie sieht
+  eine Bestimmung zu Beginn, nach 3 bis 6 Monaten und danach jährlich vor, nennt einen Ausgangswert über 48
+  Prozent als Vorbehalt gegen den Therapiebeginn und einen Wert über 54 Prozent als Grenze, ab der die Therapie
+  unterbrochen wird. Weiter betroffen sind
+  [Hämoglobin](/guides/blutwerte/haemoglobin), [Ferritin](/guides/blutwerte/ferritin) über den Eisenverbrauch der
+  Erythropoese, [Estradiol](/guides/blutwerte/estradiol) über die Aromatisierung,
+  [SHBG](/guides/blutwerte/shbg) und bei oralen 17-alpha-alkylierten Substanzen die Lipide und Leberwerte.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Gesamttestosteron aus Kapillarblut wird kommerziell angeboten, mir liegt jedoch keine Validierungsstudie gegen
+    morgendliches venöses Serum mit LC-MS/MS vor, die hier zitiert werden könnte. Erschwerend kommt hinzu, dass die
+    Präanalytik beim Testosteron mehr Gewicht hat als die Matrix: Ohne morgendliche nüchterne Entnahme und ohne
+    Bestätigungsmessung ist auch ein methodisch einwandfreier Wert nicht verwertbar. Für berechnetes freies
+    Testosteron müssten zusätzlich SHBG und Albumin aus derselben Probe validiert sein.
+clusterWith:
+  - shbg
+  - lh
+  - fsh
+  - estradiol
+  - prolaktin
+  - haematokrit
+  - haemoglobin
+  - ferritin
+  - igf-1
+  - psa
+  - nuechtern-insulin
+calculators:
+  - free-testosterone
+  - fai
+figures:
+  - hpg-achse
+  - trough-peak
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Ein Nachmittagswert ist kein Befund, bei jüngeren Männern liegt er 20 bis 25 Prozent unter dem Morgenwert
+  - Nicht nüchtern gemessen fällt Testosteron um rund 25 Prozent, einzelne Männer landen dadurch unter der Grenze
+  - Gesamttestosteron ohne SHBG ist bei Adipositas oder Lebererkrankung nicht interpretierbar
+  - Der freie Androgenindex variiert systematisch mit SHBG und ist beim Mann kein Index des bioverfügbaren Testosterons
+  - Direkte Analogassays für freies Testosteron geben nur einen SHBG-abhängigen Bruchteil des wahren Werts
+  - Berechnetes freies Testosteron ist in der Schwangerschaft zu niedrig, weil Estradiol SHBG-Bindungsstellen besetzt
+  - Werte verschiedener Labore und Methoden sind nur vergleichbar, wenn beide auf die Referenzmethode kalibriert sind
+  - Unter Estern muss der Messzeitpunkt im Injektionsintervall festgehalten werden, sonst sind Verläufe wertlos
+  - ng/dl und nmol/l unterscheiden sich um den Faktor 28,8, eine Verwechslung ergibt scheinbar extreme Werte
+evidenceSummary: >-
+  **Grad A** für die Präanalytik. Die zirkadiane Abnahme ist in einer Kohorte mit sechs Messzeitpunkten je Person
+  quantifiziert, der Glukoseeffekt in einer kontrollierten Belastungsuntersuchung, und die Endocrine-Society-
+  Leitlinie macht daraus die Vorgabe zweier morgendlicher Nüchternmessungen.
+
+  **Grad A** für den harmonisierten Referenzbereich von 264 bis 916 ng/dl. Er stammt aus 9054 Männern in vier
+  Kohorten, die über eine CDC-Referenzmethode kreuzkalibriert wurden, und gilt für gesunde nicht adipöse Männer von
+  19 bis 39 Jahren. Ein erheblicher Teil der Unterschiede zwischen Kohorten war Assayunterschied und nicht Biologie,
+  was den Bereich nur für kalibrierte Verfahren gültig macht.
+
+  **Grad A** für die Methodenwahl: LC-MS/MS vor Immunoassay beim Gesamttestosteron, Gleichgewichtsdialyse oder
+  validierte Berechnung statt direktem Analogassay beim freien Testosteron, beides Leitlinienempfehlung mit
+  Methodenvergleich als Grundlage.
+
+  **Grad B** für die Übereinstimmung der Vermeulen-Berechnung mit der Gleichgewichtsdialyse. Die Arbeit vergleicht
+  die Verfahren über einen weiten SHBG-Bereich an einer großen Zahl von Seren, ist aber eine Einzelstudie von 1999,
+  und die verwendeten Bindungskonstanten werden bis heute diskutiert.
+
+  **Grad B** für die unvollständige Erholung der Achse nach längerer exogener Zufuhr. Die Evidenz stammt aus einer
+  Fall-Kontroll-Studie mit 33 früheren Anwendern, also aus kleiner Fallzahl mit Selbstauskunft zur Exposition.
+
+  **Grad C** für jeden Zielwert innerhalb des Referenzbereichs, der als persönliches Optimum ausgegeben wird. Die
+  Leitlinie nennt den mittleren Normalbereich als Therapieziel, ohne dass Zielwerte gegeneinander geprüft wurden.
+evidence: A
+faq:
+  - question: Wann muss Testosteron gemessen werden?
+    answer: Morgens zwischen etwa 7 und 10 Uhr und nüchtern. Nachmittags liegen die Werte bei jüngeren Männern 20 bis 25 Prozent niedriger, und eine Glukosebelastung senkt sie zusätzlich um rund 25 Prozent. Ein auffälliger Wert wird an einem zweiten Morgen bestätigt.
+  - question: Reicht Gesamttestosteron oder brauche ich freies Testosteron?
+    answer: Bei normalem SHBG reicht Gesamttestosteron. Weicht SHBG ab, etwa bei Adipositas, Lebererkrankung oder Hyperthyreose, trennt erst das freie Testosteron, berechnet nach Vermeulen oder bei Extremwerten per Gleichgewichtsdialyse.
+  - question: Was ist der harmonisierte Referenzbereich?
+    answer: 264 bis 916 ng/dl, also rund 9,2 bis 31,8 nmol/l, für gesunde nicht adipöse Männer von 19 bis 39 Jahren mit einem Median um 531 ng/dl. Er gilt nur für Assays, die auf die Referenzmethode kalibriert sind.
+  - question: Warum ist der freie Androgenindex beim Mann unbrauchbar?
+    answer: Weil das Verhältnis aus Testosteron und SHBG systematisch mit der SHBG-Konzentration variiert. Vermeulen zeigt, dass es den dialysierbaren Anteil nicht konstant abbildet, damit ist es kein verlässlicher Index.
+sources:
+  - travison-2017
+  - bhasin-2018
+  - vermeulen-1999
+  - rosner-2007
+  - brambilla-2009
+  - caronia-2013
+  - rasmussen-2016
+  - li-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Eliminationshalbwertszeit von Testosteron suchen, die Angabe von Minuten bis etwa einer Stunde ist hier nicht belegt
+  - field: physiology
+    note: Die Anteile von freiem, SHBG- und albumingebundenem Testosteron (etwa 1 bis 2 Prozent frei) mit einer Primärquelle belegen, Vermeulen 1999 nennt sie nur im Rahmen der Methodenvergleiche
+  - field: capillary
+    note: Validierungsstudie für Gesamttestosteron und SHBG aus Kapillar- oder Tasso-Proben gegen morgendliches venöses Serum mit LC-MS/MS suchen
+  - field: preanalytics.trainingPause
+    note: Dauer und Ausmaß der Testosteronsuppression nach erschöpfender Belastung mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Suppression der Achse durch Glukokortikoide und durch Opioide jeweils mit einer eigenen Primärquelle belegen

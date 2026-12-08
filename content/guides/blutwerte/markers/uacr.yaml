@@ -1,0 +1,187 @@
+slug: uacr
+name: Albumin-Kreatinin-Quotient
+abbreviations:
+  - UACR
+  - ACR
+  - uACR
+  - AKQ
+  - UAKR
+synonyms:
+  - Albumin-Kreatinin-Ratio
+  - Albumin im Urin
+  - Mikroalbuminurie
+  - Albuminurie
+  - Eiweiß im Urin
+  - urine albumin-to-creatinine ratio
+englishName: Urine albumin-to-creatinine ratio
+category: niere
+matrix: Urin
+tube: Spontanurin, bevorzugt erster Morgenurin, in einem Urinröhrchen ohne Zusatz
+conversion: uacr
+ranges:
+  - sex: all
+    high: 30
+    unit: mg/g
+    type: klinische-schwelle
+    label: A1, normal bis leicht erhöht, unter 30 mg/g
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    low: 30
+    high: 300
+    unit: mg/g
+    type: klinische-schwelle
+    label: A2, mäßig erhöht, früher Mikroalbuminurie
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    low: 300
+    unit: mg/g
+    type: klinische-schwelle
+    label: A3, stark erhöht, über 300 mg/g
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+summary: >-
+  Der Albumin-Kreatinin-Quotient misst Albumin im Spontanurin und bezieht es auf Kreatinin, um die
+  Urinkonzentrierung herauszurechnen. Er ist der früheste Routinemarker einer glomerulären Schädigung und zeigt sie
+  oft an, bevor die [eGFR](/guides/blutwerte/egfr) sinkt. KDIGO stuft ihn in A1 unter 30, A2 von 30 bis 300 und A3
+  über 300 mg/g ein. Intensives Training, Fieber und Menstruationsblut können ihn vorübergehend erhöhen, deshalb
+  zählt erst ein bestätigter Wert.
+metaDescription: Albumin-Kreatinin-Quotient im Urin. KDIGO-Kategorien A1 bis A3, früher Nierenschadensmarker, Einfluss von Training und Anabolika.
+physiology: >-
+  Die glomeruläre Filtrationsbarriere aus gefenstertem Endothel, Basalmembran und Podozyten-Schlitzmembran hält
+  Albumin aufgrund seiner Größe und negativen Ladung weitgehend zurück. Was dennoch filtriert wird, nimmt der
+  proximale Tubulus größtenteils wieder auf. Im Urin erscheint Albumin deshalb nur in kleinen Mengen.
+
+  Eine Schädigung der Barriere, etwa durch Hyperfiltration, Hypertonie, Diabetes oder Podozytenverlust, lässt
+  mehr Albumin durch. Die Albuminurie ist damit ein Marker für die Integrität des Filters, die eGFR für seine
+  Kapazität. Beide Achsen sind unabhängige Prädiktoren für Progression und kardiovaskuläre Ereignisse, weshalb
+  KDIGO chronische Nierenkrankheit immer nach G- und A-Kategorie gemeinsam einstuft.
+
+  Der Bezug auf Kreatinin gleicht die schwankende Urinkonzentration aus. Er setzt aber eine durchschnittliche
+  Kreatininausscheidung voraus. Bei großer Muskelmasse ist die Kreatininausscheidung hoch und der Quotient fällt
+  bei gleicher Albuminausscheidung niedriger aus, bei geringer Muskelmasse umgekehrt.
+mechanism: >-
+  **Kategorien.** KDIGO 2024 nennt A1 unter 30 mg/g (unter 3 mg/mmol), A2 30 bis 300 mg/g und A3 über 300 mg/g.
+  Ein A2- oder A3-Wert über mehr als drei Monate definiert eine chronische Nierenkrankheit, auch bei normaler eGFR.
+
+  **Vorübergehende Erhöhung.** Körperliche Belastung, Fieber, Harnwegsinfekt, stark erhöhter Blutdruck und
+  Menstruationsblut erhöhen die Albuminausscheidung kurzfristig. Bei Ultramarathonläufern stiegen bei Poussel
+  Urinmarker der Nierenbelastung nach dem Rennen, die GFR fiel jedoch nicht signifikant. Ein einzelner erhöhter
+  Wert muss deshalb wiederholt werden.
+
+  **Anabolika.** Herlitz beschrieb bei zehn Bodybuildern nach langjährigem Anabolikagebrauch eine
+  fokal-segmentale Glomerulosklerose mit Proteinurie im Mittel 10,1 g pro Tag. Nach Absetzen und Gewichtsabnahme
+  ging die Proteinurie bei den nachbeobachteten Patienten zurück, bei einem Patienten kehrte sie nach
+  Wiederaufnahme zurück. In der Querschnittsstudie von Ozkurt hatten Bodybuilder mit Anabolika höhere
+  Albumin-Kreatinin-Quotienten als solche ohne, bei gleicher kreatininbasierter eGFR. Die Stichproben sind klein,
+  die Richtung ist konsistent.
+
+  **Kreatin.** In der RCT von Lugaresi blieben Albuminurie und Proteinurie nach zwölf Wochen Kreatin bei hoher
+  Proteinzufuhr unverändert.
+highCauses:
+  - text: Diabetische und hypertensive Nierenschädigung
+    mechanism: Hyperfiltration und Schädigung von Basalmembran und Podozyten
+    frequency: häufig
+  - text: Glomeruläre Erkrankungen, darunter FSGS
+    mechanism: Defekt der Filtrationsbarriere
+    frequency: gelegentlich
+  - text: Intensive körperliche Belastung in den Tagen vorher
+    mechanism: Vorübergehend gesteigerte glomeruläre Permeabilität und tubuläre Belastung
+    frequency: häufig
+  - text: Fieber, Harnwegsinfekt, Menstruation
+    mechanism: Vorübergehende Erhöhung oder Blutbeimengung
+    frequency: häufig
+  - text: Langjähriger Anabolikagebrauch mit großer Muskelmasse
+    mechanism: Adaptive Hyperfiltration und mögliche direkte Toxizität auf Podozyten
+    frequency: selten
+  - text: Geringe Muskelmasse
+    mechanism: Niedrige Kreatininausscheidung erhöht den Quotienten rechnerisch
+    frequency: gelegentlich
+lowCauses:
+  - text: Große Muskelmasse
+    mechanism: Hohe Kreatininausscheidung senkt den Quotienten rechnerisch
+    frequency: gelegentlich
+  - text: Blockade des Renin-Angiotensin-Systems und SGLT2-Hemmer
+    mechanism: Senkung des intraglomerulären Drucks
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Erster Morgenurin, weil er tageszeitliche und belastungsabhängige Schwankungen minimiert
+  trainingPause: Keine intensive Belastung in den 24 bis 48 Stunden vorher
+  interferences:
+    - Blutbeimengung durch Menstruation oder Harnwegsinfekt erhöht das Albumin
+    - Teststreifen erfassen niedrige Albuminkonzentrationen nicht, für A2 ist die quantitative Labormessung nötig
+confounders:
+  - Training vor der Probe
+  - Fieber und Infekt
+  - Menstruation
+  - Muskelmasse über die Kreatininausscheidung
+  - Blutdruck am Messtag
+pedTrtContext: >-
+  Für Anwender von Anabolika ist der Albumin-Kreatinin-Quotient der wichtigste Frühmarker der Niere, weil er nicht
+  vom Serumkreatinin abhängt und eine glomeruläre Schädigung zeigt, bevor die Filtration sinkt. Zwei Effekte
+  arbeiten gegeneinander: Die große Muskelmasse erhöht die Kreatininausscheidung und senkt den Quotienten
+  rechnerisch, eine beginnende Schädigung hebt ihn. Ein grenzwertiger Wert bei einem sehr muskulösen Menschen ist
+  deshalb ernster zu nehmen als derselbe Wert bei durchschnittlicher Muskelmasse. Training vor der Probe verfälscht
+  den Wert, die Probe gehört an einen Ruhetag.
+capillary:
+  fingerprick: ungeeignet
+  tasso: ungeeignet
+  note: >-
+    Der Quotient wird aus Urin bestimmt, Blutentnahmesysteme kommen dafür nicht in Frage.
+clusterWith:
+  - egfr
+  - kreatinin
+  - cystatin-c
+  - hba1c
+  - albumin
+calculators:
+  - units
+figures:
+  - nephron
+tags:
+  - kraftsport
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein einzelner erhöhter Wert reicht nicht, KDIGO verlangt Persistenz über drei Monate
+  - Training, Fieber und Menstruation erhöhen den Wert vorübergehend
+  - Bei großer Muskelmasse unterschätzt der Quotient die Albuminausscheidung
+  - Eine normale eGFR schließt eine Nierenschädigung nicht aus
+  - Teststreifen sind für niedrige Albuminkonzentrationen zu unempfindlich
+evidenceSummary: >-
+  **Grad A** für die KDIGO-Kategorien A1 bis A3 und die Rolle der Albuminurie als eigenständige Achse der
+  CKD-Einstufung und Risikoabschätzung (KDIGO 2024).
+
+  **Grad B** für die vorübergehende Erhöhung durch Belastung. Die Richtung ist gut belegt, die Dauer bis zur
+  Normalisierung ist in den hier ausgewerteten Quellen nicht quantifiziert.
+
+  **Grad C** für Anabolika als Ursache. Herlitz ist eine Fallserie, Ozkurt eine kleine Querschnittsstudie. Der
+  Mechanismus aus Hyperfiltration durch große Körpermasse und direkter Toxizität ist plausibel, aber nicht
+  getrennt untersucht.
+evidence: A
+faq:
+  - question: Was bedeutet ein Albumin-Kreatinin-Quotient von 40 mg/g?
+    answer: Das liegt in der Kategorie A2. Bestätigt sich der Wert in Wiederholungsmessungen über drei Monate, liegt nach KDIGO eine chronische Nierenkrankheit vor, auch bei normaler eGFR.
+  - question: Kann Training den Wert erhöhen?
+    answer: Ja, vorübergehend. Die Probe gehört an einen Ruhetag, idealerweise als erster Morgenurin.
+  - question: Warum ist der Wert für Bodybuilder wichtig?
+    answer: Weil die kreatininbasierte eGFR bei viel Muskelmasse unzuverlässig ist und eine glomeruläre Schädigung, wie sie nach Anabolikagebrauch beschrieben ist, zuerst als Albuminurie auffällt.
+sources:
+  - kdigo-2024
+  - herlitz-2010
+  - ozkurt-2023
+  - poussel-2019
+  - lugaresi-2013
+lastReviewed: '2026-12-07'
+verify:
+  - field: preanalytics
+    note: Empfehlung des ersten Morgenurins und Zahl der Bestätigungsmessungen im Volltext von KDIGO 2024 prüfen
+  - field: mechanism
+    note: Vorübergehende Albuminurie nach Belastung, Fieber und Infekt sowie Dauer bis zur Normalisierung mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Albuminurie-Senkung durch RAS-Blockade und SGLT2-Hemmer mit Leitlinienstelle oder RCT belegen

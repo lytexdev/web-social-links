@@ -1,0 +1,123 @@
+slug: amylase
+name: Amylase
+abbreviations:
+  - AMY
+  - AMS
+  - P-AMY
+synonyms:
+  - Alpha-Amylase
+  - Pankreasamylase
+  - Speichelamylase
+  - Bauchspeicheldrüsenwert
+  - Pankreaswert
+  - serum amylase
+englishName: Alpha-amylase
+category: glukose
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: enzyme
+ranges: []
+summary: >-
+  Amylase spaltet Stärke und stammt aus Pankreas und Speicheldrüsen. Im Blut steigt sie bei akuter Pankreatitis
+  früh, fällt aber auch schnell wieder ab und ist weniger spezifisch als Lipase. Nierenfunktion, Speicheldrüsen und
+  Makroamylase erhöhen sie ohne Pankreasbeteiligung. Für die Diagnose einer Pankreatitis ist Lipase der bevorzugte
+  Marker.
+metaDescription: Amylase bei Pankreatitis, Abgrenzung zu Lipase, Makroamylasämie, Niere und Speicheldrüsen als Ursachen erhöhter Werte.
+physiology: >-
+  Alpha-Amylase wird als pankreatisches und als Speichelisoenzym gebildet. Sie ist klein genug, um glomerulär
+  filtriert zu werden, die Nierenfunktion bestimmt deshalb mit, wie lange sie im Blut bleibt. Bindet Amylase an
+  Immunglobuline, entsteht Makroamylase, die nicht mehr filtriert wird und sich im Blut anreichert.
+mechanism: >-
+  Die ACG-Leitlinie von 2024 stellt die akute Pankreatitis bei zwei von drei Kriterien fest: typischer Schmerz,
+  Amylase oder Lipase über dem Dreifachen der oberen Normgrenze, typische Bildgebung. Amylase steigt wenige Stunden
+  nach Beginn und normalisiert sich innerhalb von drei bis fünf Tagen. Bei bis zu einem Fünftel der Patienten liegt sie
+  bei Aufnahme noch im Normbereich, bei alkoholbedingter Pankreatitis und bei Hypertriglyzeridämie kann sie normal
+  bleiben. Die Leitlinie hält fest, dass Amylase allein wegen begrenzter Sensitivität und negativer Vorhersage nicht
+  ausreicht und Lipase bevorzugt wird.
+
+  Falsch hoch ist Amylase bei Makroamylasämie, verminderter glomerulärer Filtration, Speicheldrüsenerkrankungen und
+  entzündlichen Erkrankungen im Bauchraum wie Appendizitis, Cholezystitis, Darmverschluss oder Ulkus. Die Höhe des
+  Werts sagt nichts über Schwere oder Prognose, Verlaufsmessungen nach gesicherter Diagnose sind nicht sinnvoll.
+
+  Unter dem GLP-1-Agonisten Liraglutid stieg Amylase in den SCALE-Studien im Mittel um 7 Prozent, reversibel nach
+  Absetzen und ohne Vorhersagewert für eine Pankreatitis (**Steinberg 2017**).
+halfLife: >-
+  Eine Plasmahalbwertszeit ist hier nicht mit einer Primärquelle belegt. Praktisch normalisiert sich Amylase nach einer
+  akuten Pankreatitis innerhalb von drei bis fünf Tagen und damit schneller als Lipase.
+highCauses:
+  - text: Akute Pankreatitis in den ersten Tagen
+    mechanism: Austritt pankreatischer Enzyme in Interstitium und Blut
+    frequency: gelegentlich
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Verminderte glomeruläre Filtration verlängert die Verweildauer
+    frequency: gelegentlich
+  - text: Speicheldrüsenerkrankungen wie Parotitis
+    mechanism: Freisetzung des Speichelisoenzyms
+    frequency: gelegentlich
+  - text: Makroamylasämie
+    mechanism: Komplexe aus Amylase und Immunglobulinen werden nicht filtriert
+    frequency: selten
+  - text: Andere entzündliche Baucherkrankungen
+    mechanism: Appendizitis, Cholezystitis, Darmischämie oder Ulkus heben Amylase ohne Pankreatitis
+    frequency: gelegentlich
+  - text: GLP-1-Rezeptoragonisten
+    mechanism: Mittlerer Anstieg um rund 7 Prozent unter Liraglutid, reversibel
+    frequency: gelegentlich
+lowCauses:
+  - text: Exokrine Pankreasinsuffizienz im fortgeschrittenen Stadium
+    mechanism: Verlust von Azinuszellen
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  interferences:
+    - Makroamylase erhöht den Messwert ohne Krankheitswert
+    - Werte verschiedener Methoden haben unterschiedliche Normgrenzen, maßgeblich ist das Vielfache der Laborgrenze
+confounders:
+  - Nierenfunktion
+  - GLP-1-Rezeptoragonisten
+  - Speicheldrüsenentzündung
+pedTrtContext: >-
+  Für das Monitoring unter Substanzen spielt Amylase kaum eine Rolle. Relevant ist der reversible Anstieg unter
+  GLP-1-Rezeptoragonisten, der ohne Bauchschmerzen keinen Krankheitswert hat. Eine Routinekontrolle unter diesen
+  Substanzen ist nach den SCALE-Daten nicht begründet.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: Für Amylase aus Kapillarblut wurde keine Validierungsstudie ausgewertet.
+clusterWith:
+  - lipase
+  - triglyceride
+  - kreatinin
+  - egfr
+  - crp
+  - gpt
+figures: []
+tags: []
+pitfalls:
+  - Amylase allein ist für die Pankreatitisdiagnose nicht ausreichend, Lipase ist spezifischer
+  - Ein normaler Wert schließt eine Pankreatitis bei verspäteter Abnahme, Alkohol oder Hypertriglyzeridämie nicht aus
+  - Erhöhte Werte ohne Bauchschmerz sind häufig Niere, Speicheldrüse oder Makroamylase
+  - Die Höhe sagt nichts über die Schwere
+evidenceSummary: >-
+  **Grad A** für die Rolle in der Pankreatitisdiagnose und den Vorrang der Lipase, Leitlinienkonsens der ACG 2024 und
+  der revidierten Atlanta-Klassifikation.
+
+  **Grad B** für den Effekt der GLP-1-Rezeptoragonisten. Die SCALE-Analyse ist eine gepoolte Sekundäranalyse
+  randomisierter Studien mit über 5000 Teilnehmern.
+evidence: A
+faq:
+  - question: Was bedeutet eine leicht erhöhte Amylase ohne Beschwerden?
+    answer: Meist keine Pankreatitis. Häufige Gründe sind eingeschränkte Nierenfunktion, Speicheldrüsen und Makroamylase. Für die Pankreatitisdiagnose braucht es typische Schmerzen und mindestens das Dreifache der Normgrenze.
+  - question: Amylase oder Lipase messen?
+    answer: Lipase. Sie ist spezifischer und bleibt länger erhöht, die zusätzliche Amylase verbessert die Diagnose kaum.
+sources:
+  - tenner-2024
+  - banks-2013
+  - ismail-2017
+  - steinberg-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Plasmahalbwertszeit der Amylase mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Erniedrigte Amylase bei fortgeschrittener exokriner Pankreasinsuffizienz mit einer Quelle belegen

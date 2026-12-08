@@ -1,0 +1,194 @@
+slug: praeanalytik
+kind: methodik
+title: Präanalytik
+keywords:
+  - Präanalytik
+  - nüchtern
+  - Nüchternheit
+  - Tageszeit
+  - Blutabnahme morgens
+  - Training vor Blutabnahme
+  - Stauzeit
+  - Stauschlauch
+  - Körperhaltung
+  - Plasmavolumen
+  - Probenlagerung
+  - Biotin
+  - Supplemente
+  - Kreatin
+  - Vorbereitung Blutabnahme
+category: methodik
+summary: >-
+  Präanalytik umfasst alles, was zwischen der Entscheidung für eine Messung und dem Einlegen der Probe ins
+  Analysegerät passiert: Nüchternheit, Uhrzeit, Training, Körperhaltung, Stauung, Transport und Supplemente. Hier
+  entstehen die meisten Laborfehler, und viele davon sehen aus wie echte Befunde. Wer Verläufe vergleichen will,
+  muss vor allem diese Bedingungen konstant halten.
+metaDescription: Präanalytik für Blutwerte, nüchtern oder nicht, Tageszeit, Training, Haltung, Stauzeit, Probenlagerung, Biotin und Supplemente.
+sections:
+  - id: nuechternheit
+    title: Nüchtern oder nicht
+    body: >-
+      Nach einer Mahlzeit ändern sich Glukose, Insulin, Triglyceride und eine Reihe von Hormonen, wie stark, hängt von
+      Zusammensetzung, Uhrzeit, Kaffee, Rauchen und Alkohol ab. Die Arbeitsgruppe Präanalytik der EFLM hat deshalb
+      eine einheitliche Definition von Nüchternheit gefordert, einschließlich der Frage, was in der Fastenzeit
+      erlaubt ist (**Simundic 2014**).
+
+
+      Für Lipide gilt das Gegenteil des alten Dogmas. Der Konsens von EAS und EFLM fand bei üblichen Mahlzeiten nach
+      1 bis 6 Stunden maximal folgende mittlere Änderungen: Triglyceride +0,3 mmol/l, Gesamt- und LDL-Cholesterin je
+      -0,2 mmol/l, Remnant-Cholesterin +0,2 mmol/l. HDL-Cholesterin, Apolipoprotein A1, Apolipoprotein B und
+      Lipoprotein(a) blieben unverändert. Nicht nüchterne Profile werden deshalb routinemäßig empfohlen, nüchtern
+      erst bei nicht nüchternen Triglyceriden über 5 mmol/l (**Nordestgaard 2016**).
+
+
+      | Marker | Nüchternheit |
+
+      |---|---|
+
+      | [Nüchtern-Glukose](/guides/blutwerte/nuechtern-glukose), [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin), [HOMA-Index](/guides/blutwerte/homa-index) | zwingend, sonst ist der Marker per Definition falsch |
+
+      | [Testosteron](/guides/blutwerte/testosteron) | empfohlen, Glukose senkt Testosteron akut um rund 25 Prozent (**Caronia 2013**) |
+
+      | [Triglyceride](/guides/blutwerte/triglyceride) | für die Routine nicht nötig, bei sehr hohen Werten nüchtern wiederholen |
+
+      | [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b), [Lipoprotein(a)](/guides/blutwerte/lipoprotein-a), [HbA1c](/guides/blutwerte/hba1c) | irrelevant |
+  - id: tageszeit
+    title: Tageszeit und Rhythmik
+    body: >-
+      Viele Hormone folgen einem zirkadianen Rhythmus. Testosteron liegt bei Männern zwischen 30 und 40 Jahren um 16
+      Uhr 20 bis 25 Prozent unter dem Wert um 8 Uhr, ein Teil der Männer mit normalen Vormittagswerten fällt am
+      Nachmittag unter die hypogonadale Grenze (**Brambilla 2009**). [TSH](/guides/blutwerte/tsh) hat sein Maximum
+      in den frühen Morgenstunden, Cortisol ebenfalls am Morgen.
+
+
+      Die Konsequenz ist einfach: Für Hormone morgens messen, für Verläufe immer zur selben Uhrzeit. Ein Wert um 15
+      Uhr ist nicht falsch, aber mit einem Referenzbereich, der an Morgenproben erhoben wurde, nicht vergleichbar.
+  - id: training
+    title: Training und Belastung
+    body: >-
+      Krafttraining verändert Werte, die üblicherweise als Organbefunde gelesen werden. Nach einer einstündigen
+      Einheit Gewichtheben bei Männern, die das nicht gewohnt waren, stiegen GOT, GPT, LDH, Creatinkinase und
+      Myoglobin signifikant an und blieben mindestens sieben Tage erhöht, während GGT, alkalische Phosphatase und
+      Bilirubin normal blieben (**Pettersson 2008**). Dieses Muster, Transaminasen hoch bei normaler GGT und sehr
+      hoher [Creatinkinase](/guides/blutwerte/creatinkinase), ist die Signatur von Muskel und nicht von Leber.
+
+
+      Daneben verschiebt Belastung Entzündungsmarker, Ferritin über Interleukin-6, Kreatinin über Muskelmasse und
+      Hydratation sowie den Hämatokrit über Plasmavolumenverschiebungen. Für eine Statusbestimmung sind deshalb
+      mehrere Tage ohne ungewohnt harte Belastung sinnvoll, für Leberwerte nach den Daten von Pettersson eher eine
+      Woche. Die Markerseiten nennen unter *Trainingspause* die jeweils belegten Zeiträume.
+  - id: haltung-stauung
+    title: Körperhaltung, Plasmavolumen und Stauzeit
+    body: >-
+      Beim Aufstehen wandert Plasmawasser aus den Gefäßen ins Gewebe, Zellen und große Moleküle bleiben zurück und
+      werden konzentriert. In einer Untersuchung mit 19 Freiwilligen änderte sich das Plasmavolumen von liegend auf
+      sitzend um -3,4 Prozent, von liegend auf stehend um -14,1 Prozent. Hämoglobin, Hämatokrit, Albumin,
+      Gesamteiweiß, Kalzium, Cholesterin, HDL, Triglyceride, Glukose und mehrere Enzyme stiegen dabei über die
+      zulässige Messabweichung (**Lippi 2015**). Wer einmal im Liegen und einmal nach langem Stehen abgenommen wird,
+      vergleicht unterschiedliche Konzentrationen desselben Bluts.
+
+
+      Der **Stauschlauch** wirkt ähnlich, nur lokal. Unter standardisierter Stauung mit 60 mmHg stiegen nach drei
+      Minuten Albumin um 8,6 Prozent und Kalzium um 3,6 Prozent, Kalium fiel um 4,8 Prozent (**Lippi 2005**). In
+      einer zweiten Studie zeigten sich nach 30 Sekunden Stauung noch keine signifikanten Änderungen, ab 60 Sekunden
+      stiegen Gesamteiweiß, Albumin, Kalium und Kalzium klinisch relevant (**Lima-Oliveira 2011**). Faustpumpen
+      während der Stauung ist zusätzlich ungünstig, weil Muskelarbeit Kalium freisetzt. Die EFLM-Empfehlung
+      standardisiert deshalb Ruhezeit, Haltung und Stauung (**Simundic 2018**).
+  - id: probenlagerung
+    title: Probenlagerung und Transport
+    body: >-
+      Solange Zellen und Überstand nicht getrennt sind, ist die Probe ein lebendes System. In einer
+      Stabilitätsstudie mit 65 Analyten waren Glukose, Kalium und GOT nach acht Stunden ungetrenntem Vollblut bei
+      Raumtemperatur instabil, die meisten anderen Analyte blieben innerhalb der biologisch begründeten Toleranz
+      (**Zhou 2024**). Details zu Röhrchen, Zusätzen und Zentrifugation stehen im Kapitel
+      [Probenmatrix](/guides/blutwerte/probenmatrix).
+  - id: biotin-supplemente
+    title: Biotin und andere Supplemente
+    body: >-
+      **Biotin** ist die wichtigste supplementbedingte Störgröße, weil viele Immunoassays die Bindung zwischen
+      Streptavidin und Biotin zur Signalerzeugung nutzen. Freies Biotin aus hochdosierten Präparaten konkurriert um
+      diese Bindung: Sandwich-Assays werden falsch niedrig, kompetitive Assays falsch hoch. Nach 10 mg täglich über
+      sieben Tage waren 9 von 23 biotinylierten Assays betroffen (**Li 2017**). Weil TSH meist im Sandwich-Format
+      und fT4 kompetitiv gemessen wird, kann ein scheinbar hyperthyreotes Profil mit niedrigem TSH und hohem fT4
+      entstehen. Daneben stören **heterophile Antikörper** und Anti-Analyt-Antikörper Hormon-Immunoassays in beide
+      Richtungen (**Ghazal 2022**).
+
+
+      **Kreatin** erhöht bei einem Teil der Anwender das Serumkreatinin, weil Kreatin spontan zu Kreatinin zerfällt,
+      ohne dass die Nierenfunktion sinkt (**Longobardi 2023**). In einer randomisierten Studie mit
+      kraftsporttreibenden Personen blieb die mit 51Cr-EDTA gemessene GFR nach zwölf Wochen Kreatin unverändert
+      (**Lugaresi 2013**). Eine kreatininbasierte [eGFR](/guides/blutwerte/egfr) unterschätzt in dieser Situation die
+      Filtration, [Cystatin C](/guides/blutwerte/cystatin-c) ist unabhängig davon.
+
+
+      Eisen, Vitamin D, B12 und Folat verschieben selbstverständlich ihre eigenen Marker. Für eine Statusbestimmung
+      ist entscheidend, ob die letzte Einnahme den Spiegel nur kurzfristig anhebt. Die Markerseiten nennen das jeweils
+      unter *Störfaktoren*.
+  - id: checkliste
+    title: Kurzfassung
+    body: >-
+      - Morgens, für Glukose, Insulin und Testosteron nüchtern, für Lipide nicht zwingend
+
+      - Zwei bis drei Tage ohne ungewohnt harte Einheiten, vor Leberwerten und Creatinkinase eher eine Woche
+
+      - Vorher ruhig sitzen, Stauschlauch kurz, keine Faustpumpe
+
+      - Biotin in hoher Dosis vor Hormonmessungen absetzen, die nötige Pause hängt von der Dosis ab
+
+      - Für Verläufe Uhrzeit, Haltung, Labor und Matrix konstant halten
+
+
+      Die interaktive [Checkliste](/guides/blutwerte/checkliste) fasst die Punkte für den Entnahmetag zusammen.
+markers:
+  - nuechtern-glukose
+  - nuechtern-insulin
+  - homa-index
+  - triglyceride
+  - ldl-cholesterin
+  - apolipoprotein-b
+  - lipoprotein-a
+  - testosteron
+  - tsh
+  - ft4
+  - got
+  - gpt
+  - creatinkinase
+  - ldh
+  - albumin
+  - kalzium
+  - kalium
+  - kreatinin
+  - egfr
+  - cystatin-c
+  - haematokrit
+  - ferritin
+figures:
+  - zirkadian
+evidence: B
+sources:
+  - simundic-2014
+  - nordestgaard-2016
+  - caronia-2013
+  - brambilla-2009
+  - pettersson-2008
+  - lippi-2015
+  - lippi-2005
+  - lima-oliveira-2011
+  - simundic-2018
+  - zhou-2024
+  - li-2017
+  - ghazal-2022
+  - longobardi-2023
+  - lugaresi-2013
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.nuechternheit
+    note: Konkrete EFLM-Definition der Nüchternheit (Dauer in Stunden, erlaubte Getränke) aus dem Volltext von Simundic 2014 oder der EFLM-COLABIOCLI-Empfehlung belegen und ergänzen
+  - field: sections.tageszeit
+    note: Morgendliches Maximum von Cortisol mit einer Primärquelle belegen, bisher ohne Zitat
+  - field: sections.haltung-stauung
+    note: Kaliumfreisetzung durch Faustpumpen während der Stauung mit einer Primärquelle belegen
+  - field: sections.biotin-supplemente
+    note: Typisches Pseudo-Hyperthyreose-Muster unter Biotin und die nötige Karenzzeit je nach Dosis mit Primärquellen belegen, Li 2017 liefert die Assaybetroffenheit, nicht die Karenzzeit
+  - field: sections.training
+    note: Dauer der Pause vor Entzündungs- und Eisenmarkern nach harter Belastung ist nicht standardisiert, Empfehlung von zwei bis drei Tagen mit einer Primärquelle belegen

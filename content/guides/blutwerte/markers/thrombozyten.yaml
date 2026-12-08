@@ -1,0 +1,266 @@
+slug: thrombozyten
+name: Thrombozyten
+abbreviations:
+  - PLT
+  - Thrombo
+  - Thrombos
+  - TZ
+synonyms:
+  - Blutplättchen
+  - Plättchen
+  - Thrombozytenzahl
+  - platelet count
+englishName: Platelet count
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden. Bei Verdacht auf Pseudothrombozytopenie Zitratblut oder eine bei 37 Grad Celsius gehaltene Probe
+conversion: cellsGiga
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 152
+    high: 383
+    unit: 10^9/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich, die Medianwerte lagen bei Frauen jedoch höher
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    high: 100
+    unit: 10^9/l
+    type: klinische-schwelle
+    label: Wertebereich, in dem eine EDTA-abhängige Pseudothrombozytopenie typischerweise auffällt und vor jeder weiteren Abklärung ausgeschlossen werden muss
+    evidence: B
+    sourceIds:
+      - lippi-2012
+summary: >-
+  Die Thrombozytenzahl ist die am häufigsten durch Präanalytik verfälschte Größe des Blutbilds.
+  Eine isolierte Thrombozytopenie unter 100 x 10^9/l ist zuerst ein Verdacht auf
+  EDTA-abhängige Verklumpung, nicht auf eine Erkrankung. Erhöhte Werte sind in der Mehrzahl
+  reaktiv, meist bei Entzündung, Eisenmangel oder nach Operationen.
+metaDescription: Thrombozytenzahl im Blutbild, Referenzbereich, EDTA-abhängige Pseudothrombozytopenie, reaktive und klonale Thrombozytose.
+physiology: >-
+  Thrombozyten sind kernlose Abschnürungen megakaryozytärer Zytoplasmafortsätze. Ihre Produktion
+  wird über Thrombopoetin gesteuert, das überwiegend in der Leber gebildet wird und dessen freie
+  Konzentration umgekehrt zur Thrombozytenmasse steht, weil zirkulierende Plättchen den Faktor
+  binden und abräumen. Dieser Rückkopplungsmechanismus erklärt, weshalb eine Lebererkrankung über
+  zwei Wege zur Thrombozytopenie führt, nämlich über verminderte Thrombopoetinbildung und über
+  Sequestration in der vergrößerten Milz.
+
+  Ein erheblicher Teil des Pools liegt nicht im zirkulierenden Blut, sondern in der Milz. Daraus
+  folgt, dass Splenomegalie und Katecholaminwirkung die gemessene Konzentration verschieben, ohne
+  dass sich Produktion oder Abbau geändert haben.
+
+  Funktionell steht am Anfang jeder Hämostase die Adhäsion über den
+  Glykoprotein-Ib-von-Willebrand-Faktor-Weg und die Aggregation über das
+  Glykoprotein-IIb-IIIa-Integrin. Genau dieses Integrin ist auch das Ziel der Antikörper, die die
+  EDTA-abhängige Pseudothrombozytopenie verursachen.
+mechanism: >-
+  **Pseudothrombozytopenie zuerst ausschließen.** Bei etwa 0,1 Prozent der Bevölkerung liegen
+  EDTA-abhängige Antikörper gegen Glykoprotein IIb-IIIa vor, die zwischen 0 und 4 Grad Celsius
+  optimal reagieren, in vitro zur Plättchenagglutination führen und so eine falsch niedrige Zahl
+  erzeugen. Fünf Kriterien machen den Verdacht wahrscheinlich: eine Thrombozytenzahl typischerweise
+  unter 100 x 10^9/l, das Auftreten in EDTA-Blut bei Raumtemperatur und deutlich weniger in anderen
+  Antikoagulanzien oder bei 37 Grad Celsius, ein zeitabhängiger Abfall in der EDTA-Probe,
+  nachweisbare Aggregate in der Messung oder im Ausstrich und das Fehlen klinischer Blutungszeichen
+  (**Lippi 2012**). Praktisch heißt das: Vor jeder Abklärung einer isolierten Thrombozytopenie
+  gehört ein Blick in den Ausstrich und gegebenenfalls eine Neuabnahme in Zitrat.
+
+  **Reaktive gegen klonale Thrombozytose.** Erhöhte Werte entstehen überwiegend sekundär, also bei
+  Entzündung, Eisenmangel, nach Operationen oder bei Tumorerkrankungen, und können der erste
+  Hinweis auf einen soliden Tumor sein. Die Abklärung einer vermuteten primären Thrombozytose
+  umfasst heute den Nachweis der krankheitstypischen Treibermutationen (**Appleby 2017**).
+  Entscheidend für die Interpretation im Alltag ist die Reihenfolge: Erst Entzündungsmarker,
+  Eisenstatus und Anamnese, dann die hämatologische Frage.
+
+  **Volumen und Zahl.** Die Thrombozytenzahl verschiebt sich mit dem Plasmavolumen wie jede
+  Konzentration. Vom Liegen zum Stehen stiegen in einer kontrollierten Serie Thrombozytenzahl und
+  mittleres Plättchenvolumen klinisch relevant an (**Lima-Oliveira 2017**).
+
+  **Rauchen** erhöht die Thrombozytenzahl dosisabhängig um 1 bis 5 Prozent, deutlich schwächer als
+  die Leukozyten (**Van Tiel 2002**).
+
+  **Messzeitpunkt.** In EDTA ist die Thrombozytenzahl über vier Stunden stabil, in Zitrat ändert
+  sie sich signifikant (**Lancé 2010**). Für die Zahl ist EDTA damit das bessere Material, für das
+  Volumen gilt das Gegenteil, siehe [MPV](/guides/blutwerte/mpv).
+halfLife: >-
+  Die Lebensdauer zirkulierender Thrombozyten wird mit etwa 8 bis 10 Tagen angegeben, was hier
+  nicht mit einer Primärquelle belegt ist. Praktisch folgt daraus, dass eine
+  thrombozytenaggregationshemmende Wirkung über die Zelllebensdauer anhält und dass eine
+  Erholung nach Produktionsstörung etwa eine Woche braucht. Reaktive Thrombozytosen nach Operation
+  oder Infekt erreichen ihr Maximum typischerweise nach ein bis zwei Wochen und bilden sich
+  anschließend zurück.
+highCauses:
+  - text: Entzündung und Infektion
+    mechanism: Interleukin-6 steigert die Thrombopoetinbildung in der Leber und damit die Megakaryopoese, Thrombozyten verhalten sich als Akute-Phase-Parameter
+    frequency: häufig
+  - text: Eisenmangel
+    mechanism: Mechanismus nicht abschließend geklärt, die Assoziation ist in der Abklärungsliteratur etabliert und bildet sich unter Eisentherapie zurück
+    frequency: häufig
+  - text: Zustand nach Operation, Trauma oder Blutverlust
+    mechanism: Reaktive Megakaryopoese mit Maximum nach ein bis zwei Wochen
+    frequency: häufig
+  - text: Zustand nach Splenektomie oder funktionelle Asplenie
+    mechanism: Wegfall des Milzpools und der Sequestration
+    frequency: gelegentlich
+  - text: Solide Tumoren
+    mechanism: Tumorassoziierte Zytokinfreisetzung, eine Thrombozytose kann das erste Zeichen sein
+    frequency: gelegentlich
+  - text: Essenzielle Thrombozythämie und andere myeloproliferative Neoplasien
+    mechanism: Klonale Megakaryopoese mit Treibermutationen in JAK2, CALR oder MPL
+    frequency: selten
+  - text: Körperliche Belastung und Entnahme im Stehen
+    mechanism: Mobilisierung aus dem Milzpool und Plasmavolumenverschiebung
+    frequency: häufig
+  - text: Rauchen
+    mechanism: Dosisabhängige Erhöhung um 1 bis 5 Prozent
+    frequency: häufig
+lowCauses:
+  - text: EDTA-abhängige Pseudothrombozytopenie
+    mechanism: Antikörper gegen Glykoprotein IIb-IIIa agglutinieren Plättchen in vitro, Häufigkeit etwa 0,1 Prozent, kein Krankheitswert
+    frequency: gelegentlich
+  - text: Thrombozytenaggregate durch Entnahmeprobleme
+    mechanism: Verzögerte Durchmischung, zu langsamer Fluss oder teilgeronnene Probe, besonders häufig bei Kapillarblut
+    frequency: häufig
+  - text: Immunthrombozytopenie
+    mechanism: Antikörpervermittelter Abbau, meist isolierte Thrombozytopenie bei sonst normalem Blutbild
+    frequency: gelegentlich
+  - text: Lebererkrankung mit Splenomegalie
+    mechanism: Verminderte Thrombopoetinbildung plus Sequestration in der Milz
+    frequency: häufig
+  - text: Alkoholkonsum
+    mechanism: Direkte Hemmung der Megakaryopoese, reversibel innerhalb von Tagen bis Wochen
+    frequency: häufig
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Ineffektive Hämatopoese aller drei Zellreihen
+    frequency: gelegentlich
+  - text: Medikamente
+    mechanism: Heparin, einige Antibiotika, Thyreostatika und Zytostatika können immunologisch oder toxisch wirken
+    frequency: gelegentlich
+  - text: Knochenmarkserkrankungen
+    mechanism: Verdrängung oder Reifungsstörung, in der Regel mit Veränderungen der anderen Zellreihen
+    frequency: selten
+  - text: Verbrauchskoagulopathie und thrombotische Mikroangiopathien
+    mechanism: Verbrauch in der Mikrozirkulation, begleitet von Hämolysezeichen
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine wesentliche Tagesrhythmik. Entscheidend sind Entnahmetechnik, Körperlage und die Zeit bis zur Messung
+  trainingPause: Belastung mobilisiert Thrombozyten aus dem Milzpool, der Effekt bildet sich innerhalb von Stunden zurück. Für eine Statusbestimmung genügt ein Tag ohne erschöpfende Belastung
+  interferences:
+    - EDTA-abhängige Antikörper erzeugen eine falsch niedrige Zahl, Zitratblut oder Messung bei 37 Grad Celsius korrigiert das
+    - Thrombozytenaggregate durch schwierige Entnahme senken die Zahl, der Ausstrich zeigt sie
+    - Riesenthrombozyten werden von Impedanzzählern teilweise nicht erfasst
+    - Zellfragmente bei Leukämien oder starker Hämolyse können als Thrombozyten gezählt werden
+    - In Zitrat gemessene Werte sind nicht mit EDTA-Werten vergleichbar, weil die Probe zusätzlich verdünnt ist
+confounders:
+  - Entnahmetechnik und Zeit bis zur Messung
+  - Antikoagulans des Röhrchens
+  - Körperlage
+  - Entzündliche Begleiterkrankungen
+  - Eisenstatus
+  - Alkoholkonsum
+  - Rauchen
+  - Zustand nach Splenektomie
+pedTrtContext: >-
+  Für Androgene ist eine klinisch relevante Wirkung auf die Thrombozyten nicht belegt. Die
+  Übersichtsarbeit von Warren und Grossmann formuliert ausdrücklich, dass die Frage, ob Androgene
+  klinisch bedeutsame Effekte auf weiße Blutzellen und Thrombozyten haben, weitere Untersuchung
+  benötigt, während der erythropoetische Effekt gesichert ist (**Warren 2022**).
+
+  Relevant bleibt die Zusammenschau mit dem [Hämatokrit](/guides/blutwerte/haematokrit): Eine
+  gleichzeitige Erhöhung von Hämatokrit und Thrombozyten ohne erkennbare reaktive Ursache ist die
+  Konstellation, bei der eine myeloproliferative Neoplasie geprüft werden muss, bevor sie dem
+  Androgen zugeschrieben wird. Bei oralen 17-alpha-alkylierten Substanzen kommt der Leberweg
+  hinzu, denn eine Leberschädigung senkt die Thrombopoetinbildung.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Thrombozyten aggregieren in Kapillarproben besonders leicht, weil Gewebsthromboplastin aus der
+    Stichstelle eingeschwemmt wird, die Füllzeit lang ist und oft gequetscht wird. In der
+    Untersuchung aufeinanderfolgender Tropfen eines Fingerstichs war der Variationskoeffizient für
+    Thrombozyten bis zu 4-fach höher als in venösen Kontrollen (**Bond 2015**). Dazu kommt, dass
+    eine durch Aggregate verfälschte Zahl nicht als unplausibel auffällt, sondern als
+    Thrombozytopenie imponiert. Für die Thrombozytenzahl ist eine venöse EDTA-Probe mit
+    Ausstrichkontrolle deshalb die belastbare Grundlage.
+clusterWith:
+  - mpv
+  - leukozyten
+  - neutrophile
+  - haemoglobin
+  - haematokrit
+  - ferritin
+  - crp
+  - hs-crp
+  - gpt
+  - ggt
+  - ldh
+figures:
+  - akute-phase
+tags:
+  - trt-ped
+pitfalls:
+  - Eine isolierte Thrombozytopenie ist zuerst ein Präanalytikverdacht, erst der Ausstrich oder eine Zitratprobe entscheidet
+  - Kapillarproben erzeugen durch Aggregation falsch niedrige Werte, die wie eine Erkrankung aussehen
+  - Die meisten erhöhten Werte sind reaktiv, Entzündungsmarker und Eisenstatus kommen vor der hämatologischen Abklärung
+  - Eisenmangel erhöht die Thrombozytenzahl, eine Thrombozytose ohne Eisenstatus bleibt unverstanden
+  - In Zitrat gemessene Werte sind nicht mit EDTA-Werten vergleichbar
+  - Riesenthrombozyten werden von Impedanzzählern unterschätzt
+  - Eine gleichzeitige Erhöhung von Hämatokrit und Thrombozyten gehört abgeklärt und nicht einem Androgen zugeschrieben
+evidenceSummary: >-
+  **Grad A** für die EDTA-abhängige Pseudothrombozytopenie als erste Differentialdiagnose einer
+  isolierten Thrombozytopenie. Mechanismus, Häufigkeit von rund 0,1 Prozent, Temperaturabhängigkeit
+  und Gegenmaßnahmen sind in der Laboratoriumsmedizin etabliert und in einer Übersicht mit
+  konkreten Kriterien zusammengefasst.
+
+  **Grad B** für das Referenzintervall. Es stammt aus einer CLSI-konformen Multicenterstudie, in
+  der die Thrombozytenzahl keine Geschlechtstrennung erforderte, die Mediane bei Frauen aber höher
+  lagen und ein Zentrum deutlich abweichende Werte hatte. In einer unabhängigen Multicenterstudie
+  an fast 4700 gesunden Han-Chinesen musste für ein Zentrum ein eigener Thrombozytenbereich
+  definiert werden. Regionale und methodische Unterschiede sind damit belegt.
+
+  **Grad B** für die Einteilung in reaktive und klonale Thrombozytose und für die Rolle der
+  Treibermutationen, Grundlage ist eine klinische Übersichtsarbeit.
+
+  **Grad B** für die Lageabhängigkeit, belegt in einer kontrollierten Serie an 19 Probanden, und
+  für den Raucheffekt aus einer großen Querschnittskohorte.
+
+  **Grad C** für den Zusammenhang zwischen Eisenmangel und Thrombozytose, dessen Mechanismus
+  ungeklärt ist, und für alle Aussagen zu Androgenwirkungen auf die Thrombozyten, die nach
+  aktueller Übersicht offen sind.
+evidence: B
+faq:
+  - question: Meine Thrombozyten sind zu niedrig, was nun?
+    answer: Zuerst prüfen, ob es ein Messartefakt ist. EDTA-abhängige Verklumpung betrifft etwa 0,1 Prozent der Menschen und erzeugt Werte meist unter 100 x 10^9/l ohne jede Blutungsneigung. Ein Blick in den Ausstrich oder eine Neuabnahme in Zitrat klärt das.
+  - question: Was bedeutet eine erhöhte Thrombozytenzahl?
+    answer: In der Mehrzahl eine Reaktion auf Entzündung, Eisenmangel, eine Operation oder einen Infekt. Bleibt der Wert ohne solche Erklärung über Wochen erhöht, gehört die Abklärung auf eine myeloproliferative Neoplasie dazu.
+  - question: Warum weichen Werte aus dem Fingerstich ab?
+    answer: Weil Thrombozyten in Kapillarproben leicht verklumpen. Die Aggregate werden nicht gezählt, und das Ergebnis sieht wie eine Thrombozytopenie aus.
+  - question: Beeinflusst Testosteron die Thrombozyten?
+    answer: Nach aktueller Übersichtslage ist das offen. Gesichert ist nur der Effekt auf die Erythropoese, für weiße Blutzellen und Thrombozyten fehlen belastbare Daten.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - lippi-2012
+  - appleby-2017
+  - lance-2010
+  - lima-oliveira-2017
+  - vantiel-2002
+  - warren-2022
+  - bond-2015
+  - sadeghi-2020
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Thrombozytenlebensdauer von 8 bis 10 Tagen ergänzen
+  - field: physiology
+    note: Anteil des Milzpools am Gesamtthrombozytenpool und die Thrombopoetin-Rückkopplung über Plättchenbindung mit Primärquellen belegen
+  - field: highCauses
+    note: Mechanismus der Thrombozytose bei Eisenmangel mit einer Primärquelle belegen oder ausdrücklich als ungeklärt kennzeichnen
+  - field: highCauses
+    note: Zeitverlauf der reaktiven Thrombozytose nach Operation mit einer Primärquelle belegen
+  - field: capillary
+    note: Quantitative Vergleichsstudie für Thrombozytenzahlen aus Kapillar- und Tasso-Proben gegen venöses EDTA-Vollblut suchen

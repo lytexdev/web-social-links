@@ -1,0 +1,247 @@
+slug: nt-probnp
+name: NT-proBNP
+abbreviations:
+  - NT-proBNP
+  - NTproBNP
+  - NT-pro-BNP
+synonyms:
+  - N-terminales pro-B-Typ natriuretisches Peptid
+  - Herzinsuffizienzmarker
+  - natriuretisches Peptid
+  - Herzwert
+  - N-terminal pro-B-type natriuretic peptide
+englishName: N-terminal pro-B-type natriuretic peptide
+category: herz
+matrix: Serum
+tube: Serum oder EDTA-Plasma je nach Assay
+conversion: ntProBnp
+ranges:
+  - sex: all
+    high: 125
+    unit: pg/ml
+    condition: nicht akute Beschwerden, Verdacht auf chronische Herzinsuffizienz
+    type: klinische-schwelle
+    label: Unterhalb dieser Grenze ist eine Herzinsuffizienz unwahrscheinlich (ESC)
+    evidence: A
+    sourceIds:
+      - mcdonagh-2021
+  - sex: all
+    high: 300
+    unit: pg/ml
+    condition: akute Atemnot in der Notaufnahme
+    type: klinische-schwelle
+    label: Altersunabhängiger Ausschlusswert für akute Herzinsuffizienz, negativer prädiktiver Wert 98 Prozent
+    evidence: A
+    sourceIds:
+      - januzzi-2006
+  - sex: all
+    ageMax: 49
+    low: 450
+    unit: pg/ml
+    condition: akute Atemnot
+    type: klinische-schwelle
+    label: Einschlusswert für akute Herzinsuffizienz unter 50 Jahren
+    evidence: A
+    sourceIds:
+      - januzzi-2006
+  - sex: all
+    ageMin: 50
+    ageMax: 75
+    low: 900
+    unit: pg/ml
+    condition: akute Atemnot
+    type: klinische-schwelle
+    label: Einschlusswert für akute Herzinsuffizienz zwischen 50 und 75 Jahren
+    evidence: A
+    sourceIds:
+      - januzzi-2006
+  - sex: all
+    ageMin: 76
+    low: 1800
+    unit: pg/ml
+    condition: akute Atemnot
+    type: klinische-schwelle
+    label: Einschlusswert für akute Herzinsuffizienz über 75 Jahren
+    evidence: A
+    sourceIds:
+      - januzzi-2006
+  - sex: all
+    low: 1200
+    unit: pg/ml
+    condition: akute Atemnot bei eGFR unter 60 ml/min/1,73 m²
+    type: klinische-schwelle
+    label: Angepasster Einschlusswert bei eingeschränkter Nierenfunktion aus der PRIDE-Studie
+    evidence: B
+    sourceIds:
+      - anwaruddin-2006
+summary: >-
+  NT-proBNP ist das inaktive Spaltstück, das bei der Bildung des Hormons BNP in den Herzkammern frei wird. Es
+  steigt, wenn die Wand des Herzens unter Druck oder Volumen gedehnt wird, und ist der Standardmarker, um eine
+  Herzinsuffizienz auszuschließen. Der Wert hängt stark von Alter, Nierenfunktion, Körpergewicht und
+  Sexualhormonen ab: Adipositas und Androgene senken ihn, Alter und eingeschränkte Niere heben ihn.
+metaDescription: NT-proBNP als Marker der Herzwandspannung, Ausschluss unter 125 bzw. 300 pg/ml, Altersschwellen und Einfluss von Niere, Gewicht und Androgenen.
+physiology: >-
+  Kardiomyozyten bilden bei Dehnung proBNP, das bei der Sekretion in das aktive Hormon BNP (32 Aminosäuren) und
+  das inaktive N-terminale Fragment NT-proBNP (76 Aminosäuren) gespalten wird. BNP wirkt über den Rezeptor NPR-A
+  natriuretisch, gefäßerweiternd und hemmt Renin-Angiotensin-Aldosteron-System und Sympathikus. NT-proBNP hat
+  keine Funktion, ist aber stabiler und länger im Blut nachweisbar.
+
+  Der wichtigste Auslöser ist nach der HFA-Empfehlung von Mueller die enddiastolische Wandspannung, also
+  Füllungsdruck und Volumen der Kammern. NT-proBNP ist damit ein quantitativer Marker der hämodynamischen
+  Belastung des Herzens, nicht einer bestimmten Erkrankung. Es sagt nichts über die Ursache und muss bei
+  erhöhtem Wert mit Bildgebung abgeklärt werden.
+
+  **NT-proBNP und BNP** werden mit unterschiedlichen Schwellen gemessen. Unter Sacubitril/Valsartan steigt BNP,
+  weil es Substrat von Neprilysin ist. In PARADIGM-HF verdoppelte sich BNP bei 18 Prozent der Patienten in den
+  ersten acht bis zehn Wochen, NT-proBNP stieg dagegen kaum. Unter dieser Therapie ist NT-proBNP der eindeutigere
+  Marker.
+mechanism: >-
+  **Ausschluss.** Die Stärke des Markers ist der negative prädiktive Wert. Nach der ESC-Leitlinie 2021 macht
+  NT-proBNP unter 125 pg/ml eine chronische Herzinsuffizienz unwahrscheinlich. In der Notaufnahme schloss ein
+  altersunabhängiger Wert unter 300 pg/ml in der gepoolten Analyse von Januzzi mit 1256 Patienten eine akute
+  Herzinsuffizienz mit 98 Prozent negativem prädiktivem Wert aus. Für den Einschluss bewährten sich
+  altersabhängige Grenzen von 450, 900 und 1800 pg/ml für unter 50, 50 bis 75 und über 75 Jahre mit 90 Prozent
+  Sensitivität und 84 Prozent Spezifität.
+
+  **Niere.** In der PRIDE-Studie von Anwaruddin verhielten sich NT-proBNP und GFR invers und unabhängig. Bei einer
+  GFR unter 60 ml/min/1,73 m² erreichte ein Grenzwert von 1200 pg/ml 89 Prozent Sensitivität und 72 Prozent
+  Spezifität, und NT-proBNP blieb der stärkste Prädiktor der 60-Tage-Mortalität. Ein Teil der Erhöhung bei
+  Niereninsuffizienz spiegelt begleitende Herzveränderungen und ist nicht nur Akkumulation.
+
+  **Körperzusammensetzung und Sexualhormone.** Adipöse Menschen haben niedrigere Spiegel, die HFA empfiehlt um etwa
+  50 Prozent niedrigere Grenzen. In der Dallas Heart Study mit 2707 Personen hing niedriges NT-proBNP aber mit der
+  fettfreien Masse zusammen und nicht mit der Fettmasse. Lam fand in der Framingham Third-Generation Cohort mit
+  4056 Personen niedrigere Werte bei Männern als bei Frauen und einen Abfall über steigende Quartile des freien
+  Testosterons bei beiden Geschlechtern, nach Adjustierung für freies Testosteron schwand der Geschlechtsunterschied
+  weitgehend. Experimentelle Daten deuten darauf hin, dass Androgene die Sekretion natriuretischer Peptide
+  dämpfen. Für Anwender exogener Androgene mit viel Muskelmasse heißt das: Ein niedriger Wert ist ein beobachteter
+  Laboreffekt dieser Konstellation und kein Beleg für ein unbelastetes Herz. Daten zu NT-proBNP unter
+  supraphysiologischen Androgendosen liegen mir nicht vor.
+
+  **Belastung.** Nach dem Boston-Marathon stieg NT-proBNP bei Neilan von im Median 63 auf 131 pg/ml, bei weniger
+  Trainierten stärker als bei gut Trainierten (182 gegenüber 106 pg/ml), parallel zu vorübergehender rechtsventrikulärer
+  Dysfunktion.
+highCauses:
+  - text: Herzinsuffizienz jeder Form
+    mechanism: Erhöhte Wandspannung und Füllungsdrücke steigern die Transkription des NPPB-Gens in den Kardiomyozyten
+    frequency: häufig
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: NT-proBNP und GFR verhalten sich in der PRIDE-Studie invers und unabhängig, Teil des Effekts sind begleitende Herzveränderungen
+    frequency: häufig
+  - text: Vorhofflimmern, Klappenerkrankung, Lungenembolie, Myokardinfarkt
+    mechanism: Druck- oder Volumenbelastung von Vorhof oder Ventrikel
+    frequency: gelegentlich
+  - text: Höheres Alter und weibliches Geschlecht
+    mechanism: Altersabhängig steigende Werte, Frauen liegen in allen Hormongruppen höher als Männer
+    frequency: häufig
+  - text: Hormonelle Kontrazeption und Hormonersatz
+    mechanism: Frauen mit hormoneller Kontrazeption hatten bei Lam höhere Werte als Frauen ohne Hormontherapie
+    frequency: gelegentlich
+  - text: Marathon und lange Ausdauerbelastung
+    mechanism: Vorübergehende Volumen- und Druckbelastung, bei Neilan Anstieg von 63 auf 131 pg/ml nach dem Lauf
+    frequency: gelegentlich
+  - text: Sepsis und Schock
+    mechanism: Prognostisch relevant, ohne dass sich daraus die Ursache des Schocks ablesen lässt
+    frequency: selten
+lowCauses:
+  - text: Adipositas
+    mechanism: Höherer BMI geht mit niedrigerem NT-proBNP einher, die HFA-Empfehlung senkt die Schwellen um etwa 50 Prozent
+    frequency: häufig
+  - text: Hohe fettfreie Masse
+    mechanism: In der Dallas Heart Study hing niedriges NT-proBNP mit der Magermasse zusammen, nicht mit der Fettmasse
+    frequency: gelegentlich
+  - text: Höheres freies Testosteron
+    mechanism: NT-proBNP fiel bei Lam über die Quartile des freien Testosterons bei Männern und Frauen
+    frequency: gelegentlich
+  - text: Wirksame Herzinsuffizienztherapie
+    mechanism: Entlastung des Ventrikels senkt die Sekretion
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Eine relevante Tagesrhythmik ist für die Interpretation nicht beschrieben, Messungen in Ruhe und unter
+    vergleichbaren Bedingungen sind für Verläufe am aussagekräftigsten
+  trainingPause: >-
+    Nach einem Marathon war NT-proBNP bei Neilan etwa verdoppelt. Wie lange der Anstieg anhält, ist dort nicht
+    beschrieben. Für eine Basismessung sinnvoll ist eine Abnahme nach einigen Tagen ohne lange Ausdauerbelastung
+  interferences:
+    - Assays verschiedener Hersteller sind nicht vollständig austauschbar, Verlaufskontrollen im gleichen Labor
+    - BNP und NT-proBNP haben unterschiedliche Schwellen und dürfen nicht verwechselt werden
+    - Sacubitril/Valsartan hebt BNP, NT-proBNP aber kaum, weil nur BNP Substrat von Neprilysin ist
+confounders:
+  - Ausdauerbelastung in den Tagen vor der Messung
+  - Nierenfunktion
+  - Körpergewicht und Magermasse
+  - Alter und Geschlecht
+  - Exogene Androgene oder weibliche Hormone
+  - Vorhofflimmern
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Point-of-Care-Geräte für NT-proBNP existieren, eine hier zitierbare Validierung gegen venöse Labormessung aus
+    Kapillarblut oder postalisch versandtem Blut liegt mir nicht vor.
+clusterWith:
+  - kreatinin
+  - egfr
+  - cystatin-c
+  - hs-crp
+  - testosteron
+  - haemoglobin
+  - natrium
+figures: []
+tags:
+  - trt-ped
+  - longevity
+pitfalls:
+  - NT-proBNP und BNP haben unterschiedliche Schwellen, die Werte sind nicht austauschbar
+  - Bei Adipositas sind die Schwellen etwa halb so hoch anzusetzen, ein normaler Wert schließt dann weniger sicher aus
+  - Hohe Magermasse und Androgene senken NT-proBNP, ein niedriger Wert ist dann keine Entwarnung für das Herz
+  - Bei eingeschränkter Nierenfunktion liegt der Wert höher, ohne dass zwingend eine Herzinsuffizienz vorliegt
+  - Ein erhöhter Wert nennt keine Ursache, er verlangt Bildgebung
+  - Messungen in den Tagen nach einem Marathon oder langer Ausdauerbelastung sind nicht als Basiswert verwertbar
+evidenceSummary: >-
+  **Grad A** für den Ausschluss einer Herzinsuffizienz: ESC-Leitlinie 2021 und HFA-Empfehlung stützen sich auf
+  große diagnostische Studien. Die Schwellen 300 pg/ml akut und 450, 900, 1800 pg/ml nach Alter stammen aus der
+  internationalen gepoolten Analyse von Januzzi.
+
+  **Grad B** für die Anpassung bei Niereninsuffizienz (eine Studie mit 599 Patienten) und bei Adipositas (Kohorten,
+  von der HFA übernommen).
+
+  **Grad B** für die inverse Beziehung zu freiem Testosteron und Magermasse. Die Daten sind beobachtend und
+  stammen aus Bevölkerungskohorten mit physiologischen Hormonspiegeln. Ob und wie stark exogene Androgene
+  NT-proBNP senken, ist unbekannt.
+
+  **Grad C** für NT-proBNP als Screeningmarker bei Gesunden: Die HFA hält ein Screening bei Risikopersonen für
+  möglicherweise sinnvoll, eine Schwelle für Gesunde ohne Beschwerden ist nicht definiert.
+evidence: A
+faq:
+  - question: Ab welchem NT-proBNP-Wert ist eine Herzschwäche wahrscheinlich?
+    answer: Ohne akute Beschwerden macht ein Wert unter 125 pg/ml eine Herzinsuffizienz unwahrscheinlich. Bei akuter Atemnot gelten nach Alter 450, 900 und 1800 pg/ml als Einschlusswerte, unter 300 pg/ml als Ausschluss.
+  - question: Warum ist mein NT-proBNP niedrig, obwohl ich viel Muskelmasse habe?
+    answer: In der Dallas Heart Study ging mehr fettfreie Masse mit niedrigerem NT-proBNP einher, und höheres freies Testosteron war in Framingham mit niedrigeren Werten verbunden. Der Wert unterschätzt dann eher.
+  - question: Erhöht Sport NT-proBNP?
+    answer: Lange Ausdauerbelastung ja. Nach dem Boston-Marathon stieg der Median von 63 auf 131 pg/ml, bei weniger Trainierten stärker.
+  - question: Was ist der Unterschied zwischen BNP und NT-proBNP?
+    answer: BNP ist das aktive Hormon, NT-proBNP das inaktive Spaltstück aus demselben Vorläufer. Beide haben eigene Schwellen, und unter Sacubitril/Valsartan steigt nur BNP.
+sources:
+  - mcdonagh-2021
+  - mueller-2019
+  - januzzi-2006
+  - anwaruddin-2006
+  - das-2005
+  - lam-2011
+  - neilan-2006
+  - myhre-2019
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Ausschlussschwelle 125 pg/ml für chronische Herzinsuffizienz stammt aus der ESC-Leitlinie 2021, deren Volltext nicht gelesen wurde. Gegen den Volltext und die HFA-Empfehlung von Mueller 2019 prüfen
+  - field: physiology
+    note: Länge von BNP und NT-proBNP (32 und 76 Aminosäuren), Rezeptor NPR-A und die längere Halbwertszeit von NT-proBNP mit Primärquelle belegen
+  - field: preanalytics.trainingPause
+    note: Dauer des NT-proBNP-Anstiegs nach Ausdauerbelastung mit einer Studie belegen, die mehrere Tage nachbeobachtet
+  - field: mechanism
+    note: Die experimentellen Daten zur Hemmung der Peptidsekretion durch Androgene sind nur über die Einleitung von Lam 2011 belegt, Primärstudie suchen
+  - field: conversion
+    note: Die molare Masse von NT-proBNP für die Umrechnung in pmol/l ist in blood-units.js noch unbelegt

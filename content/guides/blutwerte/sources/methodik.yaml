@@ -1,0 +1,241 @@
+- id: stenman-1999
+  type: Review
+  citation: Stenman UH, Leinonen J, Zhang WM, Finne P. Prostate-specific antigen. Semin Cancer Biol 1999;9(2):83-93
+  doi: 10.1006/scbi.1998.0086
+  pmid: '10202130'
+- id: tchetgen-1996
+  type: Kohorte
+  citation: Tchetgen MB, Song JT, Strawderman M, et al. Ejaculation increases the serum prostate-specific antigen concentration. Urology 1996;47(4):511-516
+  doi: 10.1016/S0090-4295(99)80486-5
+  pmid: '8638359'
+- id: heidenreich-1997
+  type: Kohorte
+  citation: Heidenreich A, Vorreuther R, Neubauer S, et al. The influence of ejaculation on serum levels of prostate specific antigen. J Urol 1997;157(1):209-211
+  pmid: '8976253'
+- id: tarhan-2016
+  type: Kohorte
+  citation: Tarhan F, Demir K, Orcun A, et al. Effect of ejaculation on serum prostate-specific antigen concentration. Int Braz J Urol 2016;42(3):472-478
+  doi: 10.1590/S1677-5538.IBJU.2015.0116
+  pmid: '27286109'
+- id: jiandani-2015
+  type: Meta-Analyse
+  citation: Jiandani D, Randhawa A, Brown RE, et al. The effect of bicycling on PSA levels. A systematic review and meta-analysis. Prostate Cancer Prostatic Dis 2015;18(3):208-212
+  doi: 10.1038/pcan.2015.16
+  pmid: '25939515'
+- id: cornford-2026
+  type: Leitlinie
+  citation: Cornford P, van den Bergh RCN, Briers E, et al. EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer, 2026 Update. Part I. Screening, Diagnosis, and Local Treatment with Curative Intent. Eur Urol 2026;90(3):254-269
+  doi: 10.1016/j.eururo.2026.04.013
+  pmid: '42457454'
+- id: thompson-2004
+  type: Kohorte
+  citation: Thompson IM, Pauler DK, Goodman PJ, et al. Prevalence of prostate cancer among men with a prostate-specific antigen level of 4.0 ng per milliliter or less. N Engl J Med 2004;350(22):2239-2246
+  doi: 10.1056/NEJMoa031918
+  pmid: '15163773'
+- id: oesterling-1993
+  type: Referenzdaten
+  citation: Oesterling JE, Jacobsen SJ, Chute CG, et al. Serum prostate-specific antigen in a community-based population of healthy men. Establishment of age-specific reference ranges. JAMA 1993;270(7):860-864
+  pmid: '7688054'
+- id: catalona-1998
+  type: Kohorte
+  citation: Catalona WJ, Partin AW, Slawin KM, et al. Use of the percentage of free prostate-specific antigen to enhance differentiation of prostate cancer from benign prostatic disease. A prospective multicenter clinical trial. JAMA 1998;279(19):1542-1547
+  doi: 10.1001/jama.279.19.1542
+  pmid: '9605898'
+- id: oesterling-1988
+  type: Kohorte
+  citation: Oesterling JE, Chan DW, Epstein JI, et al. Prostate specific antigen in the preoperative and postoperative evaluation of localized prostatic cancer treated with radical prostatectomy. J Urol 1988;139(4):766-772
+  doi: 10.1016/s0022-5347(17)42630-9
+  pmid: '2451037'
+- id: richardson-1996
+  type: Mechanistisch
+  citation: Richardson TD, Wojno KJ, Liang LW, et al. Half-life determination of serum free prostate-specific antigen following radical retropubic prostatectomy. Urology 1996;48(6A Suppl):40-44
+  doi: 10.1016/s0090-4295(96)00608-5
+  pmid: '8973698'
+- id: van-straalen-1994
+  type: Mechanistisch
+  citation: van Straalen JP, Bossens MM, de Reijke TM, et al. Biological half-life of prostate-specific antigen after radical prostatectomy. Eur J Clin Chem Clin Biochem 1994;32(2):53-55
+  doi: 10.1515/cclm.1994.32.2.53
+  pmid: '7516193'
+- id: kang-2015
+  type: Meta-Analyse
+  citation: Kang DY, Li HJ. The effect of testosterone replacement therapy on prostate-specific antigen (PSA) levels in men being treated for hypogonadism. A systematic review and meta-analysis. Medicine (Baltimore) 2015;94(3):e410
+  doi: 10.1097/MD.0000000000000410
+  pmid: '25621688'
+- id: bhasin-2024
+  type: Review
+  citation: Bhasin S, Thompson IM. Prostate Risk and Monitoring During Testosterone Replacement Therapy. J Clin Endocrinol Metab 2024;109(8):1975-1983
+  doi: 10.1210/clinem/dgae334
+  pmid: '38753865'
+- id: sindhwani-2005
+  type: Review
+  citation: Sindhwani P, Wilson CM. Prostatitis and serum prostate-specific antigen. Curr Urol Rep 2005;6(4):307-312
+  doi: 10.1007/s11934-005-0029-y
+  pmid: '15978235'
+- id: neal-1992
+  type: Mechanistisch
+  citation: Neal DE, Clejan S, Sarma D, Moon TD. Prostate specific antigen and prostatitis. I. Effect of prostatitis on serum PSA in the human and nonhuman primate. Prostate 1992;20(2):105-111
+  doi: 10.1002/pros.2990200205
+  pmid: '1372426'
+- id: hara-2004
+  type: Kohorte
+  citation: Hara N, Koike H, Ogino S, et al. Application of serum PSA to identify acute bacterial prostatitis in patients with fever of unknown origin or symptoms of acute pyelonephritis. Prostate 2004;60(4):282-288
+  doi: 10.1002/pros.20077
+  pmid: '15264238'
+- id: kobayashi-2008
+  type: Kohorte
+  citation: Kobayashi M, Nukui A, Morita T. Serum PSA and percent free PSA value changes after antibiotic treatment. A diagnostic method in prostate cancer suspects with asymptomatic prostatitis. Urol Int 2008;80(2):186-192
+  doi: 10.1159/000112612
+  pmid: '18362491'
+- id: thomson-1992
+  type: Kohorte
+  citation: Thomson RD, Clejan S. Digital rectal examination-associated alterations in serum prostate-specific antigen. Am J Clin Pathol 1992;97(4):528-534
+  doi: 10.1093/ajcp/97.4.528
+  pmid: '1372788'
+- id: roobol-2025
+  type: RCT
+  citation: Roobol MJ, de Vos II, Månsson M, et al. European Study of Prostate Cancer Screening, 23-Year Follow-up. N Engl J Med 2025;393(17):1669-1680
+  doi: 10.1056/NEJMoa2503223
+  pmid: '41160819'
+- id: lippi-2005
+  type: Mechanistisch
+  citation: Lippi G, Salvagno GL, Montagnana M, et al. Influence of short-term venous stasis on clinical chemistry testing. Clin Chem Lab Med 2005;43(8):869-875
+  doi: 10.1515/CCLM.2005.146
+  pmid: '16201899'
+- id: lima-oliveira-2011
+  type: Mechanistisch
+  citation: Lima-Oliveira G, Lippi G, Salvagno GL, et al. New ways to deal with known preanalytical issues. Use of transilluminator instead of tourniquet for easing vein access and eliminating stasis on clinical biochemistry. Biochem Med (Zagreb) 2011;21(2):152-159
+  doi: 10.11613/bm.2011.024
+  pmid: '22135855'
+- id: lippi-2015
+  type: Mechanistisch
+  citation: Lippi G, Salvagno GL, Lima-Oliveira G, et al. Postural change during venous blood collection is a major source of bias in clinical chemistry testing. Clin Chim Acta 2015;440:164-168
+  doi: 10.1016/j.cca.2014.11.024
+  pmid: '25437911'
+- id: zhou-2024
+  type: Referenzdaten
+  citation: Zhou J, Fabros A, Lam SJ, et al. The stability of 65 biochemistry analytes in plasma, serum, and whole blood. Clin Chem Lab Med 2024;62(8):1557-1569
+  doi: 10.1515/cclm-2023-1192
+  pmid: '38443327'
+- id: bonetti-2016
+  type: Mechanistisch
+  citation: Bonetti G, Cancelli V, Coccoli G, et al. Which sample tube should be used for routine glucose determination? Prim Care Diabetes 2016;10(3):227-232
+  doi: 10.1016/j.pcd.2015.11.003
+  pmid: '26657574'
+- id: del-pino-2013
+  type: Mechanistisch
+  citation: del Pino IG, Constanso I, Mourín LV, et al. Citric/citrate buffer. An effective antiglycolytic agent. Clin Chem Lab Med 2013;51(10):1943-1949
+  doi: 10.1515/cclm-2012-0735
+  pmid: '23612543'
+- id: sevastos-2006
+  type: Kohorte
+  citation: Sevastos N, Theodossiades G, Efstathiou S, et al. Pseudohyperkalemia in serum. The phenomenon and its clinical magnitude. J Lab Clin Med 2006;147(3):139-144
+  doi: 10.1016/j.lab.2005.11.008
+  pmid: '16503244'
+- id: roccaforte-2016
+  type: Kohorte
+  citation: Roccaforte V, Daves M, Alfreijat A, et al. Spurious elevation of serum potassium concentration measured in samples with thrombocytosis. Diagnosis (Berl) 2016;3(2):71-74
+  doi: 10.1515/dx-2016-0008
+  pmid: '29536889'
+- id: sharratt-2009
+  type: Kohorte
+  citation: Sharratt CL, Gilbert CJ, Cornes MC, et al. EDTA sample contamination is common and often undetected, putting patients at unnecessary risk of harm. Int J Clin Pract 2009;63(8):1259-1262
+  doi: 10.1111/j.1742-1241.2008.01981.x
+  pmid: '19624792'
+- id: simundic-2020
+  type: Review
+  citation: Simundic AM, Baird G, Cadamuro J, et al. Managing hemolyzed samples in clinical laboratories. Crit Rev Clin Lab Sci 2020;57(1):1-21
+  doi: 10.1080/10408363.2019.1664391
+  pmid: '31603708'
+- id: ghazal-2022
+  type: Review
+  citation: Ghazal K, Brabant S, Prie D, et al. Hormone Immunoassay Interference. A 2021 Update. Ann Lab Med 2022;42(1):3-23
+  doi: 10.3343/alm.2022.42.1.3
+  pmid: '34374345'
+- id: bond-2015
+  type: Mechanistisch
+  citation: Bond MM, Richards-Kortum RR. Drop-to-drop variation in the cellular components of fingerprick blood. Implications for point-of-care diagnostic development. Am J Clin Pathol 2015;144(6):885-894
+  doi: 10.1309/AJCP1L7DKMPCHPEH
+  pmid: '26572995'
+- id: jankowski-2021
+  type: Kohorte
+  citation: Jankowski CA, Casapao AM, Siller S, et al. Preanalytical Challenges During Capillary Fingerstick Sampling Preclude Its Widespread Use in Adult Hospitalized Patients. Am J Clin Pathol 2021;155(3):412-417
+  doi: 10.1093/ajcp/aqaa138
+  pmid: '33009571'
+- id: king-2023
+  type: Kohorte
+  citation: King ER, Garrett HE, Abernathy H, et al. Comparison of capillary blood self-collection using the Tasso-SST device with venous phlebotomy for anti-SARS-CoV-2 antibody measurement. J Immunol Methods 2023;520:113523
+  doi: 10.1016/j.jim.2023.113523
+  pmid: '37423588'
+- id: hameed-2025
+  type: Kohorte
+  citation: Hameed A, Ferruzzi MG, Kay CD, et al. Comparison of the capillary and venous blood plasma lipidomes. Validation of self-collected blood for plasma lipidomics. J Lipid Res 2025;66(3):100755
+  doi: 10.1016/j.jlr.2025.100755
+  pmid: '39952568'
+- id: atri-2026
+  type: Kohorte
+  citation: Atri TE, Denkinger MN, Liu J, et al. Performance of upper-arm capillary blood collection for Alzheimer's disease and central nervous system biomarkers. Comparison of Tasso+ and venous plasma. medRxiv 2026, Preprint ohne Peer-Review
+  doi: 10.64898/2026.08.13.26360406
+  pmid: '42694080'
+- id: omara-2011
+  type: Mechanistisch
+  citation: O'Mara M, Hudson-Curtis B, Olson K, et al. The effect of hematocrit and punch location on assay bias during quantitative bioanalysis of dried blood spot samples. Bioanalysis 2011;3(20):2335-2347
+  doi: 10.4155/bio.11.220
+  pmid: '22011181'
+- id: de-kesel-2014
+  type: Mechanistisch
+  citation: De Kesel PM, Capiau S, Stove VV, et al. Potassium-based algorithm allows correction for the hematocrit bias in quantitative analysis of caffeine and its major metabolite in dried blood spots. Anal Bioanal Chem 2014;406(26):6749-6755
+  doi: 10.1007/s00216-014-8114-z
+  pmid: '25168119'
+- id: capiau-2018
+  type: Mechanistisch
+  citation: Capiau S, Wilk LS, De Kesel PMM, et al. Correction for the Hematocrit Bias in Dried Blood Spot Analysis Using a Nondestructive, Single-Wavelength Reflectance-Based Hematocrit Prediction Method. Anal Chem 2018;90(3):1795-1804
+  doi: 10.1021/acs.analchem.7b03784
+  pmid: '29281263'
+- id: ozarda-2016
+  type: Review
+  citation: Ozarda Y. Reference intervals. Current status, recent developments and future considerations. Biochem Med (Zagreb) 2016;26(1):5-16
+  doi: 10.11613/BM.2016.001
+  pmid: '26981015'
+- id: lahti-2002
+  type: Referenzdaten
+  citation: Lahti A, Hyltoft Petersen P, Boyd JC, et al. Objective criteria for partitioning Gaussian-distributed reference values into subgroups. Clin Chem 2002;48(2):338-352
+  pmid: '11805016'
+- id: sandberg-2023
+  type: Review
+  citation: Sandberg S, Carobene A, Bartlett B, et al. Biological variation. Recent development and future challenges. Clin Chem Lab Med 2023;61(5):741-750
+  doi: 10.1515/cclm-2022-1255
+  pmid: '36537071'
+- id: longobardi-2023
+  type: Review
+  citation: Longobardi I, Gualano B, Seguro AC, Roschel H. Is It Time for a Requiem for Creatine Supplementation-Induced Kidney Failure? A Narrative Review. Nutrients 2023;15(6):1466
+  doi: 10.3390/nu15061466
+  pmid: '36986197'
+- id: workowski-2021
+  type: Leitlinie
+  citation: Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4):1-187
+  doi: 10.15585/mmwr.rr7004a1
+  pmid: '34292926'
+- id: delaney-2017
+  type: Kohorte
+  citation: Delaney KP, Hanson DL, Masciotra S, et al. Time Until Emergence of HIV Test Reactivity Following Infection With HIV-1. Implications for Interpreting Test Results and Retesting After Exposure. Clin Infect Dis 2017;64(1):53-59
+  doi: 10.1093/cid/ciw666
+  pmid: '27737954'
+- id: papp-2024
+  type: Leitlinie
+  citation: Papp JR, Park IU, Fakile Y, et al. CDC Laboratory Recommendations for Syphilis Testing, United States, 2024. MMWR Recomm Rep 2024;73(1):1-32
+  doi: 10.15585/mmwr.rr7301a1
+  pmid: '38319847'
+- id: cdc-2014
+  type: Leitlinie
+  citation: Centers for Disease Control and Prevention. Recommendations for the laboratory-based detection of Chlamydia trachomatis and Neisseria gonorrhoeae, 2014. MMWR Recomm Rep 2014;63(RR-02):1-19
+  pmid: '24622331'
+- id: schillie-2020
+  type: Leitlinie
+  citation: Schillie S, Wester C, Osborne M, et al. CDC Recommendations for Hepatitis C Screening Among Adults, United States, 2020. MMWR Recomm Rep 2020;69(2):1-17
+  doi: 10.15585/mmwr.rr6902a1
+  pmid: '32271723'
+- id: peeling-2017
+  type: Review
+  citation: Peeling RW, Mabey D, Kamb ML, et al. Syphilis. Nat Rev Dis Primers 2017;3:17073
+  doi: 10.1038/nrdp.2017.73
+  pmid: '29022569'

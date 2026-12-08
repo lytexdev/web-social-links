@@ -1,0 +1,187 @@
+slug: estron
+name: Estron
+abbreviations:
+  - E1
+synonyms:
+  - Östron
+  - Oestron
+  - estrone
+  - Estron-Sulfat
+englishName: Estrone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz. Das Verfahren gehört zum Befund, weil Immunoassays im niedrigen Bereich unzuverlässig sind
+conversion: estrone
+ranges: []
+summary: >-
+  Estron ist das schwächer wirksame Estrogen und steht mit [Estradiol](/guides/blutwerte/estradiol) über die
+  17beta-Hydroxysteroid-Dehydrogenase in einem umkehrbaren Gleichgewicht. Vor der Menopause liegt es unter dem
+  Estradiol, danach darüber, weil die periphere Bildung im Fettgewebe die ovarielle Produktion ersetzt. Für die
+  Routinebeurteilung der Gonadenachse trägt Estron kaum eigene Information bei, relevant ist es dort, wo die
+  periphere Estrogenbildung selbst die Frage ist.
+metaDescription: Estron, Gleichgewicht mit Estradiol, periphere Bildung im Fettgewebe, Verhältnis vor und nach der Menopause, Messung per LC-MS/MS.
+physiology: >-
+  Estron entsteht aus Androstendion durch die Aromatase und aus Estradiol durch Oxidation an Position 17, wobei
+  die 17beta-Hydroxysteroid-Dehydrogenasen beide Richtungen bedienen. Das Gleichgewicht zwischen Estron und
+  Estradiol ist damit gewebeabhängig und nicht fest. Zusätzlich existiert ein großer Vorrat an Estronsulfat, der
+  über die Steroidsulfatase wieder in freies Estron überführt werden kann, was Estron zu einem Reservoir für die
+  lokale Estrogenversorgung macht.
+
+  Am Estrogenrezeptor ist Estron deutlich schwächer wirksam als Estradiol. Seine Bedeutung liegt daher weniger in
+  der direkten Wirkung als darin, dass es Substrat und Speicher für Estradiol ist. Die Hauptquelle außerhalb der
+  Ovarien ist das Fettgewebe, in dem die Aromatase Androgenvorstufen umsetzt. Nach der Menopause ist dieser Weg
+  die bestimmende Quelle, weshalb Estron dann über dem Estradiol liegt.
+mechanism: >-
+  **Verhältnis über die Lebensspanne.** In der Kohorte von Frederiksen mit 1838 gesunden Personen von drei Monaten
+  bis 61 Jahren, gemessen mit einem hochsensitiven LC-MS/MS-Verfahren mit Nachweisgrenzen von 3 pmol/l für Estron
+  und 4 pmol/l für Estradiol, lag Estron bei Mädchen und prämenopausalen Frauen unter dem Estradiol und bei
+  postmenopausalen Frauen darüber. Bei Jungen stiegen beide Estrogene mit Alter und Pubertätsstadium, bei Männern
+  änderte sich im Erwachsenenalter wenig. Erst diese Empfindlichkeit erlaubte es, die niedrigen Konzentrationen im
+  Kindesalter und nach der Menopause überhaupt zu trennen.
+
+  **Methodik.** Die Positionsbestimmung der Endocrine Society bezieht sich auf Estradiol, ihre Kernaussage gilt für
+  Estron verstärkt: Sehr niedrige Konzentrationen sind nicht routinemäßig genau oder präzise messbar, und die
+  Standardisierung ist unzureichend. Für Estron kommt hinzu, dass Immunoassays mit Estronsulfat und anderen
+  Konjugaten kreuzreagieren können und dass ein breit verfügbarer, auf eine Referenzmethode rückführbarer
+  Routineassay fehlt. Ein Estronwert ohne Angabe von Verfahren und Labor ist deshalb nicht übertragbar.
+
+  **Wann der Wert etwas beiträgt.** Für die Frage, ob eine Estrogenwirkung vorliegt, ist Estradiol die passende
+  Größe. Estron wird dort interessant, wo die periphere Bildung selbst zur Frage wird, etwa bei ausgeprägter
+  Adipositas, bei der Beurteilung einer Estrogenzufuhr, die Estron bevorzugt erhöht, und in der
+  Postmenopause. Als Routinebestandteil eines Hormonprofils bei Männern oder bei Frauen im Zyklus fügt es dagegen
+  keine Information hinzu, die eine Entscheidung ändert.
+halfLife: >-
+  Eine Halbwertszeit für zirkulierendes Estron ist mir nicht mit einer Primärquelle belegt. Mechanistisch wichtiger
+  ist das umkehrbare Gleichgewicht mit Estradiol und der große Vorrat an Estronsulfat, der die freie Konzentration
+  puffert und einen Einzelwert träger macht als bei Estradiol.
+highCauses:
+  - text: Postmenopause
+    mechanism: Periphere Aromatisierung im Fettgewebe ersetzt die ovarielle Produktion, Estron liegt dann über dem Estradiol
+    frequency: häufig
+  - text: Adipositas
+    mechanism: Mehr Aromataseaktivität im Fettgewebe steigert die Bildung aus Androgenvorstufen
+    frequency: häufig
+  - text: Estrogenzufuhr
+    mechanism: Je nach Präparat und Applikationsweg wird Estron bevorzugt erhöht, weil der First-Pass-Effekt die Oxidation begünstigt
+    frequency: gelegentlich
+  - text: Androgenzufuhr
+    mechanism: Mehr Substrat für die Aromatase, Estron steigt gemeinsam mit Estradiol
+    frequency: gelegentlich
+  - text: Ovulatorische Phase des Zyklus
+    mechanism: Estron folgt dem Estradiolverlauf auf niedrigerem Niveau
+    frequency: häufig
+lowCauses:
+  - text: Frühe Follikelphase
+    mechanism: Physiologisches Minimum, kein Befund ohne Zyklustag
+    frequency: häufig
+  - text: Aromatasehemmung
+    mechanism: Blockade der Umwandlung von Androgenvorstufen in Estrogene senkt Estron und Estradiol gemeinsam
+    frequency: gelegentlich
+  - text: Hypogonadotroper Hypogonadismus und funktionelle hypothalamische Amenorrhoe
+    mechanism: Fehlende Gonadotropinstimulation, zusätzlich geringe Fettmasse mit wenig peripherer Bildung
+    frequency: gelegentlich
+  - text: Sehr niedrige Fettmasse
+    mechanism: Weniger Aromataseaktivität im Fettgewebe
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens, gemeinsam mit den übrigen Hormonen der Achse. Bei Frauen vor der Menopause ist der Zyklustag die entscheidende Angabe
+  trainingPause: Keine belegte Vorgabe. Es gilt dieselbe Zurückhaltung wie bei Estradiol
+  interferences:
+    - Im niedrigen Konzentrationsbereich sind Immunoassays unzuverlässig, belastbar sind empfindliche LC-MS/MS-Verfahren
+    - Kreuzreaktivität mit Estronsulfat und anderen Konjugaten ist bei Immunoassays methodenabhängig möglich
+    - Ein breit verfügbarer, auf eine Referenzmethode rückführbarer Routineassay fehlt
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+confounders:
+  - Menopausenstatus
+  - Zyklustag bei Frauen vor der Menopause
+  - Körperfettanteil
+  - Estrogen- oder Androgenzufuhr und Applikationsweg
+  - Aromatasehemmer
+  - Verwendetes Verfahren und Labor
+pedTrtContext: >-
+  Unter Androgenzufuhr steigt Estron gemeinsam mit [Estradiol](/guides/blutwerte/estradiol), weil beide aus
+  demselben Substrat über die Aromatase entstehen. Eine eigenständige Information gegenüber Estradiol liefert der
+  Wert dabei nicht, und ein Zielkorridor existiert nicht. Wer die Estrogenlage unter Androgenzufuhr beurteilen
+  will, braucht ein rückführbares Estradiolverfahren und einen festgehaltenen Messzeitpunkt im Injektionsintervall,
+  nicht einen zusätzlichen Estronwert.
+
+  Relevanz gewinnt Estron bei oraler Estrogenzufuhr, weil der First-Pass-Effekt in der Leber die Oxidation zu
+  Estron begünstigt und das Verhältnis der beiden Estrogene dadurch anders aussieht als bei transdermaler Zufuhr.
+  Das ist ein Interpretationshinweis und keine Bewertung der Zufuhr selbst.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Die niedrigen Konzentrationen erfordern ein empfindliches LC-MS/MS-Verfahren. Ein Fingerpick mit kleinem
+    Volumen verschärft die Probleme aus Verdünnung und Hämolyse, deshalb die Einstufung als ungeeignet. Für
+    größere Kapillarvolumina liegt mir keine Validierungsstudie vor, die Einstufung bleibt dort offen.
+clusterWith:
+  - estradiol
+  - testosteron
+  - shbg
+  - fsh
+  - lh
+calculators: []
+figures:
+  - hpg-achse
+tags:
+  - frauen-hormone
+pitfalls:
+  - Estron ersetzt Estradiol nicht, für die Frage nach Estrogenwirkung ist Estradiol die passende Größe
+  - Vor der Menopause liegt Estron unter dem Estradiol, danach darüber, ein absoluter Wert ohne Menopausenstatus sagt wenig
+  - Immunoassays können mit Estronsulfat kreuzreagieren, ein rückführbarer Routineassay fehlt
+  - Bei Frauen vor der Menopause ist der Wert ohne Zyklustag nicht interpretierbar
+  - Unter Androgenzufuhr steigt Estron gemeinsam mit Estradiol und liefert keine eigene Information
+  - Diese Seite nennt keinen Referenzbereich, weil mir keine Intervalle aus einer rückführbaren Methode mit ausreichender Fallzahl vorliegen
+  - pg/ml und pmol/l unterscheiden sich um den Faktor 3,699
+evidenceSummary: >-
+  **Grad B** für das Verhältnis von Estron zu Estradiol über die Lebensspanne. Die Kohorte von Frederiksen umfasst
+  1838 gesunde Personen und ein validiertes hochsensitives Verfahren, ist aber ein Querschnitt aus zwei dänischen
+  Regionen.
+
+  **Grad A** für die Methodenkritik im niedrigen Bereich, übertragen aus der Positionsbestimmung der Endocrine
+  Society zu Estradiol. Für Estron selbst fehlt ein eigenes Konsensdokument, weshalb die Übertragung hier
+  ausdrücklich als solche gekennzeichnet ist.
+
+  **Grad C** für die praktische Rolle von Estron in der Routinebeurteilung. Dass der Wert gegenüber Estradiol
+  kaum eigene Information trägt, ist aus der Physiologie plausibel und aus den Referenzdaten nachvollziehbar,
+  aber nicht in Studien zur diagnostischen Wertigkeit geprüft.
+
+  **Keine Angabe möglich** zum Referenzbereich. Mir liegen keine Intervalle aus einer rückführbaren Methode mit
+  ausreichender Fallzahl vor, die hier ohne Scheinpräzision geführt werden könnten.
+evidence: C
+faq:
+  - question: 'Brauche ich Estron neben Estradiol?'
+    answer: >-
+      In der Regel nicht. Für die Frage nach einer Estrogenwirkung ist Estradiol die passende Größe. Estron ist
+      dort interessant, wo die periphere Bildung im Fettgewebe selbst die Frage ist, etwa nach der Menopause oder
+      bei ausgeprägter Adipositas.
+  - question: 'Warum ist Estron nach der Menopause höher als Estradiol?'
+    answer: >-
+      Weil die ovarielle Estradiolproduktion versiegt und die verbleibende Estrogenbildung peripher über die
+      Aromatase im Fettgewebe läuft, die bevorzugt Estron erzeugt. In der LC-MS/MS-Kohorte lag Estron bei
+      postmenopausalen Frauen über dem Estradiol, bei prämenopausalen darunter.
+  - question: 'Warum nennt diese Seite keinen Referenzbereich?'
+    answer: >-
+      Weil mir keine Referenzintervalle aus einem auf eine Referenzmethode rückführbaren Verfahren mit
+      ausreichender Fallzahl vorliegen und Immunoassays im niedrigen Bereich unzuverlässig sind. Der Bereich des
+      messenden Labors gilt.
+sources:
+  - frederiksen-2020
+  - rosner-2013
+  - verdonk-2019
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Altersspezifische und nach Menopausenstatus getrennte Referenzintervalle für Estron aus einer rückführbaren Methode suchen, Frederiksen 2020 berichtet die Verhältnisse, aber die hier benötigten Zahlenwerte sind mir nicht belegt
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von Estron und für die Größe des Estronsulfat-Vorrats suchen
+  - field: physiology
+    note: Die Rolle der Steroidsulfatase und des Estronsulfat-Reservoirs mit einer eigenen Primärquelle belegen
+  - field: highCauses
+    note: Bevorzugte Erhöhung von Estron bei oraler Estrogenzufuhr über den First-Pass-Effekt mit einer Primärquelle belegen
+  - field: mechanism
+    note: Relative Rezeptoraffinität von Estron gegenüber Estradiol quantitativ mit einer Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für Estron aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

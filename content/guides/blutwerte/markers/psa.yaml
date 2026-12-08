@@ -1,0 +1,319 @@
+slug: psa
+name: PSA
+abbreviations:
+  - PSA
+  - tPSA
+  - fPSA
+  - cPSA
+  - KLK3
+  - f/tPSA
+synonyms:
+  - Prostataspezifisches Antigen
+  - Gesamt-PSA
+  - freies PSA
+  - Prostatawert
+  - Prostatamarker
+  - Kallikrein 3
+  - prostate-specific antigen
+  - total PSA
+  - free PSA
+englishName: Prostate-specific antigen
+category: sonstiges
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel. Freies PSA ist im Vollblut nicht stabil, die Probe gehört zeitnah zentrifugiert
+units:
+  - symbol: ng/ml
+    system: konventionell
+    factorToBase: 1
+  - symbol: µg/l
+    system: SI
+    factorToBase: 1
+    conversionNote: ng/ml und µg/l sind zahlengleich
+ranges:
+  - sex: m
+    ageMin: 40
+    ageMax: 49
+    high: 2.5
+    unit: ng/ml
+    type: referenz
+    label: Altersspezifischer Referenzbereich, 95. Perzentile gesunder Männer ohne Karzinomhinweis in Olmsted County
+    evidence: B
+    sourceIds:
+      - oesterling-1993
+  - sex: m
+    ageMin: 50
+    ageMax: 59
+    high: 3.5
+    unit: ng/ml
+    type: referenz
+    label: Altersspezifischer Referenzbereich, 95. Perzentile gesunder Männer ohne Karzinomhinweis in Olmsted County
+    evidence: B
+    sourceIds:
+      - oesterling-1993
+  - sex: m
+    ageMin: 60
+    ageMax: 69
+    high: 4.5
+    unit: ng/ml
+    type: referenz
+    label: Altersspezifischer Referenzbereich, 95. Perzentile gesunder Männer ohne Karzinomhinweis in Olmsted County
+    evidence: B
+    sourceIds:
+      - oesterling-1993
+  - sex: m
+    ageMin: 70
+    ageMax: 79
+    high: 6.5
+    unit: ng/ml
+    type: referenz
+    label: Altersspezifischer Referenzbereich, 95. Perzentile gesunder Männer ohne Karzinomhinweis in Olmsted County
+    evidence: B
+    sourceIds:
+      - oesterling-1993
+  - sex: m
+    low: 4
+    unit: ng/ml
+    type: klinische-schwelle
+    label: Historischer Cut-off für die Biopsieabklärung, unterhalb davon ist ein Karzinom nicht ausgeschlossen
+    evidence: B
+    sourceIds:
+      - thompson-2004
+      - catalona-1998
+  - sex: m
+    low: 4
+    unit: ng/ml
+    condition: vor Beginn einer Testosterontherapie
+    type: klinische-schwelle
+    label: Kein Therapiebeginn ohne urologische Abklärung nach der Endocrine-Society-Leitlinie
+    evidence: A
+    sourceIds:
+      - bhasin-2018
+  - sex: m
+    low: 3
+    unit: ng/ml
+    condition: vor Beginn einer Testosterontherapie bei erhöhtem Prostatakarzinomrisiko, etwa afroamerikanischer Herkunft oder Erkrankung eines Verwandten ersten Grades
+    type: klinische-schwelle
+    label: Kein Therapiebeginn ohne urologische Abklärung bei erhöhtem Risiko
+    evidence: A
+    sourceIds:
+      - bhasin-2018
+summary: >-
+  PSA ist eine Serinprotease aus dem Prostataepithel, die im Ejakulat das Samenkoagulat verflüssigt und nur in
+  kleinen Mengen ins Blut übertritt. Der Wert ist organ-, aber nicht karzinomspezifisch: Prostatavolumen,
+  Entzündung, Manipulation und Androgenstatus verschieben ihn. Unter 5-alpha-Reduktase-Hemmern halbiert er sich
+  ungefähr, unter Testosterontherapie steigt er im ersten Jahr leicht an. Einen Wert, unterhalb dessen ein
+  Karzinom ausgeschlossen ist, gibt es nicht.
+metaDescription: PSA verstehen, altersabhängige Bereiche, Korrektur unter Finasterid, Ejakulation, Radfahren und Prostatitis, Monitoring unter Testosterontherapie.
+physiology: >-
+  PSA (Kallikrein 3) wird in hoher Konzentration vom normalen und malignen Prostataepithel gebildet und vor allem
+  in die Samenflüssigkeit sezerniert, wo es das nach der Ejakulation entstehende Gel abbaut. Nur geringe Mengen
+  gelangen aus der intakten Drüse in den Kreislauf. Im Serum liegt der größte Teil als Komplex mit
+  Alpha-1-Antichymotrypsin vor, etwa 5 bis 40 Prozent zirkulieren frei (**Stenman 1999**). Gesamt-PSA ist die
+  Summe beider Fraktionen.
+
+  Bei gesunden Männern ohne Karzinomhinweis korreliert PSA mit dem Alter und noch enger mit dem Prostatavolumen,
+  das seinerseits mit dem Alter zunimmt. Ein gesunder 60-Jähriger hat in der Olmsted-County-Kohorte einen Anstieg
+  von etwa 3,2 Prozent pro Jahr, das sind rund 0,04 ng/ml (**Oesterling 1993**). Die Expression ist
+  androgenabhängig: Wird die Umwandlung von Testosteron zu Dihydrotestosteron in der Prostata gehemmt, fällt PSA
+  innerhalb eines Jahres um etwa die Hälfte (**Etzioni 2005**).
+mechanism: >-
+  **Wie PSA ins Blut kommt.** Jede Störung der Barriere zwischen Drüsenlumen und Kapillaren erhöht den Übertritt:
+  Zunahme des Drüsenvolumens bei benigner Prostatahyperplasie, Entzündung mit Hyperämie und erhöhter
+  Gefäßpermeabilität, mechanische Manipulation und Gewebedestruktion durch ein Karzinom. Rund zwei Drittel aller
+  Werte über 4 µg/l bei Männern über 50 Jahren gehen auf eine benigne Hyperplasie zurück (**Stenman 1999**).
+
+  **Keine sichere Untergrenze.** Im Placeboarm des Prostate Cancer Prevention Trial wurden 2950 Männer biopsiert,
+  deren PSA über sieben Jahre nie über 4,0 ng/ml lag. Bei 15,2 Prozent fand sich ein Karzinom, die Prävalenz stieg
+  von 6,6 Prozent bei höchstens 0,5 ng/ml auf 26,9 Prozent bei 3,1 bis 4,0 ng/ml, der Anteil hochgradiger Tumoren
+  von 12,5 auf 25,0 Prozent (**Thompson 2004**). PSA ist also ein Kontinuum des Risikos und kein Schwellentest.
+
+  **Freies PSA.** Bei Karzinomen ist der komplexierte Anteil größer und der freie kleiner als bei benigner
+  Hyperplasie. Im Graubereich von 4 bis 10 ng/ml erkannte ein Cut-off von 25 Prozent freiem PSA 95 Prozent der
+  Karzinome und ersparte 20 Prozent der unnötigen Biopsien (**Catalona 1998**).
+
+  **5-alpha-Reduktase-Hemmer.** Finasterid senkt PSA in den ersten 12 Monaten um etwa 50 Prozent. Im Prostate
+  Cancer Prevention Trial fiel PSA bei Männern ohne Karzinom unter Finasterid danach um median 2 Prozent pro Jahr,
+  unter Placebo stieg es um 3 Prozent. Der Faktor, der den Median erhält, wuchs von 2 nach 24 Monaten auf 2,5 nach
+  7 Jahren (**Etzioni 2005**). Daraus folgt: ein unter Finasterid gemessener Wert ist mit dem
+  [Rechner](/guides/blutwerte/rechner) hochzurechnen, bevor er mit einem Bereich verglichen wird. Ebenso wichtig
+  ist der Verlauf. Bei Männern, bei denen unter Finasterid später ein Karzinom diagnostiziert wurde, stieg PSA vor
+  der Diagnose um 15 Prozent pro Jahr. Jeder Anstieg unter einem 5-alpha-Reduktase-Hemmer ist deshalb auffälliger
+  als derselbe Anstieg ohne ihn.
+
+  **Screening.** Die ERSPC-Studie fand nach 23 Jahren eine um 13 Prozent niedrigere Prostatakarzinomsterblichkeit
+  in der Screeninggruppe. Um einen Todesfall zu verhindern, mussten 456 Männer eingeladen und 12 Karzinome
+  diagnostiziert werden, bei einer um 30 Prozent höheren Inzidenz als Ausdruck der Überdiagnose
+  (**Roobol 2025**). Die europäische Leitlinie empfiehlt eine risikoadaptierte Früherkennung, meist ab 50 Jahren,
+  und eine multiparametrische MRT vor der Biopsie (**Cornford 2026**).
+halfLife: >-
+  Nach radikaler Prostatektomie fällt PSA biphasisch: eine schnelle Phase mit einer Halbwertszeit von 1,63 Stunden
+  und eine langsame mit 4,63 Tagen (**van Straalen 1994**). Ein log-lineares Modell ergab 3,15 Tage
+  (**Oesterling 1988**). Freies PSA wird mit rund 110 Minuten deutlich schneller eliminiert als komplexiertes
+  (**Richardson 1996**). Praktisch heißt das: Ein kurzfristiger Anstieg durch Ejakulation oder Manipulation
+  klingt über Stunden bis wenige Tage ab, ein entzündlicher Anstieg erst mit der Entzündung.
+highCauses:
+  - text: Benigne Prostatahyperplasie
+    mechanism: Mehr sezernierendes Epithel und größere Kontaktfläche zum Kreislauf. Rund zwei Drittel der Werte über 4 µg/l bei Männern über 50 Jahren gehen darauf zurück
+    frequency: häufig
+  - text: Prostatakarzinom
+    mechanism: Zerstörung der Basalmembran und der Gewebearchitektur, dazu ein kleinerer Anteil freien PSA
+    frequency: gelegentlich
+  - text: Akute oder chronische Prostatitis, auch asymptomatisch
+    mechanism: Hyperämie und erhöhte Gefäßpermeabilität. Bei fiebernden Männern mit später erkannter bakterieller Prostatitis wurden Werte über 70 ng/ml gemessen, nach Antibiose fällt PSA meist innerhalb von 1 bis 3 Monaten
+    frequency: gelegentlich
+  - text: Ejakulation in den letzten 24 bis 48 Stunden
+    mechanism: Bei 87 Prozent von 64 Männern zwischen 49 und 79 Jahren stieg PSA nach Ejakulation, im Mittel um 41 Prozent nach einer Stunde und noch um 10 Prozent nach 48 Stunden
+    frequency: häufig
+  - text: Harnverhalt, Katheterisierung, Zystoskopie oder Prostatabiopsie
+    mechanism: Mechanische Gewebeschädigung mit Übertritt von PSA in den Kreislauf
+    frequency: gelegentlich
+  - text: Beginn einer Testosterontherapie bei hypogonadalen Männern
+    mechanism: Androgenabhängige PSA-Expression normalisiert sich, der mittlere Anstieg gegenüber Kontrolle lag in einer Meta-Analyse randomisierter Studien bei 0,15 ng/ml, bei intramuskulärer Gabe bei 0,27 ng/ml
+    frequency: häufig
+lowCauses:
+  - text: Finasterid oder Dutasterid
+    mechanism: Hemmung der 5-alpha-Reduktase senkt Dihydrotestosteron in der Prostata, PSA fällt im ersten Jahr um etwa die Hälfte und danach weiter langsam
+    frequency: häufig
+  - text: Hypogonadismus, Androgendeprivation oder Suppression der Achse durch exogene Androgene nach deren Absetzen
+    mechanism: Fehlende Androgenstimulation des Prostataepithels senkt die PSA-Synthese
+    frequency: gelegentlich
+  - text: Zustand nach radikaler Prostatektomie
+    mechanism: Ohne Prostatagewebe fällt PSA mit einer Halbwertszeit von wenigen Tagen in den Bereich der Nachweisgrenze
+    frequency: selten
+  - text: Hochdosiertes Biotin bei Assays mit Streptavidin-Biotin-Kopplung
+    mechanism: Im Sandwich-Format blockiert freies Biotin die Bindung des Immunkomplexes an die Festphase, der Wert wird falsch niedrig
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine klinisch relevante Tagesrhythmik beschrieben. Wichtiger ist der Abstand zu Ejakulation, Manipulation und Infekten
+  trainingPause: >-
+    Eine Meta-Analyse über sechs Studien fand nach Radfahren keinen signifikanten PSA-Anstieg (im Mittel +0,027
+    ng/ml), zwei Einzelstudien sahen aber Anstiege bis zum 3,3-Fachen. Wer lange Ausfahrten fährt, misst
+    pragmatisch nach einem radfreien Tag, ein festes Intervall ist nicht belegt
+  interferences:
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verfälschen, in der Untersuchung von Li waren nach 10 mg täglich über sieben Tage 9 von 23 Assays betroffen
+    - Heterophile Antikörper können Sandwich-Assays falsch hoch ausfallen lassen
+    - Assays verschiedener Hersteller sind nicht vollständig harmonisiert, Verläufe gehören ins gleiche Labor
+    - Freies PSA zerfällt in ungetrenntem Vollblut, verzögerte Zentrifugation senkt den freien Anteil
+confounders:
+  - Einnahme von Finasterid oder Dutasterid, auch zur Behandlung von Haarausfall
+  - Ejakulation in den letzten 48 Stunden
+  - Harnwegsinfekt, Prostatitis oder Fieber in den letzten Wochen
+  - Urologische Eingriffe, Katheter oder Biopsie in den letzten Wochen
+  - Beginn, Absetzen oder Dosisänderung von Androgenen
+  - Prostatavolumen, das PSA unabhängig vom Karzinom erhöht
+pedTrtContext: >-
+  PSA ist ein androgenabhängiges Genprodukt. Wird ein hypogonadaler Mann substituiert, steigt PSA deshalb
+  erwartbar an, in randomisierten Studien im Mittel um 0,15 ng/ml gegenüber Kontrolle, bei intramuskulärer Gabe um
+  0,27 ng/ml (**Kang 2015**). In TRAVERSE, der größten Studie mit adjudizierten Prostataereignissen, stieg PSA unter
+  Testosteron im ersten Jahr stärker als unter Placebo, die Rate hochgradiger Karzinome, Biopsien und
+  Harnverhalte unterschied sich aber nicht, bei Männern, die vorher auf ein erhöhtes Karzinomrisiko gescreent
+  worden waren (**Bhasin 2024**).
+
+  Die Endocrine-Society-Leitlinie verlangt vor Therapiebeginn ein PSA und rät bei über 4 ng/ml, bei erhöhtem
+  Risiko schon bei über 3 ng/ml, zur urologischen Abklärung vor dem Start. Im ersten Behandlungsjahr gehört die
+  Bewertung des Prostatakarzinomrisikos zum standardisierten Monitoring (**Bhasin 2018**). Die Leitlinie nennt
+  dafür konkrete Anstiegsschwellen, die hier noch gegen den Volltext geprüft werden.
+
+  Für die Interpretation unter supraphysiologischen Dosen fehlen Studien. Mechanistisch zu erwarten ist, dass PSA
+  dem Androgenstatus folgt und nach dem Absetzen mit der Suppression der Achse fällt. Ein häufiger Störfaktor in
+  diesem Kontext sind 5-alpha-Reduktase-Hemmer gegen androgenetischen Haarausfall: Sie halbieren PSA und
+  maskieren so einen Anstieg, wenn der Wert nicht nach Etzioni korrigiert wird.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für PSA aus kapillärem Serum oder Trockenblut liegt mir keine Validierungsstudie gegen venöses Serum vor, die hier
+    zitiert werden könnte. Weil Entscheidungen an kleinen absoluten Änderungen im Verlauf hängen, wäre eine
+    zusätzliche Streuung durch Hämolyse oder Gewebeflüssigkeit besonders störend. Bis dahin bleibt die Eignung offen.
+clusterWith:
+  - testosteron
+  - shbg
+  - lh
+  - estradiol
+  - haematokrit
+  - crp
+  - leukozyten
+calculators:
+  - psa-5ari
+figures:
+  - hpg-achse
+tags:
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein PSA unter 4 ng/ml schließt ein Karzinom nicht aus, im Prostate Cancer Prevention Trial lag die Prävalenz bei 3,1 bis 4,0 ng/ml bei 26,9 Prozent
+  - Unter Finasterid oder Dutasterid gemessene Werte ohne Korrektur unterschätzen das Risiko um etwa die Hälfte
+  - Jeder anhaltende Anstieg unter einem 5-alpha-Reduktase-Hemmer ist auffällig, weil der erwartete Verlauf flach oder fallend ist
+  - Ein einzelner erhöhter Wert nach Ejakulation, Radtour, Infekt oder Katheter wird wiederholt, bevor er interpretiert wird
+  - Die Tastuntersuchung erhöht PSA nur geringfügig, in einer Studie mit 2736 Männern wechselten weniger als 2 Prozent über 4 µg/l
+  - Freies PSA ist nur im Graubereich bei tastunauffälliger Prostata validiert, nicht als eigenständiger Suchtest
+  - Werte verschiedener Assays sind nicht austauschbar, Verlauf im selben Labor
+evidenceSummary: >-
+  **Grad A** für die Beeinflussung durch 5-alpha-Reduktase-Hemmer und die Notwendigkeit der Korrektur: Die Daten
+  stammen aus dem randomisierten Prostate Cancer Prevention Trial mit über 9000 Männern mit Endbiopsie.
+
+  **Grad A** für den Nutzen eines organisierten PSA-Screenings auf die Prostatakarzinomsterblichkeit, mit einer
+  absoluten Risikoreduktion von 0,22 Prozent nach 23 Jahren in ERSPC und einer messbaren Überdiagnose. Die
+  europäische Leitlinie zieht daraus eine risikoadaptierte, MRT-gestützte Strategie, kein PSA-Screening ohne
+  Folgepfad.
+
+  **Grad B** für altersspezifische Bereiche. Sie stammen aus einer einzelnen Kohorte weißer Männer aus Minnesota
+  mit einem älteren Assay und bilden die 95. Perzentile ab, nicht einen Karzinomausschluss. Die Daten von Thompson
+  zeigen, dass es einen solchen Ausschluss nicht gibt.
+
+  **Grad B** für Einflussfaktoren. Der Ejakulationseffekt ist bei älteren Männern belegt, bei 25- bis 35-Jährigen
+  fand Heidenreich keinen Effekt, Tarhan sah bei Männern mit Miktionsbeschwerden Anstiege nach 1 und 5 Stunden.
+  Für Radfahren ist die gepoolte Evidenz negativ, einzelne Studien widersprechen. Prostatitis erhöht PSA sicher,
+  wie schnell es nach Therapie zurückgeht, ist uneinheitlich: Im Primatenmodell dauerte es 8 Wochen, in einer
+  Kohorte mit asymptomatischer Prostatitis fiel PSA nur bei rund 30 Prozent um mehr als 20 Prozent.
+
+  **Grad B** für das Monitoring unter Testosterontherapie. Der leichte Anstieg ist meta-analytisch belegt, TRAVERSE
+  zeigt bei vorgescreenten Männern keine Zunahme von Prostataereignissen. Für Männer mit hohem Ausgangsrisiko und
+  für supraphysiologische Dosen fehlen Daten.
+evidence: B
+faq:
+  - question: Ab welchem PSA-Wert ist es gefährlich?
+    answer: Es gibt keinen solchen Wert. Unter 4 ng/ml finden sich in Biopsiestudien ebenfalls Karzinome, darüber meist eine gutartige Vergrößerung. Entscheidend sind Alter, Prostatavolumen, Verlauf und gegebenenfalls MRT.
+  - question: Muss ich vor der PSA-Messung auf Sex verzichten?
+    answer: Sinnvoll ist ein Abstand von 48 Stunden. Bei älteren Männern stieg PSA nach Ejakulation im Mittel um 41 Prozent nach einer Stunde und lag nach 48 Stunden noch 10 Prozent höher.
+  - question: Wie rechne ich PSA unter Finasterid um?
+    answer: In den ersten zwei Jahren etwa mal 2, nach sieben Jahren etwa mal 2,5. Der Rechner interpoliert dazwischen. Wichtiger als der korrigierte Einzelwert ist, dass PSA unter Finasterid nicht ansteigen sollte.
+  - question: Steigt PSA unter Testosterontherapie?
+    answer: Leicht, im Mittel um 0,15 ng/ml gegenüber Kontrolle, vor allem im ersten Jahr. Deshalb gehört ein Ausgangswert vor Therapiebeginn und eine Kontrolle im ersten Jahr zum Monitoring.
+sources:
+  - stenman-1999
+  - oesterling-1993
+  - thompson-2004
+  - catalona-1998
+  - etzioni-2005
+  - roobol-2025
+  - cornford-2026
+  - oesterling-1988
+  - van-straalen-1994
+  - richardson-1996
+  - tchetgen-1996
+  - heidenreich-1997
+  - tarhan-2016
+  - jiandani-2015
+  - sindhwani-2005
+  - neal-1992
+  - hara-2004
+  - kobayashi-2008
+  - thomson-1992
+  - kang-2015
+  - bhasin-2018
+  - bhasin-2024
+  - li-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: pedTrtContext
+    note: Konkrete Monitoringschwellen der Endocrine-Society-Leitlinie 2018 (in der Literatur zitiert als Anstieg über 1,4 ng/ml in 12 Monaten oder bestätigter Wert über 4 ng/ml) aus dem Volltext belegen und dann als klinische Schwelle ergänzen
+  - field: preanalytics.interferences
+    note: Instabilität des freien PSA in ungetrenntem Vollblut mit einer Primärquelle belegen, bisher nur als Laborpraxis bekannt
+  - field: highCauses
+    note: Anstieg durch Harnverhalt, Katheterisierung und Zystoskopie mit einer Primärquelle belegen, bisher nur mechanistisch begründet
+  - field: capillary
+    note: Validierungsstudie für PSA aus Kapillarblut oder Trockenblut gegen venöses Serum suchen
+  - field: lowCauses
+    note: Dutasterid ist hier analog zu Finasterid eingeordnet, die Korrekturfaktoren nach Etzioni gelten nur für Finasterid. Eigene Faktoren für Dutasterid aus REDUCE oder CombAT suchen

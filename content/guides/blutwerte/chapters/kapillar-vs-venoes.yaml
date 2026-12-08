@@ -1,0 +1,174 @@
+slug: kapillar-vs-venoes
+kind: methodik
+title: Fingerprick, Tasso und venöse Entnahme
+keywords:
+  - Fingerprick
+  - Kapillarblut
+  - Tasso
+  - Heimtest
+  - Selbsttest
+  - Bluttest zu Hause
+  - Dried Blood Spot
+  - Trockenblut
+  - DBS
+  - Mikrosampling
+  - Oberarm
+  - Hämatokrit-Effekt
+  - Hämolyse
+  - venöse Blutentnahme
+category: methodik
+summary: >-
+  Kapillarproben aus Fingerbeere oder Oberarm machen Blutwerte ohne Praxisbesuch möglich, sind aber eine andere
+  Probe als venöses Serum. Gewebeflüssigkeit, Hämolyse, kleine Volumina und beim Trockenblut der
+  Hämatokrit-Effekt verschieben Werte in eine Richtung, die vom Analyten abhängt. Ob ein Heimtest taugt,
+  entscheidet die Validierung des konkreten Analyten auf dem konkreten System, nicht das Gerät allgemein.
+metaDescription: Fingerprick, Tasso und Trockenblut gegen venöse Entnahme, Hämatokrit-Effekt, Hämolyse, Gewebeflüssigkeit und was Validierungsstudien zeigen.
+sections:
+  - id: modalitaeten
+    title: Vier Wege, Blut zu gewinnen
+    body: >-
+      | Modalität | Probe | Volumen | Hauptproblem |
+
+      |---|---|---|---|
+
+      | Venöse Entnahme | Serum, Plasma oder Vollblut aus der Armvene | mehrere Milliliter | Stauung, Haltung, Hämolyse bei schwieriger Punktion |
+
+      | Fingerprick, flüssig | Kapillarblut in Mikroröhrchen | wenige hundert Mikroliter | Gewebeflüssigkeit, Hämolyse, Streuung von Tropfen zu Tropfen |
+
+      | Oberarmgerät, etwa Tasso | Kapillarblut über Mikrolanzetten und Unterdruck | je nach Gerät flüssig oder auf Träger | weniger Quetschen, aber analytenabhängige Abweichungen |
+
+      | Dried Blood Spot | getrockneter Vollbluttropfen auf Filterpapier oder Volumensammler | wenige Mikroliter | Hämatokrit-Effekt, Rückgewinnung aus dem Träger |
+
+
+      Kapillarblut ist ein Gemisch aus arteriolärem, kapillärem und venulärem Blut, dazu kommen interstitielle
+      Flüssigkeit und bei Quetschen Zellbestandteile. Venöses Serum ist dagegen die Matrix, für die fast alle
+      Referenzbereiche und Leitlinienschwellen erhoben wurden.
+  - id: fingerprick
+    title: Fingerprick als flüssige Probe
+    body: >-
+      Zwei Effekte bestimmen die Qualität. Erstens verdünnt **Gewebeflüssigkeit** die Probe, wenn die Fingerkuppe
+      gedrückt oder gemolken wird, zweitens setzt mechanischer Stress Zellinhalt frei, die Probe wird
+      **hämolytisch**. Beides wirkt gegenläufig auf unterschiedliche Analyte: Verdünnung senkt Proteine und an
+      Proteine gebundene Substanzen, Hämolyse erhöht alles, was in Erythrozyten konzentriert ist.
+
+
+      Wie groß die Streuung ist, zeigt die Arbeit von Bond: In sechs aufeinanderfolgenden Tropfen aus einem
+      Fingerpiks lag der Variationskoeffizient für Hämoglobin bis 3,4-fach, für Leukozyten bis 5,7-fach und für
+      Thrombozyten bis 4-fach über dem venöser Kontrollen. Erst ab 60 bis 100 µl gesammeltem Volumen lag die
+      Schwankung innerhalb der Gerätepräzision (**Bond 2015**).
+
+
+      Bei stationären Patienten waren gepaarte Kapillar- und Venenproben für die meisten Analyte eines Basispanels
+      vergleichbar, **Kalium** und **Bikarbonat** aber nicht. In 15 Prozent der Fälle musste mehr als ein Finger
+      punktiert werden, und in den ersten 30 Patienten wurden bis 30 Prozent der Kapillarproben wegen zu geringen
+      Volumens verworfen (**Jankowski 2021**). Kalium ist das Musterbeispiel, weil es in Erythrozyten und
+      Thrombozyten hoch konzentriert ist und jede Zellschädigung den Wert anhebt.
+  - id: oberarmgeraete
+    title: Oberarmgeräte wie Tasso
+    body: >-
+      Geräte am Oberarm saugen Blut über mehrere Mikrolanzetten mit Unterdruck an. Der Vorteil gegenüber dem
+      Fingerprick liegt im größeren Volumen bei weniger mechanischer Belastung. Die Validierungslage ist aber
+      analytenspezifisch und bisher vor allem auf Forschungsfragen ausgerichtet:
+
+
+      - Antikörper gegen SARS-CoV-2: keine qualitativen Abweichungen, Korrelation der IgG-Spiegel ρ = 0,85 mit
+      venösem Plasma bei 26 Personen (**King 2023**)
+
+      - Plasmalipidom per Massenspektrometrie: kein Unterschied in der Lipidzusammensetzung bei zehn Männern
+      (**Hameed 2025**)
+
+      - Neurodegenerative Biomarker: von 131 Proteinen korrelierten 38,9 Prozent mit r ≥ 0,90, aber 20,6 Prozent mit
+      r ≤ 0,30, für p-tau217 bestand kaum Korrelation (**Atri 2026**, Preprint)
+
+
+      Das Muster ist eindeutig: Ein Gerät kann für einen Analyten hervorragend und für den nächsten unbrauchbar sein.
+      Eine Aussage wie *Tasso ist validiert* ist ohne Angabe des Analyten, des Assays und der Weiterverarbeitung
+      inhaltsleer. Für die Routinemarker dieses Guides, etwa Ferritin, Testosteron oder TSH, liegen mir keine
+      publizierten Vergleiche mit venösem Serum vor, die hier zitiert werden könnten.
+  - id: trockenblut
+    title: Dried Blood Spot und der Hämatokrit-Effekt
+    body: >-
+      Beim **Dried Blood Spot** trocknet ein Bluttropfen auf Filterpapier. Das stabilisiert viele Analyte ohne
+      Kühlkette, schafft aber ein spezifisches Problem: Der **Hämatokrit** bestimmt die Viskosität und damit, wie weit
+      sich der Tropfen im Papier ausbreitet. Blut mit hohem Hämatokrit breitet sich weniger aus, eine ausgestanzte
+      Scheibe fester Größe enthält dann mehr Blut. Dazu kommt, dass der Analyt nicht gleichmäßig über den Fleck
+      verteilt ist.
+
+
+      O'Mara fand bei Teilstanzungen einen Bias über 15 Prozent durch Hämatokrit und Stanzposition, abhängig von
+      Analyt und Kartentyp (**O'Mara 2011**). Bei Koffein lag die Abweichung zwischen Trockenblut und Vollblut über
+      einen Hämatokritbereich von 0,18 bis 0,47 zwischen -29 und +21 Prozent, eine kaliumbasierte Korrektur engte
+      das auf -20 bis +14 Prozent ein (**De Kesel 2014**). Reflexionsbasierte Hämatokritschätzung direkt am Fleck ist
+      eine weitere Korrekturstrategie (**Capiau 2018**).
+
+
+      Für Leser mit hohem Hämatokrit, etwa unter Testosteron, ist das kein Randproblem. Wer bei einem Hämatokrit von
+      0,52 einen Trockenbluttest macht, liefert eine systematisch andere Probe als die Validierungskohorte. Ein
+      weiterer Punkt ist die Umrechnung: Trockenblut misst Vollblut, Referenzbereiche gelten meist für Serum.
+      Anbieter rechnen deshalb über eigene Regressionsformeln um, deren Qualität von außen kaum prüfbar ist. Für
+      Ferritin wurde in einer Multiplex-Validierung die Konkordanzanalyse zwischen Trockenblut und Plasma gar nicht
+      erst durchgeführt (**Brindle 2019**).
+  - id: haemolyse
+    title: Hämolyse als gemeinsamer Fehler
+    body: >-
+      Hämolyse ist mit über 60 Prozent der häufigste Grund, aus dem Labore Proben zurückweisen, und der häufigste
+      präanalytische Fehler überhaupt. Sie stört über vier Wege: spektrophotometrische Interferenz durch freies
+      Hämoglobin, Freisetzung intrazellulärer Bestandteile, Verdünnung und chemische Interferenz
+      (**Simundic 2020**). Kapillarproben sind besonders anfällig, weil Quetschen, enge Lanzetten und lange
+      Sammelzeiten Erythrozyten mechanisch belasten. Betroffen sind vor allem
+      [Kalium](/guides/blutwerte/kalium), [LDH](/guides/blutwerte/ldh), [GOT](/guides/blutwerte/got) und
+      [Eisen](/guides/blutwerte/eisen).
+  - id: entscheidungshilfe
+    title: Wann eine Kapillarprobe reicht
+    body: >-
+      - **Brauchbar**, wenn der konkrete Analyt auf dem konkreten System gegen venöses Serum validiert ist, der Wert
+      nicht an einer engen Schwelle hängt und ein Verlauf immer mit derselben Methode gemessen wird
+
+      - **Eingeschränkt** bei Analyten, die durch Hämolyse oder Gewebeflüssigkeit verschoben werden, und bei Werten
+      in der Nähe einer Entscheidungsgrenze
+
+      - **Ungeeignet** für Kalium und für alles, was eine sofortige Trennung von Zellen und Überstand verlangt, wenn
+      die Probe ungetrennt verschickt wird
+
+      - Beim Trockenblut zusätzlich: Hämatokrit kennen, weil er den Wert mitbestimmt
+
+
+      Die Markerseiten bewerten die Eignung unter *Kapillarblut* einzeln und markieren sie als unklar, wenn keine
+      Vergleichsdaten vorliegen.
+markers:
+  - kalium
+  - haemoglobin
+  - haematokrit
+  - leukozyten
+  - thrombozyten
+  - ldh
+  - got
+  - eisen
+  - ferritin
+  - testosteron
+  - tsh
+  - hba1c
+figures:
+  - testmodalitaeten
+evidence: C
+sources:
+  - bond-2015
+  - jankowski-2021
+  - king-2023
+  - hameed-2025
+  - atri-2026
+  - omara-2011
+  - de-kesel-2014
+  - capiau-2018
+  - brindle-2019
+  - simundic-2020
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.fingerprick
+    note: Verdünnung durch interstitielle Flüssigkeit beim Quetschen der Fingerbeere mit einer quantitativen Primärquelle belegen, bisher nur mechanistisch begründet
+  - field: sections.modalitaeten
+    note: Typische Probenvolumina der Modalitäten und die Funktionsweise der Oberarmgeräte aus Herstellerangaben oder Validierungsstudien belegen
+  - field: sections.oberarmgeraete
+    note: Gezielt nach Vergleichsstudien Tasso gegen venöses Serum für Routinemarker (Ferritin, Testosteron, TSH, HbA1c, Lipide) suchen
+  - field: sections.trockenblut
+    note: Hämatokritwert von 0,52 dient als Rechenbeispiel, die Größe des Bias bei diesem Wert ist analytenabhängig und nicht belegt

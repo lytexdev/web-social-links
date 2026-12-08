@@ -1,0 +1,275 @@
+slug: haematokrit
+name: Hämatokrit
+abbreviations:
+  - Hkt
+  - HCT
+  - HK
+  - PCV
+synonyms:
+  - Erythrozytenvolumenanteil
+  - Zellanteil
+  - packed cell volume
+  - haematocrit
+  - hematocrit
+englishName: Haematocrit
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: fraction
+ranges:
+  - sex: m
+    ageMin: 18
+    ageMax: 65
+    low: 0.392
+    high: 0.522
+    unit: l/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Männer 18 bis 65 Jahre
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: f
+    ageMin: 18
+    ageMax: 65
+    low: 0.337
+    high: 0.461
+    unit: l/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Frauen 18 bis 65 Jahre
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: m
+    low: 0.48
+    unit: l/l
+    condition: vor Beginn einer Testosterontherapie
+    type: klinische-schwelle
+    label: Ausgangswert, der nach der Endocrine-Society-Leitlinie gegen einen Therapiebeginn spricht
+    evidence: A
+    sourceIds:
+      - bhasin-2018
+  - sex: m
+    low: 0.54
+    unit: l/l
+    condition: unter Testosterontherapie
+    type: klinische-schwelle
+    label: Wert, ab dem die Endocrine-Society-Leitlinie die Therapie unterbricht
+    evidence: A
+    sourceIds:
+      - bhasin-2018
+summary: >-
+  Der Hämatokrit ist der Volumenanteil der Erythrozyten am Blut und damit die Messgröße, die am
+  direktesten vom Plasmavolumen abhängt. Er ist die Leitgröße für das Monitoring unter Androgenen,
+  weil die Endocrine-Society-Leitlinie an ihm ihre Schwellen festmacht. Dehydratation, Körperlage,
+  Höhe und Rauchen verschieben ihn, ohne dass sich die Erythrozytenmasse geändert hat.
+metaDescription: Hämatokrit als Volumenanteil der Erythrozyten, Referenzbereiche, Schwellen 48 und 54 Prozent unter TRT, Plasmavolumen und Dehydratation.
+physiology: >-
+  Der Hämatokrit ist definiert als Volumen der Erythrozyten je Volumen Vollblut. Historisch wurde
+  er durch Zentrifugation bestimmt, wobei zwischen den Zellen eingeschlossenes Plasma den Wert
+  leicht erhöht. Moderne Hämatologieanalysatoren berechnen ihn aus Erythrozytenzahl und mittlerem
+  Zellvolumen, also als Produkt von zwei gemessenen Größen. Daraus folgt, dass jede Verschiebung
+  des Zellvolumens, etwa durch Lagerung oder osmotische Effekte, auch den Hämatokrit verschiebt.
+
+  Physiologisch bestimmt der Hämatokrit zusammen mit der Plasmaviskosität die Blutviskosität.
+  Diese Beziehung ist überproportional, weshalb Werte im oberen Bereich stärker auf die
+  Fließeigenschaften wirken als Werte in der Mitte. Der optimale Hämatokrit für den
+  Sauerstofftransport ist ein Kompromiss zwischen Transportkapazität und Viskosität und für den
+  Menschen nicht in Interventionsstudien bestimmt.
+mechanism: >-
+  **Volumenabhängigkeit.** Vom Liegen zum Stehen fällt das Plasmavolumen um 14,1 Prozent, vom
+  Sitzen zum Stehen um 9,7 Prozent (**Lippi 2015**). Hämatokrit und Hämoglobin steigen
+  entsprechend, in der parallelen Blutbildarbeit derselben Gruppe waren die Anstiege von Liegen
+  nach Stehen für Hämoglobin, Hämatokrit, Erythrozyten, Leukozyten, Neutrophile, Lymphozyten,
+  Basophile, Thrombozyten und MPV klinisch relevant (**Lima-Oliveira 2017**). Ein Hämatokrit an
+  einer Entscheidungsgrenze sollte deshalb unter standardisierten Bedingungen wiederholt werden,
+  bevor daraus eine Konsequenz folgt.
+
+  **Pseudoanämie und Pseudoerythrozytose.** Dieselbe Mechanik erzeugt beide Bilder: Bei
+  Plasmavolumenexpansion unter Ausdauertraining sinkt der Hämatokrit bei normaler
+  Erythrozytenmasse (**Shaskey 2000**), bei Flüssigkeitsmangel, Diuretika oder langem Stehen
+  steigt er. Zu entscheiden, welcher der beiden Anteile sich geändert hat, erlaubt der
+  Konzentrationswert allein nicht.
+
+  **Höhe und Rauchen** wirken über eine echte Zunahme der Erythrozytenmasse, siehe
+  [Hämoglobin](/guides/blutwerte/haemoglobin). Bei Rauchern lag der Hämatokrit in der EPIC-Kohorte
+  dosisabhängig 0,3 bis 4 Prozent höher (**Van Tiel 2002**).
+
+  **Warum der Hämatokrit und nicht Hämoglobin die Monitoringgröße ist.** Die Leitlinien- und
+  Studienlandschaft zur Androgentherapie arbeitet durchgehend mit Hämatokritschwellen. Das ist
+  keine physiologische Überlegenheit, sondern Konvention: Die Viskositätsargumentation bezieht
+  sich auf den Volumenanteil, und die Interventionsstudien haben diesen Parameter berichtet.
+halfLife: >-
+  Keine Halbwertszeit im pharmakokinetischen Sinn. Volumenbedingte Änderungen treten innerhalb von
+  Minuten bis Stunden auf, massebedingte Änderungen folgen der Erythrozytenlebensdauer von rund
+  120 Tagen. Nach einem Aderlass oder einer Blutspende braucht der Wert Wochen, nach einem Glas
+  Wasser oder einem Lagewechsel Minuten.
+highCauses:
+  - text: Dehydratation, Diuretika, Alkohol am Vorabend, lange Stauung, Entnahme im Stehen
+    mechanism: Plasmavolumen fällt, der Zellanteil steigt relativ
+    frequency: häufig
+  - text: Exogene Androgene
+    mechanism: Erythropoetinanstieg plus Hepcidinsuppression. Der mittlere Anstieg beträgt je nach Applikationsform 1,4 bis 4,3 Prozentpunkte
+    frequency: häufig
+  - text: Erythropoese-stimulierende Substanzen
+    mechanism: Direkte Stimulation der erythroiden Vorläufer
+    frequency: selten
+  - text: Höhenaufenthalt
+    mechanism: Hypoxieinduzierte Erythropoetinbildung
+    frequency: gelegentlich
+  - text: Rauchen
+    mechanism: Funktionelle Hypoxie durch Carboxyhämoglobin
+    frequency: häufig
+  - text: Schlafapnoe
+    mechanism: Intermittierende nächtliche Hypoxämie mit Erythropoetinspitzen
+    frequency: gelegentlich
+  - text: Polycythaemia vera
+    mechanism: Klonale Erythropoese, Erythropoetin niedrig, meist JAK2-Mutation
+    frequency: selten
+lowCauses:
+  - text: Plasmavolumenexpansion bei Ausdauertraining
+    mechanism: Dilutionale Pseudoanämie, Rückbildung nach drei bis fünf Tagen ohne Training
+    frequency: häufig
+  - text: Eisenmangel, Blutverlust, Blutspende
+    mechanism: Verringerte Erythrozytenmasse
+    frequency: häufig
+  - text: Überwässerung, Infusionstherapie
+    mechanism: Verdünnung
+    frequency: gelegentlich
+  - text: Anämie jeder anderen Ursache
+    mechanism: Der Hämatokrit folgt dem Hämoglobin, solange das Zellvolumen normal ist
+    frequency: häufig
+  - text: Schwangerschaft
+    mechanism: Physiologische Hämodilution
+    frequency: häufig
+  - text: Aderlass oder Blutspende zur Hämatokritsenkung
+    mechanism: Direkte Entnahme von Erythrozytenmasse, gleichzeitig Entzug von Speichereisen
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine Tagesrhythmik, aber starke Abhängigkeit von Körperlage und Hydratation. Für Verlaufskontrollen gleiche Tageszeit, gleiche Lage und vergleichbare Trinkmenge wählen
+  trainingPause: Nach langen Ausdauereinheiten, Saunagängen oder Wettkämpfen ist der Volumenstatus über Tage verändert. Zwei bis drei Tage ohne erschöpfende Belastung und ohne Flüssigkeitsdefizit machen Werte vergleichbar
+  interferences:
+    - Zentrifugationsverfahren liefern durch eingeschlossenes Plasma etwas höhere Werte als die Berechnung aus Zellzahl und MCV
+    - Lagerung der Probe lässt Erythrozyten schwellen, MCV und damit der berechnete Hämatokrit steigen
+    - Kälteagglutinine führen über eine falsch niedrige Zellzahl zu einem falsch niedrigen Hämatokrit
+    - Starke Hyperglykämie kann Erythrozyten im Verdünnungsmedium schwellen lassen und den Wert erhöhen
+confounders:
+  - Hydratationszustand und Trinkmenge
+  - Körperlage und Stauungsdauer
+  - Höhe des Wohnorts
+  - Rauchen
+  - Ausdauertrainingsumfang
+  - Androgen- oder Erythropoetinzufuhr
+  - Aderlass oder Blutspende in den letzten Wochen
+pedTrtContext: >-
+  Der Hämatokrit ist unter Testosterontherapie die zentrale Überwachungsgröße. Die
+  Endocrine-Society-Leitlinie sieht eine Bestimmung zu Beginn, nach drei bis sechs Monaten und
+  danach jährlich vor. Ein Ausgangswert über 48 Prozent spricht gegen einen Therapiebeginn, ein
+  Wert über 54 Prozent führt zur Unterbrechung (**Bhasin 2018**).
+
+  Die Größenordnung des Anstiegs ist gut quantifiziert. Die Meta-Analyse von Fernández-Balsells
+  fand einen mittleren Anstieg von 3,18 Prozentpunkten (95-Prozent-Konfidenzintervall 1,35 bis
+  5,01), die Netzwerk-Meta-Analyse von 29 randomisierten Studien differenziert nach
+  Applikationsform mit 4,0 Prozentpunkten für intramuskuläres Enanthat oder Cypionat, 4,3 für
+  orales Undecanoat, 3,0 für Gel, 1,6 für intramuskuläres Undecanoat und 1,4 für Pflaster
+  (**Nackeeran 2022**). Die Autoren halten ausdrücklich fest, dass die klinische Bedeutung dieses
+  Anstiegs offen ist.
+
+  Praktische Konsequenzen für die Interpretation:
+
+  - Ein Peak-Wert bei Estern liegt höher als ein Trough-Wert, der Messzeitpunkt im
+    Injektionsintervall gehört deshalb protokolliert
+  - Dehydratation nach dem Training oder Sauna kann einen Wert über die Schwelle heben, ohne dass
+    sich die Erythrozytenmasse geändert hat. Eine Entscheidung an der 54-Prozent-Grenze braucht
+    eine zweite, standardisierte Messung
+  - Aderlass oder Blutspende senken den Wert, entziehen aber zusätzlich Eisen. Zusammen mit dem
+    androgenbedingten Eisenverbrauch kann [Ferritin](/guides/blutwerte/ferritin) rasch leer werden
+  - Unter Androgendeprivation oder feminisierender Hormontherapie fällt der Hämatokrit, die
+    unteren Referenzgrenzen des Zielgeschlechts sind dann die passende Bezugsgröße
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Der Hämatokrit wird aus Zellzahl und Zellvolumen berechnet und erbt damit beide
+    Präzisionsprobleme der Kapillarprobe. Für aufeinanderfolgende Tropfen eines Fingerstichs war
+    der Variationskoeffizient für Hämoglobin bis zu 3,4-fach höher als venös, erst ab 60 bis 100
+    µl lagen die Schwankungen im Bereich der Gerätevariabilität (**Bond 2015**). Gerade weil an
+    der 54-Prozent-Grenze eine Therapieentscheidung hängt, ist eine venöse Messung unter
+    standardisierten Bedingungen hier die belastbarere Grundlage. Eine eigene Validierungsstudie
+    für kapillären Hämatokrit gegen venöses EDTA-Vollblut liegt mir nicht vor.
+clusterWith:
+  - haemoglobin
+  - erythrozyten
+  - mcv
+  - mch
+  - rdw
+  - ferritin
+  - eisen
+  - transferrinsaettigung
+  - testosteron
+  - shbg
+  - estradiol
+figures:
+  - zentrifuge
+  - erythrozyten-lebenszyklus
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Der Hämatokrit misst einen Volumenanteil, nicht die Erythrozytenmasse, und reagiert deshalb sofort auf Dehydratation
+  - Die Schwellen 48 und 54 Prozent gelten für standardisierte Bedingungen, nicht für eine Messung direkt nach Training oder Sauna
+  - Unter Estern unterscheidet sich der Wert zwischen Peak und Trough, Verläufe brauchen denselben Messzeitpunkt im Intervall
+  - Zentrifugierter und berechneter Hämatokrit sind nicht identisch, ein Methodenwechsel sieht wie eine Veränderung aus
+  - Eine Lagerung der Probe über Stunden erhöht den berechneten Wert über das steigende MCV
+  - Aderlass senkt den Hämatokrit und das Speichereisen gleichzeitig
+evidenceSummary: >-
+  **Grad A** für die Monitoringschwellen unter Testosterontherapie. Sie stammen aus der
+  Leitlinie der Endocrine Society und sind dort als Vorbehalt gegen den Therapiebeginn und als
+  Unterbrechungsgrenze formuliert. Zu beachten ist, dass die Schwellen Konsensentscheidungen sind
+  und nicht aus einer Studie stammen, die 54 Prozent gegen einen anderen Wert geprüft hätte.
+
+  **Grad A** für die Tatsache und die Größenordnung des Anstiegs unter Androgenen, belegt durch
+  zwei Meta-Analysen randomisierter Studien einschließlich einer Differenzierung nach
+  Applikationsform.
+
+  **Grad B** für die Referenzintervalle. Multicenterdaten nach CLSI mit notwendiger
+  Geschlechtstrennung, regionalen Unterschieden und laborabhängigen Methodenunterschieden.
+
+  **Grad B** für die Volumenabhängigkeit. Kontrollierte Lagewechselversuche an 19 Probanden mit
+  konsistenter Richtung, kleine Fallzahl.
+
+  **Grad C** für einen individuellen Optimalbereich. Die Viskositätsargumentation ist
+  mechanistisch plausibel, es gibt aber keine Interventionsstudie, die einen Hämatokritzielwert
+  gegen einen anderen auf klinische Endpunkte geprüft hat.
+evidence: A
+faq:
+  - question: Ab welchem Hämatokrit wird es unter TRT kritisch?
+    answer: Die Endocrine-Society-Leitlinie nennt einen Ausgangswert über 48 Prozent als Vorbehalt gegen den Therapiebeginn und einen Wert über 54 Prozent als Grenze für eine Therapieunterbrechung. Beides sind Konsensschwellen, keine in Studien geprüften Zielwerte.
+  - question: Kann Flüssigkeitsmangel den Hämatokrit über die Grenze heben?
+    answer: Ja. Vom Liegen zum Stehen fällt das Plasmavolumen allein durch die Lage um rund 14 Prozent, Dehydratation addiert sich. Ein Wert knapp über der Grenze gehört unter standardisierten Bedingungen wiederholt.
+  - question: Warum ist mein Hämatokrit als Ausdauersportler niedrig?
+    answer: Weil das Plasmavolumen stärker expandiert als die Erythrozytenmasse. Das ist keine Anämie, und der Wert normalisiert sich nach drei bis fünf Tagen ohne Training.
+  - question: Senkt Blutspenden den Hämatokrit dauerhaft?
+    answer: Vorübergehend ja, denn mit jeder Vollblutspende gehen Erythrozytenmasse und Speichereisen verloren. Unter gleichzeitiger Androgenzufuhr addieren sich zwei Eisensenken, Ferritin gehört deshalb mitkontrolliert.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - bhasin-2018
+  - fernandez-balsells-2010
+  - nackeeran-2022
+  - warren-2022
+  - bachman-2014
+  - lippi-2015
+  - lima-oliveira-2017
+  - shaskey-2000
+  - vantiel-2002
+  - gassmann-2019
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Primärquelle für den Plasmaeinschluss bei der Zentrifugationsmethode und für die überproportionale Viskositätsbeziehung ergänzen
+  - field: preanalytics.interferences
+    note: Ausmaß des MCV-Anstiegs durch Lagerung und der Schwellung bei Hyperglykämie mit Primärquellen belegen
+  - field: capillary
+    note: Validierungsstudie für kapillären Hämatokrit gegen venöses EDTA-Vollblut suchen, insbesondere im Bereich über 50 Prozent

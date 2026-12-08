@@ -1,0 +1,237 @@
+slug: wachstumshormon
+name: Wachstumshormon (STH, GH)
+abbreviations:
+  - GH
+  - hGH
+  - STH
+  - HGH
+synonyms:
+  - Somatotropin
+  - somatotropes Hormon
+  - growth hormone
+  - Wachstumshormon
+englishName: Growth hormone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz. Ein Einzelwert ohne Testprotokoll ist nicht verwertbar
+conversion: growthHormone
+ranges: []
+summary: >-
+  Wachstumshormon wird in Pulsen sezerniert, mit langen Phasen nahe der Nachweisgrenze zwischen den Gipfeln.
+  Ein einzelner Basalwert ist deshalb nicht interpretierbar: Ein niedriger Wert ist der Normalfall zwischen den
+  Pulsen, ein hoher Wert kann ein physiologischer Gipfel nach Schlaf oder Belastung sein. Beurteilbar ist die
+  Achse nur über [IGF-1](/guides/blutwerte/igf-1) oder über definierte Stimulations- und Suppressionstests.
+metaDescription: Wachstumshormon, pulsatile Sekretion, warum ein Einzelwert nichts aussagt, Stimulations- und Suppressionstests, Standardisierung der Assays.
+physiology: >-
+  Wachstumshormon wird in den somatotropen Zellen der Adenohypophyse gebildet und unter der gegenläufigen
+  Kontrolle von GHRH und Somatostatin aus dem Hypothalamus freigesetzt, moduliert durch Ghrelin aus dem Magen. Die
+  Freisetzung erfolgt in Pulsen, die einem zirkadianen Muster folgen. Zwischen den Pulsen fällt die
+  Serumkonzentration in einen sehr niedrigen Bereich, sodass der Verlauf einer Folge von Spitzen auf flachem
+  Grundniveau entspricht.
+
+  Die anabolen Wirkungen laufen überwiegend indirekt über [IGF-1](/guides/blutwerte/igf-1) aus der Leber, die
+  metabolischen Wirkungen auf Lipolyse und Insulinsensitivität dagegen direkt am
+  Wachstumshormonrezeptor. IGF-1 hemmt die Wachstumshormonsekretion zurück, gemeinsam mit Somatostatin. Aus
+  dieser Architektur folgt die Messstrategie der gesamten Achse: Das pulsatile Signal wird über die Leber in ein
+  stabiles Integral umgesetzt, und dieses Integral ist die praktikable Messgröße.
+mechanism: >-
+  **Warum der Einzelwert nicht trägt.** Die stärksten nicht pharmakologischen Auslöser einer Wachstumshormonfreisetzung
+  sind Schlaf und körperliche Belastung. Die Übersicht von Godfrey fasst für die belastungsinduzierte Antwort
+  zusammen, dass Intensität, Dauer, Häufigkeit und Belastungsform den Ausschlag geben, dass mehrere Arbeiten
+  eine Intensitätsschwelle nahelegen und dass eine Intensität oberhalb der Laktatschwelle über mindestens zehn
+  Minuten die stärkste Antwort auslöst. Ein Wert, der nach einer harten Einheit oder in den frühen
+  Morgenstunden abgenommen wird, liegt deshalb erwartbar hoch, ohne dass ein Befund vorliegt. Umgekehrt ist ein
+  Wert nahe der Nachweisgrenze zwischen zwei Pulsen der Normalzustand. Beide Richtungen sind Momentaufnahmen eines
+  Verlaufs.
+
+  **Was stattdessen gemessen wird.** Für den Verdacht auf einen Mangel im Erwachsenenalter verlangt die Leitlinie
+  der Endocrine Society in der Regel einen Stimulationstest zur Bestätigung, ausgenommen Fälle mit nachgewiesener
+  genetischer oder struktureller Ursache, die aus der Kindheit fortbesteht. Für den Verdacht auf eine
+  Überproduktion stützt sich die Akromegalie-Leitlinie auf IGF-1 und auf die fehlende Suppression des
+  Wachstumshormons im definierten Testprotokoll. In beiden Fällen ist nicht der Basalwert die Entscheidungsgröße,
+  sondern das Verhalten unter definierter Provokation oder Suppression.
+
+  **Standardisierung.** Das Konsensusdokument von Clemmons legt die Anforderungen an Wachstumshormon- und
+  IGF-1-Assays und an die Erhebung von Normdaten fest. Für Wachstumshormon ist die Bezugsgröße entscheidend:
+  Angaben in µg/l und in mU/l sind nur über den jeweiligen Standard verknüpft, für den Standard IS 98/574 mit 3
+  Internationalen Einheiten je Milligramm ergibt sich der Faktor 3, ältere Standards weichen ab. Wer Werte aus
+  verschiedenen Quellen vergleicht, ohne die Einheit und den Standard zu prüfen, vergleicht Zahlen und nicht
+  Konzentrationen.
+
+  **Interpretation der Achse.** Ein normales IGF-1 bei einem hohen Einzelwert für Wachstumshormon spricht für
+  einen physiologischen Gipfel. Ein hohes IGF-1 bei Werten, die unter Suppression nicht abfallen, spricht für eine
+  autonome Sekretion. Ein niedriges IGF-1 bei niedrigem Basalwert sagt nichts, solange die nicht hypophysären
+  Ursachen eines niedrigen IGF-1 nicht ausgeschlossen sind, also Energiedefizit, Lebererkrankung, Hypothyreose
+  und schlecht eingestellter Diabetes.
+halfLife: >-
+  Für zirkulierendes Wachstumshormon wird eine Halbwertszeit im Bereich von etwa 10 bis 20 Minuten angegeben, was
+  hier nicht mit einer Primärquelle belegt ist. Aus dieser kurzen Verweildauer folgt unmittelbar das
+  Sekretionsprofil im Serum: Ein Puls ist nach kurzer Zeit abgeklungen, weshalb der gemessene Wert fast
+  vollständig davon abhängt, wie weit die Entnahme vom letzten Puls entfernt lag.
+highCauses:
+  - text: Physiologischer Sekretionspuls
+    mechanism: Pulsatile Freisetzung unter GHRH-Steuerung, der häufigste Grund für einen hohen Einzelwert
+    frequency: häufig
+  - text: Schlaf und frühe Morgenstunden
+    mechanism: Schlafgebundene Sekretion, eine der stärksten physiologischen Auslöser
+    frequency: häufig
+  - text: Körperliche Belastung
+    mechanism: Belastungsinduzierte Freisetzung, am stärksten oberhalb der Laktatschwelle über mindestens zehn Minuten
+    frequency: häufig
+  - text: Akromegalie
+    mechanism: Autonome Sekretion durch ein Hypophysenadenom, erkennbar an fehlender Suppression im Testprotokoll und hohem IGF-1
+    frequency: selten
+  - text: Starkes Energiedefizit und Fasten
+    mechanism: Gesteigerte Sekretion bei gleichzeitig niedrigem IGF-1, also hepatische Resistenz gegenüber Wachstumshormon
+    frequency: häufig
+  - text: Zufuhr von Wachstumshormon
+    mechanism: Direkte Erhöhung, abhängig vom Abstand zur letzten Gabe, Monitoringgröße ist IGF-1
+    frequency: gelegentlich
+lowCauses:
+  - text: Entnahme zwischen zwei Sekretionspulsen
+    mechanism: Normalzustand des pulsatilen Verlaufs, der häufigste Grund für einen niedrigen Wert und kein Befund
+    frequency: häufig
+  - text: Wachstumshormonmangel
+    mechanism: Ausfall der somatotropen Zellen, der Nachweis erfordert in der Regel einen Stimulationstest
+    frequency: selten
+  - text: Adipositas
+    mechanism: Verminderte Sekretion, die die Beurteilung von Stimulationstests erschwert
+    frequency: häufig
+  - text: Zufuhr von Wachstumshormon in der Vorgeschichte
+    mechanism: Rückkopplungshemmung über IGF-1 und Somatostatin unterdrückt die eigene Sekretion
+    frequency: gelegentlich
+  - text: Hyperglykämie und kurz nach einer kohlenhydratreichen Mahlzeit
+    mechanism: Glukose unterdrückt die Wachstumshormonsekretion, Grundlage des Suppressionstests
+    frequency: häufig
+preanalytics:
+  fasting: zwingend
+  timeOfDay: >-
+    Für einen Basalwert existiert kein sinnvoller Zeitpunkt, weil der Verlauf pulsatil ist. Jede verwertbare
+    Bestimmung erfolgt innerhalb eines definierten Stimulations- oder Suppressionsprotokolls mit festgelegten
+    Abnahmezeitpunkten
+  trainingPause: >-
+    Körperliche Belastung ist einer der stärksten Auslöser einer Freisetzung, am stärksten oberhalb der
+    Laktatschwelle über mindestens zehn Minuten. Vor einer Bestimmung gehört deshalb eine Ruhephase dazu, eine
+    quantifizierte Vorgabe zur Dauer ist mir nicht belegt
+  interferences:
+    - Angaben in µg/l und mU/l sind nur über den jeweiligen Kalibrierstandard verknüpft, für IS 98/574 gilt der Faktor 3
+    - Assays unterscheiden sich darin, welche Molekülvarianten des Hormons sie erfassen
+    - Ein Basalwert ohne Testprotokoll ist unabhängig von der Methode nicht verwertbar
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+    - Heterophile Antikörper erzeugen methodenabhängige Verschiebungen
+confounders:
+  - Abstand zum letzten Sekretionspuls
+  - Schlaf und Tageszeit
+  - Körperliche Belastung vor der Entnahme
+  - Nahrungsaufnahme und Blutzucker
+  - Körperfettanteil
+  - Energiebilanz und Fastenstatus
+  - Kalibrierstandard und Einheit
+pedTrtContext: >-
+  Im Umfeld von Kraftsport und Körperoptimierung wird Wachstumshormon häufig direkt gemessen, obwohl der Einzelwert
+  die am wenigsten belastbare Größe der ganzen Achse ist. Ein hoher Wert nach einer harten Einheit oder am frühen
+  Morgen ist erwartbar, ein Wert nahe der Nachweisgrenze am Nachmittag ebenso. Die Monitoringgröße der Achse ist
+  [IGF-1](/guides/blutwerte/igf-1), weil die Bindung an IGFBP-3 die Pulsatilität glättet und einen über Tage
+  stabilen Wert erzeugt.
+
+  Unter exogener Zufuhr von Wachstumshormon folgt der gemessene Wert vollständig dem Abstand zur letzten Gabe,
+  während IGF-1 die integrierte Wirkung abbildet und für die Akromegalie-Leitlinie auch die Grundlage des
+  Therapiemonitorings ist. Die eigene Sekretion wird dabei über IGF-1 und Somatostatin zurückgehemmt, sodass ein
+  niedriger Basalwert unter Zufuhr erwartbar ist. Mitbeurteilt gehören
+  [Nüchtern-Glukose](/guides/blutwerte/nuechtern-glukose) und
+  [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin), weil Wachstumshormon direkt am Rezeptor die
+  Insulinsensitivität senkt, und das ist ein messbarer Effekt und keine theoretische Nebenwirkung. In starkem
+  Energiedefizit entsteht die gegenläufige Konstellation aus hoher Sekretion und niedrigem IGF-1, also eine
+  hepatische Resistenz, die weder als Mangel noch als Überschuss zu lesen ist.
+capillary:
+  fingerprick: ungeeignet
+  tasso: ungeeignet
+  note: >-
+    Die Einstufung folgt nicht aus einer Matrixvalidierung, sondern aus der Fragestellung: Ein Basalwert ist
+    unabhängig von der Entnahmeart nicht verwertbar, und die verwertbaren Bestimmungen erfolgen innerhalb
+    definierter Testprotokolle mit festgelegten Abnahmezeitpunkten und venösem Zugang. Eine bequemere Entnahmeart
+    ändert daran nichts. Für die Beurteilung der Achse ist IGF-1 die passende Größe.
+clusterWith:
+  - igf-1
+  - nuechtern-glukose
+  - nuechtern-insulin
+  - prolaktin
+  - tsh
+  - testosteron
+calculators: []
+figures:
+  - gh-igf1-achse
+  - zirkadian
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Ein einzelner Basalwert ist nicht interpretierbar, die Sekretion ist pulsatil mit langen Phasen nahe der Nachweisgrenze
+  - Ein niedriger Wert zwischen zwei Pulsen ist der Normalzustand und kein Mangel
+  - Ein hoher Wert nach Schlaf oder Belastung ist ein physiologischer Gipfel und kein Befund
+  - Für den Nachweis eines Mangels ist in der Regel ein Stimulationstest nötig, für den Nachweis einer Überproduktion die fehlende Suppression plus IGF-1
+  - µg/l und mU/l sind nur über den Kalibrierstandard verknüpft, für IS 98/574 mit dem Faktor 3
+  - In starkem Energiedefizit sind hohe Sekretion und niedriges IGF-1 gleichzeitig möglich, das ist hepatische Resistenz
+  - Adipositas senkt die Sekretion und erschwert die Beurteilung von Stimulationstests
+  - Wachstumshormon senkt die Insulinsensitivität, Glukose und Insulin gehören deshalb ins Monitoring
+evidenceSummary: >-
+  **Grad A** für die pulsatile Sekretion und die daraus folgende Unbrauchbarkeit eines Einzelwertes. Das ist
+  Grundlage aller Leitlinienempfehlungen zur Achse und der Grund, warum diese auf Tests und auf IGF-1 aufbauen.
+
+  **Grad A** für die Testabhängigkeit der Diagnostik. Beide Leitlinien der Endocrine Society, zum Mangel im
+  Erwachsenenalter und zur Akromegalie, legen dieses Vorgehen in einem GRADE-basierten Prozess fest.
+
+  **Grad B** für die Beschreibung der belastungsinduzierten Antwort. Die Übersicht von Godfrey trägt die Faktoren
+  Intensität, Dauer, Häufigkeit und Belastungsform zusammen und benennt eine Intensität oberhalb der
+  Laktatschwelle über mindestens zehn Minuten, ist aber eine narrative Übersicht von 2003 und beschreibt die
+  Mechanismen selbst als nicht geklärt. Zur Frage, wie sich dauerhaftes Training auf die Antwort auswirkt, nennt
+  sie die Datenlage ausdrücklich uneinheitlich.
+
+  **Grad A** für die Anforderungen an Assays und Normdaten aus dem Konsensusdokument der Fachgesellschaften,
+  einschließlich der Bindung der Einheitenumrechnung an den Kalibrierstandard.
+
+  **Keine Angabe möglich** zum Referenzbereich eines Basalwertes. Ein Referenzintervall für einen pulsatil
+  sezernierten Parameter ohne Testprotokoll wäre irreführend, deshalb wird hier bewusst kein Bereich geführt.
+evidence: A
+faq:
+  - question: 'Warum ist mein Wachstumshormonwert so niedrig?'
+    answer: >-
+      Weil die Sekretion in Pulsen erfolgt und die Konzentration zwischen den Pulsen in einen sehr niedrigen
+      Bereich fällt. Bei einer kurzen Verweildauer im Blut hängt der gemessene Wert fast vollständig davon ab, wie
+      weit die Entnahme vom letzten Puls entfernt lag. Ein niedriger Wert ist der Normalfall.
+  - question: 'Wie wird die Wachstumshormonachse sinnvoll beurteilt?'
+    answer: >-
+      Über IGF-1 als stabiles Integral der Wirkung und über definierte Tests. Für den Verdacht auf einen Mangel
+      verlangt die Leitlinie in der Regel einen Stimulationstest, für den Verdacht auf eine Überproduktion stützt
+      sich die Diagnostik auf IGF-1 und die fehlende Suppression im Testprotokoll.
+  - question: 'Steigert Training das Wachstumshormon?'
+    answer: >-
+      Akut ja. Nach der zusammenfassenden Übersicht löst eine Intensität oberhalb der Laktatschwelle über
+      mindestens zehn Minuten die stärkste Antwort aus, und Last und Häufigkeit bestimmen die Reaktion beim
+      Krafttraining mit. Für die Laborbeurteilung heißt das vor allem, dass eine Entnahme nach einer harten
+      Einheit erwartbar hohe Werte liefert.
+  - question: 'Was bedeuten µg/l und mU/l?'
+    answer: >-
+      Zwei Einheiten derselben Größe, die nur über den Kalibrierstandard verknüpft sind. Für den Standard IS
+      98/574 mit 3 Internationalen Einheiten je Milligramm gilt der Faktor 3. Ältere Assays mit anderen Standards
+      weichen ab, weshalb Werte ohne Angabe von Einheit und Standard nicht vergleichbar sind.
+sources:
+  - molitch-2011
+  - katznelson-2014
+  - clemmons-2011
+  - godfrey-2003
+  - bidlingmaier-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von zirkulierendem Wachstumshormon suchen, die Angabe von 10 bis 20 Minuten ist hier nicht belegt
+  - field: mechanism
+    note: Pulsfrequenz und Amplitude der Wachstumshormonsekretion über 24 Stunden beim gesunden Erwachsenen quantitativ mit einer Primärquelle belegen
+  - field: ranges
+    note: Prüfen, ob für definierte Stimulations- oder Suppressionsprotokolle Entscheidungsschwellen vorliegen, die sich als klinische Schwelle sinnvoll führen lassen
+  - field: lowCauses
+    note: Verminderte Wachstumshormonsekretion bei Adipositas und die daraus folgende Einschränkung von Stimulationstests mit einer eigenen Primärquelle belegen
+  - field: highCauses
+    note: Konstellation aus gesteigerter Sekretion und niedrigem IGF-1 im Fasten mit einer eigenen Primärquelle belegen
+  - field: conversion
+    note: Die Angabe von 3 Internationalen Einheiten je Milligramm für den Standard IS 98/574 in der NIBSC-Gebrauchsinformation bestätigen

@@ -1,0 +1,223 @@
+slug: alkalische-phosphatase
+name: Alkalische Phosphatase
+abbreviations:
+  - AP
+  - ALP
+  - AlkPhos
+  - BAP
+synonyms:
+  - alkaline phosphatase
+  - knochenspezifische alkalische Phosphatase
+  - Knochen-AP
+  - Gallenwegswert
+  - Cholestasemarker
+englishName: Alkaline phosphatase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, nüchtern bevorzugt, weil nach fettreicher Mahlzeit die intestinale Form steigen kann
+conversion: enzyme
+ranges: []
+summary: >-
+  Die alkalische Phosphatase ist eine Enzymfamilie aus mehreren Isoformen. Im Serum Erwachsener stammt sie
+  überwiegend aus Leber und Knochen, in der Schwangerschaft zusätzlich aus der Plazenta. Ein überproportionaler
+  Anstieg gegenüber den Transaminasen definiert den cholestatischen Schadenstyp, GGT entscheidet, ob die Erhöhung
+  hepatisch ist. Bei Jugendlichen im Wachstum sind hohe Werte physiologisch und kommen aus dem Knochen.
+metaDescription: Alkalische Phosphatase zwischen Leber und Knochen, Cholestase und Wachstum, Abgrenzung über GGT, R-Ratio zum Schadensmuster.
+physiology: >-
+  Alkalische Phosphatasen hydrolysieren Phosphatester im alkalischen Milieu. Beim Menschen gibt es gewebespezifische
+  Isoformen für Plazenta, Darm und Keimzellen sowie eine gewebeunspezifische Isoform, die in Knochen, Leber und
+  Niere stark exprimiert wird (**Vimalraj 2020**).
+
+  Im Knochen ist diese Isoform Teil der Mineralisierung. Sie erhöht lokal das anorganische Phosphat und baut
+  gleichzeitig Pyrophosphat ab, einen Hemmstoff der Kristallbildung, sodass Hydroxylapatit in den
+  Matrixvesikeln entstehen kann. Der Umkehrschluss zeigt sich bei der Hypophosphatasie, bei der
+  Funktionsverlustmutationen im Gen der gewebeunspezifischen Isoform zu einer niedrigen Aktivität führen. Dort
+  akkumulieren Pyrophosphat und Pyridoxalphosphat, was Rachitis und Osteomalazie, Zahnverlust und bei schweren
+  Verläufen pyridoxinabhängige Anfälle erklärt (**Whyte 2016**).
+
+  In der Leber sitzt das Enzym an der kanalikulären Membran der Hepatozyten und am Gallengangsepithel. Ein
+  Gallestau steigert Synthese und Freisetzung, deshalb ist die alkalische Phosphatase dort ein Cholestasemarker
+  und kein Zellschadensmarker.
+mechanism: >-
+  **Leber oder Knochen.** Die Gesamtaktivität sagt nicht, woher sie kommt. Praktisch entscheidet die GGT: Steigen
+  beide, ist die Erhöhung hepatisch, steigt nur die alkalische Phosphatase, liegt der Ursprung eher im Knochen.
+  Alternativ trennt die Isoenzymbestimmung oder die knochenspezifische Form direkt. Die ACG verlangt bei
+  bestätigter hepatischer Erhöhung die Suche nach primär biliärer Cholangitis und primär sklerosierender
+  Cholangitis (**Kwo 2017**).
+
+  **Schadensmuster und R-Ratio.** Cholestatischer Schaden ist definiert als überproportionaler Anstieg der
+  alkalischen Phosphatase gegenüber GOT und GPT, hepatozellulärer Schaden als das Gegenteil (**Kwo 2017**). Die
+  R-Ratio setzt GPT und alkalische Phosphatase jeweils als Vielfaches der oberen Normgrenze ins Verhältnis und
+  ordnet eine Schädigung dem hepatozellulären, gemischten oder cholestatischen Typ zu. Dieses Vorgehen ist Teil
+  der Konsensusdefinition für medikamentös ausgelösten Leberschaden und der ACG-Leitlinie dazu (**Aithal 2011**,
+  **Chalasani 2021**). Für den Rechner werden beide Werte und die beiden Normgrenzen des eigenen Labors
+  gebraucht, weil das Ergebnis sonst nicht vergleichbar ist.
+
+  **Wachstum.** Im Knochenwachstum ist die Aktivität physiologisch hoch, weil die Mineralisierung läuft. Die
+  AACC-Leitlinie fordert deshalb ausdrücklich altersangepasste Referenzgrenzen für Enzyme bei Kindern und
+  geschlechtsangepasste Grenzen für Transaminasen, GGT und Bilirubin bei Erwachsenen (**Dufour 2000**). Ein Wert,
+  der bei einem 15-Jährigen normal ist, wäre bei einem 30-Jährigen auffällig.
+
+  **Muskel.** Nach einer Stunde Krafttraining blieben alkalische Phosphatase, GGT und Bilirubin im Normbereich,
+  während GOT, GPT, LDH, CK und Myoglobin mindestens sieben Tage erhöht waren (**Pettersson 2008**). Die
+  alkalische Phosphatase ist damit, anders als die Transaminasen, bei Trainierenden direkt verwertbar.
+
+  **Prognose.** In der Meta-Analyse von 19 Kohorten lag das relative Risiko der Gesamtmortalität im obersten
+  gegenüber dem untersten Drittel der alkalischen Phosphatase bei 1,38, je 5 U/l Anstieg bei 1,03, mit linearem
+  Verlauf (**Kunutsor 2014**). Ein Zielwert folgt daraus nicht.
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für die alkalische Phosphatase liegt hier nicht vor. Klinisch beobachtbar ist,
+  dass sie nach Beseitigung eines Gallestaus deutlich träger abfällt als Bilirubin und Transaminasen, ein
+  normalisierter Verlauf braucht Wochen.
+highCauses:
+  - text: Knochenwachstum bei Kindern und Jugendlichen
+    mechanism: Die gewebeunspezifische Isoform treibt die Mineralisierung, hohe Werte sind in dieser Lebensphase physiologisch und brauchen altersangepasste Grenzen
+    frequency: häufig
+  - text: Cholestase innerhalb oder außerhalb der Leber
+    mechanism: Gallestau steigert Synthese und Freisetzung an der kanalikulären Membran, GGT steigt mit
+    frequency: gelegentlich
+  - text: Primär biliäre Cholangitis und primär sklerosierende Cholangitis
+    mechanism: Chronische Schädigung der kleinen oder großen Gallenwege, nach der ACG die gezielt zu suchenden Ursachen einer hepatischen Erhöhung
+    frequency: selten
+  - text: Orale 17-alpha-alkylierte Androgene mit cholestatischem Schadensmuster
+    mechanism: Gestörter kanalikulärer Gallefluss, bei dieser Substanzklasse das typische Muster neben dem hepatozellulären Schaden
+    frequency: gelegentlich
+  - text: Vitamin-D-Mangel und sekundärer Hyperparathyreoidismus
+    mechanism: Gesteigerter Knochenumbau mit erhöhter Osteoblastenaktivität, die alkalische Phosphatase steigt bei normaler GGT
+    frequency: häufig
+  - text: Frakturheilung, Morbus Paget und Knochenmetastasen
+    mechanism: Erhöhte Osteoblastenaktivität am Umbauort
+    frequency: gelegentlich
+  - text: Schwangerschaft ab dem zweiten Drittel
+    mechanism: Die Plazenta exprimiert eine eigene Isoform, der Anstieg ist physiologisch
+    frequency: häufig
+  - text: Hyperthyreose
+    mechanism: Beschleunigter Knochenumbau unter Schilddrüsenhormonüberschuss
+    frequency: gelegentlich
+  - text: Intestinale Isoform nach fettreicher Mahlzeit
+    mechanism: Bei bestimmten Blutgruppen und Sekretorstatus steigt die Darmform postprandial, ein Nüchternwert vermeidet das
+    frequency: gelegentlich
+lowCauses:
+  - text: Hypophosphatasie durch Mutationen im Gen der gewebeunspezifischen Isoform
+    mechanism: Funktionsverlust führt zu niedriger Aktivität, Akkumulation von Pyrophosphat und Pyridoxalphosphat und zu Knochen- und Zahnproblemen, hohe Pyridoxalphosphatwerte im Serum sind der sensitive Marker
+    frequency: selten
+  - text: Zinkmangel
+    mechanism: Die alkalische Phosphatase ist ein zinkabhängiges Metalloenzym, bei Mangel sinkt die Aktivität
+    frequency: gelegentlich
+  - text: Schwere Hypothyreose
+    mechanism: Verlangsamter Knochenumbau
+    frequency: gelegentlich
+  - text: Starke Hämolyse der Probe
+    mechanism: In der Verdünnungsreihe von Lippi sank die gemessene Aktivität mit zunehmendem Zelllysat, also ein Artefakt und kein Befund
+    frequency: gelegentlich
+  - text: Mangelernährung und Magnesiummangel
+    mechanism: Fehlende Kofaktoren und Substrate für die Enzymaktivität
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Keine ausgeprägte Tagesrhythmik beschrieben, für die knochenspezifische Form sind tageszeitliche Schwankungen berichtet
+  trainingPause: Krafttraining erhöht die alkalische Phosphatase nicht, in der Belastungsstudie blieb sie im Normbereich. Ein Trainingsabstand ist für diesen Wert nicht nötig
+  interferences:
+    - Starke Hämolyse senkt den Messwert
+    - Nach einer fettreichen Mahlzeit kann die intestinale Isoform ansteigen
+    - Methoden und Puffersysteme unterscheiden sich, Verläufe gehören ins gleiche Labor
+    - Die Gesamtaktivität trennt Leber und Knochen nicht, dafür braucht es GGT oder die Isoenzymbestimmung
+confounders:
+  - Alter, im Wachstum liegen die Werte deutlich höher
+  - Schwangerschaft ab dem zweiten Drittel durch die plazentare Isoform
+  - Blutgruppe und Sekretorstatus über die intestinale Isoform
+  - Letzte Mahlzeit
+  - Knochenumbau nach Fraktur oder bei Vitamin-D-Mangel
+  - Schilddrüsenfunktion
+pedTrtContext: >-
+  Die alkalische Phosphatase ist der Wert, der bei Trainierenden am wenigsten durch Muskel gestört wird: Nach
+  einer Stunde Krafttraining blieb sie im Normbereich, während GOT, GPT, LDH und CK mindestens sieben Tage erhöht
+  waren (**Pettersson 2008**). Zusammen mit [GGT](/guides/blutwerte/ggt) und
+  [Bilirubin](/guides/blutwerte/bilirubin) bildet sie die Cholestaseachse, und genau dort liegt das typische
+  Schadensmuster oraler 17-alpha-alkylierter Androgene neben dem hepatozellulären Schaden (**Nieschlag 2015**).
+  Für die Einordnung gilt die R-Ratio aus [GPT](/guides/blutwerte/gpt) und alkalischer Phosphatase, jeweils gegen
+  die Normgrenzen des eigenen Labors. Zu bedenken ist die Doppelherkunft: Ein Vitamin-D-Mangel oder ein hoher
+  Knochenumbau heben den Wert ebenfalls, dann ist die GGT normal.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: Für die alkalische Phosphatase aus Kapillar- oder Tasso-Proben liegt mir keine Validierungsstudie gegen venöses Serum vor. Bekannt ist nur, dass starke Hämolyse den Messwert senkt, was eine Fingerbeerenprobe tendenziell zu niedrig ausfallen lässt.
+clusterWith:
+  - ggt
+  - bilirubin
+  - gpt
+  - got
+  - albumin
+  - kalzium
+  - vitamin-d
+  - magnesium
+calculators:
+  - r-ratio
+figures:
+  - leberzonierung
+tags:
+  - trt-ped
+pitfalls:
+  - Die Gesamtaktivität sagt nicht, ob die Erhöhung aus Leber oder Knochen kommt, erst GGT oder die Isoenzyme trennen das
+  - Bei Jugendlichen im Wachstum sind hohe Werte physiologisch, ohne altersangepasste Grenzen entsteht ein Scheinbefund
+  - Die R-Ratio braucht die Normgrenzen des eigenen Labors, sonst ist das Ergebnis nicht vergleichbar
+  - Eine fettreiche Mahlzeit kann über die intestinale Isoform erhöhen, deshalb nüchtern messen
+  - Eine niedrige Aktivität ist kein harmloser Nebenbefund, sie kann auf Hypophosphatasie oder Zinkmangel hinweisen
+  - Nach Beseitigung eines Gallestaus fällt die alkalische Phosphatase träger als Bilirubin, ein hoher Wert in der Kontrolle muss kein Fortbestehen bedeuten
+  - Starke Hämolyse senkt den Messwert, anders als bei GOT und LDH
+evidenceSummary: >-
+  **Grad A** für die Rolle als Cholestasemarker und für die Musterdefinition gegenüber den Transaminasen. Das ist
+  Leitlinienaussage der ACG und Grundlage der R-Ratio in der internationalen Konsensusdefinition für
+  medikamentös ausgelösten Leberschaden.
+
+  **Grad A** für die Notwendigkeit altersangepasster Grenzen bei Kindern und Jugendlichen, Leitlinienaussage der
+  AACC.
+
+  **Grad A** für die Funktion in der Knochenmineralisierung, mechanistisch belegt und durch den Phänotyp der
+  Hypophosphatasie als Funktionsverlustmodell bestätigt.
+
+  **Grad A** für die Assoziation mit Gesamtmortalität aus einer Meta-Analyse prospektiver Kohorten mit linearem
+  Verlauf. Kausalität ist damit nicht belegt.
+
+  **Grad B** für die Abgrenzung über GGT. Sie ist klinisch etabliert und durch die Belastungsdaten gestützt,
+  Sensitivität und Spezifität dieser Abgrenzung sind hier nicht mit einer eigenen Arbeit belegt.
+
+  **Grad C** für die Einzelursachen aus Knochen und Stoffwechsel, etwa Zinkmangel oder Vitamin-D-Mangel. Richtung
+  und Mechanismus sind etabliert, in diesem Text aber nicht je einzeln mit einer Primärquelle belegt.
+evidence: B
+faq:
+  - question: Kommt eine erhöhte alkalische Phosphatase von der Leber oder vom Knochen?
+    answer: Das entscheidet die GGT. Steigen beide, ist die Ursache hepatisch, etwa ein Gallestau. Ist die GGT normal, liegt der Ursprung eher im Knochen, zum Beispiel bei Vitamin-D-Mangel, Frakturheilung oder im Wachstum.
+  - question: Mein Kind hat eine stark erhöhte alkalische Phosphatase, ist das gefährlich?
+    answer: Im Wachstum sind hohe Werte physiologisch, weil die Mineralisierung des Knochens läuft. Deshalb fordern Leitlinien altersangepasste Referenzgrenzen für Kinder und Jugendliche.
+  - question: Was ist die R-Ratio?
+    answer: Sie setzt GPT und alkalische Phosphatase jeweils als Vielfaches der laborspezifischen Normgrenze ins Verhältnis und ordnet eine Leberschädigung dem hepatozellulären, gemischten oder cholestatischen Typ zu. Sie gehört zur Konsensusdefinition des medikamentös ausgelösten Leberschadens.
+  - question: Was bedeutet eine niedrige alkalische Phosphatase?
+    answer: Sie kann auf Zinkmangel, schwere Hypothyreose oder eine Hypophosphatasie hinweisen. Bei letzterer ist ein hoher Pyridoxalphosphatspiegel im Serum der sensitive und spezifische Hinweis. Auch starke Hämolyse der Probe senkt den Messwert.
+sources:
+  - kwo-2017
+  - chalasani-2021
+  - aithal-2011
+  - kunutsor-2014
+  - vimalraj-2020
+  - whyte-2016
+  - pettersson-2008
+  - nieschlag-2015
+  - lippi-2006
+  - dufour-2000-performance
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Alters- und geschlechtsabhängige Referenzintervalle aus einer zitierbaren Quelle ergänzen, NORIP nach Rustad 2004 enthält die alkalische Phosphatase, die Zahlen stehen nur im Volltext, für Kinder und Jugendliche sind eigene Daten nötig
+  - field: mechanism
+    note: Die numerischen R-Ratio-Grenzen von 5 und 2 sind im Volltext von Chalasani 2021 oder Aithal 2011 zu bestätigen, die Abstracts nennen sie nicht
+  - field: lowCauses
+    note: Zinkmangel, Magnesiummangel und Hypothyreose als Ursachen niedriger Aktivität je mit einer Primärquelle belegen
+  - field: highCauses
+    note: Die plazentare Isoform in der Schwangerschaft und die postprandiale intestinale Isoform je mit einer Primärquelle belegen, inklusive der Abhängigkeit von Blutgruppe und Sekretorstatus
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit der hepatischen und der knöchernen Isoform suchen
+  - field: capillary
+    note: Validierungsstudie für die alkalische Phosphatase aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen
+  - field: preanalytics.timeOfDay
+    note: Tageszeitliche Schwankungen der knochenspezifischen alkalischen Phosphatase mit einer Primärquelle belegen

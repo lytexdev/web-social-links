@@ -1,0 +1,163 @@
+slug: harnstoff
+name: Harnstoff
+abbreviations:
+  - BUN
+  - Hst
+  - SUN
+synonyms:
+  - Urea
+  - Serumharnstoff
+  - Harnstoff-Stickstoff
+  - Blut-Harnstoff-Stickstoff
+  - Nierenwert
+  - blood urea nitrogen
+englishName: Urea
+category: niere
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, kein Ammoniumheparin
+conversion: urea
+ranges: []
+summary: >-
+  Harnstoff ist die Form, in der die Leber Stickstoff aus dem Aminosäureabbau ausscheidbar macht. Die
+  Serumkonzentration hängt deshalb mindestens so stark von Proteinzufuhr, Proteinabbau und Hydratation ab wie von
+  der Nierenfunktion. Als Filtrationsmarker ist Harnstoff schlechter als Kreatinin, aussagekräftig wird er im
+  Verhältnis zum Kreatinin. Hohe Proteinzufuhr im Kraftsport hebt ihn regelmäßig, ohne Nierenbefund.
+metaDescription: Harnstoff und BUN zwischen Proteinzufuhr, Katabolie, Hydratation und Nierenfunktion. Mit Harnstoff-Kreatinin-Quotient und Umrechnung.
+physiology: >-
+  Beim Abbau von Aminosäuren entsteht Ammoniak, das die Leber im Harnstoffzyklus mit Bicarbonat zu Harnstoff
+  verknüpft. Harnstoff ist klein, ungeladen und gut wasserlöslich, er wird frei glomerulär filtriert. Anders als
+  Kreatinin wird er im Tubulus in erheblichem und flussabhängigem Umfang rückresorbiert: Bei geringem Urinfluss,
+  also bei Volumenmangel und hoher Vasopressinwirkung, gelangt mehr zurück ins Blut. Im Nierenmark trägt
+  Harnstoff zum osmotischen Gradienten bei, der die Konzentrierung des Urins ermöglicht.
+
+  Im angloamerikanischen Raum wird statt Harnstoff der Harnstoff-Stickstoff (BUN) angegeben, also nur die Masse
+  der beiden Stickstoffatome. Harnstoff in mg/dl entspricht BUN mal 2,14, in mmol/l sind beide Angaben gleich,
+  weil jedes Harnstoffmolekül genau zwei Stickstoffatome trägt.
+mechanism: >-
+  **Proteinzufuhr und Katabolie.** Mehr Nahrungsprotein, das nicht in Körperprotein eingebaut wird, bedeutet mehr
+  Aminosäureabbau und mehr Harnstoff. Dasselbe gilt für Proteinabbau aus Gewebe, etwa unter Glukokortikoiden, bei
+  Fieber, im Kaloriendefizit oder bei Resorption von Blut nach gastrointestinaler Blutung. Wang leitete bei
+  Patienten mit CKD Stadium 3 aus dem BUN-Kreatinin-Quotienten, Geschlecht und BMI eine Schätzgleichung für die
+  Proteinzufuhr ab, mit einer Korrelation von 0,498 zur Referenzbestimmung. Der Zusammenhang ist real, aber zu
+  lose für eine individuelle Rückrechnung.
+
+  **Hydratation.** Volumenmangel senkt den Urinfluss, die tubuläre Rückresorption steigt, und Harnstoff steigt
+  stärker als Kreatinin. Darauf beruht die klassische Deutung eines erhöhten Harnstoff-Kreatinin-Quotienten als
+  prärenal. Der Quotient steigt aber genauso bei hoher Proteinzufuhr, Katabolie und gastrointestinaler Blutung,
+  und er sinkt bei geringer Proteinzufuhr und Lebererkrankung. Ohne Kontext ist er nicht eindeutig.
+
+  **Leber.** Bei schwerer Leberinsuffizienz sinkt die Harnstoffsynthese, Harnstoff fällt, während Ammoniak steigen
+  kann.
+
+  **Kreatin.** In der Metaanalyse von de Souza e Silva lag der Plasmaharnstoff unter Kreatin um eine
+  standardisierte Mittelwertdifferenz von 1,10 höher. Die Studien sind klein und die Proteinzufuhr nicht immer
+  kontrolliert. In der RCT von Lugaresi mit hoher Proteinzufuhr blieben Serum- und Urinharnstoff unter Kreatin
+  praktisch unverändert.
+halfLife: >-
+  Harnstoff folgt Änderungen von Proteinzufuhr und Hydratation innerhalb von Stunden bis wenigen Tagen. Eine
+  proteinreiche Mahlzeit oder ein Tag mit wenig Flüssigkeit kann deshalb eine Einzelmessung verschieben.
+highCauses:
+  - text: Hohe Proteinzufuhr
+    mechanism: Mehr Aminosäureabbau, mehr Harnstoffsynthese
+    frequency: häufig
+  - text: Volumenmangel und Dehydratation
+    mechanism: Geringer Urinfluss steigert die tubuläre Rückresorption
+    frequency: häufig
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Weniger Filtration
+    frequency: häufig
+  - text: Katabolie bei Kaloriendefizit, Fieber oder Glukokortikoiden
+    mechanism: Abbau von Körperprotein liefert Aminosäuren für den Harnstoffzyklus
+    frequency: gelegentlich
+  - text: Gastrointestinale Blutung
+    mechanism: Verdautes Blut ist eine große Proteinlast
+    frequency: selten
+lowCauses:
+  - text: Geringe Proteinzufuhr
+    mechanism: Wenig Substrat für den Harnstoffzyklus
+    frequency: gelegentlich
+  - text: Schwere Lebererkrankung
+    mechanism: Verminderte Syntheseleistung
+    frequency: selten
+  - text: Schwangerschaft
+    mechanism: Erhöhte GFR und anabole Stoffwechsellage
+    frequency: häufig
+  - text: Hohe Trinkmenge und SIADH
+    mechanism: Hoher Urinfluss oder Volumenexpansion senkt die Rückresorption
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens nüchtern, ohne große Proteinmahlzeit am Vorabend
+  trainingPause: Keine intensive Belastung in den 24 Stunden vorher, besonders kein Wettkampf mit Flüssigkeitsverlust
+  interferences:
+    - Ammoniumheparin-Röhrchen sind für enzymatische Urease-Methoden ungeeignet
+    - Verwechslung von Harnstoff und BUN führt zu einem Faktor 2,14
+confounders:
+  - Proteinzufuhr der letzten Tage
+  - Hydratationszustand
+  - Kaloriendefizit und Katabolie
+  - Glukokortikoide
+  - Leberfunktion
+pedTrtContext: >-
+  Hohe Proteinzufuhr im Kraftsport hebt Harnstoff regelmäßig über den Laborbereich. Androgene wirken anabol und
+  verbessern die Stickstoffbilanz, was eher in die Gegenrichtung zeigt, während Glukokortikoide und
+  Kaloriendefizite katabol wirken. In Diätphasen vor Wettkämpfen kommen Flüssigkeitsrestriktion und Diuretika
+  hinzu, und Harnstoff steigt dann vor allem prärenal. Für die Nierenfunktion taugt Harnstoff in diesem Umfeld
+  kaum, dafür sind [Cystatin C](/guides/blutwerte/cystatin-c) und der
+  [Albumin-Kreatinin-Quotient](/guides/blutwerte/uacr) da.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Harnstoff aus Kapillarblut gegen venöses Serum liegt mir keine Vergleichsstudie vor.
+clusterWith:
+  - kreatinin
+  - egfr
+  - cystatin-c
+  - natrium
+  - albumin
+calculators:
+  - urea-creatinine
+  - units
+figures:
+  - nephron
+tags:
+  - kraftsport
+pitfalls:
+  - Harnstoff und BUN unterscheiden sich um den Faktor 2,14, in mmol/l sind sie gleich
+  - Hoher Harnstoff bei hoher Proteinzufuhr ist kein Nierenbefund
+  - Ein erhöhter Harnstoff-Kreatinin-Quotient ist nicht beweisend für Volumenmangel
+  - Niedriger Harnstoff kann eine geringe Proteinzufuhr oder eine Lebererkrankung anzeigen
+  - Als Filtrationsmarker ist Harnstoff unzuverlässiger als Kreatinin und Cystatin C
+evidenceSummary: >-
+  **Grad A** für die physiologischen Grundlagen: Harnstoff als Endprodukt des Aminosäurestickstoffs, flussabhängige
+  tubuläre Rückresorption und die stöchiometrische Beziehung zwischen Harnstoff und BUN.
+
+  **Grad C** für die Schätzung der Proteinzufuhr aus dem BUN-Kreatinin-Quotienten. Die Gleichung von Wang ist an
+  Patienten mit CKD Stadium 3 entwickelt und korreliert nur mäßig.
+
+  **Grad C** für die Wirkung von Kreatin auf Harnstoff. Die Metaanalyse von de Souza e Silva zeigt einen Anstieg,
+  die RCT von Lugaresi nicht.
+
+  Eine allgemein anerkannte Schwelle für den Harnstoff-Kreatinin-Quotienten mit Primärquelle liegt hier nicht
+  vor.
+evidence: B
+faq:
+  - question: Warum ist mein Harnstoff bei viel Protein erhöht?
+    answer: Weil Aminosäuren, die nicht in Protein eingebaut werden, abgebaut werden und ihr Stickstoff als Harnstoff ausgeschieden wird. Das ist ein Zufuhreffekt und sagt allein nichts über die Niere.
+  - question: Was ist der Unterschied zwischen Harnstoff und BUN?
+    answer: BUN zählt nur den Stickstoff im Harnstoff. In mg/dl ist Harnstoff BUN mal 2,14, in mmol/l sind beide Zahlen gleich.
+  - question: Was sagt der Harnstoff-Kreatinin-Quotient?
+    answer: Ein hoher Quotient passt zu Volumenmangel, aber ebenso zu hoher Proteinzufuhr, Katabolie oder Blutung im Verdauungstrakt. Er ist ein Hinweis, kein Beweis.
+sources:
+  - wang-2022
+  - de-souza-2019
+  - lugaresi-2013
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich für Harnstoff beziehungsweise BUN bei Erwachsenen mit Quelle ergänzen
+  - field: mechanism
+    note: Flussabhängige tubuläre Harnstoffresorption und die prärenale Deutung des Harnstoff-Kreatinin-Quotienten mit einer Primärquelle oder Leitlinie belegen, ebenso eine Schwelle für den Quotienten
+  - field: preanalytics
+    note: Ungeeignetheit von Ammoniumheparin für Urease-Methoden mit Herstellerangabe belegen

@@ -1,0 +1,177 @@
+slug: laktat
+name: Laktat
+abbreviations:
+  - Lac
+  - La
+  - LACT
+synonyms:
+  - Milchsäure
+  - Lactat
+  - Blutlaktat
+  - Laktatwert
+  - Laktatschwelle
+  - lactate
+englishName: Lactate
+category: muskel
+matrix: Plasma
+tube: Fluorid-Oxalat-Röhrchen, Analyse zeitnah, für Leistungsdiagnostik auch Kapillarblut aus Ohrläppchen oder Fingerbeere
+conversion: lactate
+ranges:
+  - sex: all
+    low: 2
+    unit: mmol/l
+    condition: Sepsis mit Vasopressorbedarf trotz ausreichender Volumengabe
+    type: klinische-schwelle
+    label: Laktatkriterium des septischen Schocks nach Sepsis-3
+    evidence: A
+    sourceIds:
+      - singer-2016
+summary: >-
+  Laktat entsteht, wenn Pyruvat aus der Glykolyse nicht in die Mitochondrien geht, sondern zu Laktat reduziert
+  wird. Bei intensiver Belastung ist das normal und kurzfristig, in Ruhe weist ein erhöhter Wert auf
+  Sauerstoffmangel im Gewebe, Sepsis oder Störungen der Leberclearance hin. Die Messung ist empfindlich für
+  Präanalytik: Ohne Fluorid bilden die Blutzellen im Röhrchen weiter Laktat.
+metaDescription: Laktat als Produkt der Glykolyse, Werte bei Belastung, Sepsis-3-Schwelle 2 mmol/l und warum Fluorid-Röhrchen und schnelle Analyse wichtig sind.
+physiology: >-
+  In der Glykolyse entsteht aus Glukose Pyruvat und NADH. Pyruvat wird entweder in den Mitochondrien oxidiert
+  oder durch die Laktatdehydrogenase zu Laktat reduziert, was NAD+ regeneriert und die Glykolyse weiterlaufen
+  lässt. Laktat ist kein Abfallprodukt: Es wird über Monocarboxylat-Transporter zwischen Zellen ausgetauscht, in
+  Herz und oxidativen Muskelfasern als Brennstoff verwendet und in der Leber über die Glukoneogenese wieder zu
+  Glukose (Cori-Zyklus). Der Blutspiegel ist die Bilanz aus Bildung und Clearance.
+
+  **Belastung.** Bei steigender Intensität bleibt Laktat zunächst nahe am Ruhewert und steigt ab der
+  Laktatschwelle exponentiell an. Nach Goodwin ist diese Schwelle ein besserer Prädiktor der Ausdauerleistung als
+  die maximale Sauerstoffaufnahme. Nach maximaler Belastung von 30 bis 120 Sekunden werden 3 bis 8 Minuten später
+  Spitzenwerte von etwa 15 bis 25 mmol/l erreicht. Vollblutlaktat liegt im Mittel bei etwa 70 Prozent des
+  Plasmalaktats, weil Erythrozyten weniger Laktat enthalten als Plasma. Werte aus Laktatmessgeräten der
+  Leistungsdiagnostik und aus dem Labor sind deshalb nicht direkt vergleichbar.
+mechanism: >-
+  Klinisch unterscheidet man **Typ A** mit Gewebehypoxie (Schock, Sepsis, schwere Herzinsuffizienz, Blutung) von
+  **Typ B** ohne primären Sauerstoffmangel (Medikamente wie Metformin, Leberversagen, Thiaminmangel, Malignome),
+  wie es Kraut und Madias in ihrer Übersicht darstellen. Beide Mechanismen laufen auf ein Missverhältnis zwischen
+  Bildung und Verbrauch hinaus. Bei Sepsis tragen außerdem eine adrenerg gesteigerte Glykolyse und eine
+  verminderte Leberclearance bei, Laktat ist also nicht nur ein Hypoxiemarker.
+
+  **Sepsis-3.** Die internationale Konsensdefinition fasst den septischen Schock als Sepsis mit Vasopressorbedarf
+  für einen mittleren arteriellen Druck von mindestens 65 mmHg und einem Laktat über 2 mmol/l (über 18 mg/dl)
+  trotz ausreichender Volumengabe. Diese Kombination ist mit einer Krankenhaussterblichkeit von über 40 Prozent
+  verbunden.
+
+  **Für Trainierende** ist Laktat vor allem ein Messwert der Leistungsdiagnostik. Ein erhöhter Ruhewert im
+  Routinelabor ist bei einem Gesunden am häufigsten ein präanalytisches Artefakt oder eine Folge von Muskelarbeit
+  kurz vor der Abnahme, nicht ein Zeichen einer Stoffwechselstörung.
+halfLife: >-
+  Nach maximaler Belastung erreicht Laktat sein Maximum im Blut erst 3 bis 8 Minuten nach dem Ende, weil der
+  Transport aus dem Muskel Zeit braucht. Danach wird es über Oxidation und Glukoneogenese abgebaut, aktive
+  Erholung beschleunigt den Abbau.
+highCauses:
+  - text: Intensive körperliche Belastung
+    mechanism: Glykolytischer Fluss übersteigt die Oxidation von Pyruvat, nach maximaler Belastung von 30 bis 120 Sekunden werden etwa 15 bis 25 mmol/l erreicht
+    frequency: häufig
+  - text: Gewebehypoxie bei Schock, Sepsis, Blutung oder schwerer Herzinsuffizienz (Typ A)
+    mechanism: Fehlender Sauerstoff blockiert die oxidative Phosphorylierung, NADH staut sich und Pyruvat wird zu Laktat reduziert
+    frequency: selten
+  - text: Präanalytik ohne Glykolysehemmer oder mit Verzögerung
+    mechanism: Erythrozyten und Leukozyten bilden im Röhrchen weiter Laktat
+    frequency: häufig
+  - text: Metformin, Alkoholintoxikation, Leberversagen, Thiaminmangel (Typ B)
+    mechanism: Gestörte Laktatclearance in der Leber oder gehemmte Pyruvatoxidation ohne primären Sauerstoffmangel
+    frequency: selten
+  - text: Beta-2-Agonisten und Adrenalin
+    mechanism: Stimulation der Glykolyse über beta-2-adrenerge Rezeptoren
+    frequency: gelegentlich
+lowCauses:
+  - text: Ruhe und guter Trainingszustand
+    mechanism: Hohe mitochondriale Kapazität und Laktatclearance halten den Spiegel niedrig
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Für Ruhewerte zählt vor allem, dass in den Minuten vor der Abnahme keine Muskelarbeit stattfand, etwa
+    Faustschluss oder Treppensteigen. Die Probe gehört in ein Fluorid-Oxalat-Röhrchen. Bei Astles stieg Laktat
+    darin in der ersten Stunde um 0,2 mmol/l und blieb danach bei Raumtemperatur bis zu acht Stunden weitgehend
+    stabil. Eis allein verlangsamt die Bildung im Röhrchen nur. In der randomisierten Studie von Jones änderte ein
+    fünf Minuten angelegter Stauschlauch den Laktatwert nicht nennenswert
+  trainingPause: >-
+    Für einen Ruhewert sollte keine intensive Belastung unmittelbar vorausgehen. Nach maximaler Belastung liegt
+    das Maximum erst Minuten nach dem Ende. Daten zur nötigen Pause für einen Ruhewert im Routinelabor liegen mir
+    nicht vor, sinnvoll ist eine Abnahme nach mindestens einigen Minuten Sitzen und ohne Training am selben Tag
+  interferences:
+    - Vollblutlaktat liegt im Mittel bei etwa 70 Prozent des Plasmalaktats, Geräte und Matrix nicht mischen
+    - Ohne Fluorid steigt Laktat in der Probe weiter an, auch auf Eis nur verlangsamt
+    - Starke Leukozytose erhöht die Glykolyse im Röhrchen
+confounders:
+  - Belastung oder Muskelarbeit unmittelbar vor der Abnahme
+  - Verzögerte Analyse ohne Glykolysehemmer
+  - Metformin
+  - Akuter Infekt
+capillary:
+  fingerprick: eingeschränkt
+  tasso: ungeeignet
+  note: >-
+    In der Leistungsdiagnostik wird Laktat routinemäßig aus Kapillarblut von Ohrläppchen oder Fingerbeere mit
+    tragbaren Analysatoren gemessen. Goodwin weist darauf hin, dass diese Geräte gegen die enzymatische
+    Referenzmethode validiert sein müssen und Vollblutwerte niedriger liegen als Plasmawerte. Für Verlaufsmessungen
+    mit demselben Gerät brauchbar, für den Vergleich mit Laborwerten eingeschränkt. Postalisch versandtes Blut ist
+    ungeeignet, weil die Zellen im Röhrchen weiter Laktat bilden.
+clusterWith:
+  - glukose
+  - creatinkinase
+  - kalium
+  - kreatinin
+  - got
+  - crp
+figures: []
+tags:
+  - kraftsport
+pitfalls:
+  - Probe ohne Fluorid oder mit langer Transportzeit ergibt falsch hohe Werte
+  - Vollblut- und Plasmalaktat unterscheiden sich um etwa ein Drittel, Geräte nicht mischen
+  - Muskelarbeit kurz vor der Abnahme, auch Faustschluss, hebt den Ruhewert
+  - Laktat bei Sepsis ist nicht nur Sauerstoffmangel, auch adrenerge Glykolyse und schlechtere Clearance tragen bei
+  - Ein Wert über 2 mmol/l ist allein kein septischer Schock, die Sepsis-3-Schwelle gilt nur zusammen mit Vasopressorbedarf
+  - Laktatschwellen aus der Leistungsdiagnostik hängen von Protokoll und Gerät ab und sind zwischen Testzentren nicht direkt vergleichbar
+evidenceSummary: >-
+  **Grad A** für Laktat als Teil der Definition des septischen Schocks nach Sepsis-3, einer Konsensdefinition auf
+  Basis großer Patientendatenbanken.
+
+  **Grad B** für die Präanalytik: Astles zeigt die Stabilisierung durch Fluorid-Oxalat, Jones in einer kleinen
+  randomisierten Studie an Gesunden, dass ein kurz angelegter Stauschlauch und 15 Minuten Wartezeit den Wert
+  nicht signifikant verändern. Bei Raumtemperatur stieg Laktat dort in 15 Minuten trotzdem um 25 Prozent im
+  Mittel, das war nur statistisch nicht signifikant.
+
+  **Grad B** für die Belastungsphysiologie nach der Übersicht von Goodwin. Die Laktatschwelle ist ein etabliertes
+  Konzept, ihre genaue Bestimmung ist methodenabhängig.
+
+  **Offen** bleibt hier ein belegter Referenzbereich für Ruhelaktat, der bisher nicht mit einer Quelle hinterlegt
+  ist.
+evidence: B
+faq:
+  - question: Was ist ein normaler Laktatwert in Ruhe?
+    answer: In Ruhe liegt Laktat bei Gesunden niedrig, die Sepsis-3-Definition nutzt 2 mmol/l als Grenze. Ein belegter Referenzbereich wird hier noch ergänzt, im Zweifel gilt der Bereich des eigenen Labors.
+  - question: Wie hoch steigt Laktat beim Sport?
+    answer: Nach maximaler Belastung von 30 bis 120 Sekunden auf etwa 15 bis 25 mmol/l, mit dem Maximum 3 bis 8 Minuten nach dem Ende.
+  - question: Macht Laktat Muskelkater?
+    answer: Nein. Laktat wird innerhalb von Minuten bis Stunden abgebaut, Muskelkater entsteht durch mechanische Mikroschäden, die sich eher in der Creatinkinase spiegeln.
+  - question: Warum ist mein Laktat im Labor erhöht, obwohl ich gesund bin?
+    answer: Häufig wegen der Präanalytik, etwa ohne Fluorid-Röhrchen oder nach Muskelarbeit vor der Abnahme. Ohne Glykolysehemmer bilden die Blutzellen im Röhrchen weiter Laktat.
+sources:
+  - singer-2016
+  - kraut-2014
+  - goodwin-2007
+  - astles-1994
+  - jones-2007
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich für venöses Ruhelaktat im Plasma mit Quelle belegen und als Bereich ergänzen
+  - field: mechanism
+    note: Kraut und Madias 2014 hat kein Abstract in PubMed, Einteilung Typ A und B, Metformin, Thiaminmangel und Mechanismen bei Sepsis im Volltext prüfen
+  - field: highCauses
+    note: Laktatanstieg durch Beta-2-Agonisten und Adrenalin mit Primärquelle belegen
+  - field: faq
+    note: Aussage zu Muskelkater und Laktatabbau mit einer Übersicht zur verzögerten Muskelschädigung belegen
+  - field: halfLife
+    note: Beschleunigter Abbau durch aktive Erholung mit Primärquelle belegen
+  - field: preanalytics.timeOfDay
+    note: Einfluss von Faustschluss auf Laktat mit Primärquelle belegen

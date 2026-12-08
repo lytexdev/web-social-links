@@ -1,0 +1,232 @@
+slug: prolaktin
+name: Prolaktin
+abbreviations:
+  - PRL
+  - hPRL
+synonyms:
+  - Prolactin
+  - laktotropes Hormon
+  - prolactin
+  - Milchhormon
+englishName: Prolactin
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz, möglichst stressarme Venenpunktion. Bei erhöhtem Wert gehört die Frage nach Makroprolaktin zum Befund
+conversion: prolactin
+ranges: []
+summary: >-
+  Prolaktin steht unter dauerhafter Hemmung durch Dopamin, weshalb alles, was diese Hemmung unterbricht, den Wert
+  hebt. Das macht ihn empfindlich, aber auch anfällig: Stress bei der Venenpunktion, Dopaminantagonisten und
+  Makroprolaktin erzeugen erhöhte Werte ohne entsprechende Wirkung. Eine anhaltende Hyperprolaktinämie hemmt die
+  GnRH-Pulsatilität und erklärt damit niedrige Gonadotropine und Zielhormone.
+metaDescription: Prolaktin, dopaminerge Hemmung, Makroprolaktin und PEG-Präzipitation, Stress bei der Venenpunktion, Dopaminantagonisten und Folgen für die Gonadenachse.
+physiology: >-
+  Prolaktin wird in den laktotropen Zellen der Adenohypophyse gebildet. Anders als die übrigen Hypophysenhormone
+  steht es nicht unter stimulierender, sondern unter überwiegend hemmender hypothalamischer Kontrolle: Dopamin
+  aus dem tuberoinfundibulären System hemmt die Sekretion über den D2-Rezeptor. Jede Unterbrechung dieser Hemmung,
+  ob medikamentös durch Dopaminantagonisten oder mechanisch durch eine Störung des Hypophysenstiels, hebt den
+  Wert. Stimulierend wirken Thyreotropin-Releasing-Hormon, Estrogene und die Saugreizung der Brust.
+
+  Die biologische Hauptfunktion ist die Laktation. Für die Labordiagnostik außerhalb der Stillzeit ist der
+  zweite Effekt entscheidend: Eine anhaltend erhöhte Prolaktinkonzentration hemmt die GnRH-Pulsatilität und damit
+  [LH](/guides/blutwerte/lh) und [FSH](/guides/blutwerte/fsh). Daraus folgt das typische Muster aus
+  Hyperprolaktinämie, niedrigen Gonadotropinen und niedrigem [Testosteron](/guides/blutwerte/testosteron)
+  beziehungsweise [Estradiol](/guides/blutwerte/estradiol) mit Zyklusstörung. Prolaktin gehört deshalb in jede
+  Abklärung eines sekundären Hypogonadismus.
+mechanism: >-
+  **Makroprolaktin.** Zirkulierendes Prolaktin liegt nicht nur als Monomer vor. Die Übersicht von Fahie-Wilson
+  beschreibt zwei hochmolekulare Formen, die per Gelfiltrationschromatographie trennbar sind: Makroprolaktin mit
+  über 100 kDa, meist ein Komplex aus Prolaktin und Immunglobulin G mit einer Masse von 150 bis 170 kDa, und
+  Big-Prolaktin mit 40 bis 60 kDa. Makroprolaktin entsteht nach der Sekretion des Monomers in der Zirkulation, hat
+  eine längere Verweildauer und bleibt in Immunoassays in unterschiedlichem Ausmaß reaktiv. Wegen seiner Größe
+  bleibt es praktisch auf den Intravasalraum beschränkt, und es gibt zahlreiche Hinweise auf eine minimale
+  biologische Aktivität. Es ist damit eine häufige Ursache einer scheinbaren Hyperprolaktinämie. Die Autoren
+  halten fest, dass Laboratorien Screeningprogramme einführen sollten und dass das Verfahren der Wahl die
+  Präzipitation mit Polyethylenglykol ist, als das am breitesten validierte und angewandte Verfahren, mit der
+  Gelfiltrationschromatographie als Referenz für unklare Ergebnisse.
+
+  **Häufigkeit und Grenzen.** Die Übersicht von Kasum nennt als Definition einen Makroprolaktinanteil über 60
+  Prozent des Gesamtprolaktins nach PEG-Präzipitation und beziffert die Prävalenz in hyperprolaktinämischen
+  Populationen auf 15 bis 35 Prozent. Erschwerend ist, dass beides gleichzeitig vorliegen kann: In einer
+  Auswertung von 464 Patientenpaaren vor und nach PEG-Präzipitation fand sich bei 1,1 Prozent eine Kombination aus
+  echter Hyperprolaktinämie und Makroprolaktinämie, die Wiederfindung nach PEG reichte von 3,7 bis 97,7 Prozent,
+  und es ließ sich keine Prolaktinkonzentration angeben, oberhalb derer eine Makroprolaktinämie ausgeschlossen
+  wäre. Die Autoren empfehlen, Konzentration nach PEG und prozentuale Wiederfindung gemeinsam zu berichten.
+
+  **Stress und Venenpunktion.** Prolaktin reagiert auf akuten Stress, körperliche Belastung, Schlaf,
+  Mahlzeiten und Brustmanipulation. Eine aufwühlende oder mehrfach wiederholte Venenpunktion kann den Wert daher
+  anheben. Praktische Konsequenz ist eine ruhige Entnahme ohne Hetze und die Wiederholung eines grenzwertig
+  erhöhten Wertes vor jeder weiteren Diagnostik. Die Leitlinie der Endocrine Society zur Hyperprolaktinämie
+  bildet den Rahmen für dieses Vorgehen und für die Abklärung medikamentös verursachter Erhöhungen.
+
+  **Dopaminantagonisten.** Antipsychotika, einige Antiemetika und weitere Substanzen mit D2-Blockade heben
+  Prolaktin, teils deutlich. Ein erhöhter Wert unter solcher Medikation ist zuerst Medikamentenwirkung und nicht
+  Hinweis auf ein Adenom. Umgekehrt senken Dopaminagonisten den Wert, weshalb die Beurteilung eines Verlaufs ohne
+  Medikationsangabe nicht möglich ist.
+halfLife: >-
+  Eine Halbwertszeit für zirkulierendes monomeres Prolaktin ist mir nicht mit einer Primärquelle belegt. Belegt
+  ist dagegen die Richtung des Unterschieds: Makroprolaktin hat eine längere Verweildauer als das Monomer, was
+  erklärt, warum es sich anreichert und ein erhöhtes Messsignal erzeugt, ohne biologisch wirksam zu sein.
+highCauses:
+  - text: Prolaktinom und andere Hypophysenadenome
+    mechanism: Autonome Sekretion beziehungsweise Kompression des Hypophysenstiels mit Wegfall der dopaminergen Hemmung
+    frequency: gelegentlich
+  - text: Dopaminantagonisten, insbesondere Antipsychotika und einige Antiemetika
+    mechanism: Blockade des D2-Rezeptors hebt die tonische Hemmung auf
+    frequency: häufig
+  - text: Makroprolaktinämie
+    mechanism: Komplex aus Prolaktin und Immunglobulin G mit längerer Verweildauer, in Immunoassays reaktiv, biologisch kaum wirksam, Prävalenz in hyperprolaktinämischen Populationen 15 bis 35 Prozent
+    frequency: häufig
+  - text: Stress bei der Venenpunktion, körperliche Belastung, Brustmanipulation
+    mechanism: Akute Sekretionssteigerung, am häufigsten Ursache grenzwertiger Erhöhungen
+    frequency: häufig
+  - text: Primäre Hypothyreose
+    mechanism: Erhöhtes Thyreotropin-Releasing-Hormon stimuliert auch die laktotropen Zellen
+    frequency: gelegentlich
+  - text: Schwangerschaft und Stillzeit
+    mechanism: Estrogenwirkung und Saugreiz, physiologisch
+    frequency: häufig
+  - text: Niereninsuffizienz und Lebererkrankung
+    mechanism: Verminderte Elimination
+    frequency: gelegentlich
+  - text: Heterophile Antikörper
+    mechanism: Methodenabhängige Verschiebung des Messsignals
+    frequency: selten
+lowCauses:
+  - text: Dopaminagonisten
+    mechanism: Verstärkung der physiologischen Hemmung
+    frequency: gelegentlich
+  - text: Hypophysenvorderlappeninsuffizienz
+    mechanism: Ausfall der laktotropen Zellen, meist gemeinsam mit anderen Achsen
+    frequency: selten
+  - text: Hook-Effekt bei sehr hohen Konzentrationen
+    mechanism: Antigenüberschuss im Sandwich-Assay erzeugt ein falsch niedriges Signal, Verdünnung der Probe deckt es auf
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Morgens, einige Stunden nach dem Aufwachen, weil Prolaktin schlafgebunden ansteigt. Entscheidender als die
+    Uhrzeit ist eine ruhige Entnahme ohne mehrfache Punktionsversuche
+  trainingPause: >-
+    Körperliche Belastung steigert die Prolaktinsekretion akut, eine quantifizierte Vorgabe ist mir nicht belegt.
+    Für eine Statusbestimmung ist eine Entnahme ohne vorangehende intensive Einheit sinnvoll
+  interferences:
+    - Makroprolaktin erzeugt falsch hohe Werte, Screening über PEG-Präzipitation mit Bericht von Restkonzentration und Wiederfindung
+    - Es existiert keine Prolaktinkonzentration, oberhalb derer eine Makroprolaktinämie ausgeschlossen ist
+    - Echte Hyperprolaktinämie und Makroprolaktinämie können gleichzeitig vorliegen
+    - Bei sehr hohen Konzentrationen kann ein Hook-Effekt falsch niedrige Werte erzeugen, Verdünnung deckt ihn auf
+    - Umrechnungsfaktoren zwischen ng/ml und mU/l gelten nur für den jeweiligen Kalibrierstandard
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+confounders:
+  - Stress und Verlauf der Venenpunktion
+  - Schlaf und Zeit seit dem Aufwachen
+  - Körperliche Belastung
+  - Dopaminantagonisten und Dopaminagonisten
+  - Schilddrüsenlage
+  - Schwangerschaft und Stillzeit
+  - Nieren- und Leberfunktion
+pedTrtContext: >-
+  In der Abklärung eines niedrigen [Testosteron](/guides/blutwerte/testosteron) bei niedrigem oder niedrig
+  normalem [LH](/guides/blutwerte/lh) gehört Prolaktin dazu, weil eine anhaltende Hyperprolaktinämie die
+  GnRH-Pulsatilität hemmt und damit genau dieses Muster erzeugt. Das ist der Hauptgrund, warum der Wert in
+  Hormonprofilen auftaucht.
+
+  Bei grenzwertig erhöhten Werten ist die Reihenfolge entscheidend: ruhige Wiederholung vor weiterer Diagnostik,
+  dann die Frage nach Makroprolaktin, dann die Medikationsanamnese. Ein einzelner erhöhter Wert nach einer
+  hektischen Entnahme oder unter einem Dopaminantagonisten begründet keine Einordnung. Zu beachten ist außerdem,
+  dass Estrogene die Sekretion stimulieren, sodass ein unter Androgenzufuhr erhöhtes
+  [Estradiol](/guides/blutwerte/estradiol) einen moderaten Prolaktinanstieg mit erklären kann.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für Prolaktin aus Kapillarblut gegen venöses Serum vor. Erschwerend kommt
+    hinzu, dass die Präanalytik hier besonders schwer wiegt: Der Wert reagiert auf Stress und Belastung, und bei
+    erhöhten Werten ist eine PEG-Präzipitation nötig, die ein ausreichendes Probenvolumen voraussetzt.
+clusterWith:
+  - lh
+  - fsh
+  - testosteron
+  - estradiol
+  - tsh
+  - progesteron
+  - igf-1
+calculators: []
+figures:
+  - hpg-achse
+tags:
+  - trt-ped
+  - frauen-hormone
+pitfalls:
+  - Ein einzelner grenzwertig erhöhter Wert rechtfertigt keine Diagnose, Stress bei der Venenpunktion genügt für einen Anstieg
+  - Makroprolaktin ist eine häufige Ursache scheinbarer Hyperprolaktinämie, in hyperprolaktinämischen Populationen 15 bis 35 Prozent
+  - Es gibt keine Prolaktinkonzentration, oberhalb derer Makroprolaktin ausgeschlossen ist, auch sehr hohe Werte können davon betroffen sein
+  - Echte Hyperprolaktinämie und Makroprolaktinämie können gleichzeitig vorliegen
+  - Ein erhöhter Wert unter Dopaminantagonisten ist zuerst Medikamentenwirkung
+  - Bei sehr hohen Konzentrationen kann ein Hook-Effekt den Wert falsch niedrig erscheinen lassen
+  - Eine primäre Hypothyreose hebt Prolaktin mit, deshalb gehört TSH zur Abklärung
+  - ng/ml und mU/l unterscheiden sich um etwa den Faktor 21, der Faktor gilt nur für den jeweiligen Standard
+evidenceSummary: >-
+  **Grad A** für die dopaminerge Hemmung als Regelprinzip und für die Hemmung der GnRH-Pulsatilität durch eine
+  anhaltende Hyperprolaktinämie. Beides ist Grundlage der Leitlinienempfehlungen zur Abklärung.
+
+  **Grad A bis B** für Makroprolaktin als klinisch relevante Interferenz. Die Darstellung in zwei
+  Übersichtsarbeiten ist konsistent, die PEG-Präzipitation ist das am breitesten validierte Screeningverfahren,
+  und die Gelfiltrationschromatographie dient als Referenz. Die Prävalenzangabe von 15 bis 35 Prozent stammt aus
+  einer Übersicht und bezieht sich auf hyperprolaktinämische Populationen, nicht auf die Allgemeinbevölkerung.
+
+  **Grad B** für die Aussage, dass sich keine Konzentration angeben lässt, oberhalb derer Makroprolaktin
+  ausgeschlossen ist. Sie beruht auf einer retrospektiven Auswertung von 464 Paaren aus einem einzelnen
+  Zentrum.
+
+  **Grad C** für die quantitative Bedeutung von Stress bei der Venenpunktion. Die Richtung ist unstrittig, das
+  Ausmaß ist hier nicht mit einer Primärquelle belegt.
+
+  **Keine Angabe möglich** zum Referenzbereich. Die Kalibrierung gegen verschiedene Standards und die
+  unterschiedliche Reaktivität gegenüber Makroprolaktin machen einen übergreifenden Zahlenwert zur
+  Scheinpräzision. Der Bereich des messenden Labors gilt.
+evidence: A
+faq:
+  - question: 'Mein Prolaktin ist leicht erhöht. Was nun?'
+    answer: >-
+      Zuerst eine ruhige Wiederholung, weil Stress bei der Venenpunktion, körperliche Belastung und Schlaf den
+      Wert anheben. Bleibt er erhöht, folgen die Frage nach Makroprolaktin über eine PEG-Präzipitation, die
+      Medikationsanamnese und die Schilddrüsenlage.
+  - question: 'Was ist Makroprolaktin?'
+    answer: >-
+      Ein Komplex aus Prolaktin und Immunglobulin G mit einer Masse von 150 bis 170 kDa. Er bleibt im Blutgefäß,
+      hat eine längere Verweildauer und ist biologisch kaum wirksam, erzeugt aber ein erhöhtes Messsignal. In
+      hyperprolaktinämischen Populationen liegt die Prävalenz bei 15 bis 35 Prozent.
+  - question: 'Kann ein hoher Wert Makroprolaktin ausschließen?'
+    answer: >-
+      Nein. In einer Auswertung von 464 Paaren vor und nach PEG-Präzipitation ließ sich keine Konzentration
+      angeben, oberhalb derer eine Makroprolaktinämie ausgeschlossen wäre, und bei 1,1 Prozent lagen beide
+      Zustände gleichzeitig vor.
+  - question: 'Warum gehört Prolaktin zur Abklärung eines niedrigen Testosterons?'
+    answer: >-
+      Weil eine anhaltende Hyperprolaktinämie die GnRH-Pulsatilität hemmt und damit LH, FSH und das Zielhormon
+      senkt. Das Muster aus niedrigem Testosteron und niedrigem LH ist genau das, was eine Hyperprolaktinämie
+      erzeugt.
+sources:
+  - melmed-2011
+  - fahie-wilson-2005
+  - kasum-2014
+  - bhasin-2018
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervall für Prolaktin mit benanntem Kalibrierstandard und Geschlechtstrennung suchen, bis dahin bewusst kein Bereich geführt
+  - field: mechanism
+    note: Die Vorgaben der Endocrine-Society-Leitlinie zur Bestätigung einer Hyperprolaktinämie durch eine einzelne Messung und zur Entbehrlichkeit dynamischer Tests im Volltext nachprüfen und genau zitieren
+  - field: mechanism
+    note: Ausmaß des Prolaktinanstiegs durch Stress bei der Venenpunktion und durch körperliche Belastung quantitativ mit einer Primärquelle belegen
+  - field: highCauses
+    note: Prolaktinanstieg unter einzelnen Substanzklassen mit D2-Blockade quantitativ mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Hook-Effekt bei Prolaktin-Sandwich-Assays mit einer eigenen Primärquelle belegen
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von monomerem Prolaktin und von Makroprolaktin suchen
+  - field: capillary
+    note: Validierungsstudie für Prolaktin aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen
+  - field: conversion
+    note: Der Faktor 21,2 mU/l je ng/ml gilt für den WHO-Standard 84/500 und ist noch nicht mit einer Primärquelle belegt

@@ -1,0 +1,259 @@
+slug: lh
+name: LH
+abbreviations:
+  - LH
+  - ICSH
+synonyms:
+  - luteinisierendes Hormon
+  - Luteotropin
+  - luteinizing hormone
+  - Gonadotropin
+englishName: Luteinizing hormone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz, morgens entnommen und gemeinsam mit den Zielhormonen der Achse
+units:
+  - symbol: U/l
+    system: SI
+    factorToBase: 1
+  - symbol: IU/l
+    system: konventionell
+    factorToBase: 1
+    conversionNote: >-
+      Zahlenwertgleich mit U/l und mit der häufig verwendeten Angabe mIU/ml, weil es dieselbe Einheit in anderer
+      Schreibweise ist. Die Kalibrierung erfolgt gegen internationale Standards, Assays verschiedener Hersteller
+      sind dennoch nicht vollständig austauschbar
+ranges: []
+summary: >-
+  LH steuert beim Mann die Testosteronproduktion der Leydig-Zellen und löst bei der Frau die Ovulation aus. Sein
+  diagnostischer Wert liegt fast vollständig in der Kombination mit dem Zielhormon: Erst LH entscheidet, ob ein
+  niedriges Testosteron primär oder zentral bedingt ist und ob ein hohes Testosteron aus eigener Produktion oder
+  aus exogener Zufuhr stammt. Die pulsatile Sekretion macht Einzelwerte unscharf.
+metaDescription: LH, Interpretation nur gemeinsam mit dem Zielhormon, pulsatile Sekretion, Suppression unter exogenen Androgenen und Erholung der Achse.
+physiology: >-
+  LH ist ein Glykoproteinhormon der Adenohypophyse mit einer gemeinsamen Alpha- und einer spezifischen
+  Beta-Untereinheit. Seine Sekretion folgt der pulsatilen Freisetzung von GnRH aus dem Hypothalamus, deren
+  Frequenz und Amplitude darüber entscheiden, ob bevorzugt LH oder [FSH](/guides/blutwerte/fsh) ausgeschüttet
+  wird. Beim Mann bindet LH am Rezeptor der Leydig-Zelle und steigert über den cAMP-Weg die
+  Cholesterinbereitstellung und die Steroidogenese bis zum
+  [Testosteron](/guides/blutwerte/testosteron). Testosteron und sein Aromatisat
+  [Estradiol](/guides/blutwerte/estradiol) hemmen GnRH und LH, der Regelkreis ist damit geschlossen.
+
+  Bei der Frau stimuliert LH die Androgenproduktion der Thekazellen, die den Granulosazellen als Substrat für die
+  Estradiolbildung dient. Steigendes Estradiol am Ende der Follikelphase schlägt die Rückkopplung von negativ auf
+  positiv um und löst den LH-Gipfel aus, der die Ovulation einleitet. Danach erhält LH das Corpus luteum und
+  damit die [Progesteron](/guides/blutwerte/progesteron)-Produktion. Die klinische Bedeutung der
+  Leydig-Zellstimulation zeigt sich an Mutationen des LH-Rezeptors, bei denen die Leydig-Zellen hypoplastisch
+  bleiben, während die Sertoli-Zellzahl erhalten ist.
+mechanism: >-
+  **Pulsatilität.** LH wird in Pulsen sezerniert, die der GnRH-Pulsatilität folgen. Ein Einzelwert erfasst daher
+  eine Momentaufnahme innerhalb eines schwankenden Verlaufs, was besonders bei niedrig normalen Werten die
+  Unterscheidung zwischen normal und supprimiert erschwert. Für grobe Einordnungen genügt ein morgendlicher
+  Einzelwert, für Grenzfälle sind wiederholte Messungen nötig.
+
+  **Die eigentliche Information liegt in der Kombination.** Niedriges Testosteron mit hohem LH spricht für einen
+  Schaden auf Ebene des Hodens, niedriges Testosteron mit niedrigem oder niedrig normalem LH für eine Störung auf
+  Ebene von Hypothalamus oder Hypophyse, und hohes Testosteron mit supprimiertem LH für eine exogene Quelle. Die
+  Endocrine-Society-Leitlinie verankert diese Zuordnung und verlangt die Bestimmung von LH und FSH, sobald ein
+  erniedrigtes Testosteron bestätigt ist. Bei der Frau ordnet das Verhältnis von LH zu FSH gemeinsam mit
+  [Estradiol](/guides/blutwerte/estradiol) die Ursache einer Zyklusstörung ein, und bei primärer
+  Ovarialinsuffizienz sind beide Gonadotropine erhöht.
+
+  **Suppression durch exogene Androgene.** Androgene hemmen die GnRH- und damit die LH-Sekretion. Die Übersicht von
+  Christin-Maitre und Young beschreibt, dass Protokolle hormoneller männlicher Kontrazeption und exogener
+  Androgenzufuhr über die negative Rückkopplung FSH-, LH- und Testosteronspiegel senken und damit Spermatogenese
+  und Hodenvolumen beeinträchtigen. Entscheidend ist der Unterschied zwischen zirkulierendem und intratestikulärem
+  Testosteron: Die Spermatogenese braucht die hohe lokale Konzentration, die nur über LH-stimulierte
+  Leydig-Zellen entsteht. Eine normale oder hohe Serumkonzentration bei supprimiertem LH bedeutet deshalb nicht,
+  dass der Hoden versorgt ist. Dieselbe Übersicht nennt Männer mit kompletter angeborener hypogonadotroper Störung
+  als Beleg: Eine Zufuhr von Testosteron stellt die Spermatogenese nicht her, eine Behandlung, die die
+  Gonadotropinwirkung ersetzt, dagegen schon.
+
+  **Erholung.** Die integrierte Analyse von Liu wertete 30 Studien zur hormonellen männlichen Kontrazeption mit
+  1549 Männern aus und verfolgte die Erholung monatlich. Die Mediane Zeit bis zum Wiedererreichen einer
+  Spermienkonzentration von 20 Millionen je Milliliter lag bei 3,4 Monaten, die typische Wahrscheinlichkeit dieses
+  Wiedererreichens bei 67 Prozent innerhalb von 6 Monaten, 90 Prozent innerhalb von 12 Monaten und 100 Prozent
+  innerhalb von 24 Monaten. Höheres Alter, kürzere Anwendungsdauer, kürzer wirksame Präparate und ein niedriger
+  LH-Ausgangswert gingen mit schnellerer Erholung einher, die Effektstärken waren klein. Diese Daten stammen aus
+  kontrollierten Studien mit definierter Exposition und begrenzter Dauer. Die Fall-Kontroll-Untersuchung von
+  Rasmussen an früheren Anwendern außerhalb solcher Protokolle fand im Median 2,5 Jahre nach Beendigung weiterhin
+  niedrigere Testosteronwerte, was zeigt, dass die Übertragung auf unkontrollierte Anwendung nicht zulässig ist.
+halfLife: >-
+  Für zirkulierendes LH wird eine Halbwertszeit im Bereich von etwa einer Stunde angegeben, deutlich kürzer als
+  die von FSH, was hier nicht mit einer Primärquelle belegt ist. Aus der kurzen Verweildauer folgt unmittelbar die
+  ausgeprägte Pulsatilität des Serumwertes, während FSH die Pulse glättet. Genau deshalb ist ein einzelner LH-Wert
+  unscharf und FSH der stabilere der beiden Werte.
+highCauses:
+  - text: Primärer Hypogonadismus beim Mann
+    mechanism: Ausfall der Leydig-Zellfunktion hebt die Rückkopplung auf, LH steigt kompensatorisch bei niedrigem Testosteron
+    frequency: gelegentlich
+  - text: Primäre Ovarialinsuffizienz und Postmenopause
+    mechanism: Erschöpfte Follikelreserve, LH und FSH steigen, FSH meist stärker
+    frequency: häufig
+  - text: Ovulatorischer LH-Gipfel
+    mechanism: Umschlag der Estradiolrückkopplung von negativ auf positiv, kurzfristig sehr hohe Werte
+    frequency: häufig
+  - text: Polyzystisches Ovarsyndrom
+    mechanism: Erhöhte GnRH-Pulsfrequenz verschiebt die Sekretion zugunsten von LH, das Verhältnis zu FSH steigt
+    frequency: häufig
+  - text: Androgenrezeptordefekt oder gestörte Steroidogenese
+    mechanism: Fehlende Rückkopplungswirkung des Androgens trotz vorhandener Konzentration
+    frequency: selten
+  - text: Gonadotropinproduzierendes Hypophysenadenom
+    mechanism: Autonome Sekretion ohne Rückkopplung
+    frequency: selten
+lowCauses:
+  - text: Exogene Androgenzufuhr
+    mechanism: Negative Rückkopplung auf GnRH und LH, der Serumwert fällt oft unter die Nachweisgrenze
+    frequency: häufig
+  - text: Nach Beendigung längerer Androgenzufuhr
+    mechanism: Verzögerte Erholung der Achse, in kontrollierten Studien überwiegend innerhalb von 6 bis 12 Monaten, bei unkontrollierter Anwendung teils länger und unvollständig
+    frequency: gelegentlich
+  - text: Funktionelle hypothalamische Suppression bei Energiedefizit, hoher Trainingslast oder Schlafmangel
+    mechanism: Verminderte GnRH-Pulsatilität, LH niedrig oder niedrig normal bei niedrigem Zielhormon
+    frequency: häufig
+  - text: Hyperprolaktinämie
+    mechanism: Prolaktin hemmt die GnRH-Pulsatilität
+    frequency: gelegentlich
+  - text: Hypophysenvorderlappeninsuffizienz
+    mechanism: Ausfall der gonadotropen Zellen
+    frequency: selten
+  - text: Opioid- oder Glukokortikoidzufuhr
+    mechanism: Zentrale Suppression der GnRH- und LH-Sekretion
+    frequency: gelegentlich
+  - text: Hormonelle Kontrazeption
+    mechanism: Rückkopplungshemmung der Gonadotropine, ein niedriger Wert ist hier erwartbar
+    frequency: häufig
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Morgens, gemeinsam mit den Zielhormonen aus derselben Probe. Bei Frauen vor der Menopause ist der Zyklustag
+    entscheidend, weil der ovulatorische Gipfel jeden anderen Wert übersteigt
+  trainingPause: >-
+    Keine quantifizierte Vorgabe belegt. Hohe Trainingslast zusammen mit Energiedefizit kann die Achse
+    hypothalamisch unterdrücken, weshalb eine Statusbestimmung in einer Phase normaler Energieverfügbarkeit
+    sinnvoller ist
+  interferences:
+    - Die pulsatile Sekretion macht Einzelwerte unscharf, bei Grenzbefunden sind wiederholte Messungen nötig
+    - Assays verschiedener Hersteller sind nicht vollständig harmonisiert, Verläufe gehören ins gleiche Labor
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+    - Heterophile Antikörper erzeugen methodenabhängige Verschiebungen
+    - Hohe Konzentrationen des humanen Choriongonadotropins können in manchen Assays kreuzreagieren, weil die Beta-Untereinheiten verwandt sind
+confounders:
+  - Zyklustag bei Frauen vor der Menopause
+  - Androgen-, Estrogen- oder Gestagenzufuhr
+  - Energiebilanz und Trainingslast
+  - Schlafdauer der Nacht davor
+  - Prolaktinkonzentration
+  - Opioide und Glukokortikoide
+  - Pulsatilität zum Zeitpunkt der Entnahme
+pedTrtContext: >-
+  LH ist der Marker, der exogene Androgenzufuhr von endogener Überproduktion trennt: Hohes
+  [Testosteron](/guides/blutwerte/testosteron) bei supprimiertem LH spricht für eine exogene Quelle, hohes
+  Testosteron bei normalem oder hohem LH für eine eigene. Unter Zufuhr liegt LH häufig unter der Nachweisgrenze,
+  und das bleibt es, solange die Zufuhr anhält. Ein normaler Serumtestosteronwert bei supprimiertem LH bedeutet
+  nicht, dass der Hoden versorgt ist, weil die Spermatogenese die hohe intratestikuläre Konzentration braucht, die
+  nur über LH-stimulierte Leydig-Zellen entsteht.
+
+  Für die Erholung nach Beendigung gilt eine wichtige Einschränkung: Die belastbaren Zahlen stammen aus
+  kontrollierten Studien zur hormonellen männlichen Kontrazeption mit definierter Exposition, in denen die
+  Spermienkonzentration im Median nach 3,4 Monaten und bei 90 Prozent der Teilnehmer innerhalb von 12 Monaten den
+  Schwellenwert wieder erreichte. Bei unkontrollierter, langdauernder Anwendung außerhalb solcher Protokolle fand
+  eine Fall-Kontroll-Untersuchung im Median 2,5 Jahre nach Beendigung weiterhin niedrigere Testosteronwerte und
+  bei 27 Prozent Werte unter der Referenzgrenze. Für ein Monitoring gehören LH, FSH, Testosteron und
+  [SHBG](/guides/blutwerte/shbg) zusammen, weil erst die Kombination zeigt, ob die Achse arbeitet oder nur das
+  Zielhormon vorhanden ist.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für LH aus Kapillarblut gegen venöses Serum vor. Erschwerend kommt hinzu,
+    dass die Präanalytik hier schwerer wiegt als die Matrix: Wegen der pulsatilen Sekretion ist ein Einzelwert
+    unabhängig von der Entnahmeart unscharf, und bei Frauen entscheidet der Zyklustag über die Aussage.
+clusterWith:
+  - fsh
+  - testosteron
+  - estradiol
+  - progesteron
+  - prolaktin
+  - shbg
+  - amh
+calculators: []
+figures:
+  - hpg-achse
+tags:
+  - trt-ped
+  - frauen-hormone
+pitfalls:
+  - LH allein trägt kaum Information, erst die Kombination mit dem Zielhormon trennt primäre von zentraler Störung
+  - Die pulsatile Sekretion macht Einzelwerte unscharf, besonders im niedrig normalen Bereich
+  - Ein supprimiertes LH bei hohem Testosteron spricht für exogene Zufuhr und nicht für eine eigene Überproduktion
+  - Ein normaler Serumtestosteronwert bei supprimiertem LH bedeutet nicht, dass die intratestikuläre Versorgung ausreicht
+  - Bei Frauen ist der Wert ohne Zyklustag nicht interpretierbar, der ovulatorische Gipfel übersteigt jeden anderen Wert
+  - Erholungszahlen aus Kontrazeptionsstudien sind nicht auf unkontrollierte Langzeitanwendung übertragbar
+  - Hohe hCG-Konzentrationen können in manchen Assays kreuzreagieren
+  - U/l, IU/l und mIU/ml sind zahlenwertgleich, eine Umrechnung gibt es nicht
+evidenceSummary: >-
+  **Grad A** für die diagnostische Zuordnung über LH und FSH gemeinsam mit dem Zielhormon. Das ist
+  Leitlinienempfehlung und folgt direkt aus der Physiologie des Regelkreises.
+
+  **Grad A** für die Suppression von LH durch exogene Androgene. Sie ist in Interventionsstudien zur hormonellen
+  männlichen Kontrazeption dokumentiert und mechanistisch über die negative Rückkopplung erklärt.
+
+  **Grad A bis B** für die Erholungszeiten. Die integrierte Analyse umfasst 1549 Männer aus 30 Studien mit
+  monatlicher Verlaufsmessung und deckt etwa 90 Prozent der publizierten Daten dieses Studientyps ab. Sie gilt
+  jedoch für definierte Expositionen begrenzter Dauer, und der primäre Endpunkt ist die Spermienkonzentration und
+  nicht der LH-Wert selbst.
+
+  **Grad B** für die unvollständige Erholung nach unkontrollierter Langzeitanwendung, belegt durch eine
+  Fall-Kontroll-Studie mit 33 früheren Anwendern, also kleiner Fallzahl mit Selbstauskunft zur Exposition.
+
+  **Keine Angabe möglich** zum Referenzbereich. Ein übergreifendes Referenzintervall ist mir nicht mit einer
+  Primärquelle belegt, und die Assays sind nicht vollständig harmonisiert. Der Bereich des messenden Labors gilt.
+evidence: A
+faq:
+  - question: 'Was sagt mir LH zusätzlich zum Testosteron?'
+    answer: >-
+      Die Ebene der Störung. Niedriges Testosteron mit hohem LH spricht für einen Schaden am Hoden, niedriges
+      Testosteron mit niedrigem LH für eine Störung von Hypothalamus oder Hypophyse, und hohes Testosteron mit
+      supprimiertem LH für eine exogene Quelle.
+  - question: 'Warum schwankt mein LH-Wert so stark?'
+    answer: >-
+      Weil LH in Pulsen sezerniert wird, die der GnRH-Pulsatilität folgen, und weil die Verweildauer im Blut kurz
+      ist. Ein Einzelwert ist eine Momentaufnahme. Bei Grenzbefunden sind wiederholte morgendliche Messungen
+      nötig.
+  - question: 'Wie lange bleibt LH nach exogenen Androgenen unterdrückt?'
+    answer: >-
+      In kontrollierten Studien zur hormonellen männlichen Kontrazeption erreichten 67 Prozent der Teilnehmer
+      innerhalb von 6 Monaten und 90 Prozent innerhalb von 12 Monaten wieder eine Spermienkonzentration von 20
+      Millionen je Milliliter. Nach unkontrollierter Langzeitanwendung waren in einer Fall-Kontroll-Studie im
+      Median 2,5 Jahre danach noch niedrigere Testosteronwerte messbar.
+  - question: 'Was bedeutet ein erhöhtes Verhältnis von LH zu FSH?'
+    answer: >-
+      Bei Frauen wird es im Zusammenhang mit dem polyzystischen Ovarsyndrom beschrieben und als Folge einer
+      erhöhten GnRH-Pulsfrequenz erklärt. Es ist kein diagnostisches Kriterium der aktuellen Leitlinie, sondern
+      ein Hinweis, der nur gemeinsam mit Klinik und den übrigen Befunden etwas bedeutet.
+sources:
+  - bhasin-2018
+  - christin-maitre-2022
+  - liu-2006
+  - rasmussen-2016
+  - harlow-2012
+  - teede-2023
+  - melmed-2011
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervalle für LH getrennt nach Geschlecht und bei Frauen nach Zyklusphase aus einer Referenzdatenpublikation suchen, bis dahin bewusst kein Bereich geführt
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von LH und für den Unterschied zu FSH suchen
+  - field: mechanism
+    note: Pulsfrequenz und Amplitude der LH-Sekretion beim gesunden Mann quantitativ mit einer Primärquelle belegen
+  - field: highCauses
+    note: Erhöhtes Verhältnis von LH zu FSH beim polyzystischen Ovarsyndrom mit einer eigenen Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Kreuzreaktivität von LH-Assays mit hohen hCG-Konzentrationen mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Suppression der Gonadotropine durch Opioide und durch Glukokortikoide jeweils mit einer eigenen Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für LH aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

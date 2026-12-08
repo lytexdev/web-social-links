@@ -1,0 +1,239 @@
+slug: kreatinin
+name: Kreatinin
+abbreviations:
+  - Krea
+  - Crea
+  - SCr
+  - sCr
+  - Cr
+synonyms:
+  - Creatinin
+  - Serumkreatinin
+  - Kreatininwert
+  - Nierenwert
+  - Nierenwerte
+  - serum creatinine
+englishName: Creatinine
+category: niere
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: creatinine
+ranges:
+  - sex: m
+    low: 64
+    high: 104
+    unit: µmol/l
+    type: referenz
+    label: Referenzintervall für erwachsene Männer nach der IFCC-Auswertung, gilt für IDMS-rückführbare Methoden
+    evidence: B
+    sourceIds:
+      - ceriotti-2008
+  - sex: f
+    low: 49
+    high: 90
+    unit: µmol/l
+    type: referenz
+    label: Referenzintervall für erwachsene Frauen nach der IFCC-Auswertung, gilt für IDMS-rückführbare Methoden
+    evidence: B
+    sourceIds:
+      - ceriotti-2008
+summary: >-
+  Kreatinin entsteht nichtenzymatisch aus Kreatin und Kreatinphosphat im Muskel und wird überwiegend glomerulär
+  filtriert. Die Serumkonzentration ist deshalb ein Produkt aus Muskelmasse, Fleischzufuhr und Nierenfunktion. Bei
+  viel Muskelmasse, nach einer Fleischmahlzeit oder unter Kreatin-Supplementierung steigt der Wert, ohne dass die
+  glomeruläre Filtrationsrate sinkt. Für die Nierenfunktion ist die daraus berechnete
+  [eGFR](/guides/blutwerte/egfr) das Maß, bei muskulösen Personen ergänzt durch
+  [Cystatin C](/guides/blutwerte/cystatin-c).
+metaDescription: Kreatinin hängt von Muskelmasse, Fleisch, Kreatin und Nierenfunktion ab. Referenzbereiche, Fallstricke im Kraftsport und Alternativen.
+physiology: >-
+  Kreatin wird in Niere und Leber aus Arginin, Glycin und Methionin gebildet oder mit der Nahrung aufgenommen und
+  zu rund 95 Prozent im Skelettmuskel gespeichert, ein Teil davon als Kreatinphosphat. Beide Moleküle zyklisieren
+  nichtenzymatisch und irreversibel zu Kreatinin, das den Muskel verlässt. Die tägliche Bildungsrate ist damit an
+  die Größe des Kreatinpools gebunden, also an die Muskelmasse.
+
+  Die Niere scheidet Kreatinin überwiegend durch glomeruläre Filtration aus, ein kleinerer Anteil wird tubulär
+  sezerniert. Im Gleichgewicht gilt: Bildung gleich Ausscheidung. Das Serumkreatinin steigt daher, wenn die
+  Filtration sinkt, aber ebenso, wenn die Bildung steigt. Der Zusammenhang zur GFR ist hyperbolisch, ein
+  Funktionsverlust in frühen Stadien verschiebt den Wert nur wenig, in späten Stadien stark.
+
+  Der Wert hat damit zwei Komponenten, die das Labor nicht trennen kann. In der Kohorte von Baxmann korrelierten
+  Serum- und Urinkreatinin enger mit der fettfreien Masse als mit dem Körpergewicht, Cystatin C dagegen mit keiner
+  der beiden Größen.
+mechanism: >-
+  **Muskelmasse und Training.** In der Untersuchung von Baxmann an 170 Gesunden hatten moderat bis intensiv
+  Trainierende im Mittel 1,04 mg/dl Serumkreatinin gegenüber 0,95 mg/dl bei Inaktiven, bei höherer fettfreier
+  Masse und höherer Fleischzufuhr. Cystatin C unterschied sich zwischen beiden Gruppen nicht, und der
+  Zusammenhang zwischen Magermasse und Kreatinin blieb nach Adjustierung für Protein- und Fleischzufuhr bestehen.
+  Ein Kraftsportler mit großer Muskelmasse kann deshalb Kreatininwerte über dem Laborbereich und eine niedrige
+  kreatininbasierte eGFR haben, ohne Nierenerkrankung.
+
+  **Fleischmahlzeit.** Beim Garen von Fleisch wird Muskelkreatin zu Kreatinin umgesetzt, das resorbiert wird. In
+  der kontrollierten Studie von Preiss stieg das mediane Serumkreatinin ein bis zwei Stunden nach einer Mahlzeit
+  mit gegartem Fleisch von 80,5 auf 101 µmol/l, die eGFR fiel von 84 auf 59,5 ml/min/1,73 m², also unter die
+  Schwelle von 60. Nach drei bis vier Stunden lag das Kreatinin noch bei 99 µmol/l. Eine fleischfreie Mahlzeit
+  veränderte die Werte kaum, Cystatin C blieb weitgehend unbeeinflusst.
+
+  **Kreatin-Supplementierung.** Zusätzliches Kreatin vergrößert den Pool, der zu Kreatinin zerfällt. In der
+  Metaanalyse von de Souza e Silva über sechs quantitativ auswertbare Studien lag das Serumkreatinin unter
+  Kreatin um eine standardisierte Mittelwertdifferenz von 0,48 höher (P = 0,001). Die Autoren schreiben im
+  Abstract dennoch, Kreatin verändere das Kreatinin nicht signifikant, was ihren eigenen Zahlen widerspricht; die
+  Zahlen zeigen einen Anstieg. Eine Nierenschädigung belegt dieser Anstieg nicht. In der randomisierten Studie
+  von Lugaresi blieb die mit 51Cr-EDTA gemessene GFR nach zwölf Wochen Kreatin bei Kraftsportlern mit hoher
+  Proteinzufuhr unverändert. Bei Gualano sank Cystatin C unter drei Monaten Kreatin genauso wie unter Placebo.
+  Ein erhöhtes Kreatinin unter Kreatin ist deshalb zuerst als Bildungseffekt zu lesen, und die eGFR aus Kreatinin
+  allein ist in dieser Lage nicht verwertbar.
+
+  **Tubuläre Sekretion.** Da ein Teil des Kreatinins sezerniert wird, heben Hemmstoffe der tubulären
+  Kreatininsekretion wie Trimethoprim oder Cimetidin den Serumwert ohne GFR-Änderung an.
+
+  **Messmethode.** Die Jaffe-Reaktion erfasst neben Kreatinin weitere Chromogene, enzymatische Verfahren sind
+  spezifischer. Moderne Methoden sind auf die Referenzmethode Isotopenverdünnungs-Massenspektrometrie (IDMS)
+  rückgeführt, und nur dafür gelten die IFCC-Referenzintervalle und die CKD-EPI-Gleichungen.
+halfLife: >-
+  Bei normaler Nierenfunktion stellt sich nach einer Änderung von Bildung oder Filtration innerhalb von Stunden
+  bis wenigen Tagen ein neues Gleichgewicht ein, bei eingeschränkter Funktion dauert es länger. Der Anstieg nach
+  einer Fleischmahlzeit war bei Preiss nach drei bis vier Stunden noch nahezu vollständig vorhanden. Nach Absetzen
+  von Kreatin sinkt der Wert erst, wenn der Muskelkreatinpool abgebaut ist, was mehrere Wochen dauert.
+highCauses:
+  - text: Eingeschränkte glomeruläre Filtration, akut oder chronisch
+    mechanism: Weniger Filtration bei gleicher Bildung erhöht die Serumkonzentration, mit hyperbolischem Verlauf
+    frequency: häufig
+  - text: Große Muskelmasse
+    mechanism: Größerer Kreatinpool bildet mehr Kreatinin pro Tag
+    frequency: häufig
+  - text: Mahlzeit mit gegartem Fleisch in den Stunden vor der Blutentnahme
+    mechanism: Beim Garen gebildetes Kreatinin wird resorbiert
+    frequency: häufig
+  - text: Kreatin-Supplementierung
+    mechanism: Vergrößerter Kreatinpool erhöht die Bildungsrate ohne Änderung der GFR
+    frequency: häufig
+  - text: Hemmung der tubulären Sekretion durch Trimethoprim oder Cimetidin
+    mechanism: Der sezernierte Anteil fällt weg, die GFR bleibt gleich
+    frequency: gelegentlich
+  - text: Dehydratation und Volumenmangel
+    mechanism: Prärenale Abnahme der Filtration
+    frequency: häufig
+  - text: Rhabdomyolyse und sehr intensive exzentrische Belastung
+    mechanism: Freisetzung aus geschädigter Muskulatur und mögliche akute Nierenschädigung
+    frequency: selten
+lowCauses:
+  - text: Geringe Muskelmasse, Sarkopenie, Kachexie
+    mechanism: Kleiner Kreatinpool bildet wenig Kreatinin, die eGFR wird überschätzt
+    frequency: häufig
+  - text: Vegetarische oder vegane Ernährung
+    mechanism: Keine Kreatinzufuhr mit Fleisch, kleinerer Pool
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Physiologisch erhöhte GFR und Plasmavolumenexpansion
+    frequency: häufig
+  - text: Glomeruläre Hyperfiltration bei frühem Diabetes
+    mechanism: Erhöhte Filtration senkt die Konzentration
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens nüchtern oder zumindest ohne Fleischmahlzeit am Entnahmetag, Preiss empfiehlt genau diese Bedingung
+  trainingPause: Keine intensive Belastung in den 24 bis 48 Stunden vorher, besonders kein ungewohntes exzentrisches Training
+  interferences:
+    - Jaffe-Methoden reagieren auf weitere Chromogene, enzymatische Methoden sind spezifischer
+    - Starke Hämolyse und Ikterus können je nach Methode stören
+    - Kreatin-Supplementierung ist keine Interferenz der Messung, sondern ein echter Anstieg der Bildung
+confounders:
+  - Muskelmasse und Körperbau
+  - Fleischmahlzeit in den letzten Stunden
+  - Kreatin-Supplementierung
+  - Intensives Training in den Tagen vorher
+  - Hydratationszustand
+  - Medikamente mit Hemmung der tubulären Sekretion wie Trimethoprim oder Cimetidin
+pedTrtContext: >-
+  Anabolika vergrößern die Muskelmasse und damit die Kreatininbildung. Die kreatininbasierte eGFR fällt, ohne dass
+  die Filtration sinkt, und erreicht bei großen Athleten Werte, die formal einer Nierenfunktionseinschränkung
+  entsprechen. Das ist der häufigste Fehlbefund in dieser Gruppe. Umgekehrt verdeckt der Effekt echte Schäden:
+  Herlitz beschreibt zehn Bodybuilder mit fokal-segmentaler Glomerulosklerose nach langjährigem Anabolikagebrauch,
+  mit Proteinurie im Mittel 10,1 g pro Tag und Kreatinin im Mittel 3,0 mg/dl, und schreibt, dass die Erkrankung
+  wegen des erwarteten Kreatininanstiegs bei Muskelmasse vermutlich unterschätzt wird. Sinnvoll ist deshalb die
+  Kombination aus [Cystatin C](/guides/blutwerte/cystatin-c), daraus berechneter eGFR und dem
+  [Albumin-Kreatinin-Quotienten](/guides/blutwerte/uacr) im Urin, der eine glomeruläre Schädigung früher anzeigt
+  als jedes Serumkreatinin. In der kleinen Querschnittsstudie von Ozkurt hatten Bodybuilder mit Anabolika höhere
+  Albumin-Kreatinin-Quotienten als solche, die nur Supplemente nutzten, bei gleicher kreatininbasierter eGFR.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    In der Machbarkeitsstudie von Murray mit 15 Nierentransplantierten stimmte kapillär mit einem
+    Point-of-Care-Gerät gemessenes Kreatinin gut mit venösen Laborwerten überein, alle Wertepaare galten als
+    klinisch gleichwertig. Das ist ein einzelnes Gerät in einer kleinen Gruppe, deshalb eingeschränkt. Für
+    Tasso-Systeme liegt keine Vergleichsstudie vor.
+clusterWith:
+  - egfr
+  - cystatin-c
+  - harnstoff
+  - uacr
+  - kalium
+  - creatinkinase
+  - harnsaeure
+calculators:
+  - egfr
+  - urea-creatinine
+figures:
+  - nephron
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Hohes Kreatinin bei viel Muskelmasse ist kein Nierenschaden, solange Cystatin C und Albuminurie unauffällig sind
+  - Eine Fleischmahlzeit am Entnahmetag kann die eGFR um mehr als 20 ml/min/1,73 m² senken
+  - Kreatin-Supplementierung erhöht das Kreatinin, die gemessene GFR bleibt in den Studien gleich
+  - In frühen Stadien steigt das Kreatinin kaum, obwohl die GFR schon deutlich gesunken sein kann
+  - Niedriges Kreatinin bei wenig Muskelmasse lässt die eGFR zu gut aussehen
+  - Ein einzelner Wert nach hartem Training ist nicht interpretierbar
+evidenceSummary: >-
+  **Grad A** für die Abhängigkeit von Muskelmasse und die Funktion als Filtrationsmarker. Das ist Physiologie und
+  in den KDIGO-Leitlinien Grundlage der Empfehlung, bei unsicherer kreatininbasierter eGFR Cystatin C
+  hinzuzunehmen.
+
+  **Grad B** für die Größenordnung des Fleischeffekts. Die Studie von Preiss ist kontrolliert, aber klein (32
+  Personen), mit konsistenten Ergebnissen über drei Messmethoden.
+
+  **Grad B** für die Referenzintervalle. Die IFCC-Auswertung von Ceriotti fand nur wenige Studien mit
+  nachgewiesener IDMS-Rückführbarkeit und gilt ausdrücklich für Personen europäischer Herkunft.
+
+  **Grad B** für die Aussage, dass Kreatin die gemessene GFR nicht verändert. Die RCTs von Lugaresi und Gualano sind
+  klein und dauern höchstens drei Monate. Die Metaanalyse von de Souza e Silva ist methodisch schwach, ihr
+  Abstract widerspricht den eigenen Effektschätzern. Für Frauen fand die Metaanalyse von de Guingand keine
+  Unterschiede in Nieren- oder Leberparametern. Zu Langzeitanwendung über Jahre und zu Personen mit
+  vorbestehender Nierenerkrankung ist die Datenlage dünn.
+evidence: A
+faq:
+  - question: Ist ein hohes Kreatinin bei Kraftsportlern gefährlich?
+    answer: Oft nicht. Große Muskelmasse, Fleisch und Kreatin erhöhen die Kreatininbildung. Ob die Niere filtert, zeigt eine eGFR aus Cystatin C oder aus Kreatinin und Cystatin C zusammen, ergänzt durch den Albumin-Kreatinin-Quotienten im Urin.
+  - question: Erhöht Kreatin den Kreatininwert?
+    answer: Ja, über eine größere Kreatininbildung. In randomisierten Studien blieb die gemessene GFR unter Kreatin unverändert, die kreatininbasierte eGFR wird in dieser Lage aber zu niedrig geschätzt.
+  - question: Muss ich vor der Kreatininbestimmung nüchtern sein?
+    answer: Nüchtern oder zumindest ohne Fleischmahlzeit am Entnahmetag. Nach gegartem Fleisch stieg das Kreatinin bei Preiss im Median um rund 20 µmol/l, die eGFR fiel unter 60.
+  - question: Wie lange vor der Blutabnahme sollte ich Kreatin absetzen?
+    answer: Für einen Wert ohne Kreatineffekt muss der Muskelkreatinpool abgebaut sein, was mehrere Wochen dauert. Einfacher ist Cystatin C, das von Kreatin nicht abhängt.
+sources:
+  - ceriotti-2008
+  - baxmann-2008
+  - preiss-2007
+  - de-souza-2019
+  - de-guingand-2020
+  - lugaresi-2013
+  - gualano-2008
+  - herlitz-2010
+  - ozkurt-2023
+  - murray-2023
+  - kdigo-2024
+  - inker-2021
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Grenzen 64 bis 104 µmol/l für Männer und 49 bis 90 µmol/l für Frauen im Volltext von Ceriotti 2008 prüfen, das Abstract nennt keine Zahlen; Altersabhängigkeit ergänzen
+  - field: physiology
+    note: Speicheranteil von rund 95 Prozent des Kreatins im Skelettmuskel und die Syntheseorgane mit einer Primärquelle belegen
+  - field: mechanism
+    note: Erhöhung des Serumkreatinins durch Trimethoprim und Cimetidin über Hemmung der tubulären Sekretion mit einer Primärquelle belegen
+  - field: halfLife
+    note: Zeit bis zum neuen Gleichgewicht nach Absetzen von Kreatin (Auswaschphase des Muskelkreatins) mit einer Primärquelle belegen
+  - field: preanalytics
+    note: Empfohlene Trainingspause vor Kreatininbestimmung ist nicht durch eine Studie belegt, Poussel zeigt nur geringe Veränderungen nach Ultramarathon ohne NSAR

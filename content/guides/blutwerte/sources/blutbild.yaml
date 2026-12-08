@@ -1,0 +1,209 @@
+- id: braat-2024
+  type: Referenzdaten
+  citation: Braat S, Fielding KL, Han J, et al. Haemoglobin thresholds to define anaemia from age 6 months to 65 years. Estimates from international data sources. Lancet Haematol 2024;11(4):e253-e264
+  doi: 10.1016/S2352-3026(24)00030-9
+  pmid: '38432242'
+- id: pasricha-2024
+  type: Leitlinie
+  citation: Pasricha SR, Rogers L, Branca F, Garcia-Casal MN. Measuring haemoglobin concentration to define anaemia. WHO guidelines. Lancet 2024;403(10440):1963-1966
+  doi: 10.1016/S0140-6736(24)00502-6
+  pmid: '38493792'
+- id: beutler-2006
+  type: Review
+  citation: Beutler E, Waalen J. The definition of anemia. What is the lower limit of normal of the blood hemoglobin concentration? Blood 2006;107(5):1747-1750
+  doi: 10.1182/blood-2005-07-3046
+  pmid: '16189263'
+- id: ozarda-2017
+  type: Referenzdaten
+  citation: Ozarda Y, Ichihara K, Bakan E, et al. A nationwide multicentre study in Turkey for establishing reference intervals of haematological parameters with novel use of a panel of whole blood. Biochem Med (Zagreb) 2017;27(2):350-377
+  doi: 10.11613/BM.2017.038
+  pmid: '28694726'
+- id: wu-2015
+  type: Referenzdaten
+  citation: Wu X, Zhao M, Pan B, et al. Complete blood count reference intervals for healthy Han Chinese adults. PLoS One 2015;10(3):e0119669
+  doi: 10.1371/journal.pone.0119669
+  pmid: '25769040'
+- id: gassmann-2019
+  type: Meta-Analyse
+  citation: Gassmann M, Mairbäurl H, Livshits L, et al. The increase in hemoglobin concentration with altitude varies among human populations. Ann N Y Acad Sci 2019;1450(1):204-220
+  doi: 10.1111/nyas.14136
+  pmid: '31257609'
+- id: mairbaurl-2023
+  type: Kohorte
+  citation: Mairbäurl H, Kilian S, Seide S, et al. The increase in hemoglobin concentration with altitude differs between world regions and is less in children than in adults. Hemasphere 2023;7(4):e854
+  doi: 10.1097/HS9.0000000000000854
+  pmid: '37038466'
+- id: vantiel-2002
+  type: Kohorte
+  citation: Van Tiel E, Peeters PH, Smit HA, et al. Quitting smoking may restore hematological characteristics within five years. Ann Epidemiol 2002;12(6):378-388
+  doi: 10.1016/s1047-2797(01)00282-4
+  pmid: '12160596'
+- id: lima-oliveira-2017
+  type: Mechanistisch
+  citation: Lima-Oliveira G, Guidi GC, Salvagno GL, et al. Patient posture for blood collection by venipuncture. Recall for standardization after 28 years. Rev Bras Hematol Hemoter 2017;39(2):127-132
+  doi: 10.1016/j.bjhh.2017.01.004
+  pmid: '28577649'
+- id: shaskey-2000
+  type: Review
+  citation: Shaskey DJ, Green GA. Sports haematology. Sports Med 2000;29(1):27-38
+  doi: 10.2165/00007256-200029010-00003
+  pmid: '10688281'
+- id: prommer-2010
+  type: Kohorte
+  citation: Prommer N, Thoma S, Quecke L, et al. Total hemoglobin mass and blood volume of elite Kenyan runners. Med Sci Sports Exerc 2010;42(4):791-797
+  doi: 10.1249/MSS.0b013e3181badd67
+  pmid: '19952848'
+- id: bachman-2014
+  type: RCT
+  citation: Bachman E, Travison TG, Basaria S, et al. Testosterone induces erythrocytosis via increased erythropoietin and suppressed hepcidin. Evidence for a new erythropoietin/hemoglobin set point. J Gerontol A Biol Sci Med Sci 2014;69(6):725-735
+  doi: 10.1093/gerona/glt154
+  pmid: '24158761'
+- id: fernandez-balsells-2010
+  type: Meta-Analyse
+  citation: Fernández-Balsells MM, Murad MH, Lane M, et al. Adverse effects of testosterone therapy in adult men. A systematic review and meta-analysis. J Clin Endocrinol Metab 2010;95(6):2560-2575
+  doi: 10.1210/jc.2009-2575
+  pmid: '20525906'
+- id: nackeeran-2022
+  type: Meta-Analyse
+  citation: Nackeeran S, Kohn T, Gonzalez D, et al. The effect of route of testosterone on changes in hematocrit. A systematic review and Bayesian network meta-analysis of randomized trials. J Urol 2022;207(1):44-51
+  doi: 10.1097/JU.0000000000002188
+  pmid: '34445892'
+- id: warren-2022
+  type: Review
+  citation: Warren AM, Grossmann M. Haematological actions of androgens. Best Pract Res Clin Endocrinol Metab 2022;36(5):101653
+  doi: 10.1016/j.beem.2022.101653
+  pmid: '35414435'
+- id: krishnan-2009
+  type: Mechanistisch
+  citation: Krishnan SM, Dixit NM. Estimation of red blood cell lifespan from alveolar carbon monoxide measurements. Transl Res 2009;154(1):15-17
+  doi: 10.1016/j.trsl.2009.04.002
+  pmid: '19524869'
+- id: salvagno-2015
+  type: Review
+  citation: Salvagno GL, Sanchis-Gomar F, Picanza A, Lippi G. Red blood cell distribution width. A simple parameter with multiple clinical applications. Crit Rev Clin Lab Sci 2015;52(2):86-105
+  doi: 10.3109/10408363.2014.992064
+  pmid: '25535770'
+- id: saboor-2021
+  type: Kohorte
+  citation: Saboor M. Discrimination of iron deficiency, alpha and beta thalassemia on the basis of red cell distribution width and reticulocyte indices. Clin Lab 2021;67(6)
+  doi: 10.7754/Clin.Lab.2020.201008
+  pmid: '34107639'
+- id: al-numan-2021
+  type: Kohorte
+  citation: Al-Numan AH, Al-Obeidi RA. The value of the red cell distribution width index versus other parameters in the differentiation between iron deficiency anemia and beta thalassemia trait among children in Mosul, Iraq. Expert Rev Hematol 2021;14(4):401-406
+  doi: 10.1080/17474086.2021.1905514
+  pmid: '33736549'
+- id: kujovich-2016
+  type: Review
+  citation: Kujovich JL. Evaluation of anemia. Obstet Gynecol Clin North Am 2016;43(2):247-264
+  doi: 10.1016/j.ogc.2016.01.009
+  pmid: '27212091'
+- id: valent-2012
+  type: Leitlinie
+  citation: Valent P, Klion AD, Horny HP, et al. Contemporary consensus proposal on criteria and classification of eosinophilic disorders and related syndromes. J Allergy Clin Immunol 2012;130(3):607-612.e9
+  doi: 10.1016/j.jaci.2012.02.019
+  pmid: '22460074'
+- id: siracusa-2013
+  type: Review
+  citation: Siracusa MC, Kim BS, Spergel JM, Artis D. Basophils and allergic inflammation. J Allergy Clin Immunol 2013;132(4):789-801
+  doi: 10.1016/j.jaci.2013.07.046
+  pmid: '24075190'
+- id: kapellos-2019
+  type: Review
+  citation: Kapellos TS, Bonaguro L, Gemünd I, et al. Human monocyte subsets and phenotypes in major chronic inflammatory diseases. Front Immunol 2019;10:2035
+  doi: 10.3389/fimmu.2019.02035
+  pmid: '31543877'
+- id: pillay-2010
+  type: Mechanistisch
+  citation: Pillay J, den Braber I, Vrisekoop N, et al. In vivo labeling with 2H2O reveals a human neutrophil lifespan of 5.4 days. Blood 2010;116(4):625-627
+  doi: 10.1182/blood-2010-01-259028
+  pmid: '20410504'
+- id: reich-2009
+  type: Kohorte
+  citation: Reich D, Nalls MA, Kao WH, et al. Reduced neutrophil count in people of African descent is due to a regulatory variant in the Duffy antigen receptor for chemokines gene. PLoS Genet 2009;5(1):e1000360
+  doi: 10.1371/journal.pgen.1000360
+  pmid: '19180233'
+- id: palmblad-2018
+  type: Review
+  citation: Palmblad J, Höglund P. Ethnic benign neutropenia. A phenomenon finds an explanation. Pediatr Blood Cancer 2018;65(12):e27361
+  doi: 10.1002/pbc.27361
+  pmid: '30117263'
+- id: rappoport-2019
+  type: Review
+  citation: Rappoport N, Simon AJ, Amariglio N, Rechavi G. The Duffy antigen receptor for chemokines, ACKR1, Jeanne DARC of benign neutropenia. Br J Haematol 2019;184(4):497-507
+  doi: 10.1111/bjh.15730
+  pmid: '30592023'
+- id: murtough-2026
+  type: Leitlinie
+  citation: Murtough S, Stellakis O, Mills D, et al. ACKR1/Duffy-null genotype testing for clozapine. A guideline developed by the UK Centre of Excellence in Regulatory Science and Innovation in Pharmacogenomics. Br J Clin Pharmacol 2026;92(7):1977-1990
+  doi: 10.1002/bcp.70576
+  pmid: '42125771'
+- id: zidar-2019
+  type: Kohorte
+  citation: Zidar DA, Al-Kindi SG, Liu Y, et al. Association of lymphopenia with risk of mortality among adults in the US general population. JAMA Netw Open 2019;2(12):e1916526
+  doi: 10.1001/jamanetworkopen.2019.16526
+  pmid: '31790569'
+- id: fest-2019
+  type: Kohorte
+  citation: Fest J, Ruiter TR, Groot Koerkamp B, et al. The neutrophil-to-lymphocyte ratio is associated with mortality in the general population. The Rotterdam Study. Eur J Epidemiol 2019;34(5):463-470
+  doi: 10.1007/s10654-018-0472-y
+  pmid: '30569368'
+- id: forget-2017
+  type: Referenzdaten
+  citation: Forget P, Khalifa C, Defour JP, et al. What is the normal value of the neutrophil-to-lymphocyte ratio? BMC Res Notes 2017;10(1):12
+  doi: 10.1186/s13104-016-2335-5
+  pmid: '28057051'
+- id: luo-2019
+  type: Referenzdaten
+  citation: Luo H, He L, Zhang G, et al. Normal reference intervals of neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio, lymphocyte-to-monocyte ratio and systemic immune inflammation index in healthy adults. A large multi-center study from western China. Clin Lab 2019;65(3)
+  doi: 10.7754/Clin.Lab.2018.180715
+  pmid: '30868857'
+- id: heidt-2014
+  type: Mechanistisch
+  citation: Heidt T, Sager HB, Courties G, et al. Chronic variable stress activates hematopoietic stem cells. Nat Med 2014;20(7):754-758
+  doi: 10.1038/nm.3589
+  pmid: '24952646'
+- id: campbell-2018
+  type: Review
+  citation: Campbell JP, Turner JE. Debunking the myth of exercise-induced immune suppression. Redefining the impact of exercise on immunological health across the lifespan. Front Immunol 2018;9:648
+  doi: 10.3389/fimmu.2018.00648
+  pmid: '29713319'
+- id: rowbottom-2000
+  type: Review
+  citation: Rowbottom DG, Green KJ. Acute exercise effects on the immune system. Med Sci Sports Exerc 2000;32(7 Suppl):S396-S405
+  doi: 10.1097/00005768-200007001-00004
+  pmid: '10910296'
+- id: lippi-2012
+  type: Review
+  citation: Lippi G, Plebani M. EDTA-dependent pseudothrombocytopenia. Further insights and recommendations for prevention of a clinically threatening artifact. Clin Chem Lab Med 2012;50(8):1281-1285
+  doi: 10.1515/cclm-2012-0081
+  pmid: '22868791'
+- id: lance-2010
+  type: Mechanistisch
+  citation: Lancé MD, van Oerle R, Henskens YM, Marcus MA. Do we need time adjusted mean platelet volume measurements? Lab Hematol 2010;16(3):28-31
+  pmid: '20858586'
+- id: sadeghi-2020
+  type: Meta-Analyse
+  citation: Sadeghi F, Kovács S, Zsóri KS, et al. Platelet count and mean volume in acute stroke. A systematic review and meta-analysis. Platelets 2020;31(6):731-739
+  doi: 10.1080/09537104.2019.1680826
+  pmid: '31657263'
+- id: appleby-2017
+  type: Review
+  citation: Appleby N, Angelov D. Clinical and laboratory assessment of a patient with thrombocytosis. Br J Hosp Med (Lond) 2017;78(10):558-564
+  doi: 10.12968/hmed.2017.78.10.558
+  pmid: '29019736'
+- id: fothergill-2023
+  type: Kohorte
+  citation: Fothergill A, Finkelstein JL, Guetterman HM, et al. Comparison of anemia screening methods using paired venous samples in women of reproductive age in southern India. J Nutr 2023;152(12):2978-2992
+  doi: 10.1093/jn/nxac218
+  pmid: '36130238'
+- id: milas-2022
+  type: Meta-Analyse
+  citation: Milas GP, Karageorgiou V, Bellos I. Mean platelet volume and neonatal sepsis. A systematic review and meta-analysis of diagnostic accuracy. J Matern Fetal Neonatal Med 2022;35(25):5324-5336
+  doi: 10.1080/14767058.2021.1879039
+  pmid: '33541170'
+- id: guo-2024
+  type: Kohorte
+  citation: Guo B, Liu X, Si Q, et al. Associations of CBC-derived inflammatory indicators with sarcopenia and mortality in adults. Evidence from NHANES 1999 to 2006. BMC Geriatr 2024;24(1):432
+  doi: 10.1186/s12877-024-05012-2
+  pmid: '38755603'

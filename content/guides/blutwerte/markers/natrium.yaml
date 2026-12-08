@@ -1,0 +1,212 @@
+slug: natrium
+name: Natrium
+abbreviations:
+  - Na
+  - Na+
+synonyms:
+  - Serumnatrium
+  - Plasmanatrium
+  - Natriumwert
+  - Salzwert
+  - Hyponatriämie
+  - sodium
+englishName: Sodium
+category: elektrolyte
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: monovalentIon
+ranges:
+  - sex: all
+    high: 135
+    unit: mmol/l
+    type: klinische-schwelle
+    label: Hyponatriämie, unter 135 mmol/l
+    evidence: A
+    sourceIds:
+      - spasovski-2014
+  - sex: all
+    low: 130
+    high: 135
+    unit: mmol/l
+    type: klinische-schwelle
+    label: Leichte Hyponatriämie nach der europäischen Leitlinie
+    evidence: A
+    sourceIds:
+      - spasovski-2014
+  - sex: all
+    low: 125
+    high: 129
+    unit: mmol/l
+    type: klinische-schwelle
+    label: Mittelschwere Hyponatriämie nach der europäischen Leitlinie
+    evidence: A
+    sourceIds:
+      - spasovski-2014
+  - sex: all
+    high: 125
+    unit: mmol/l
+    type: klinische-schwelle
+    label: Schwere Hyponatriämie nach der europäischen Leitlinie, unter 125 mmol/l
+    evidence: A
+    sourceIds:
+      - spasovski-2014
+  - sex: all
+    low: 145
+    unit: mmol/l
+    type: klinische-schwelle
+    label: Hypernatriämie, über 145 mmol/l
+    evidence: A
+    sourceIds:
+      - adrogue-2000
+  - sex: all
+    high: 135
+    unit: mmol/l
+    condition: während oder bis 24 Stunden nach körperlicher Belastung
+    type: klinische-schwelle
+    label: Belastungsassoziierte Hyponatriämie (EAH)
+    evidence: A
+    sourceIds:
+      - hew-butler-2015
+summary: >-
+  Natrium ist das Hauptkation des Extrazellulärraums, seine Konzentration ist aber vor allem ein Maß für den
+  Wasserhaushalt, nicht für den Natriumbestand. Hyponatriämie bedeutet in den meisten Fällen relativ zu viel
+  Wasser, Hypernatriämie zu wenig. Im Ausdauersport ist die belastungsassoziierte Hyponatriämie durch übermäßiges
+  Trinken die relevante Gefahr: Beim Boston-Marathon hatten 13 Prozent der untersuchten Läufer im Ziel 135 mmol/l
+  oder weniger.
+metaDescription: Natrium als Wasserhaushaltsmarker. Hyponatriämie, Hypernatriämie, Hyponatriämie bei Ausdauersport (EAH) und Messfallen bei Lipämie.
+physiology: >-
+  Natrium bestimmt zusammen mit seinen Begleitanionen den größten Teil der Plasmaosmolalität. Die Konzentration
+  wird über Wasser reguliert: Steigt die Osmolalität, schütten Osmorezeptoren im Hypothalamus Vasopressin aus,
+  das über V2-Rezeptoren im Sammelrohr Aquaporin-2 einbaut und Wasser zurückhält, und es entsteht Durst. Sinkt
+  sie, wird Vasopressin unterdrückt und verdünnter Urin ausgeschieden. Der Natriumbestand selbst und damit das
+  Extrazellulärvolumen wird über Renin-Angiotensin-Aldosteron und natriuretische Peptide gesteuert.
+
+  Daraus folgt die wichtigste Interpretationsregel: Eine Hyponatriämie kann bei Volumenmangel, normalem Volumen
+  und Überwässerung auftreten. Entscheidend ist, warum die Niere nicht genug freies Wasser ausscheidet. Die
+  Leitlinien beginnen deshalb mit der Plasmaosmolalität, um hypotone von nicht-hypotoner Hyponatriämie zu
+  trennen, und differenzieren dann über Urinosmolalität, Urinnatrium und Volumenstatus.
+mechanism: >-
+  **Belastungsassoziierte Hyponatriämie (EAH).** Bei langer Belastung wird Vasopressin durch nicht-osmotische Reize
+  wie Übelkeit, Schmerz und Hypoglykämie freigesetzt, die Wasserausscheidung ist eingeschränkt. Wer dann mehr
+  trinkt, als er schwitzt und ausscheidet, verdünnt sein Natrium. Die Konsensuskonferenz von 2015 definiert EAH
+  als Natrium unter 135 mmol/l während oder bis 24 Stunden nach Belastung. In der Kohorte des Boston-Marathons
+  2002 (Almond) hatten 13 Prozent der 488 Läufer mit verwertbarer Probe eine Hyponatriämie und 0,6 Prozent 120
+  mmol/l oder weniger. Prädiktoren waren Gewichtszunahme während des Rennens (Odds Ratio 4,2), eine Laufzeit über
+  vier Stunden (Odds Ratio 7,4 gegenüber unter 3,5 Stunden) und extreme BMI-Werte. Zusammensetzung der Getränke
+  und NSAR waren in dieser Analyse nicht unabhängig mit Hyponatriämie verbunden. Elektrolytgetränke schützen also
+  nicht, wenn das Volumen zu groß ist.
+
+  **Medikamente und Hormone.** Thiazide, Antidepressiva aus der SSRI-Gruppe und Desmopressin gehören zu den
+  häufigen Auslösern einer Hyponatriämie. Glukokortikoidmangel und schwere Hypothyreose sind seltene Ursachen.
+
+  **Pseudohyponatriämie.** Bei indirekter ionenselektiver Messung aus verdünnter Probe täuschen stark erhöhte
+  Triglyceride oder Paraproteine eine Hyponatriämie vor, weil sie Plasmavolumen verdrängen. Die direkte Messung,
+  etwa am Blutgasgerät, ist davon nicht betroffen. Hyperglykämie senkt das Natrium dagegen tatsächlich, weil
+  Glukose Wasser aus den Zellen zieht.
+
+  **Hypernatriämie** entsteht fast immer durch Wasserverlust ohne ausreichenden Ersatz, etwa bei eingeschränktem
+  Durst oder fehlendem Zugang zu Wasser, oder durch Diabetes insipidus.
+highCauses:
+  - text: Wasserverlust ohne Ersatz durch Schwitzen, Durchfall oder fehlenden Zugang zu Wasser
+    mechanism: Freies Wasser fehlt, die Konzentration steigt
+    frequency: gelegentlich
+  - text: Diabetes insipidus
+    mechanism: Fehlende Vasopressinwirkung verhindert die Wasserrückresorption
+    frequency: selten
+  - text: Zufuhr hypertoner Lösungen
+    mechanism: Natriumüberschuss ohne entsprechende Wasserzufuhr
+    frequency: selten
+lowCauses:
+  - text: Übermäßiges Trinken bei Ausdauerbelastung
+    mechanism: Nicht-osmotische Vasopressinfreisetzung bei hoher Wasserzufuhr, Verdünnung
+    frequency: gelegentlich
+  - text: Thiazid-Diuretika
+    mechanism: Gestörte Verdünnung im distalen Tubulus und Natriumverlust
+    frequency: häufig
+  - text: SIADH, auch durch SSRI, Carbamazepin oder Desmopressin
+    mechanism: Inadäquat hohe Vasopressinwirkung
+    frequency: gelegentlich
+  - text: Herzinsuffizienz und Leberzirrhose
+    mechanism: Vermindertes effektives Volumen aktiviert Vasopressin trotz Überwässerung
+    frequency: gelegentlich
+  - text: Hyperglykämie
+    mechanism: Glukose zieht Wasser aus den Zellen und verdünnt das Natrium
+    frequency: gelegentlich
+  - text: Pseudohyponatriämie bei schwerer Hypertriglyceridämie oder Paraproteinämie
+    mechanism: Messartefakt der indirekten ionenselektiven Methode
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Beliebig
+  trainingPause: Nach langer Ausdauerbelastung kann der Wert stundenlang verschoben sein, für Basiswerte einen Ruhetag wählen
+  interferences:
+    - Indirekte ionenselektive Messung ist bei stark erhöhten Lipiden oder Proteinen falsch niedrig
+    - Probenentnahme oberhalb einer Infusion verfälscht den Wert
+confounders:
+  - Trinkmenge der letzten Stunden
+  - Lange Ausdauerbelastung
+  - Diuretika und Antidepressiva
+  - Hyperglykämie
+  - Stark erhöhte Triglyceride
+pedTrtContext: >-
+  In Wettkampfvorbereitungen werden Wasser- und Salzzufuhr gezielt manipuliert, teils mit Diuretika. Beides
+  verschiebt Natrium in beide Richtungen, und die Werte sind in dieser Phase nicht mit Ruhewerten vergleichbar.
+  Thiazide senken Natrium und Kalium, Schleifendiuretika vor allem Kalium. Zu einem direkten Natriumeffekt von
+  Androgenen in üblichen Bereichen liegt mir keine belastbare Humanstudie vor. Wachstumshormon führt zu
+  Flüssigkeitsretention, was eher das Volumen als die Natriumkonzentration betrifft.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Point-of-Care-Geräte messen Natrium im Vollblut direkt, im Ausdauersport wird das am Ziel genutzt. Eine
+    Vergleichsstudie von Fingerprick oder Tasso gegen venöses Serum liegt mir nicht vor.
+clusterWith:
+  - kalium
+  - chlorid
+  - glukose
+  - triglyceride
+  - harnstoff
+  - kreatinin
+figures: []
+tags:
+  - kraftsport
+pitfalls:
+  - Natrium zeigt den Wasserhaushalt, nicht die Salzzufuhr
+  - Elektrolytgetränke schützen nicht vor EAH, wenn insgesamt zu viel getrunken wird
+  - Gewichtszunahme während eines Rennens ist ein Warnzeichen für Überwässerung
+  - Bei stark erhöhten Triglyceriden kann eine Hyponatriämie ein Messartefakt sein
+  - Bei Hyperglykämie ist das Natrium tatsächlich verdünnt, nicht falsch gemessen
+evidenceSummary: >-
+  **Grad A** für die Definition und Schweregradeinteilung der Hyponatriämie (europäische Leitlinie von Spasovski,
+  verglichen mit der US-Leitlinie bei Hoorn) und für die EAH-Definition der Konsensuskonferenz 2015.
+
+  **Grad B** für Häufigkeit und Risikofaktoren der EAH. Die Boston-Kohorte ist groß, aber ein einzelnes Rennen mit
+  rund zwei Dritteln verwertbarer Proben.
+
+  **Grad B** für die Mechanismen von Thiaziden und SIADH-auslösenden Medikamenten; sie sind in Übersichten (Sterns,
+  Hoorn) etabliert, die genaue Häufigkeit hängt von der Population ab.
+evidence: A
+faq:
+  - question: Ab welchem Natrium spricht man von Hyponatriämie?
+    answer: Unter 135 mmol/l. Die europäische Leitlinie unterscheidet leicht (130 bis 135), mittelschwer (125 bis 129) und schwer (unter 125 mmol/l).
+  - question: Kann man beim Marathon zu viel trinken?
+    answer: Ja. Beim Boston-Marathon hatten 13 Prozent der untersuchten Läufer im Ziel eine Hyponatriämie, der stärkste Prädiktor war Gewichtszunahme während des Rennens. Getrunken werden sollte nach Durst.
+  - question: Schützen Elektrolytgetränke vor Hyponatriämie?
+    answer: Nicht zuverlässig. Sie enthalten weniger Natrium als Plasma, und bei übermäßiger Trinkmenge verdünnen auch sie. In der Boston-Kohorte war die Getränkeart kein unabhängiger Faktor.
+sources:
+  - spasovski-2014
+  - hoorn-2017
+  - sterns-2015
+  - adrogue-2000
+  - almond-2005
+  - hew-butler-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich für Erwachsene mit Quelle ergänzen und die Schweregradgrenzen im Volltext von Spasovski 2014 prüfen, das Abstract nennt nur die Grenze 135
+  - field: ranges
+    note: Grenze 145 mmol/l für Hypernatriämie und EAH-Definition im Volltext von Adrogué 2000 und Hew-Butler 2015 prüfen, beide ohne Abstract
+  - field: mechanism
+    note: Nicht-osmotische Vasopressinfreisetzung bei Belastung, Pseudohyponatriämie bei indirekter ionenselektiver Messung und die Medikamentenliste im Volltext von Sterns 2015 oder Hew-Butler 2015 belegen
+  - field: pedTrtContext
+    note: Fehlender direkter Natriumeffekt von Androgenen und Flüssigkeitsretention unter Wachstumshormon mit Primärquellen belegen

@@ -1,0 +1,230 @@
+slug: igf-1
+name: IGF-1 (Somatomedin C)
+abbreviations:
+  - IGF-1
+  - IGF-I
+  - SM-C
+synonyms:
+  - Insulin-like Growth Factor 1
+  - insulinähnlicher Wachstumsfaktor 1
+  - Somatomedin C
+  - insulin-like growth factor I
+englishName: Insulin-like growth factor 1
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz. Assaysystem und altersbezogener Bereich gehören zum Befund
+conversion: igf1
+ranges: []
+summary: >-
+  IGF-1 ist der integrierte Messwert für die Wirkung des pulsatil sezernierten
+  [Wachstumshormons](/guides/blutwerte/wachstumshormon) und deshalb der praktikable Weg, diese Achse zu beurteilen.
+  Entscheidend ist die Altersabhängigkeit: Der Wert steigt bis zu einem Gipfel um das 15. Lebensjahr und fällt
+  danach lebenslang, weshalb nur altersbezogene Bereiche eine Aussage erlauben. Die Assays waren historisch schlecht
+  vergleichbar, ein Konsensusdokument hat die Anforderungen an Standardisierung und Normdaten festgelegt.
+metaDescription: IGF-1, Integral der GH-Wirkung, Altersabhängigkeit der Referenzbereiche, Assay-Standardisierung nach Konsensus und Monitoring bei GH-Gabe.
+physiology: >-
+  Wachstumshormon aus der Adenohypophyse wird in Pulsen sezerniert und stimuliert in der Leber die Bildung von
+  IGF-1, das die meisten anabolen Wirkungen der Achse vermittelt. IGF-1 wirkt über den IGF-1-Rezeptor, eine
+  Tyrosinkinase, und hemmt zugleich die Wachstumshormonsekretion zurück, sodass ein geschlossener Regelkreis
+  entsteht.
+
+  Im Blut liegt IGF-1 fast vollständig an Bindungsproteine gebunden vor, überwiegend an IGFBP-3 im Komplex mit
+  der säurelabilen Untereinheit. Dieser Komplex verlängert die Verweildauer erheblich und puffert die Pulsatilität
+  des Wachstumshormons vollständig weg. Daraus folgt der praktische Vorzug: Während ein einzelner
+  Wachstumshormonwert aus einem pulsatilen Verlauf stammt und damit wenig sagt, ist IGF-1 über Tage stabil und
+  bildet die integrierte Wirkung ab. Gleichzeitig entsteht daraus die wichtigste Störgröße, denn jede Veränderung
+  der Bindungsproteine, etwa bei Lebererkrankung, Unterernährung oder schlecht eingestelltem Diabetes, verschiebt
+  den Wert, ohne dass die Hypophyse beteiligt ist.
+mechanism: >-
+  **Altersabhängigkeit.** Die Multicenterarbeit von Bidlingmaier umfasst 15 014 Personen aus zwölf Kohorten in den
+  USA, Kanada und Europa, davon 6697 Männer und 8317 Frauen im Alter von 0 bis 94 Jahren. Das Muster: ein Abfall
+  unmittelbar nach der Geburt, danach ein Anstieg bis zu einem pubertären Gipfel um das 15. Lebensjahr und
+  anschließend ein kontinuierlicher Rückgang über das gesamte weitere Leben. Der Einfluss des Geschlechts ist
+  klein, Frauen haben über die Lebensspanne im Mittel niedrigere Werte. Bemerkenswert ist die Robustheit: Region,
+  Rekrutierungsrahmen und die Strenge der Ausschlusskriterien hatten in dieser großen Kohorte keinen Einfluss auf
+  die Referenzintervalle. Ein IGF-1-Wert ohne Altersbezug ist deshalb keine Information, und ein Vergleich mit dem
+  Bereich eines Zwanzigjährigen führt bei einem Fünfzigjährigen systematisch in die Irre.
+
+  **Standardisierung.** Vor dem Konsensusdokument von Clemmons waren Werte zwischen Verfahren erheblich
+  unterschiedlich. Das Dokument legt Kriterien für die Validierung von Wachstumshormon- und IGF-1-Assays und für
+  die Erhebung von Normdaten fest. Die Arbeit von Bidlingmaier ist ein Beispiel für die Umsetzung: Das Verfahren
+  wurde gegen den empfohlenen Standard 02/254 kalibriert und so ausgelegt, dass es von allen sechs
+  hochaffinen IGF-Bindungsproteinen unbeeinflusst bleibt. Folge für die Praxis: Normdaten gelten nur für das
+  Verfahren, für das sie erhoben wurden, und Verlaufswerte gehören ins gleiche Labor. Eine Angabe als
+  Standardabweichungsscore für das Alter ist aussagekräftiger als der Rohwert.
+
+  **Diagnostische Rolle.** Bei Akromegalie ist IGF-1 die zentrale biochemische Größe, weil es die gesteigerte
+  Wachstumshormonwirkung integriert, und die Leitlinie der Endocrine Society baut die Diagnostik und das
+  Therapiemonitoring darauf auf. Umgekehrt genügt IGF-1 für den Nachweis eines Wachstumshormonmangels im
+  Erwachsenenalter nicht: Die Leitlinie zur Abklärung des Mangels verlangt in der Regel einen Stimulationstest, es
+  sei denn, es liegt eine nachgewiesene genetische oder strukturelle Ursache aus der Kindheit vor. Ein
+  niedrig normales IGF-1 schließt einen Mangel also nicht aus, und ein niedriger Wert beweist ihn nicht.
+
+  **Nicht hypophysäre Einflüsse.** Unterernährung, Energiedefizit, Lebererkrankung, Niereninsuffizienz,
+  Hypothyreose und schlecht eingestellter Diabetes senken IGF-1, weil Substrat, Syntheseleistung oder
+  Bindungsproteine betroffen sind. Ein niedriger Wert ist deshalb zuerst eine Frage nach diesen Zuständen und
+  erst danach eine Frage an die Hypophyse.
+halfLife: >-
+  Für IGF-1 im Komplex mit IGFBP-3 und der säurelabilen Untereinheit wird eine Verweildauer von mehreren Stunden
+  bis zu einem halben Tag angegeben, deutlich länger als für freies IGF-1 und um Größenordnungen länger als für
+  Wachstumshormon. Mit einer Primärquelle ist das hier nicht belegt. Praktisch relevant ist die Folge: IGF-1
+  schwankt über den Tag kaum, kann nicht nüchtern gemessen werden müssen und eignet sich für Verläufe über Wochen.
+highCauses:
+  - text: Akromegalie
+    mechanism: Autonome Wachstumshormonsekretion, IGF-1 integriert die Wirkung und ist die zentrale biochemische Größe
+    frequency: selten
+  - text: Zufuhr von Wachstumshormon
+    mechanism: Direkte Stimulation der hepatischen IGF-1-Bildung, der Wert ist dann die Monitoringgröße der Zufuhr
+    frequency: gelegentlich
+  - text: Pubertät
+    mechanism: Physiologischer Gipfel um das 15. Lebensjahr, höchste Werte der Lebensspanne
+    frequency: häufig
+  - text: Schwangerschaft
+    mechanism: Plazentare Einflüsse auf die Achse und veränderte Bindungsproteine
+    frequency: gelegentlich
+lowCauses:
+  - text: Zunehmendes Alter
+    mechanism: Kontinuierlicher Rückgang nach dem pubertären Gipfel, ein Vergleich mit jungen Bereichen erzeugt Scheinbefunde
+    frequency: häufig
+  - text: Unterernährung und starkes Energiedefizit
+    mechanism: Substratmangel und verminderte hepatische Synthese bei gleichzeitig verändertem Bindungsproteinmuster
+    frequency: häufig
+  - text: Lebererkrankung
+    mechanism: IGF-1 und IGFBP-3 werden in der Leber gebildet, die Syntheseleistung begrenzt beide
+    frequency: gelegentlich
+  - text: Wachstumshormonmangel
+    mechanism: Fehlende Stimulation der hepatischen Bildung, der Nachweis erfordert in der Regel einen Stimulationstest
+    frequency: selten
+  - text: Hypothyreose
+    mechanism: Verminderte hepatische Ansprechbarkeit auf Wachstumshormon
+    frequency: gelegentlich
+  - text: Schlecht eingestellter Diabetes und Niereninsuffizienz
+    mechanism: Veränderte Bindungsproteine und hepatische Resistenz gegenüber Wachstumshormon
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Keine relevante Tagesrhythmik, weil die Bindung an IGFBP-3 die Pulsatilität des Wachstumshormons glättet. Der
+    Wert kann zu jeder Tageszeit bestimmt werden
+  trainingPause: >-
+    Keine quantifizierte Vorgabe belegt. Da IGF-1 über Tage stabil ist, verschiebt eine einzelne Einheit den Wert
+    kaum, eine längere Phase mit starkem Energiedefizit dagegen deutlich
+  interferences:
+    - Normdaten gelten nur für das Verfahren, für das sie erhoben wurden, Verläufe gehören ins gleiche Labor
+    - Assays müssen von den IGF-Bindungsproteinen unbeeinflusst sein, ältere Verfahren erfüllten das nicht immer
+    - Veränderte Bindungsproteine bei Lebererkrankung, Unterernährung oder Diabetes verschieben den Wert ohne hypophysäre Ursache
+    - Ohne Altersbezug ist der Rohwert nicht interpretierbar, die Angabe als Standardabweichungsscore ist vorzuziehen
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+confounders:
+  - Alter
+  - Energiebilanz und Ernährungszustand
+  - Leber- und Nierenfunktion
+  - Schilddrüsenlage
+  - Diabeteseinstellung
+  - Verwendetes Assaysystem und Kalibrierstandard
+  - Zufuhr von Wachstumshormon
+pedTrtContext: >-
+  IGF-1 ist die praktikable Monitoringgröße der Wachstumshormonachse, weil ein einzelner
+  [Wachstumshormon](/guides/blutwerte/wachstumshormon)-Wert aus einem pulsatilen Verlauf stammt und wenig
+  aussagt. Unter exogener Zufuhr von Wachstumshormon steigt IGF-1 dosisabhängig, und die Leitlinie zur
+  Akromegalie nutzt denselben Zusammenhang für das Therapiemonitoring. Für die Beurteilung braucht es den
+  altersbezogenen Bereich des messenden Labors, idealerweise als Standardabweichungsscore, weil der Rohwert ohne
+  Altersbezug nicht einordenbar ist.
+
+  Zwei Fehlschlüsse sind häufig. Erstens wird ein niedriges IGF-1 als Beweis eines Wachstumshormonmangels
+  gelesen, obwohl die Leitlinie für den Nachweis im Erwachsenenalter in der Regel einen Stimulationstest fordert
+  und obwohl Energiedefizit, Lebererkrankung und Hypothyreose den Wert senken. Zweitens wird ein hohes IGF-1 als
+  Maß für Anabolie gedeutet, während es zunächst nur die Wachstumshormonwirkung integriert. Mitbeurteilt gehören
+  [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin) und
+  [Nüchtern-Glukose](/guides/blutwerte/nuechtern-glukose), weil Wachstumshormon die Insulinsensitivität senkt,
+  sowie [SHBG](/guides/blutwerte/shbg), das bei Akromegalie verändert ist.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für IGF-1 aus Kapillarblut gegen venöses Serum vor. Für eine Eignung
+    spricht, dass IGF-1 keine Tagesrhythmik hat und nicht nüchtern bestimmt werden muss, die Präanalytik also
+    anspruchslos ist. Gegen eine unkritische Übernahme spricht die Abhängigkeit von Assaysystem und
+    altersbezogenen Normdaten, die für Kapillarproben eigens erhoben sein müssten.
+clusterWith:
+  - wachstumshormon
+  - nuechtern-insulin
+  - nuechtern-glukose
+  - shbg
+  - testosteron
+  - prolaktin
+  - tsh
+calculators: []
+figures:
+  - gh-igf1-achse
+tags:
+  - kraftsport
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein IGF-1-Wert ohne Altersbezug ist nicht interpretierbar, der Wert fällt nach dem Gipfel um das 15. Lebensjahr lebenslang
+  - Normdaten gelten nur für das Verfahren, für das sie erhoben wurden
+  - Ein niedriges IGF-1 beweist keinen Wachstumshormonmangel, der Nachweis erfordert in der Regel einen Stimulationstest
+  - Ein normales IGF-1 schließt einen Mangel nicht aus
+  - Energiedefizit, Lebererkrankung, Hypothyreose und schlechte Diabeteseinstellung senken den Wert ohne hypophysäre Ursache
+  - IGF-1 misst die Wachstumshormonwirkung und nicht allgemein die Anabolie
+  - ng/ml und nmol/l unterscheiden sich um den Faktor 0,1307, abgeleitet aus der molaren Masse
+evidenceSummary: >-
+  **Grad A** für die Altersabhängigkeit und für die Form des Verlaufs über die Lebensspanne. Die Datenbasis
+  umfasst 15 014 Personen aus zwölf Kohorten in drei Weltregionen, das Verfahren war gegen den empfohlenen
+  Standard kalibriert, und die Intervalle waren robust gegenüber Region, Rekrutierung und Strenge der
+  Ausschlusskriterien.
+
+  **Grad A** für die Anforderungen an Assayvalidierung und Normdaten, festgelegt in einem Konsensusdokument der
+  Fachgesellschaften.
+
+  **Grad A** für die Rolle von IGF-1 in Diagnostik und Monitoring der Akromegalie, Leitlinienempfehlung aus einem
+  GRADE-basierten Prozess.
+
+  **Grad A** dafür, dass IGF-1 allein für den Nachweis eines Wachstumshormonmangels im Erwachsenenalter nicht
+  genügt. Das ist ausdrückliche Leitlinienaussage mit der benannten Ausnahme nachgewiesener genetischer oder
+  struktureller Ursachen aus der Kindheit.
+
+  **Grad C** für jeden Zielwert innerhalb des altersbezogenen Bereichs, der als persönliches Optimum ausgegeben
+  wird. Es existieren keine Studien, die solche Zielwerte gegeneinander geprüft haben, und für Longevity-Endpunkte
+  ist die Richtung des Zusammenhangs nicht geklärt.
+evidence: A
+faq:
+  - question: 'Warum ist mein IGF-1 niedriger als bei einem Zwanzigjährigen?'
+    answer: >-
+      Weil der Wert nach einem Gipfel um das 15. Lebensjahr lebenslang kontinuierlich fällt. In der
+      Multicenterarbeit mit 15 014 Personen war das Muster über drei Weltregionen stabil. Interpretierbar ist nur
+      der altersbezogene Bereich, am besten als Standardabweichungsscore.
+  - question: 'Beweist ein niedriges IGF-1 einen Wachstumshormonmangel?'
+    answer: >-
+      Nein. Die Leitlinie verlangt für den Nachweis im Erwachsenenalter in der Regel einen Stimulationstest.
+      Außerdem senken Energiedefizit, Lebererkrankung, Hypothyreose und schlecht eingestellter Diabetes den Wert,
+      ohne dass die Hypophyse betroffen ist.
+  - question: 'Muss ich für IGF-1 nüchtern sein?'
+    answer: >-
+      Nein. Die Bindung an IGFBP-3 glättet die Pulsatilität des Wachstumshormons, deshalb hat IGF-1 keine
+      relevante Tagesrhythmik und kann zu jeder Tageszeit bestimmt werden.
+  - question: 'Warum weichen IGF-1-Werte zwischen Laboren ab?'
+    answer: >-
+      Weil die Verfahren historisch schlecht vergleichbar waren. Ein Konsensusdokument legt Kriterien für
+      Kalibrierung, Unabhängigkeit von Bindungsproteinen und Normdaten fest, aber Normdaten gelten nur für das
+      jeweilige Verfahren. Verläufe gehören ins gleiche Labor.
+sources:
+  - bidlingmaier-2014
+  - clemmons-2011
+  - katznelson-2014
+  - molitch-2011
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Altersbezogene Referenzintervalle als Zahlenwerte ergänzen, sobald eine verfahrensgebundene Tabelle vorliegt, die im UI sinnvoll abbildbar ist. Bidlingmaier 2014 beschreibt das Muster, die Einzelintervalle sind hier nicht belegt
+  - field: halfLife
+    note: Primärquelle für die Verweildauer von IGF-1 im Komplex mit IGFBP-3 und der säurelabilen Untereinheit suchen
+  - field: physiology
+    note: Den gebundenen Anteil von IGF-1 und die Rolle der säurelabilen Untereinheit quantitativ mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Senkung von IGF-1 bei Energiedefizit, Hypothyreose und schlecht eingestelltem Diabetes jeweils mit einer eigenen Primärquelle quantifizieren
+  - field: conversion
+    note: Die molare Masse von IGF-1 mit 7649 g/mol gegen UniProt P05019 bestätigen
+  - field: capillary
+    note: Validierungsstudie für IGF-1 aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

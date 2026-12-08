@@ -1,0 +1,174 @@
+slug: folat
+name: Folat
+abbreviations:
+  - FS
+  - RBC-Folat
+  - Ery-Folat
+  - 5-MTHF
+synonyms:
+  - Folsäure
+  - Serumfolat
+  - Erythrozytenfolat
+  - Vitamin B9
+  - Folacin
+  - Methylfolat
+  - folate
+  - folic acid
+englishName: Folate
+category: vitamine
+matrix: Serum
+tube: Serum für Serumfolat, EDTA-Vollblut für Erythrozytenfolat
+conversion: folate
+ranges:
+  - sex: all
+    high: 10
+    unit: nmol/l
+    type: klinische-schwelle
+    label: Serumfolat, unterhalb dieses Werts steigt Homocystein folatbedingt und der kombinierte B12-Indikator muss korrigiert werden
+    evidence: B
+    sourceIds:
+      - fedosov-2015
+  - sex: f
+    low: 906
+    unit: nmol/l
+    condition: Erythrozytenfolat, gilt nur auf Bevölkerungsebene und nicht für das individuelle Risiko
+    type: klinische-schwelle
+    label: WHO-Schwelle für die größte Senkung von Neuralrohrdefekten bei Frauen im gebärfähigen Alter
+    evidence: B
+    sourceIds:
+      - cordero-2015
+summary: >-
+  Serumfolat spiegelt die Zufuhr der letzten Tage, Erythrozytenfolat den Status über die Lebensdauer der roten
+  Blutkörperchen. Für die Diagnostik eines Mangels hält die britische Leitlinie Serumfolat für gleichwertig, für die
+  Prävention von Neuralrohrdefekten definiert die WHO eine Schwelle nur für Erythrozytenfolat. Ein einzelner Wert nach
+  einer folatreichen Mahlzeit oder einer Tablette sagt wenig über den Speicher.
+metaDescription: Folat im Serum und in Erythrozyten, kurzfristige Zufuhr gegen Langzeitstatus, WHO-Schwelle 906 nmol/l, Homocystein und B12 als Gegenspieler.
+physiology: >-
+  Folate sind Träger von Ein-Kohlenstoff-Einheiten für die Purin- und Thymidylatsynthese und für die
+  Remethylierung von Homocystein. Die zirkulierende Hauptform ist 5-Methyltetrahydrofolat. Es gibt seine
+  Methylgruppe über die B12-abhängige Methioninsynthase an Homocystein ab, erst danach steht das Folat wieder für
+  den Folatzyklus zur Verfügung. Fehlt B12, bleibt Folat als 5-Methyl-THF gefangen, und die DNA-Synthese leidet
+  trotz ausreichender Zufuhr. Deshalb führen beide Mängel zur gleichen megaloblastären Anämie (**Bailey 2015**).
+
+
+  Erythrozyten nehmen Folat nur während der Erythropoese auf und halten es über ihre Lebensdauer. **Erythrozytenfolat**
+  integriert daher die Versorgung der letzten Monate, **Serumfolat** die der letzten Tage.
+mechanism: >-
+  Die Doppelrolle von Folat und B12 im Methylzyklus erklärt die Interpretationslogik. Ein erhöhtes Homocystein kann
+  aus Folatmangel, B12-Mangel, B6-Mangel oder eingeschränkter Nierenfunktion stammen. Methylmalonsäure trennt: Sie
+  steigt nur bei B12-Mangel. Die Korrektur des kombinierten B12-Indikators bei Serumfolat unter 10 nmol/l zeigt,
+  wie stark ein Folatmangel Homocystein unabhängig von B12 verschiebt (**Fedosov 2015**).
+
+
+  Die Wahl der Matrix ist umstritten. Die britische Leitlinie empfiehlt Serumfolat als Erstlinientest, weil es
+  diagnostisch gleichwertig sei (**Devalia 2014**). Die WHO setzt für Neuralrohrdefekte dagegen auf
+  Erythrozytenfolat über 906 nmol/l (400 ng/ml), empfiehlt ausdrücklich keine Serumschwelle und den mikrobiologischen
+  Assay als vergleichbarste Methode (**Cordero 2015**).
+halfLife: >-
+  Serumfolat reagiert innerhalb von Stunden bis Tagen auf Nahrung und Supplemente, Erythrozytenfolat folgt der
+  Erneuerung der Erythrozyten über Monate. Die WHO empfiehlt eine Neubewertung des Erythrozytenfolats frühestens
+  6 bis 12 Monate nach einer Intervention (**Cordero 2015**). Eine exakte Plasmahalbwertszeit wird hier nicht
+  angegeben.
+highCauses:
+  - text: Folsäuresupplemente oder angereicherte Lebensmittel
+    mechanism: Direkter Anstieg des Serumfolats, bei hoher Dosis zirkuliert auch unmetabolisierte Folsäure
+    frequency: häufig
+  - text: Folatreiche Mahlzeit vor der Blutentnahme
+    mechanism: Serumfolat bildet die kurzfristige Zufuhr ab und steigt postprandial
+    frequency: häufig
+  - text: Hämolyse der Probe bei Serumfolat
+    mechanism: Erythrozyten enthalten ein Vielfaches der Serumkonzentration, Austritt verfälscht den Serumwert nach oben
+    frequency: gelegentlich
+  - text: B12-Mangel bei Serumfolat
+    mechanism: Folat bleibt als 5-Methyl-THF gefangen und reichert sich im Plasma an, während es intrazellulär fehlt
+    frequency: selten
+lowCauses:
+  - text: Geringe Zufuhr von Blattgemüse, Hülsenfrüchten und Leber
+    mechanism: Folat ist hitze- und lichtempfindlich, Verluste bei Lagerung und Garen
+    frequency: häufig
+  - text: Alkoholkonsum
+    mechanism: Verminderte Resorption und Speicherung sowie erhöhte renale Ausscheidung
+    frequency: häufig
+  - text: Malabsorption bei Zöliakie oder Erkrankungen des Jejunums
+    mechanism: Folat wird im proximalen Dünndarm resorbiert
+    frequency: gelegentlich
+  - text: Folatantagonisten wie Methotrexat, Trimethoprim, ältere Antiepileptika
+    mechanism: Hemmung der Dihydrofolatreduktase oder Induktion des Folatabbaus
+    frequency: gelegentlich
+  - text: Schwangerschaft und gesteigerte Zellteilung, etwa bei Hämolyse
+    mechanism: Erhöhter Bedarf für DNA-Synthese
+    frequency: häufig
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Keine relevante Tagesrhythmik, aber Serumfolat steigt nach folatreichen Mahlzeiten und Supplementen. Nüchtern und mit Abstand zur letzten Einnahme abnehmen
+  interferences:
+    - Hämolyse erhöht das Serumfolat, weil Erythrozyten deutlich mehr Folat enthalten
+    - Messmethoden für Erythrozytenfolat sind nicht harmonisiert, die WHO bevorzugt den mikrobiologischen Assay
+    - Methotrexat und andere Folatanaloga können je nach Assay kreuzreagieren
+confounders:
+  - Letzte Mahlzeit und Supplementeinnahme vor der Entnahme
+  - B12-Status, weil B12-Mangel Folat im Serum anreichert
+  - Alkoholkonsum
+  - Hämatokrit und Hämolyse bei Erythrozytenfolat
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Serum- und Erythrozytenfolat aus Kapillarblut liegt keine hier zitierbare Validierung gegen venöse Proben
+    vor. Wegen der Hämolyseempfindlichkeit des Serumfolats ist eine Kapillarprobe eher problematisch, belegt ist das
+    hier nicht.
+clusterWith:
+  - vitamin-b12
+  - homocystein
+  - vitamin-b6
+  - mcv
+  - haemoglobin
+  - rdw
+calculators:
+  - units
+figures:
+  - erythrozyten-lebenszyklus
+tags:
+  - frauen-hormone
+pitfalls:
+  - Ein normales Serumfolat nach einer Tablette oder einer folatreichen Mahlzeit schließt einen Mangel nicht aus
+  - Folsäure behebt die Anämie eines B12-Mangels, verdeckt ihn aber neurologisch, B12 gehört immer mitbestimmt
+  - Die WHO-Schwelle von 906 nmol/l gilt für Erythrozytenfolat und nicht für Serumfolat
+  - Hämolysierte Proben liefern falsch hohe Serumwerte
+evidenceSummary: >-
+  **Grad A** für die Biochemie und für den Zusammenhang zwischen perikonzeptioneller Folsäurezufuhr und weniger
+  Neuralrohrdefekten, den randomisierte und Beobachtungsstudien zeigen (**Cordero 2015**).
+
+
+  **Grad B** für die Erythrozytenschwelle von 906 nmol/l: starke Empfehlung der WHO, aber mit niedriger
+  Evidenzqualität und nur auf Bevölkerungsebene anwendbar. Ein individuelles Risiko lässt sich daraus nicht ableiten
+  (**Cordero 2015**). Die früheren Mangelschwellen wurden ursprünglich an der makrozytären Anämie und später am
+  Homocystein ausgerichtet (**Cordero 2015**, **Bailey 2015**).
+
+
+  **Widerspruch bei der Matrix**: Die britische Leitlinie hält Serumfolat für diagnostisch gleichwertig zu
+  Erythrozytenfolat (**Devalia 2014**), die WHO lehnt eine Serumschwelle für Neuralrohrdefekte ab. Beide Positionen
+  beantworten unterschiedliche Fragen, Diagnostik eines Mangels gegenüber Prävention auf Bevölkerungsebene.
+evidence: B
+faq:
+  - question: Was ist besser, Serumfolat oder Erythrozytenfolat?
+    answer: Serumfolat zeigt die Zufuhr der letzten Tage, Erythrozytenfolat den Status der letzten Monate. Die britische Leitlinie hält Serumfolat für die Mangeldiagnostik für ausreichend, für die Schwangerschaftsvorsorge nutzt die WHO Erythrozytenfolat.
+  - question: Kann ich vor der Folatmessung frühstücken?
+    answer: Besser nicht. Serumfolat steigt nach folatreichen Mahlzeiten und Supplementen, ein Wert nach dem Frühstück überschätzt den Status.
+  - question: Warum wird bei Folat immer auch B12 bestimmt?
+    answer: Beide Vitamine arbeiten in derselben Reaktion. Ein B12-Mangel kann Serumfolat erhöhen, und Folsäure allein kann die Anämie eines B12-Mangels verdecken, ohne die Nervenschäden aufzuhalten.
+sources:
+  - bailey-2015
+  - cordero-2015
+  - devalia-2014
+  - fedosov-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Klassische Mangelschwellen der WHO aus dem Homocystein-Ansatz (Serumfolat unter 10 nmol/l, Erythrozytenfolat unter 340 nmol/l) im Volltext von Bailey 2015 oder der WHO-Leitlinie bestätigen und als eigene Bereiche ergänzen
+  - field: highCauses
+    note: Ausmaß des postprandialen Anstiegs von Serumfolat und den Hämolyseeffekt mit Primärquelle belegen
+  - field: lowCauses
+    note: Alkohol und Folatantagonisten als Ursachen mit Primärquellen belegen, bisher nur mechanistisch begründet
+  - field: preanalytics.interferences
+    note: Kreuzreaktion von Methotrexat mit Folatassays mit einer Quelle belegen

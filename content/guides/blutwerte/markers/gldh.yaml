@@ -1,0 +1,177 @@
+slug: gldh
+name: GLDH
+abbreviations:
+  - GLDH
+  - GDH
+  - GLD
+synonyms:
+  - Glutamatdehydrogenase
+  - Glutamat-Dehydrogenase
+  - glutamate dehydrogenase
+  - leberspezifisches Enzym
+englishName: Glutamate dehydrogenase
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, hämolysefrei entnehmen
+conversion: enzyme
+ranges: []
+summary: >-
+  GLDH ist ein mitochondriales Enzym der Leberzelle und steigt im Serum erst, wenn Mitochondrien zugrunde gehen,
+  also bei schwerer, überwiegend zentrolobulärer Zellschädigung. Sein praktischer Wert liegt in der
+  Leberspezifität: Bei Menschen mit Muskelerkrankungen war GLDH normal, während GPT zwanzigfach erhöht war.
+  Damit trennt es Muskelherkunft von Leberschaden besser als jeder andere Routinewert. In Deutschland ist es
+  verfügbar, international wird es noch als Biomarker qualifiziert.
+metaDescription: GLDH als mitochondrialer, leberspezifischer Marker, Abgrenzung von Muskel gegen Leber, zentrolobuläre Schädigung.
+physiology: >-
+  Die Glutamatdehydrogenase sitzt in der mitochondrialen Matrix und katalysiert die reversible oxidative
+  Desaminierung von Glutamat zu 2-Oxoglutarat und Ammoniak. Sie verbindet damit Aminosäurenabbau,
+  Harnstoffzyklus und Citratzyklus und ist ein Knotenpunkt des Stickstoffstoffwechsels der Leber.
+
+  Entscheidend für die Interpretation sind zwei Eigenschaften. Erstens die Lokalisation in den Mitochondrien,
+  weshalb eine reine Membranpermeabilitätsstörung GLDH nicht freisetzt, eine Nekrose mit mitochondrialer
+  Zerstörung dagegen schon. Zweitens die Verteilung innerhalb des Leberläppchens: Der Ammoniak- und
+  Glutamatstoffwechsel ist zoniert, die Glutaminsynthetase liegt ausschließlich perivenös, und auch die
+  Enzymausstattung für Harnstoffbildung und Glutamatumsatz folgt dem Sauerstoff- und Substratgradienten zwischen
+  periportaler und perivenöser Zone (**Jungermann 1996**). Schädigungen, die bevorzugt die sauerstoffärmere
+  zentrolobuläre Zone treffen, etwa Hypoxie, Stauungsleber und viele Toxine, setzen deshalb bevorzugt GLDH frei.
+mechanism: >-
+  **Leberspezifität.** Bei Menschen mit Duchenne-Muskeldystrophie entsprach die GLDH-Aktivität im Serum der von
+  altersgleichen Gesunden, während GPT zwanzigfach erhöht war. In einem Kollektiv von 131 Personen mit
+  verschiedenen Muskelschäden lag GLDH ebenfalls im Bereich Gesunder, obwohl GPT mit der CK korrelierte. Bei
+  einem Patienten mit Rhabdomyolyse blieb GLDH normal, bis eine hypoxische Leberschädigung einsetzte
+  (**Schomaker 2020**). Damit ist GLDH der Routinewert, der Muskel am klarsten von Leber trennt.
+
+  **Mitochondrialer Ursprung, aber kein Mitotoxizitätsmarker.** Weil GLDH in der Matrix liegt, lag die Hypothese
+  nahe, dass ein hoher GLDH-Anteil auf eine primär mitochondriale Schädigung hinweist. Im Mausmodell war die
+  gemessene Plasmaaktivität durch Hochgeschwindigkeitszentrifugation nicht beeinflussbar, es zirkulierten also
+  keine intakten Mitochondrien in relevantem Ausmaß, und GLDH stieg bei beiden geprüften Toxinen. Auffällig war
+  nur, dass das Verhältnis GLDH zu GPT bei dem nicht primär mitochondrialen Toxin fünffach niedriger ausfiel
+  (**Church 2020**). GLDH taugt also als leberspezifischer Schadensmarker, nicht als Mitotoxizitätstest.
+
+  **Rolle in der Arzneimittelsicherheit.** GLDH wird neben microRNA-122, HMGB1, Keratin-18 und mitochondrialer DNA
+  als Biomarker für medikamentös ausgelösten Leberschaden entwickelt und befindet sich in der formalen
+  Qualifizierung als Entwicklungswerkzeug. Für Referenzintervalle und medizinische Entscheidungsgrenzen fehlt
+  nach eigener Aussage der Autoren noch Arbeit (**McGill 2019**).
+
+  **Praktische Lesart.** Normale GLDH bei erhöhten Transaminasen und hoher CK spricht für Muskel. Erhöhte GLDH bei
+  erhöhten Transaminasen spricht für relevante Leberzellnekrose. Ein hoher Quotient aus GLDH und GPT weist auf
+  einen nekrotischen, zentrolobulär betonten Schaden hin, die Zahlenwerte dafür sind nicht standardisiert.
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für GLDH liegt hier nicht vor. Der Verlauf nach akuter Schädigung ist nach den
+  vorliegenden Arbeiten kürzer als der der Transaminasen, was GLDH für die Beurteilung des aktuellen Geschehens
+  geeignet macht, eine quantitative Angabe lässt sich daraus aber nicht ableiten.
+highCauses:
+  - text: Leberzellnekrose durch Toxine oder Medikamente
+    mechanism: Zerstörung der Mitochondrien setzt Matrixenzyme frei, GLDH steigt parallel zum Ausmaß der Nekrose
+    frequency: gelegentlich
+  - text: Hypoxische Leberschädigung bei Schock, Stauungsleber oder Rhabdomyolyse mit Kreislaufversagen
+    mechanism: Die perivenöse Zone hat den niedrigsten Sauerstoffpartialdruck und wird zuerst nekrotisch
+    frequency: gelegentlich
+  - text: Akute Virushepatitis und schwere Schübe chronischer Hepatitiden
+    mechanism: Ausgedehnter Hepatozytenuntergang, GLDH zeigt den nekrotischen Anteil der Schädigung
+    frequency: gelegentlich
+  - text: Alkoholische Hepatitis
+    mechanism: Alkohol schädigt vorwiegend die perivenöse Zone, in der GLDH reichlich vorhanden ist
+    frequency: gelegentlich
+  - text: Cholestase mit sekundärem Zellschaden
+    mechanism: Rückstau von Gallensäuren schädigt Hepatozyten und deren Mitochondrien
+    frequency: selten
+  - text: Hitzschlag und schwere Belastungshyperthermie
+    mechanism: Kombination aus Hypoxie und direkter thermischer Schädigung, hier steigen Muskel- und Lebermarker gemeinsam
+    frequency: selten
+lowCauses:
+  - text: Niedrige Werte sind kein Befund
+    mechanism: GLDH ist ein Schadensmarker ohne untere klinische Grenze, ein niedriger Wert ist das erwartete Ergebnis
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben
+  trainingPause: GLDH ist nach den vorliegenden Daten muskelunabhängig, ein Trainingsabstand ist für diesen Wert nicht erforderlich. Genau das macht ihn zur sinnvollen Ergänzung, wenn eine Blutentnahme nicht lange nach dem Training verschoben werden kann
+  interferences:
+    - Hämolyse der Probe kann den Wert verschieben, eine quantitative Angabe liegt hier nicht vor
+    - Die Methoden sind nicht international harmonisiert, Verläufe gehören ins gleiche Labor
+    - Nicht jedes Labor bietet GLDH im Standardpanel an
+confounders:
+  - Akute Kreislaufinstabilität oder Hypoxie in den Tagen vor der Messung
+  - Alkoholkonsum
+  - Hepatotoxische Medikamente und Supplemente
+  - Methodenwechsel zwischen Laboren
+pedTrtContext: >-
+  GLDH löst das zentrale Interpretationsproblem der Trainierenden. Krafttraining hebt GOT und GPT für mindestens
+  eine Woche, GGT bleibt normal, und bei Bodybuildern mit und ohne Androgenzufuhr war genau dieses Muster zu sehen
+  (**Pettersson 2008**, **Dickerman 1999**). Weil GLDH bei ausgeprägtem Muskelschaden normal bleibt
+  (**Schomaker 2020**), unterscheidet es zuverlässig zwischen Muskelherkunft und echtem Leberzellschaden. Wer
+  erhöhte Transaminasen unter oralen 17-alpha-alkylierten Substanzen einordnen will, gewinnt mit GLDH mehr als mit
+  jeder weiteren Transaminasenkontrolle. Zu beachten bleibt, dass GLDH einen nekrotischen Schaden anzeigt und
+  deshalb bei einer rein cholestatischen Reaktion normal sein kann. Dafür sind
+  [Bilirubin](/guides/blutwerte/bilirubin), [GGT](/guides/blutwerte/ggt) und die
+  [alkalische Phosphatase](/guides/blutwerte/alkalische-phosphatase) zuständig.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für GLDH aus Kapillar- oder Tasso-Proben liegt mir keine Validierungsstudie gegen venöses Serum vor. Auch für
+    die Hämolyseempfindlichkeit fehlen quantitative Daten, die hier zitierbar wären, deshalb bleibt die Eignung
+    offen.
+clusterWith:
+  - gpt
+  - got
+  - ggt
+  - bilirubin
+  - ldh
+  - creatinkinase
+  - alkalische-phosphatase
+figures:
+  - leberzonierung
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - GLDH ist kein Frühmarker leichter Schädigung, es steigt erst bei mitochondrialer Zerstörung
+  - Eine normale GLDH schließt eine rein cholestatische Leberreaktion nicht aus
+  - GLDH ist kein Test auf Mitochondrientoxizität, auch nicht primär mitochondriale Toxine erhöhen es
+  - Referenzintervalle und Entscheidungsgrenzen sind international nicht festgelegt, Verläufe nur im gleichen Labor beurteilen
+  - Nicht jedes Labor führt GLDH, es muss meist gezielt angefordert werden
+evidenceSummary: >-
+  **Grad B** für die Leberspezifität. Die Evidenz stammt aus einer gut angelegten Untersuchung an Personen mit
+  Duchenne-Muskeldystrophie, 131 weiteren Personen mit Muskelschäden, einem Fallverlauf mit Rhabdomyolyse und
+  einem Mausmodell. Die Richtung ist konsistent und mechanistisch plausibel, es handelt sich jedoch um eine
+  Arbeitsgruppe und um Kollektive aus der Arzneimittelentwicklung.
+
+  **Grad B** gegen die Verwendung als Mitotoxizitätsmarker, belegt durch ein präklinisches Experiment mit
+  Elektronenmikroskopie und Zentrifugationskontrolle.
+
+  **Grad C** für Zahlenwerte jeder Art. Referenzintervalle und Entscheidungsgrenzen sind nicht etabliert, die
+  Qualifizierung als Biomarker läuft noch.
+
+  **Grad C** für die Zuordnung zur zentrolobulären Zone. Die Zonierung des Glutamat- und Ammoniakstoffwechsels ist
+  gut belegt, die daraus abgeleitete Aussage über die Freisetzung von GLDH bei zentrolobulärer Nekrose ist
+  mechanistisch plausibel, hier aber nicht mit einer Arbeit belegt, die genau das zeigt.
+evidence: B
+faq:
+  - question: Wozu brauche ich GLDH, wenn ich schon GOT und GPT habe?
+    answer: Weil GLDH leberspezifisch ist. Bei Muskelerkrankungen und bei ausgeprägtem Muskelschaden bleibt es normal, während GPT stark erhöht sein kann. Damit trennt es Muskelherkunft von Leberschaden.
+  - question: Was bedeutet eine erhöhte GLDH?
+    answer: Eine Leberzellschädigung, bei der Mitochondrien zerstört werden, also eine Nekrose und nicht nur eine gestörte Membrandurchlässigkeit. Typische Auslöser sind Toxine, Medikamente, Hypoxie und schwere Hepatitiden.
+  - question: Kann GLDH nach dem Training erhöht sein?
+    answer: Nach den vorliegenden Daten nicht. Bei Personen mit erheblichem Muskelschaden lag GLDH im Bereich Gesunder, obwohl GPT und CK deutlich erhöht waren.
+sources:
+  - schomaker-2020
+  - church-2020
+  - mcgill-2019
+  - jungermann-1996
+  - pettersson-2008
+  - dickerman-1999
+  - kwo-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervall für GLDH aus einer zitierbaren Quelle ergänzen, nach McGill 2019 sind Referenzintervalle und Entscheidungsgrenzen bisher nicht etabliert
+  - field: physiology
+    note: Die bevorzugt perivenöse Verteilung der Glutamatdehydrogenase in der Leber mit einer Arbeit belegen, die genau diese Zonierung zeigt, Jungermann 1996 belegt die Zonierung des Ammoniakstoffwechsels allgemein
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit von GLDH suchen
+  - field: mechanism
+    note: Entscheidungsgrenzen für den Quotienten aus GLDH und GPT suchen, Church 2020 beschreibt nur einen fünffachen Unterschied im Mausmodell
+  - field: preanalytics.interferences
+    note: Quantitative Daten zur Hämolyseempfindlichkeit von GLDH suchen, Lippi 2006 führt GLDH nicht

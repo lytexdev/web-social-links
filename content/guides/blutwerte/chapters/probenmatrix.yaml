@@ -1,0 +1,156 @@
+slug: probenmatrix
+kind: methodik
+title: Serum, Plasma, Vollblut und Erythrozyten
+keywords:
+  - Serum
+  - Plasma
+  - Vollblut
+  - EDTA
+  - Heparin
+  - Citrat
+  - Natriumfluorid
+  - Gerinnung
+  - Zentrifugation
+  - Röhrchen
+  - Monovette
+  - Pseudohyperkaliämie
+  - Abnahmereihenfolge
+category: methodik
+summary: >-
+  Ob ein Wert aus Serum, Plasma oder Vollblut stammt, entscheidet mit darüber, welche Zahl am Ende im Befund steht.
+  Serum entsteht durch Gerinnung, Plasma durch Hemmung der Gerinnung, Vollblut enthält die Zellen. Jedes
+  Antikoagulans hat einen Mechanismus, der bestimmte Analyte schützt und andere verfälscht. Die Röhrchenwahl ist
+  deshalb Teil der Messung und keine Formsache.
+metaDescription: Serum gegen Plasma gegen Vollblut, EDTA, Heparin, Citrat und Fluorid, Gerinnung, Zentrifugation und typische Röhrchenfehler.
+sections:
+  - id: drei-matrizes
+    title: Drei Matrizes, drei Fragestellungen
+    body: >-
+      **Vollblut** ist die Probe, wie sie aus der Vene kommt, mit Erythrozyten, Leukozyten und Thrombozyten. Es wird
+      für alles gebraucht, was in oder an Zellen gemessen wird: Blutbild, [HbA1c](/guides/blutwerte/hba1c) als
+      glykiertes Hämoglobin im Erythrozyten, der [Omega-3-Index](/guides/blutwerte/omega-3-index) in der
+      Erythrozytenmembran.
+
+
+      **Plasma** ist der flüssige Überstand nach Zentrifugation einer ungerinnbar gemachten Probe. Es enthält alle
+      Gerinnungsfaktoren einschließlich Fibrinogen.
+
+
+      **Serum** ist der Überstand nach abgelaufener Gerinnung. Fibrinogen ist im Gerinnsel verbraucht, und während
+      der Gerinnung haben aktivierte Thrombozyten ihren Inhalt freigesetzt. Serum ist also nicht einfach Plasma ohne
+      Fibrinogen, sondern Plasma plus alles, was Thrombozyten und Zellen in der Gerinnungszeit abgeben.
+
+
+      Für die meisten klinisch-chemischen Analyte sind beide Matrizes zugelassen und liefern ähnliche Werte. Wo
+      Zellen etwas freisetzen oder verbrauchen, laufen sie auseinander.
+  - id: gerinnung
+    title: Was bei der Gerinnung im Röhrchen passiert
+    body: >-
+      Das bekannteste Beispiel ist **Kalium**. Thrombozyten setzen bei der Aktivierung Kalium frei, Serumkalium liegt
+      deshalb systematisch über Plasmakalium. Bei Thrombozytose wird der Unterschied klinisch relevant: In einer
+      Untersuchung mit 435 Patienten war die Differenz zwischen Serum und Plasma vor allem bei Thrombozytose und
+      gemischten Störungen erhöht und erreichte bis 2,61 mmol/l (**Sevastos 2006**). Bei über 450 × 10⁹/l
+      Thrombozyten lag der Anteil hyperkaliämischer Werte im Serum bei 20 Prozent, im Plasma bei 7 Prozent
+      (**Roccaforte 2016**). Diese **Pseudohyperkaliämie** ist ein Artefakt der Matrix und kein Befund.
+
+
+      Daraus folgt eine allgemeine Regel: Wenn ein Analyt in Zellen deutlich höher konzentriert ist als im Plasma,
+      kann jede Zellaktivierung oder Zellschädigung zwischen Abnahme und Trennung den Serumwert erhöhen. Das gilt
+      neben [Kalium](/guides/blutwerte/kalium) auch für [LDH](/guides/blutwerte/ldh) und, über Hämolyse, für
+      [GOT](/guides/blutwerte/got).
+  - id: antikoagulanzien
+    title: Antikoagulanzien und ihr Mechanismus
+    body: >-
+      | Zusatz | Mechanismus | Typischer Einsatz | Typischer Fehler |
+
+      |---|---|---|---|
+
+      | K2- oder K3-EDTA | bindet Kalzium als Chelat, damit fehlt der Kofaktor der Gerinnungskaskade | Blutbild, HbA1c | Kontamination anderer Röhrchen: falsch hohes Kalium, falsch niedriges Kalzium und Magnesium |
+
+      | Lithium-Heparin | verstärkt Antithrombin, hemmt Thrombin und Faktor Xa | Plasma für klinische Chemie | Lithiumbestimmung unmöglich, Heparin stört einzelne Methoden |
+
+      | Natriumcitrat | bindet Kalzium reversibel | Gerinnungsdiagnostik | Verdünnung durch die flüssige Vorlage, Füllvolumen muss stimmen |
+
+      | Natriumfluorid mit Oxalat oder EDTA | hemmt Enolase und damit die Glykolyse | Glukose, Laktat | wirkt verzögert, die Glykolyse läuft zunächst weiter |
+
+      | Fluorid mit Citratpuffer | Ansäuerung hemmt die Glykolyse sofort | Glukose | Korrekturfaktor für das Flüssigvolumen nötig |
+
+
+      **EDTA-Kontamination** ist kein theoretisches Risiko. In einer britischen Untersuchung fand sich EDTA in 14,3
+      Prozent der hypokalzämischen und 4,8 Prozent der hypomagnesiämischen Serumproben, nach Neuabnahme
+      normalisierten sich 23 von 25 Werten (**Sharratt 2009**). Ursache ist meist eine falsche Abnahmereihenfolge oder
+      das Umfüllen aus einer Spritze. Die Empfehlung von EFLM und COLABIOCLI standardisiert deshalb Reihenfolge und
+      Handhabung der Röhrchen (**Simundic 2018**).
+
+
+      **Glykolyse** ist der zweite große Matrixfehler. Erythrozyten und Leukozyten verbrauchen weiter Glukose,
+      solange sie nicht abgetrennt sind. In der Untersuchung von Bonetti verfehlten Serum, Lithium-Heparin und
+      Fluorid-EDTA bei bis zu vier Stunden Raumtemperatur die Spezifikation für den zulässigen Bias von ±1,8 Prozent,
+      nur das Fluorid-Citrat-Röhrchen hielt sie ein (**Bonetti 2016**). Del Pino fand Citratpuffer auch bei drei
+      Stunden Verzögerung gleichwertig mit sofort getrenntem Heparinplasma, während Fluorid allein bei verzögerter
+      Zentrifugation signifikant abwich (**del Pino 2013**).
+  - id: zentrifugation
+    title: Zentrifugation und Trennung
+    body: >-
+      Zentrifugation trennt die zellulären Bestandteile nach ihrer Dichte: Erythrozyten unten, darüber eine dünne
+      Schicht aus Leukozyten und Thrombozyten, oben Plasma oder Serum. Ein Trenngel mit mittlerer Dichte legt sich
+      zwischen Zellen und Überstand und hält beide nach der Zentrifugation getrennt.
+
+
+      Entscheidend ist der Zeitpunkt. Solange Zellen im Kontakt mit dem Überstand bleiben, verbrauchen sie Glukose,
+      geben Kalium und Enzyme ab und verändern die Probe. In einer standardisierten Stabilitätsstudie mit 65 Analyten
+      blieb die Mehrzahl stabil, aber Glukose, Kalium und GOT waren nach acht Stunden ungetrenntem Vollblut bei
+      Raumtemperatur instabil (**Zhou 2024**). Für Serum kommt hinzu, dass die Gerinnung vor dem Zentrifugieren
+      abgeschlossen sein muss, sonst bilden sich Fibrinfäden im Überstand.
+
+
+      Für Heim- und Versandtests bedeutet das: Eine Probe, die ungetrennt über Nacht im Postweg liegt, ist für
+      Glukose, Kalium und einzelne Enzyme nicht mehr repräsentativ. Ob ein Anbieter das über Gelröhrchen, sofortige
+      Zentrifugation oder geeignete Zusätze löst, ist eine methodische Frage, die über die Brauchbarkeit des Werts
+      entscheidet.
+  - id: praktische-folgen
+    title: Was das für die Interpretation bedeutet
+    body: >-
+      - Grenzwertiges Kalium im Serum bei hoher Thrombozytenzahl zuerst im Plasma kontrollieren
+
+      - Hohes Kalium zusammen mit sehr niedrigem Kalzium und Magnesium spricht für EDTA-Kontamination, nicht für eine
+      Elektrolytstörung
+
+      - Niedrige Glukose in einer Probe, die lange ungetrennt war, ist ein Glykolyseartefakt
+
+      - Verläufe nur in derselben Matrix vergleichen, also nicht Serum gegen Plasma oder Kapillarblut gegen venöse
+      Probe
+
+      - Für Erythrozytenwerte wie den Omega-3-Index ist die Matrix der Erythrozyt selbst, eine Plasmamessung beantwortet
+      eine andere Frage
+markers:
+  - kalium
+  - kalzium
+  - magnesium
+  - glukose
+  - nuechtern-glukose
+  - laktat
+  - ldh
+  - got
+  - thrombozyten
+  - hba1c
+  - omega-3-index
+figures:
+  - zentrifuge
+evidence: B
+sources:
+  - sevastos-2006
+  - roccaforte-2016
+  - sharratt-2009
+  - simundic-2018
+  - bonetti-2016
+  - del-pino-2013
+  - zhou-2024
+lastReviewed: '2026-12-07'
+verify:
+  - field: sections.antikoagulanzien
+    note: Die Wirkmechanismen der Antikoagulanzien (Kalziumchelatbildung durch EDTA und Citrat, Antithrombinverstärkung durch Heparin, Enolasehemmung durch Fluorid) sind Lehrbuchwissen, hier aber ohne zitierte Primär- oder Lehrbuchquelle
+  - field: sections.zentrifugation
+    note: Konkrete Mindestzeit für die Gerinnung vor dem Zentrifugieren und empfohlene Zentrifugationsbedingungen aus der EFLM- oder CLSI-Empfehlung belegen
+  - field: sections.gerinnung
+    note: Freisetzung von LDH aus Thrombozyten bei der Gerinnung und die daraus folgende Serum-Plasma-Differenz mit einer Primärquelle belegen

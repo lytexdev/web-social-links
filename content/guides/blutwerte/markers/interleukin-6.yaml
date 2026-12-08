@@ -1,0 +1,178 @@
+slug: interleukin-6
+name: Interleukin-6
+abbreviations:
+  - IL-6
+  - IL6
+synonyms:
+  - Interleukin 6
+  - Zytokin IL-6
+  - Myokin
+  - Entzündungszytokin
+  - interleukin-6
+englishName: Interleukin-6
+category: entzuendung
+matrix: Serum
+tube: Serum oder EDTA-Plasma, je nach Assay. Probe zügig zentrifugieren und kühlen, Vorgaben des Labors beachten
+units:
+  - symbol: pg/ml
+    system: konventionell
+    factorToBase: 1
+  - symbol: ng/l
+    system: SI
+    factorToBase: 1
+    conversionNote: 1 pg/ml entspricht 1 ng/l, ein Faktor wird nicht gebraucht
+ranges: []
+summary: >-
+  Interleukin-6 ist das Zytokin, das die Akute-Phase-Reaktion der Leber anstößt und damit CRP, Fibrinogen, Ferritin
+  und Hepcidin steuert. Es ist gleichzeitig ein Myokin: Arbeitende Muskulatur setzt es in großer Menge frei, ohne dass
+  eine Entzündung vorliegt. Der Wert reagiert innerhalb von Stunden, schwankt über den Tag und ist zwischen Assays
+  schlecht vergleichbar. Einen etablierten Referenzbereich gibt es nicht.
+metaDescription: Interleukin-6 als Steuerzytokin der Akute-Phase-Reaktion und als Myokin, Training, Tagesrhythmik, Assayprobleme und Bezug zu CRP.
+physiology: >-
+  Interleukin-6 wird von Makrophagen, Endothelzellen, Fibroblasten, Adipozyten und Muskelfasern gebildet und
+  signalisiert über einen Rezeptor aus der bindenden Alpha-Kette und dem signalübertragenden gp130. In der Leber
+  aktiviert es über JAK und STAT3 die Transkription der Akute-Phase-Proteine, darunter CRP und Hepcidin. Tanaka
+  beschreibt die Bildung als schnell und vorübergehend, streng kontrolliert auf Transkriptions- und
+  Translationsebene, und eine dauerhaft entgleiste Synthese als Treiber chronischer Entzündung und Autoimmunität.
+
+  Fettgewebe ist eine konstante Quelle. Mohamed-Ali fand über einem subkutanen Fettdepot eine mehr als doppelt so hohe
+  venöse wie arterielle Konzentration (6,71 gegenüber 2,27 pg/ml), und die arterielle Konzentration korrelierte mit
+  BMI (r = 0,48) und Körperfett (r = 0,49). Ein Teil der niedriggradigen Entzündung bei Übergewicht ist damit direkt
+  Fettgewebssekretion.
+mechanism: >-
+  **Muskel als Quelle.** Während Belastung steigt Interleukin-6 im Plasma ohne Muskelschaden und ohne Entzündung.
+  Pedersen und Febbraio beschreiben Anstiege bis zum Hundertfachen. Steensberg zeigte bei fünf Stunden einbeiniger
+  Kniestreckung einen 19-fachen arteriellen Anstieg und eine Freisetzung ausschließlich aus dem arbeitenden Bein. Die
+  Höhe hängt nach Fischer vor allem von Dauer und Intensität und von der beteiligten Muskelmasse ab, kaum von der
+  Belastungsart. Glykogenmangel verstärkt die Antwort. Trainierte zeigen niedrigere Ruhewerte und eine kleinere
+  Antwort auf dieselbe Belastung.
+
+  **Kinetik.** Nach Ultramarathons steigt Interleukin-6 unmittelbar nach dem Rennen auf das Dutzend- bis
+  Tausendfache und fällt innerhalb von 24 bis 48 Stunden wieder nahe an den Ausgangswert, während CRP erst danach
+  sein Maximum erreicht (**Waśkiewicz 2025**). Interleukin-6 ist damit der frühe, CRP der späte Marker derselben
+  Kaskade.
+
+  **Kausalität.** Die genetische Variante Asp358Ala im Interleukin-6-Rezeptor erhöht Interleukin-6 im Blut um 9,45
+  Prozent je Allel, senkt aber CRP um 8,35 Prozent und das Risiko für koronare Herzkrankheit mit einer Odds Ratio von
+  0,95 (**Swerdlow 2012**). Weniger Signal bei mehr zirkulierendem Zytokin ist genau das Muster einer
+  Rezeptorblockade mit Tocilizumab. Für die Laborinterpretation heißt das: Interleukin-6 im Blut misst den Liganden,
+  nicht die Signalstärke.
+halfLife: >-
+  Die Steensberg-Daten zeigen einen sehr hohen Umsatz: Am Ende von fünf Stunden Belastung gab der Muskel binnen einer
+  Minute die Hälfte der im Plasma vorhandenen Menge ab. Eine Plasmahalbwertszeit für endogenes Interleukin-6 ist hier
+  nicht mit einer Primärquelle belegt. Praktisch fällt der Wert nach Belastung innerhalb von ein bis zwei Tagen auf den
+  Ausgangswert.
+highCauses:
+  - text: Infektion, Sepsis, Trauma, Operation
+    mechanism: Makrophagen und Endothel setzen Interleukin-6 als frühes Akute-Phase-Signal frei
+    frequency: häufig
+  - text: Lange oder intensive Belastung mit großer Muskelmasse
+    mechanism: Kontrahierende Muskulatur gibt Interleukin-6 als Myokin ab, verstärkt bei leeren Glykogenspeichern
+    frequency: häufig
+  - text: Übergewicht
+    mechanism: Fettgewebe sezerniert Interleukin-6 systemisch, die Konzentration korreliert mit BMI und Körperfett
+    frequency: häufig
+  - text: Autoimmun- und chronisch-entzündliche Erkrankungen
+    mechanism: Dauerhaft entgleiste Synthese, Ansatzpunkt der Rezeptorblockade
+    frequency: gelegentlich
+  - text: Therapie mit Tocilizumab oder anderen Rezeptorblockern
+    mechanism: Der Ligand wird nicht mehr über den Rezeptor gebunden und abgebaut, der Spiegel steigt bei sinkender Wirkung
+    frequency: selten
+  - text: Höheres Lebensalter
+    mechanism: In der Meta-Analyse von Said plus 0,05 pg/ml je Lebensjahr
+    frequency: häufig
+lowCauses:
+  - text: Ruhezustand bei Gesunden, typischerweise morgens
+    mechanism: Die Tagesrhythmik hat ihr Minimum am Morgen
+    frequency: häufig
+  - text: Ausdauertrainingszustand
+    mechanism: Niedrigere basale Produktion und kleinere Antwort auf dieselbe Belastung
+    frequency: häufig
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens messen und bei Verlaufskontrollen die Uhrzeit konstant halten, weil Interleukin-6 morgens am niedrigsten ist
+  trainingPause: Mindestens 48 Stunden nach harter oder langer Belastung, nach Ultramarathons ist der Wert erst nach 24 bis 48 Stunden wieder nahe am Ausgangswert
+  interferences:
+    - Assays verschiedener Hersteller und Matrizes sind nicht harmonisiert, Werte nur im gleichen Labor vergleichen
+    - Unter Interleukin-6-Rezeptorblockade steigt der Messwert, obwohl das Signal gehemmt ist
+    - Verzögerte Verarbeitung kann Zytokine im Röhrchen verändern, die Laborvorgaben zu Kühlung und Zentrifugation gelten
+confounders:
+  - Uhrzeit der Entnahme
+  - Belastung in den letzten zwei Tagen
+  - Akuter Infekt
+  - Körperfettanteil
+  - Alter
+  - Schlafmangel und Stress
+pedTrtContext: >-
+  Interleukin-6 ist für das Monitoring vor allem als Erklärung relevant: Es verbindet Trainingslast mit CRP, Ferritin,
+  Hepcidin und Eisenaufnahme. Ein hohes Trainingsvolumen hebt Interleukin-6 wiederholt, Hepcidin steigt, die
+  Eisenresorption sinkt, und bei gleichzeitig durch Androgene gesteigerter Erythropoese kann der Eisenspeicher
+  schneller leer werden, siehe [Ferritin](/guides/blutwerte/ferritin). Interleukin-6 selbst zu messen, bringt dafür
+  selten einen Mehrwert gegenüber CRP, weil es stärker schwankt und schlechter standardisiert ist.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Zytokine sind präanalytisch empfindlich, und Interleukin-6 wird außerhalb von Studien selten bestimmt. Eine
+    Validierung aus Kapillarblut oder Trockenblut gegen venöses Plasma wurde für diesen Guide nicht ausgewertet.
+clusterWith:
+  - crp
+  - hs-crp
+  - ferritin
+  - eisen
+  - leukozyten
+  - creatinkinase
+  - nuechtern-insulin
+figures:
+  - akute-phase
+  - zirkadian
+tags:
+  - kraftsport
+pitfalls:
+  - Ein hoher Wert nach dem Training ist Myokinfreisetzung, kein Infekt
+  - Interleukin-6 misst den Liganden, unter Rezeptorblockade steigt es trotz gehemmtem Signal
+  - Es gibt keinen etablierten Referenzbereich, Mittelwerte aus Studien sind keine Grenzwerte
+  - Die Tagesrhythmik verschiebt den Wert, Verlaufskontrollen brauchen dieselbe Uhrzeit
+  - Werte aus verschiedenen Assays sind nicht vergleichbar
+evidenceSummary: >-
+  **Grad A** für die Rolle als Steuerzytokin der Akute-Phase-Reaktion. Die Mendelsche Randomisierung mit bis zu 133 449
+  Personen zeigt den kausalen Weg vom Rezeptor zu CRP und Fibrinogen und weiter zur koronaren Herzkrankheit.
+
+  **Grad A** für den belastungsinduzierten Anstieg aus der Muskulatur. Arteriovenöse Bilanzmessungen belegen die
+  Quelle direkt, Übersichten zeigen die Abhängigkeit von Dauer und Intensität.
+
+  **Grad C** für jeden Normwert. Die Meta-Analyse von Said mit 57 auswertbaren Studien schätzt bei Gesunden einen
+  gepoolten Mittelwert von 5,19 pg/ml bei Einzelwerten zwischen 0 und 43,5 pg/ml und hoher Heterogenität. Das ist ein
+  Populationsmittel aus nicht harmonisierten Assays und kein Referenzbereich, deshalb steht hier keiner.
+
+  **Grad B** für die Tagesrhythmik. Die Meta-Analyse von Nilsonne mit 43 Studien findet ein Minimum am Morgen und
+  widerspricht damit älteren Arbeiten, die ein abendliches oder nächtliches Maximum beschrieben.
+evidence: B
+faq:
+  - question: Was ist ein normaler Interleukin-6-Wert?
+    answer: Einen etablierten Referenzbereich gibt es nicht. Eine Meta-Analyse schätzt bei Gesunden einen Mittelwert um 5 pg/ml, die Werte hängen aber stark vom Assay ab. Maßgeblich ist der Bereich des eigenen Labors.
+  - question: Warum steigt Interleukin-6 beim Sport?
+    answer: Arbeitende Muskulatur setzt Interleukin-6 als Myokin frei, abhängig von Dauer, Intensität und Glykogenstatus. Der Anstieg ist kein Entzündungszeichen und klingt binnen ein bis zwei Tagen ab.
+  - question: Interleukin-6 oder CRP messen?
+    answer: Für die meisten Fragen CRP. Interleukin-6 reagiert früher, schwankt aber stärker und ist schlechter standardisiert. CRP integriert das Interleukin-6-Signal der letzten Tage.
+sources:
+  - tanaka-2014
+  - pedersen-2008
+  - fischer-2006
+  - steensberg-2000
+  - mohamed-ali-1997
+  - said-2021
+  - nilsonne-2016
+  - swerdlow-2012
+  - waskiewicz-2025
+  - niemela-2016
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Plasmahalbwertszeit von endogenem Interleukin-6 mit einer Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Stabilität von Interleukin-6 in Vollblut bei Raumtemperatur und Einfluss der Verarbeitungszeit mit einer Primärquelle belegen
+  - field: mechanism
+    note: Die Verstärkung der Interleukin-6-Antwort bei Glykogenmangel steht in der Übersicht von Fischer, eine Primärstudie mit Glykogenmanipulation wäre belastbarer
+  - field: confounders
+    note: Einfluss von Schlafmangel und psychischem Stress auf Interleukin-6 ist hier nicht mit einer Quelle belegt

@@ -1,0 +1,216 @@
+slug: creatinkinase
+name: Creatinkinase
+abbreviations:
+  - CK
+  - CPK
+  - CK gesamt
+  - CK-MB
+synonyms:
+  - Kreatinkinase
+  - Creatinphosphokinase
+  - Muskelenzym
+  - Muskelwert
+  - creatine kinase
+englishName: Creatine kinase
+category: muskel
+matrix: Serum
+tube: Serum oder Heparinplasma
+conversion: enzyme
+ranges:
+  - sex: m
+    low: 82
+    high: 1083
+    unit: U/l
+    condition: Sportler während Trainings- und Wettkampfphase, 7 bis 44 Jahre
+    type: referenz
+    label: Referenzintervall für männliche Sportler nach Mougios
+    evidence: B
+    sourceIds:
+      - mougios-2007
+  - sex: f
+    low: 47
+    high: 513
+    unit: U/l
+    condition: Sportlerinnen während Trainings- und Wettkampfphase, 7 bis 44 Jahre
+    type: referenz
+    label: Referenzintervall für Sportlerinnen nach Mougios
+    evidence: B
+    sourceIds:
+      - mougios-2007
+summary: >-
+  Creatinkinase ist ein Enzym des Energiestoffwechsels, das vor allem in Skelettmuskel, Herz und Gehirn sitzt und
+  bei Muskelschädigung ins Blut gelangt. Bei Trainierenden ist der Wert regelmäßig über der Laborobergrenze, nach
+  ungewohnter exzentrischer Belastung oft um ein Vielfaches. Ethnische Herkunft, Geschlecht und Muskelmasse
+  verschieben den Normalwert deutlich. Für eine aussagekräftige Messung braucht es mehrere Tage Trainingspause.
+metaDescription: Creatinkinase als Marker der Muskelschädigung, Sportler-Referenzwerte, ethnische Unterschiede, Statin-Schwellen und die nötige Trainingspause.
+physiology: >-
+  CK überträgt eine Phosphatgruppe zwischen Creatinphosphat und ADP und puffert so ATP in Geweben mit hohem und
+  schwankendem Energiebedarf. Sie besteht aus zwei Untereinheiten, M (Muskel) und B (Gehirn). Skelettmuskel
+  enthält überwiegend CK-MM, Herzmuskel zusätzlich einen Anteil CK-MB. Die Routine misst die Gesamtaktivität, die
+  bei Gesunden fast vollständig aus dem Skelettmuskel stammt.
+
+  Im Blut erscheint CK, wenn die Membran der Muskelfaser durchlässig wird. Der Wert ist damit ein indirekter
+  Marker der Muskelschädigung. Baird betont, dass der Zusammenhang zwischen Höhe des Werts und Ausmaß der
+  Schädigung nach Belastung locker ist und nicht veränderbare Faktoren wie Ethnie, Alter und Geschlecht die
+  Normalwerte stark verschieben.
+
+  **Normalwerte.** In der Analyse von Neal mit 11 346 Personen lag die mediane CK bei afroamerikanischen Männern
+  bei 135 U/l und Frauen bei 73 U/l, bei weißen Männern bei 64 U/l und Frauen bei 42 U/l, bei Hispanics und
+  Südasiaten dazwischen. Bei jungen afroamerikanischen Männern lag schon der Median über der üblichen Obergrenze.
+  Brewster bestimmte in Amsterdam Referenzgrenzen nach drei Tagen Ruhe und fand obere Grenzen, die zwei- bis
+  fünfmal höher lagen als vom Hersteller angegeben. Über der Herstellergrenze lagen 13 Prozent der weißen
+  Europäer, 23 Prozent der Südasiaten und 49 Prozent der Menschen afrikanischer Herkunft.
+mechanism: >-
+  **Training.** Exzentrische Kontraktionen, bei denen der Muskel unter Last gedehnt wird, schädigen Sarkomere und
+  Membran stärker als konzentrische. In der Studie von Clarkson führten 203 Gesunde 50 maximale exzentrische
+  Kontraktionen der Ellenbogenbeuger aus. CK lag am vierten Tag im Mittel 6420 Prozent über dem Ausgangswert, 111
+  Teilnehmer hatten über 2000 U/l und 51 über 10 000 U/l, also Werte, die klinisch als Myopathie oder
+  Rhabdomyolyse gelten. Keiner zeigte eine Verschlechterung der Nierenfunktion oder sichtbare Myoglobinurie.
+  Mougios bestimmte daher eigene Referenzintervalle für Sportler: 82 bis 1083 U/l bei Männern und 47 bis 513 U/l
+  bei Frauen, mit einer dreifach höheren Obergrenze bei Fußballern (1492 U/l) als bei Schwimmern (523 U/l).
+
+  **Statine.** Der EAS-Konsens von Stroes ordnet CK in Vielfachen der Obergrenze ein. Muskelbeschwerden unter
+  Statinen bestehen meist bei normaler oder leicht erhöhter CK. Über dem Vierfachen der Obergrenze wird bei
+  Beschwerden je nach Risiko pausiert oder engmaschig kontrolliert, über dem Zehnfachen wird das Statin gestoppt,
+  wenn keine andere Ursache wie Training gefunden wird. Über dem Vierzigfachen mit Nierenbeteiligung oder
+  Myoglobinurie spricht man von Rhabdomyolyse. Eine Myopathie über dem Zehnfachen betrifft bei üblichen Dosen etwa
+  1 von 10 000 Behandelten pro Jahr, eine Rhabdomyolyse etwa 1 von 100 000. Weil diese Schwellen auf die
+  Laborobergrenze bezogen sind, ist die Wahl dieser Grenze bei Trainierenden entscheidend. Der Konsens nennt hohe
+  körperliche Aktivität selbst als Risikofaktor für Muskelbeschwerden und empfiehlt bei isolierter CK-Erhöhung
+  zuerst, die Schilddrüse zu prüfen.
+
+  **Rhabdomyolyse.** Klinisch relevant wird eine CK-Erhöhung, wenn Myoglobin in großer Menge freigesetzt wird und
+  die Niere schädigt. Bosch beschreibt die Mechanismen über Tubulusobstruktion, direkte Toxizität des Häm-Eisens
+  und Vasokonstriktion. Der CK-Wert allein sagt das Nierenrisiko schlecht vorher, wie die Daten von Clarkson
+  zeigen. Begleitbefunde wie Kreatinin, Kalium und dunkler Urin sind entscheidend.
+halfLife: >-
+  Nach exzentrischer Belastung steigt CK über Tage und erreicht das Maximum typischerweise erst nach drei bis
+  fünf Tagen. Bei Clarkson lag der Wert am vierten Tag 6420 Prozent, am siebten Tag 2100 Prozent und am zehnten
+  Tag noch 311 Prozent über dem Ausgangswert. Eine Messung wenige Tage nach einer harten Einheit zeigt also den
+  Trainingseffekt, nicht den Grundwert.
+highCauses:
+  - text: Krafttraining, besonders exzentrische und ungewohnte Belastung
+    mechanism: Mechanische Schädigung des Sarkolemms lässt CK aus der Muskelzelle austreten, nach 50 exzentrischen Kontraktionen lag CK bei Clarkson am vierten Tag im Mittel 6420 Prozent über dem Ausgangswert
+    frequency: häufig
+  - text: Ausdauer- und Wettkampfbelastung
+    mechanism: Sportartabhängig, bei Mougios lag die obere Referenzgrenze bei Fußballern dreimal so hoch wie bei Schwimmern
+    frequency: häufig
+  - text: Große Muskelmasse und afrikanische Abstammung
+    mechanism: Höhere CK-Aktivität im Gewebe, mediane CK bei afroamerikanischen Männern 135 U/l gegenüber 64 U/l bei weißen Männern
+    frequency: häufig
+  - text: Statine
+    mechanism: Myopathie mit CK über dem Zehnfachen der Obergrenze bei 1 von 1000 bis 1 von 10 000 Behandelten pro Jahr, Muskelbeschwerden meist ohne CK-Anstieg
+    frequency: gelegentlich
+  - text: Hypothyreose
+    mechanism: Verlangsamter Abbau und myopathische Veränderungen, im EAS-Konsens als erste Abklärung bei isolierter CK-Erhöhung genannt
+    frequency: gelegentlich
+  - text: Rhabdomyolyse durch Hitze, Trauma, Drogen, Alkoholexzess oder Medikamenteninteraktion
+    mechanism: Massiver Zerfall von Muskelzellen mit Freisetzung von Myoglobin, das die Niere schädigen kann
+    frequency: selten
+  - text: Intramuskuläre Injektionen
+    mechanism: Lokale Muskelschädigung durch Nadel und Injektionsvolumen
+    frequency: gelegentlich
+  - text: Myokardinfarkt und Myokarditis
+    mechanism: Freisetzung aus Herzmuskel, heute über Troponin diagnostiziert
+    frequency: selten
+  - text: Muskelerkrankungen und metabolische Myopathien
+    mechanism: Dystrophien, Myositiden, McArdle-Krankheit oder CPT-II-Mangel mit chronischem oder belastungsabhängigem Enzymaustritt
+    frequency: selten
+lowCauses:
+  - text: Geringe Muskelmasse, höheres Alter, Bewegungsmangel
+    mechanism: Weniger Muskelgewebe als Quelle, bei Männern sank CK in der Analyse von Neal mit dem Alter
+    frequency: häufig
+  - text: Weibliches Geschlecht
+    mechanism: Geringere Muskelmasse, mediane CK bei weißen Frauen 42 U/l gegenüber 64 U/l bei Männern
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Die Tageszeit spielt gegenüber der Belastung der Vortage eine untergeordnete Rolle. Entscheidend ist der
+    zeitliche Abstand zum letzten Training
+  trainingPause: >-
+    Brewster bestimmte seine Referenzwerte nach drei Tagen Ruhe. Nach ungewohnter exzentrischer Belastung war CK
+    bei Clarkson auch nach zehn Tagen noch erhöht. Für einen Grundwert mindestens drei Tage ohne intensives
+    Training, nach ungewohnten oder sehr harten Einheiten deutlich länger, und keine intramuskulären Injektionen
+    in den Tagen davor
+  interferences:
+    - Hämolyse kann je nach Methode über freigesetzte Erythrozytenenzyme stören
+    - Laborobergrenzen stammen oft aus wenig aktiven Kollektiven und sind für Trainierende zu niedrig
+confounders:
+  - Training in den Tagen vor der Messung, besonders exzentrisch oder ungewohnt
+  - Intramuskuläre Injektionen
+  - Ethnische Herkunft und Muskelmasse
+  - Statine und interagierende Medikamente
+  - Schilddrüsenfunktion
+  - Alkohol- oder Drogenexzess
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für CK aus Kapillarblut oder postalisch versandtem Blut gegen venöses Serum
+    vor. Hämolyse, die bei Kapillarabnahme häufiger ist, kann je nach Methode stören.
+clusterWith:
+  - got
+  - ldh
+  - kreatinin
+  - kalium
+  - tsh
+  - harnsaeure
+  - ldl-cholesterin
+  - laktat
+figures: []
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Die Laborobergrenze stammt meist aus wenig aktiven Kollektiven, bei Trainierenden ist ein Wert darüber die Regel
+  - CK in den Tagen nach hartem oder ungewohntem Training ist ein Trainingsbefund, kein Grundwert
+  - Menschen afrikanischer Herkunft haben deutlich höhere Normalwerte, die Herstellergrenze passt nicht
+  - Statin-Schwellen in Vielfachen der Obergrenze ohne Trainingspause angewendet führen zu unnötigen Therapieabbrüchen
+  - Eine sehr hohe CK ohne Nierenbeteiligung nach exzentrischer Belastung ist bei Gesunden häufig, Kreatinin und Kalium gehören dazu
+  - Erhöhte CK zusammen mit erhöhter GOT ist meist muskulär, nicht hepatisch
+evidenceSummary: >-
+  **Grad A** für CK als Marker der Skelettmuskelschädigung und für die Einordnung unter Statinen nach dem
+  EAS-Konsens.
+
+  **Grad B** für die Sportler-Referenzintervalle von Mougios. Sie stammen aus einem griechischen Kollektiv mit
+  Proben über die ganze Saison und sind sportartabhängig, also nicht direkt auf jedes Training übertragbar.
+
+  **Grad B** für die Abhängigkeit von Ethnie und Geschlecht: Neal (11 346 Personen) und Brewster
+  (Bevölkerungsstichprobe nach Ruhe) zeigen konsistent höhere Werte bei Männern und Menschen afrikanischer
+  Herkunft.
+
+  **Grad B** für die Aussage, dass hohe CK nach Training bei Gesunden die Niere meist nicht schädigt, gestützt auf
+  Clarkson mit 203 Teilnehmern. Für extreme Belastungen unter Hitze, Dehydratation oder Substanzen gilt das nicht.
+evidence: B
+faq:
+  - question: Wie lange vor einer CK-Messung sollte ich nicht trainieren?
+    answer: Mindestens drei Tage, nach ungewohnter oder exzentrischer Belastung länger. Bei Clarkson war CK zehn Tage nach exzentrischem Training noch über dem Ausgangswert.
+  - question: Ist eine CK von 1000 U/l bei Kraftsportlern normal?
+    answer: Oft ja. Die obere Referenzgrenze für männliche Sportler lag bei Mougios bei 1083 U/l, bei Fußballern sogar bei 1492 U/l.
+  - question: Ab welchem CK-Wert unter Statinen wird es kritisch?
+    answer: Der EAS-Konsens nennt über dem Zehnfachen der Obergrenze ohne andere Ursache als Grund, das Statin zu stoppen. Über dem Vierfachen mit Beschwerden wird je nach Risiko pausiert oder kontrolliert.
+  - question: Wann ist eine hohe CK gefährlich?
+    answer: Wenn Myoglobin die Niere schädigt, erkennbar an steigendem Kreatinin, hohem Kalium oder dunklem Urin. Die Höhe der CK allein sagt das Nierenrisiko schlecht vorher.
+sources:
+  - stroes-2015
+  - mougios-2007
+  - neal-2009
+  - brewster-2007
+  - clarkson-2006
+  - baird-2012
+  - bosch-2009
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Allgemeine Aussage zum Maximum nach drei bis fünf Tagen und eine Plasmahalbwertszeit der CK mit Primärquelle belegen, Clarkson misst nur an Tag 4, 7 und 10
+  - field: highCauses
+    note: Intramuskuläre Injektionen, Hypothyreose als Mechanismus, Myokarditis und metabolische Myopathien als CK-Ursachen mit Primärquellen belegen
+  - field: mechanism
+    note: Bosch 2009 hat kein Abstract in PubMed, die Mechanismen der myoglobininduzierten Nierenschädigung im Volltext prüfen
+  - field: physiology
+    note: Isoenzymverteilung CK-MM, CK-MB und CK-BB mit Lehrbuch oder Review belegen
+  - field: preanalytics.interferences
+    note: Ausmaß der Hämolyse-Interferenz bei CK-Assays mit Quelle belegen
+  - field: ranges
+    note: Ein Referenzbereich für die Allgemeinbevölkerung fehlt, Brewster 2007 im Volltext lesen und die ethnienspezifischen oberen Grenzen ergänzen

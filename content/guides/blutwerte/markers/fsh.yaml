@@ -1,0 +1,243 @@
+slug: fsh
+name: FSH
+abbreviations:
+  - FSH
+synonyms:
+  - follikelstimulierendes Hormon
+  - Follitropin
+  - follicle stimulating hormone
+  - Gonadotropin
+englishName: Follicle stimulating hormone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz, morgens entnommen und gemeinsam mit den Zielhormonen der Achse
+units:
+  - symbol: U/l
+    system: SI
+    factorToBase: 1
+  - symbol: IU/l
+    system: konventionell
+    factorToBase: 1
+    conversionNote: >-
+      Zahlenwertgleich mit U/l und mit der häufig verwendeten Angabe mIU/ml, weil es dieselbe Einheit in anderer
+      Schreibweise ist. Die Kalibrierung erfolgt gegen internationale Standards, Assays verschiedener Hersteller
+      sind dennoch nicht vollständig austauschbar
+ranges:
+  - sex: f
+    ageMin: 30
+    ageMax: 44
+    low: 10
+    unit: IU/l
+    type: klinische-schwelle
+    label: >-
+      Schwelle, oberhalb derer in der Kohorte von Steiner in der frühen Follikelphase eine verminderte ovarielle
+      Reserve definiert wurde. Die Schwangerschaftswahrscheinlichkeit war in dieser Gruppe nicht geringer, der
+      Wert grenzt eine Reserve ab und keine Prognose
+    evidence: B
+    sourceIds:
+      - steiner-2017
+summary: >-
+  FSH treibt bei der Frau das Follikelwachstum und beim Mann über die Sertoli-Zellen die Spermatogenese. Weil
+  seine Verweildauer im Blut länger ist als die von [LH](/guides/blutwerte/lh), glättet FSH die Pulse und ist der
+  stabilere der beiden Gonadotropinwerte. Diagnostisch trägt er nur gemeinsam mit dem Zielhormon, und als
+  Fertilitätsprognose ist er bei Frauen ohne Infertilitätsvorgeschichte nicht belegt.
+metaDescription: FSH, Follikelwachstum und Spermatogenese, Interpretation nur mit dem Zielhormon, Suppression unter exogenen Androgenen, Grenzen als Reservemarker.
+physiology: >-
+  FSH ist ein Glykoproteinhormon der Adenohypophyse und teilt mit LH die Alpha-Untereinheit. Die Sekretion folgt
+  der pulsatilen GnRH-Freisetzung, wobei eine niedrigere Pulsfrequenz die FSH-Ausschüttung begünstigt. Bei der Frau
+  stimuliert FSH das Wachstum der antralen Follikel und die Aromatase der Granulosazellen, die aus
+  Androgenvorstufen [Estradiol](/guides/blutwerte/estradiol) bildet. Steigendes Estradiol und das aus den
+  Granulosazellen stammende Inhibin B hemmen FSH, sodass nur der dominante Follikel weiterwächst.
+
+  Beim Mann bindet FSH am Sertoli-Zellrezeptor und unterhält gemeinsam mit dem intratestikulären Testosteron die
+  Spermatogenese. Die Übersicht von Christin-Maitre und Young ordnet die Beiträge: Die Spermatogenese steht unter
+  der Kontrolle von FSH und der testikulären Androgene, braucht also eine intakte gonadotrope Achse, eine
+  funktionierende Leydig-Zellproduktion und wirksame Androgenrezeptoren in den Sertoli-Zellen. Fällt die
+  Rückkopplung durch Androgene aus, steigt FSH kompensatorisch, fällt die hypophysäre Sekretion aus, sinkt es.
+mechanism: >-
+  **Stabiler als LH.** Die längere Verweildauer im Blut glättet die Sekretionspulse. Deshalb ist ein einzelner
+  FSH-Wert aussagekräftiger als ein einzelner LH-Wert, und bei der Frage nach einer primären Gonadenstörung ist
+  FSH der empfindlichere der beiden Werte: Bei Erschöpfung der Follikelreserve und in der Postmenopause steigt FSH
+  früher und stärker als LH.
+
+  **Diagnostische Zuordnung.** Niedriges Zielhormon mit hohem FSH spricht für einen Schaden an Gonade oder
+  Keimepithel, niedriges Zielhormon mit niedrigem oder niedrig normalem FSH für eine zentrale Störung. Beim Mann
+  ist ein isoliert erhöhtes FSH bei normalem Testosteron ein Hinweis auf eine Schädigung des Keimepithels, weil
+  das Signal aus den Sertoli-Zellen über Inhibin B wegfällt, während die Leydig-Zellfunktion erhalten ist. Die
+  Endocrine-Society-Leitlinie verlangt die Bestimmung von LH und FSH, sobald ein erniedrigtes Testosteron
+  bestätigt ist.
+
+  **Grenzen als Reservemarker.** In der prospektiven Kohorte von Steiner mit 750 Frauen von 30 bis 44 Jahren ohne
+  Infertilitätsvorgeschichte hatten Frauen mit einem Serum-FSH über 10 mIU/ml in der frühen Follikelphase keine
+  signifikant andere Wahrscheinlichkeit zu konzipieren als Frauen mit normalen Werten, nach 6 Zyklen 63 gegenüber
+  62 Prozent und nach 12 Zyklen 82 gegenüber 75 Prozent. Dasselbe galt für FSH im Urin und für
+  [AMH](/guides/blutwerte/amh), und Inhibin B war nicht mit der zyklusbezogenen Konzeptionswahrscheinlichkeit
+  verbunden. Die Autoren schließen daraus, dass diese Marker nicht geeignet sind, die natürliche Fruchtbarkeit in
+  dieser Gruppe zu beurteilen. Für die Stadieneinteilung der reproduktiven Alterung ist FSH dagegen Bestandteil
+  der Konsensuskriterien, allerdings gemeinsam mit dem Blutungsmuster und nicht als Einzelwert.
+
+  **Suppression durch exogene Androgene.** Androgene senken über die negative Rückkopplung GnRH und damit FSH und
+  LH gemeinsam. Die Folge ist eine Beeinträchtigung der Spermatogenese, die in der Leitlinie ausdrücklich benannt
+  wird. Nach Beendigung erholt sich die Achse verzögert: In der integrierten Analyse von 30 Studien zur
+  hormonellen männlichen Kontrazeption mit 1549 Männern lag die mediane Zeit bis zum Wiedererreichen einer
+  Spermienkonzentration von 20 Millionen je Milliliter bei 3,4 Monaten, mit 67 Prozent innerhalb von 6, 90 Prozent
+  innerhalb von 12 und 100 Prozent innerhalb von 24 Monaten. Diese Zahlen gelten für definierte Expositionen
+  begrenzter Dauer und sind nicht auf unkontrollierte Langzeitanwendung übertragbar.
+halfLife: >-
+  Für zirkulierendes FSH wird eine Halbwertszeit von mehreren Stunden angegeben, deutlich länger als die von LH,
+  was hier nicht mit einer Primärquelle belegt ist. Die längere Verweildauer ist der Grund dafür, dass FSH die
+  Sekretionspulse glättet und ein Einzelwert belastbarer ist als bei LH.
+highCauses:
+  - text: Primäre Ovarialinsuffizienz und Postmenopause
+    mechanism: Wegfall der Rückkopplung durch Estradiol und Inhibin B, FSH steigt früher und stärker als LH
+    frequency: häufig
+  - text: Schädigung des Keimepithels beim Mann
+    mechanism: Ausfall des Inhibin-B-Signals aus den Sertoli-Zellen, FSH steigt isoliert bei normalem Testosteron
+    frequency: gelegentlich
+  - text: Primärer Hypogonadismus beim Mann
+    mechanism: Ausfall von Leydig- und Sertoli-Zellfunktion, FSH und LH steigen gemeinsam
+    frequency: gelegentlich
+  - text: Verminderte ovarielle Reserve
+    mechanism: Weniger antrale Follikel, weniger Rückkopplung in der frühen Follikelphase
+    frequency: häufig
+  - text: Gonadotropinproduzierendes Hypophysenadenom
+    mechanism: Autonome Sekretion ohne Rückkopplung
+    frequency: selten
+lowCauses:
+  - text: Exogene Androgenzufuhr
+    mechanism: Negative Rückkopplung auf GnRH senkt FSH und LH, mit Beeinträchtigung der Spermatogenese
+    frequency: häufig
+  - text: Hormonelle Kontrazeption
+    mechanism: Rückkopplungshemmung der Gonadotropine, ein niedriger Wert ist hier erwartbar
+    frequency: häufig
+  - text: Funktionelle hypothalamische Suppression bei Energiedefizit oder hoher Trainingslast
+    mechanism: Verminderte GnRH-Pulsatilität mit Ausfall der Follikelreifung
+    frequency: häufig
+  - text: Hyperprolaktinämie
+    mechanism: Prolaktin hemmt die GnRH-Pulsatilität
+    frequency: gelegentlich
+  - text: Hypophysenvorderlappeninsuffizienz
+    mechanism: Ausfall der gonadotropen Zellen
+    frequency: selten
+  - text: Polyzystisches Ovarsyndrom
+    mechanism: Erhöhte GnRH-Pulsfrequenz verschiebt die Sekretion zugunsten von LH, FSH bleibt niedrig normal
+    frequency: häufig
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Morgens, gemeinsam mit den Zielhormonen aus derselben Probe. Bei Frauen vor der Menopause gehört die Messung
+    in die frühe Follikelphase, üblich ist Zyklustag 2 bis 5, weil nur dort die Rückkopplungslage definiert ist
+  trainingPause: >-
+    Keine quantifizierte Vorgabe belegt. Hohe Trainingslast zusammen mit Energiedefizit kann die Achse
+    hypothalamisch unterdrücken, weshalb eine Statusbestimmung in einer Phase normaler Energieverfügbarkeit
+    sinnvoller ist
+  interferences:
+    - Assays verschiedener Hersteller sind nicht vollständig harmonisiert, Verläufe gehören ins gleiche Labor
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+    - Heterophile Antikörper erzeugen methodenabhängige Verschiebungen
+    - Grenzwerte aus Studien gelten nur für das dort verwendete Assaysystem
+confounders:
+  - Zyklustag bei Frauen vor der Menopause
+  - Menopausenstatus
+  - Androgen-, Estrogen- oder Gestagenzufuhr
+  - Energiebilanz und Trainingslast
+  - Prolaktinkonzentration
+  - Alter
+pedTrtContext: >-
+  Exogene Androgene senken FSH und [LH](/guides/blutwerte/lh) gemeinsam und beeinträchtigen damit die
+  Spermatogenese. FSH ist dabei der stabilere Marker der Suppression, weil er die Sekretionspulse glättet. Ein
+  supprimiertes FSH bei hohem [Testosteron](/guides/blutwerte/testosteron) ist das erwartbare Bild unter Zufuhr,
+  ein isoliert erhöhtes FSH bei normalem Testosteron dagegen ein Hinweis auf eine Schädigung des Keimepithels, die
+  auch nach Beendigung bestehen bleiben kann.
+
+  Für die Erholung gelten dieselben Einschränkungen wie bei LH: Die belastbaren Zahlen stammen aus kontrollierten
+  Studien mit definierter Exposition und begrenzter Dauer, in denen 90 Prozent der Teilnehmer innerhalb von 12
+  Monaten den Schwellenwert der Spermienkonzentration wieder erreichten. Bei Frauen mit hoher Trainingslast und
+  Energiedefizit ist ein niedriges FSH bei niedrigem Estradiol die funktionelle Suppression und nicht eine
+  erschöpfte Reserve, die über [AMH](/guides/blutwerte/amh) beschrieben wird.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für FSH aus Kapillarblut gegen venöses Serum vor. Gegenüber LH spricht die
+    längere Verweildauer im Blut für eine grundsätzlich bessere Eignung, weil die Pulsatilität geglättet wird,
+    belegt ist das für die Matrix aber nicht. Bei Frauen entscheidet zusätzlich der Zyklustag über die Aussage.
+clusterWith:
+  - lh
+  - testosteron
+  - estradiol
+  - amh
+  - progesteron
+  - prolaktin
+calculators: []
+figures:
+  - hpg-achse
+tags:
+  - trt-ped
+  - frauen-hormone
+pitfalls:
+  - FSH allein trägt kaum Information, erst die Kombination mit dem Zielhormon trennt primäre von zentraler Störung
+  - Bei Frauen vor der Menopause gilt der Wert nur für die frühe Follikelphase, außerhalb davon ist er nicht einordenbar
+  - Ein hohes FSH sagt bei Frauen ohne Infertilitätsvorgeschichte nichts über die Schwangerschaftswahrscheinlichkeit im nächsten Jahr
+  - Ein isoliert erhöhtes FSH bei normalem Testosteron ist beim Mann ein Hinweis auf eine Schädigung des Keimepithels
+  - Unter hormoneller Kontrazeption ist ein niedriges FSH erwartbar und kein Befund
+  - Erholungszahlen aus Kontrazeptionsstudien sind nicht auf unkontrollierte Langzeitanwendung übertragbar
+  - U/l, IU/l und mIU/ml sind zahlenwertgleich, eine Umrechnung gibt es nicht
+evidenceSummary: >-
+  **Grad A** für die diagnostische Zuordnung über FSH und LH gemeinsam mit dem Zielhormon, Leitlinienempfehlung
+  und direkte Folge des Regelkreises.
+
+  **Grad A** für die Rolle von FSH in der Spermatogenese, zusammengefasst in einer Übersicht, die klinische
+  Konstellationen wie Rezeptormutationen und hormonelle Suppression als Belege zusammenträgt.
+
+  **Grad B** dafür, dass FSH die natürliche Fruchtbarkeit nicht vorhersagt. Die Kohorte von Steiner ist
+  prospektiv mit vorab festgelegtem Endpunkt, gilt aber nur für Frauen von 30 bis 44 Jahren ohne
+  Infertilitätsvorgeschichte, und die Gruppe mit hohem FSH umfasste 83 Frauen.
+
+  **Grad A** für FSH als Bestandteil der Konsensuskriterien zur Stadieneinteilung der reproduktiven Alterung,
+  dort jedoch ausdrücklich gemeinsam mit dem Blutungsmuster und nicht als Einzelwert.
+
+  **Grad A bis B** für die Erholungszeiten nach definierter hormoneller Suppression, belegt an 1549 Männern aus
+  30 Studien, mit der Spermienkonzentration und nicht dem FSH-Wert als Endpunkt.
+evidence: A
+faq:
+  - question: 'Wann im Zyklus wird FSH gemessen?'
+    answer: >-
+      In der frühen Follikelphase, üblich ist Zyklustag 2 bis 5. Nur dort ist die Rückkopplungslage definiert.
+      Außerhalb dieses Fensters lässt sich ein Wert nicht einordnen, weil Estradiol und Inhibin B die Sekretion
+      zyklusabhängig hemmen.
+  - question: 'Bedeutet ein hohes FSH, dass ich nicht mehr schwanger werden kann?'
+    answer: >-
+      Nein. In einer prospektiven Kohorte von Frauen zwischen 30 und 44 Jahren ohne Infertilitätsvorgeschichte war
+      ein FSH über 10 mIU/ml nicht mit einer geringeren Schwangerschaftswahrscheinlichkeit verbunden, nach 12
+      Zyklen 82 gegenüber 75 Prozent bei normalen Werten.
+  - question: 'Warum ist mein FSH hoch, obwohl mein Testosteron normal ist?'
+    answer: >-
+      Ein isoliert erhöhtes FSH spricht beim Mann für eine Schädigung des Keimepithels. Das Rückkopplungssignal
+      Inhibin B aus den Sertoli-Zellen fällt weg, während die Leydig-Zellen weiter Testosteron bilden.
+  - question: 'Ist FSH oder LH der zuverlässigere Einzelwert?'
+    answer: >-
+      FSH. Seine Verweildauer im Blut ist länger, dadurch werden die Sekretionspulse geglättet. LH schwankt wegen
+      der kurzen Halbwertszeit und der pulsatilen Freisetzung stärker.
+sources:
+  - bhasin-2018
+  - christin-maitre-2022
+  - steiner-2017
+  - harlow-2012
+  - liu-2006
+  - teede-2023
+  - melmed-2011
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervalle für FSH getrennt nach Geschlecht und bei Frauen nach Zyklusphase aus einer Referenzdatenpublikation suchen, die geführte Schwelle stammt aus einer Studiendefinition
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von FSH und für den Unterschied zu LH suchen
+  - field: physiology
+    note: Rolle von Inhibin B in der FSH-Rückkopplung bei Mann und Frau mit einer eigenen Primärquelle belegen
+  - field: highCauses
+    note: Isoliert erhöhtes FSH bei Schädigung des Keimepithels mit einer eigenen Primärquelle quantifizieren
+  - field: lowCauses
+    note: Niedrig normales FSH beim polyzystischen Ovarsyndrom und die zugrunde liegende Verschiebung der GnRH-Pulsfrequenz mit einer Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für FSH aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

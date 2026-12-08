@@ -1,0 +1,229 @@
+slug: rdw
+name: RDW
+abbreviations:
+  - RDW
+  - RDW-CV
+  - RDW-SD
+  - EVB
+synonyms:
+  - Erythrozytenverteilungsbreite
+  - Anisozytose
+  - Verteilungsbreite der Erythrozyten
+  - red cell distribution width
+englishName: Red cell distribution width
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+units:
+  - symbol: '%'
+    system: konventionell
+    factorToBase: 1
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 12.2
+    high: 16.3
+    unit: '%'
+    type: referenz
+    label: Referenzintervall für RDW-CV aus einer nationalen Multicenterstudie, Teilkollektiv zweier Hersteller, weil das RDW analysatorabhängig ist
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+summary: >-
+  Das RDW misst, wie unterschiedlich groß die Erythrozyten sind. Es ist der früheste
+  Blutbildparameter bei beginnendem Eisenmangel, weil neue kleine Zellen neben alten normalen
+  stehen, und es ist in großen Kohorten unabhängig mit Sterblichkeit assoziiert. Als
+  Einzelparameter trennt es Eisenmangel und Thalassämie-Merkmal nur unzuverlässig.
+metaDescription: RDW als Maß der Anisozytose, Referenzbereich, Rolle bei Eisenmangel und Thalassämie, Zusammenhang mit Sterblichkeit.
+physiology: >-
+  Das RDW ist ein Streuungsmaß der Erythrozytenvolumenverteilung. In der üblichen Form RDW-CV wird
+  es als Variationskoeffizient angegeben, also als Standardabweichung der Volumina geteilt durch
+  das mittlere Volumen und in Prozent ausgedrückt. Die Alternative RDW-SD gibt die
+  Verteilungsbreite in Femtolitern an und ist vom MCV unabhängig. Die beiden Formen sind nicht
+  austauschbar, und welche ein Labor berichtet, steht im Befund.
+
+  Biologisch entsteht eine breite Verteilung immer dann, wenn das Knochenmark seine
+  Produktionsbedingungen geändert hat, während die alten Zellen noch zirkulieren. Da Erythrozyten
+  rund 120 Tage leben, bleibt jedes Mischbild über Wochen sichtbar. Das RDW ist deshalb ein
+  Gedächtnisparameter für Veränderungen der Erythropoese.
+
+  Erweitert wird die Interpretation dadurch, dass eine breite Verteilung auch durch verkürzte
+  Zellüberlebenszeit, gestörte Membranhomöostase und oxidativen Stress entsteht. Die
+  Übersichtsarbeit von Salvagno führt genau diese Mechanismen als Erklärung dafür an, dass das RDW
+  in so vielen Krankheitsbildern erhöht ist (**Salvagno 2015**).
+mechanism: >-
+  **Früher Marker bei Eisenmangel.** Sinkt das Eisenangebot, entstehen kleine hypochrome Zellen
+  neben den vorhandenen normalen. Die Verteilung wird breit, bevor der Mittelwert MCV die
+  Referenzgrenze verlässt. Dieselbe Mechanik erklärt, warum das RDW unter beginnender
+  Eisentherapie zunächst weiter steigt: Jetzt entstehen normale Zellen neben den vorhandenen
+  kleinen.
+
+  **Abgrenzung zum Thalassämie-Merkmal.** Beim Thalassämie-Merkmal ist die Störung konstant und
+  betrifft alle Zellen gleich, die Verteilung bleibt deshalb relativ eng. Empirisch bestätigt sich
+  das nur teilweise. In einer Untersuchung an Frauen mit latentem Eisenmangel, Alpha- und
+  Beta-Thalassämie waren RDW-CV und RDW-SD schwache Diskriminatoren, während das
+  Retikulozytenhämoglobinäquivalent deutlich besser trennte (**Saboor 2021**). Eine Arbeit an
+  Kindern fand dagegen für einen aus RDW und MCV gebildeten Index eine Fläche unter der
+  Kurve von 0,963 und einen Trennwert um 200 (**Al-Numan 2021**). Beide Ergebnisse stammen aus
+  kleinen, lokal selektierten Kollektiven, die Trennschärfe solcher Formeln ist nicht übertragbar.
+
+  **Prognostische Assoziation.** In der NHANES-Auswertung von Zidar ging ein erhöhtes RDW
+  zusammen mit Lymphopenie und erhöhtem CRP mit einer deutlich gesteigerten Sterblichkeit einher,
+  die Zehnjahresmortalität reichte je nach Kombination der drei Marker von 3,8 bis 62,1 Prozent
+  (**Zidar 2019**). Die Übersichtsarbeit von Salvagno beschreibt das RDW als starken und
+  unabhängigen Sterblichkeitsmarker in der Allgemeinbevölkerung, hält aber ausdrücklich offen, ob
+  es ein Risikofaktor oder nur das Epiphänomen einer zugrunde liegenden Störung ist
+  (**Salvagno 2015**).
+
+  **Was ein normales RDW bedeutet.** Es schließt eine Anämie nicht aus. Entzündungsanämie und
+  Thalassämie-Merkmal verlaufen oft mit normalem RDW, ebenso eine reine Verdünnungsanämie bei
+  Sportlern.
+halfLife: >-
+  Das RDW ist langsam. Ein Mischbild bleibt erhalten, solange zwei Zellpopulationen gleichzeitig
+  zirkulieren, also über Wochen bis zu etwa drei Monate. Unter einer wirksamen Eisentherapie
+  steigt es in den ersten Wochen zunächst weiter und normalisiert sich erst, wenn die alten Zellen
+  ersetzt sind.
+highCauses:
+  - text: Eisenmangel, auch ohne Anämie
+    mechanism: Neue kleine Zellen neben alten normalen, die Verteilung wird breit, bevor das MCV fällt
+    frequency: häufig
+  - text: Beginnende Eisen-, B12- oder Folattherapie
+    mechanism: Dieselbe Mechanik in umgekehrter Richtung, ein Anstieg in den ersten Wochen zeigt ein Ansprechen
+    frequency: häufig
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Ineffektive Erythropoese mit heterogenen Zellgrößen
+    frequency: gelegentlich
+  - text: Kombinierte Mangelzustände
+    mechanism: Kleine und große Zellen gleichzeitig, das MCV kann dabei normal sein
+    frequency: gelegentlich
+  - text: Hämolyse und Retikulozytose
+    mechanism: Große Retikulozyten neben reifen Zellen
+    frequency: gelegentlich
+  - text: Nach Transfusion
+    mechanism: Fremde und eigene Zellpopulationen mit unterschiedlicher Größenverteilung
+    frequency: gelegentlich
+  - text: Chronische Erkrankungen, Nieren- und Leberinsuffizienz, Herzinsuffizienz, Tumorerkrankungen
+    mechanism: Gestörte Erythropoese und verkürzte Zellüberlebenszeit bei Entzündung und oxidativem Stress
+    frequency: häufig
+  - text: Myelodysplastisches Syndrom
+    mechanism: Klonale Reifungsstörung mit ausgeprägter Dysplasie der Erythropoese
+    frequency: selten
+lowCauses:
+  - text: Keine krankheitswertige Ursache bekannt
+    mechanism: Ein niedriges RDW bedeutet eine homogene Zellpopulation und ist kein Befund
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine Tagesrhythmik. Volumeneffekte durch Körperlage oder Dehydratation verschieben die Konzentrationen, nicht die Breite der Größenverteilung
+  trainingPause: Keine direkte Trainingsabhängigkeit. Indirekt kann eine belastungsbedingte Hämolyse mit Retikulozytose das RDW leicht erhöhen
+  interferences:
+    - Kälteagglutinine und Zellaggregate verbreitern die gemessene Verteilung
+    - Lagerung mit Zellschwellung verändert die Verteilung, RDW-CV und RDW-SD reagieren dabei unterschiedlich
+    - RDW-CV und RDW-SD sind verschiedene Größen, ein Wechsel der Berichtsform sieht wie eine Veränderung aus
+    - Das RDW gehörte in der Multicenterstudie zu den analysatorabhängigen Parametern, der Referenzbereich gilt nur für die untersuchten Geräte
+confounders:
+  - Laufende Eisen- oder Vitamintherapie
+  - Transfusionen in den letzten Monaten
+  - Entzündliche und chronische Begleiterkrankungen
+  - Berichtsform RDW-CV oder RDW-SD
+  - Analysatortyp des Labors
+pedTrtContext: >-
+  Unter androgenstimulierter Erythropoese wird Speichereisen rasch in neue Zellen eingebaut. Wird
+  der Speicher dabei knapp, entstehen hypochrome, kleinere Zellen neben den bereits vorhandenen,
+  und das RDW steigt, während Hämoglobin und Hämatokrit hoch bleiben. Die Kombination aus hohem
+  Hämatokrit, fallendem [Ferritin](/guides/blutwerte/ferritin) und steigendem RDW ist damit ein
+  plausibles Frühzeichen einer eisenrestriktiven Erythropoese unter TRT, besonders wenn zusätzlich
+  Aderlässe oder Blutspenden erfolgen. Verlaufsdaten, die diese Konstellation unter
+  Testosterontherapie quantifizieren, liegen mir nicht vor, die Ableitung ist mechanistisch.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Das RDW ist ein Streuungsmaß und reagiert deshalb nicht nur auf die Präzision der Zählung,
+    sondern auch auf jede Beimischung von Zellaggregaten oder Gewebeflüssigkeit, wie sie beim
+    Quetschen der Fingerbeere entsteht. In der Untersuchung aufeinanderfolgender Tropfen eines
+    Fingerstichs waren die Variationskoeffizienten der Zellparameter deutlich höher als venös
+    (**Bond 2015**), für das RDW selbst wurde dort nichts berichtet. Eine Validierungsstudie für
+    kapilläres RDW gegen venöses EDTA-Vollblut liegt mir nicht vor, deshalb bleibt die Eignung
+    offen.
+clusterWith:
+  - mcv
+  - mch
+  - mchc
+  - haemoglobin
+  - erythrozyten
+  - haematokrit
+  - ferritin
+  - eisen
+  - transferrinsaettigung
+  - vitamin-b12
+  - folat
+  - crp
+  - hs-crp
+  - lymphozyten
+figures:
+  - erythrozyten-lebenszyklus
+  - eisenstoffwechsel
+tags:
+  - longevity
+pitfalls:
+  - RDW-CV und RDW-SD sind nicht dasselbe, Verläufe brauchen die gleiche Berichtsform
+  - Ein Anstieg unter beginnender Eisentherapie ist ein Zeichen des Ansprechens und kein Verschlechterungssignal
+  - Ein normales RDW schließt eine Anämie nicht aus, besonders nicht bei Entzündung oder Thalassämie-Merkmal
+  - Die Diskriminanzformeln zur Trennung von Eisenmangel und Thalassämie-Merkmal sind von der untersuchten Bevölkerung abhängig und nicht übertragbar
+  - Die prognostische Assoziation mit Sterblichkeit ist robust, ein kausaler Zusammenhang ist nicht gezeigt
+  - Nach einer Transfusion ist das RDW für Monate nicht aussagekräftig
+  - Der Referenzbereich ist analysatorabhängig
+evidenceSummary: >-
+  **Grad A** für die Rolle als frühes Signal einer heterogenen Erythropoese. Die Mechanik aus
+  Zellneubildung unter veränderten Bedingungen bei 120 Tagen Zelllebensdauer ist zwingend und wird
+  in allen Übersichtsarbeiten gleich dargestellt.
+
+  **Grad B** für die Assoziation mit Sterblichkeit. In einer NHANES-Auswertung mit 31 178
+  Teilnehmern war ein erhöhtes RDW Teil eines immunhämatologischen Risikoprofils, das mit einer
+  dreifach erhöhten Sterblichkeit einherging. Ob es Risikofaktor oder Epiphänomen ist, bleibt
+  ungeklärt, und Interventionen auf das RDW existieren nicht.
+
+  **Grad B** für das Referenzintervall, eingeschränkt durch die ausdrücklich analysatorabhängige
+  Verschiebung in derselben Studie.
+
+  **Grad C** für die Trennung von Eisenmangel und Thalassämie-Merkmal. Hier widersprechen sich die
+  Arbeiten unmittelbar: Eine Untersuchung findet RDW-CV und RDW-SD als schwache Diskriminatoren
+  mit deutlicher Überlegenheit der Retikulozytenindizes, eine andere findet für einen
+  RDW-basierten Index eine Fläche unter der Kurve von 0,963. Die Autoren der zweiten Arbeit
+  fordern selbst eine lokale Validierung vor jeder Anwendung.
+
+  **Grad D** für die Verwendung des RDW als eigenständigen Gesundheits- oder Alterungsmarker. Es
+  gibt keine Studie, die eine Senkung des RDW als Ziel geprüft hat.
+evidence: B
+faq:
+  - question: Was bedeutet ein erhöhtes RDW?
+    answer: Dass die Erythrozyten unterschiedlich groß sind. Häufigste Ursachen sind Eisenmangel, eine beginnende Eisen- oder Vitamintherapie, B12- und Folatmangel, Hämolyse und chronische Erkrankungen. Der Wert zeigt eine Veränderung der Erythropoese an, nicht deren Ursache.
+  - question: Mein RDW ist gestiegen, seit ich Eisen nehme. Ist das schlecht?
+    answer: Nein, das ist erwartbar. Neue normal große Zellen entstehen neben den vorhandenen kleinen, die Verteilung wird dadurch vorübergehend breiter. Mit dem Austausch des Zellpools normalisiert sich der Wert.
+  - question: Kann das RDW Eisenmangel von Thalassämie unterscheiden?
+    answer: Nur unzuverlässig. Die publizierten Formeln aus RDW, MCV und Zellzahl liefern je nach untersuchter Bevölkerung sehr unterschiedliche Trennschärfe. Ferritin, Transferrinsättigung und bei Verdacht eine Hämoglobinanalyse klären die Frage.
+  - question: Sagt das RDW etwas über meine Lebenserwartung?
+    answer: In großen Kohorten ist ein hohes RDW mit höherer Sterblichkeit assoziiert, auch unabhängig von klassischen Risikofaktoren. Ein kausaler Zusammenhang ist damit nicht gezeigt, und es gibt keine Studie, die eine Senkung des RDW als Therapieziel geprüft hat.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - salvagno-2015
+  - saboor-2021
+  - al-numan-2021
+  - zidar-2019
+  - kujovich-2016
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Primärquellen für die RDW-Mortalitätsassoziation in speziellen Kollektiven, etwa bei Dialyse oder Herzinsuffizienz, ergänzen, bisher nur über die Übersichtsarbeit von Salvagno abgedeckt
+  - field: physiology
+    note: Verhältnis von RDW-CV und RDW-SD und ihre unterschiedliche MCV-Abhängigkeit mit einer Primärquelle belegen
+  - field: highCauses
+    note: Zeitverlauf des RDW-Anstiegs unter beginnender Eisentherapie mit einer Primärquelle quantifizieren
+  - field: capillary
+    note: Validierungsstudie für kapilläres RDW gegen venöses EDTA-Vollblut suchen, Bond 2015 berichtet das RDW nicht
+  - field: pedTrtContext
+    note: Verlaufsdaten zu RDW und Ferritin unter Testosterontherapie mit und ohne Aderlass suchen

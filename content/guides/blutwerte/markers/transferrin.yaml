@@ -1,0 +1,149 @@
+slug: transferrin
+name: Transferrin
+abbreviations:
+  - Tf
+  - TRF
+  - TIBC
+  - TEBK
+synonyms:
+  - Eisentransportprotein
+  - Siderophilin
+  - totale Eisenbindungskapazität
+  - Eisenbindungskapazität
+  - total iron-binding capacity
+  - transferrin
+englishName: Transferrin
+category: eisen
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, gemeinsam mit Serumeisen aus derselben Probe
+conversion: transferrin
+ranges: []
+summary: >-
+  Transferrin ist das Transportprotein für Eisen im Plasma. Die Leber bildet mehr davon, wenn Eisen fehlt, und weniger
+  bei Entzündung, weil Transferrin ein negatives Akute-Phase-Protein ist. Östrogene und Schwangerschaft heben den Wert
+  unabhängig vom Eisenstatus. Diagnostisch zählt Transferrin vor allem als Nenner der Transferrinsättigung.
+metaDescription: Transferrin als Eisentransporter und negatives Akute-Phase-Protein, Anstieg bei Eisenmangel, Pille und Schwangerschaft, Basis der Transferrinsättigung.
+physiology: >-
+  Transferrin ist ein Glykoprotein aus der Leber mit zwei Bindungsstellen für dreiwertiges Eisen. Es nimmt Eisen von
+  Ferroportin an Enterozyten und Makrophagen auf und gibt es über den Transferrinrezeptor 1 an Zellen ab, vor allem an
+  Erythroblasten im Knochenmark (**Camaschella 2015**). Ältere Labore berichten statt Transferrin die **totale
+  Eisenbindungskapazität (TIBC)**, also die maximale Eisenmenge, die das vorhandene Transferrin binden kann. Beide
+  Größen beschreiben dasselbe Protein in verschiedener Einheit.
+mechanism: >-
+  Zwei Regelkreise ziehen am Transferrin in entgegengesetzte Richtung. Bei Eisenmangel steigert die Leber die
+  Transferrinsynthese, Transferrin ist dann hoch oder hochnormal. Bei Entzündung sinkt die Synthese, weil Transferrin
+  zu den **negativen Akute-Phase-Proteinen** gehört, deren Konzentration unter Zytokineinfluss fällt (**Gabay 1999**).
+  Eine Vergleichsstudie fand niedriges Transferrin bei Anämie durch Malignome, chronische Erkrankungen und
+  Leberzirrhose, hohes oder normales bei Eisenmangelanämie, in der Schwangerschaft und unter oraler Kontrazeption
+  (**Tsung 1975**). Genau diese Gegenbewegung macht Transferrin nützlich, um Eisenmangel von der Anämie bei
+  Entzündung zu unterscheiden (**Weiss 2005**).
+
+
+  Östrogene steigern die hepatische Synthese von Transportproteinen. Ein hohes Transferrin bei einer Frau unter
+  oraler Kontrazeption oder in der Schwangerschaft ist daher kein verlässliches Mangelsignal; die
+  Transferrinsättigung fällt in dieser Situation rechnerisch, ohne dass der Speicher leer sein muss.
+halfLife: >-
+  Eine geprüfte Plasmahalbwertszeit für Transferrin wird hier nicht angegeben. Als hepatisch gebildetes Protein
+  reagiert es langsamer als Serumeisen, eine Änderung des Eisenstatus oder eine Entzündung bildet sich über Tage ab und
+  nicht über Stunden.
+highCauses:
+  - text: Eisenmangel
+    mechanism: Gesteigerte hepatische Synthese bei leerem Speicher, die Bindungskapazität steigt, während Serumeisen fällt
+    frequency: häufig
+  - text: Schwangerschaft
+    mechanism: Östrogeneffekt auf die hepatische Proteinsynthese, dazu echter Mehrbedarf
+    frequency: häufig
+  - text: Orale Kontrazeptiva und andere orale Östrogene
+    mechanism: First-Pass-Effekt der Östrogene in der Leber steigert die Synthese von Transportproteinen
+    frequency: häufig
+lowCauses:
+  - text: Akute und chronische Entzündung, Infekt, Malignom
+    mechanism: Negatives Akute-Phase-Protein, Zytokine drosseln die hepatische Synthese
+    frequency: häufig
+  - text: Leberzirrhose und schwere Lebererkrankung
+    mechanism: Verminderte Syntheseleistung der Leber
+    frequency: gelegentlich
+  - text: Eiweißverlust über Niere oder Darm und Mangelernährung
+    mechanism: Verlust oder fehlende Synthese von Plasmaproteinen
+    frequency: gelegentlich
+  - text: Eisenüberladung
+    mechanism: Herunterregelung der Synthese bei vollem Speicher, die Sättigung steigt zusätzlich
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben, aber zusammen mit Serumeisen morgens nüchtern abnehmen, damit die Transferrinsättigung verwertbar ist
+  interferences:
+    - Lipämie kann nephelometrische und turbidimetrische Messungen stören
+    - Werte aus Transferrin und aus direkt gemessener TIBC sind nicht exakt austauschbar
+confounders:
+  - CRP und akute Entzündung
+  - Orale Kontrazeptiva, Hormonersatz und Schwangerschaft
+  - Lebererkrankung
+  - Albumin als Hinweis auf Eiweißverlust oder Mangelernährung
+pedTrtContext: >-
+  Orale 17-alpha-alkylierte Androgene belasten die Leber und können die Synthese von Transportproteinen verändern,
+  aromatisierbare Substanzen heben über Östradiol die Proteinsynthese. Zuverlässige Daten zur Größe dieser Effekte auf
+  Transferrin liegen hier nicht vor. Für die Praxis gilt: Transferrin und TSAT im Verlauf immer mit Ferritin, CRP und
+  Leberwerten lesen.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Transferrin aus Kapillarblut liegt keine hier zitierbare Validierung vor. Als großes Plasmaprotein ist es
+    weniger hämolyseempfindlich als Serumeisen, belegt ist die Eignung damit nicht.
+clusterWith:
+  - eisen
+  - ferritin
+  - transferrinsaettigung
+  - crp
+  - albumin
+  - estradiol
+  - haemoglobin
+calculators:
+  - tsat
+figures:
+  - eisenstoffwechsel
+  - akute-phase
+tags:
+  - frauen-hormone
+pitfalls:
+  - Ein normales Transferrin bei Entzündung kann einen Eisenmangel verdecken, weil die Entzündung den Anstieg bremst
+  - Hohes Transferrin unter Pille oder in der Schwangerschaft ist kein sicherer Mangelbefund
+  - Transferrin in g/l und TIBC in µmol/l oder µg/dl beschreiben dasselbe Protein, die Umrechnung ist eine Näherung
+  - Ohne Serumeisen aus derselben Probe lässt sich keine Transferrinsättigung berechnen
+evidenceSummary: >-
+  **Grad A** für die Rolle als negatives Akute-Phase-Protein (**Gabay 1999**) und für die Regulation durch den
+  Eisenstatus (**Camaschella 2015**, **Weiss 2005**).
+
+
+  **Grad B** für den Östrogen- und Schwangerschaftseffekt, beschrieben in einer älteren Vergleichsstudie
+  (**Tsung 1975**). Moderne Daten zur Größe des Effekts unter heutigen Präparaten sind hier nicht ausgewertet.
+
+
+  Ein eigener Referenzbereich wird nicht angegeben, weil keine geprüfte Quelle vorliegt und Transferrin klinisch über
+  die Transferrinsättigung verwertet wird.
+evidence: B
+faq:
+  - question: Was bedeutet ein hohes Transferrin?
+    answer: Am häufigsten Eisenmangel, weil die Leber dann mehr Transportprotein bildet. Pille, Hormonersatz und Schwangerschaft heben den Wert ebenfalls, ohne dass Eisen fehlt.
+  - question: Was ist der Unterschied zwischen Transferrin und TIBC?
+    answer: TIBC ist die Eisenmenge, die das vorhandene Transferrin maximal binden kann. Es ist dasselbe Protein in einer anderen Einheit, viele Labore rechnen das eine aus dem anderen.
+  - question: Warum ist Transferrin bei Entzündung niedrig?
+    answer: Transferrin ist ein negatives Akute-Phase-Protein. Entzündungsbotenstoffe drosseln seine Bildung in der Leber, gleichzeitig steigt Ferritin.
+sources:
+  - camaschella-2015
+  - weiss-2005
+  - gabay-1999
+  - tsung-1975
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Laborüblichen Referenzbereich für Transferrin in g/l mit einer Quelle ergänzen
+  - field: halfLife
+    note: Plasmahalbwertszeit von Transferrin aus einer Primärquelle ergänzen
+  - field: mechanism
+    note: Östrogeneffekt auf Transferrin mit einer aktuellen Studie zu oralen Kontrazeptiva oder Hormonersatz quantifizieren
+  - field: lowCauses
+    note: Eiweißverlust und Eisenüberladung als Ursachen eines niedrigen Transferrins mit Primärquellen belegen
+  - field: pedTrtContext
+    note: Effekt von Androgenen und Aromatisierung auf Transferrin mit einer Quelle belegen oder den Absatz kürzen

@@ -1,0 +1,187 @@
+slug: kalium
+name: Kalium
+abbreviations:
+  - K
+  - K+
+synonyms:
+  - Serumkalium
+  - Plasmakalium
+  - Kaliumwert
+  - Hyperkaliämie
+  - Hypokaliämie
+  - potassium
+englishName: Potassium
+category: elektrolyte
+matrix: Serum
+tube: Lithium-Heparin-Plasma bevorzugt, Serum liegt durch Freisetzung bei der Gerinnung höher
+conversion: monovalentIon
+ranges: []
+summary: >-
+  Rund 98 Prozent des Körperkaliums liegen in den Zellen, das Serum sieht nur einen kleinen Rest. Schon eine
+  geringe Freisetzung aus Zellen bei der Blutentnahme verschiebt den Wert deshalb deutlich nach oben. Faustschluss,
+  lange Stauung, Hämolyse, eine lange Lagerung der Probe vor dem Zentrifugieren sowie Thrombozytose oder
+  Leukozytose erzeugen eine Pseudohyperkaliämie. Ein hoher Wert ohne Erklärung gehört deshalb zuerst korrekt
+  wiederholt.
+metaDescription: Kalium und Pseudohyperkaliämie durch Faustschluss, Hämolyse, Thrombozytose und Probenlagerung. Warum Kapillarblut ungeeignet ist.
+physiology: >-
+  Die Na-K-ATPase pumpt Kalium in die Zellen und hält einen Gradienten von etwa 140 mmol/l innen zu 4 mmol/l
+  außen aufrecht. Dieser Gradient bestimmt das Ruhemembranpotenzial von Nerven, Skelett- und Herzmuskel. Kleine
+  Änderungen der extrazellulären Konzentration verändern deshalb die Erregbarkeit, was Hyper- und Hypokaliämie
+  klinisch gefährlich macht.
+
+  Zwei Systeme regeln den Wert. Kurzfristig verschieben Insulin und beta-2-adrenerge Stimulation Kalium in die
+  Zellen, Azidose und Zelluntergang verschieben es heraus. Langfristig bestimmt die Niere die Bilanz: Im
+  distalen Nephron und Sammelrohr sezernieren Hauptzellen Kalium über ROMK-Kanäle, angetrieben von Aldosteron
+  und vom Natriumangebot. Die KDIGO-Konferenz von 2020 hebt hervor, dass die Kaliumbilanz bei nachlassender
+  Nierenfunktion lange erhalten bleibt und erst spät oder unter Medikamenten entgleist.
+mechanism: >-
+  **Pseudohyperkaliämie.** Kalium tritt in der Probe aus Zellen aus, nicht im Körper. Die Übersichten von Meng und
+  Saleh-Anaraki nennen als Ursachen: Faustschluss und Pumpen bei angelegter Stauung, weil arbeitende
+  Unterarmmuskulatur Kalium freisetzt und die Stauung den Abtransport verhindert; Hämolyse bei schwieriger
+  Punktion, dünner Kanüle oder kräftigem Aufziehen; Probentransport, Kühlung und lange Lagerung vor der
+  Zentrifugation, weil die Na-K-ATPase in den Zellen stoppt; Kontamination mit kaliumhaltigem EDTA; familiäre
+  Membrandefekte der Erythrozyten; sowie Leukozytose und Thrombozytose. Don beschrieb 1990 die Pseudohyperkaliämie
+  durch Faustschluss als eigenes Phänomen.
+
+  **Thrombozytose und Serum.** Bei der Gerinnung setzen Thrombozyten Kalium frei, Serumkalium liegt deshalb
+  regelmäßig über Plasmakalium. Bei hohen Thrombozytenzahlen wird der Unterschied klinisch relevant: Johnson
+  berichtet nach Splenektomie ein Serumkalium von 5,9 mmol/l bei gleichzeitigem Plasmakalium von 3,9 mmol/l.
+  Der Vergleich von Serum und Heparinplasma aus derselben Entnahme ist der praktische Test.
+
+  **Umgekehrte Pseudohyperkaliämie.** Bei stark erhöhten Leukozyten, etwa bei Leukämie, kann Heparinplasma höher
+  liegen als Serum, weil Heparin die fragilen Zellmembranen schädigt (Meng).
+
+  **Echte Hyperkaliämie** entsteht bei eingeschränkter Nierenfunktion, unter Medikamenten, die das
+  Renin-Angiotensin-Aldosteron-System hemmen, unter kaliumsparenden Diuretika und NSAR, bei Azidose und bei
+  Gewebeuntergang wie Rhabdomyolyse.
+
+  **Hypokaliämie** entsteht durch Verlust über Niere oder Darm, etwa unter Schleifen- und Thiaziddiuretika, bei
+  Erbrechen oder Durchfall, oder durch Verschiebung in die Zellen unter Insulin und beta-2-Agonisten.
+highCauses:
+  - text: Pseudohyperkaliämie durch Faustschluss, lange Stauung oder Hämolyse
+    mechanism: Freisetzung aus Muskel- und Blutzellen bei der Entnahme
+    frequency: häufig
+  - text: Lange Lagerung oder Kühlung vor dem Zentrifugieren
+    mechanism: Na-K-ATPase stoppt, Kalium tritt aus den Erythrozyten aus
+    frequency: häufig
+  - text: Thrombozytose oder Leukozytose bei Serumproben
+    mechanism: Freisetzung aus Zellen während der Gerinnung
+    frequency: gelegentlich
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Verminderte distale Sekretion
+    frequency: häufig
+  - text: ACE-Hemmer, Sartane, Aldosteronantagonisten, NSAR, Trimethoprim
+    mechanism: Verminderte Aldosteronwirkung oder distale Sekretion
+    frequency: häufig
+  - text: Metabolische Azidose
+    mechanism: Verschiebung aus den Zellen im Austausch gegen Protonen
+    frequency: gelegentlich
+  - text: Rhabdomyolyse und Gewebeuntergang
+    mechanism: Freisetzung des intrazellulären Kaliums
+    frequency: selten
+lowCauses:
+  - text: Schleifen- und Thiaziddiuretika
+    mechanism: Gesteigertes Natriumangebot im distalen Nephron fördert die Kaliumsekretion
+    frequency: häufig
+  - text: Erbrechen und Durchfall
+    mechanism: Gastrointestinaler Verlust und bei Erbrechen renaler Verlust über Alkalose
+    frequency: gelegentlich
+  - text: Insulin und beta-2-Agonisten
+    mechanism: Stimulation der Na-K-ATPase verschiebt Kalium in die Zellen
+    frequency: gelegentlich
+  - text: Hyperaldosteronismus
+    mechanism: Gesteigerte distale Sekretion
+    frequency: selten
+  - text: Magnesiummangel
+    mechanism: Fehlende Hemmung der ROMK-Kanäle steigert den renalen Kaliumverlust
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Beliebig
+  trainingPause: Kein Training unmittelbar vor der Entnahme, Muskelarbeit setzt Kalium frei
+  interferences:
+    - Kein Faustschluss und kein Pumpen bei angelegter Stauung, Stauung kurz halten
+    - Probe zügig zentrifugieren, nicht kühlen und nicht lange lagern
+    - Hämolyse erhöht Kalium, das Labor meldet einen Hämolyseindex
+    - Bei Thrombozytose oder Leukozytose Heparinplasma statt Serum verwenden
+    - Kontamination mit EDTA aus einem vorher gefüllten Röhrchen erhöht Kalium und senkt Kalzium
+confounders:
+  - Entnahmetechnik
+  - Zeit bis zur Zentrifugation
+  - Thrombozyten- und Leukozytenzahl
+  - Diuretika und RAAS-Hemmer
+  - Nierenfunktion
+pedTrtContext: >-
+  Diuretika vor Wettkämpfen verursachen Hypokaliämien, die zusammen mit Dehydratation und Stimulanzien
+  arrhythmogen wirken können. Aldosteronantagonisten wie Spironolacton, die manche Anwender gegen
+  Androgen-Nebenwirkungen einsetzen, heben Kalium. Insulin verschiebt Kalium akut in die Zellen. Im Befund
+  von Kraftsportlern ist das häufigste Problem allerdings die Pseudohyperkaliämie: ein kräftiger Unterarm, ein
+  Faustschluss beim Stauen und eine Probe, die Stunden bis zur Zentrifuge braucht. Ein isoliert hoher Wert bei
+  normaler Nierenfunktion und ohne passende Medikamente gehört zuerst wiederholt, ohne Faustschluss und mit
+  zügiger Verarbeitung.
+capillary:
+  fingerprick: ungeeignet
+  tasso: ungeeignet
+  note: >-
+    Kapillarblut wird durch Gewebsquetschung und Hämolyse verfälscht. In der Studie von Murray lag kapillär
+    gemessenes Kalium im Mittel 0,66 mmol/l über dem venösen Laborwert, nur 67,5 Prozent der Paare galten als
+    klinisch gleichwertig, während Kreatinin aus derselben Probe gut übereinstimmte. Postalisch versandte Proben
+    leiden zusätzlich unter der langen Zeit bis zur Zentrifugation.
+clusterWith:
+  - natrium
+  - magnesium
+  - kreatinin
+  - egfr
+  - thrombozyten
+  - leukozyten
+  - creatinkinase
+figures:
+  - nephron
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Faustschluss bei der Blutentnahme kann Kalium deutlich erhöhen
+  - Eine Probe, die stundenlang ungekühlt oder gekühlt liegt, liefert falsch hohe Werte
+  - Bei hoher Thrombozytenzahl liegt Serumkalium über dem tatsächlichen Plasmawert
+  - Kapillarblut und Postversand sind für Kalium ungeeignet
+  - Hypokaliämie bei Diuretika geht oft mit Magnesiummangel einher, der die Korrektur erschwert
+evidenceSummary: >-
+  **Grad A** für die Physiologie der Kaliumverteilung und die renale Regulation, zusammengefasst in der
+  KDIGO-Konferenz von Clase.
+
+  **Grad B** für die Ursachen der Pseudohyperkaliämie. Sie sind in Übersichten (Meng, Saleh-Anaraki) und
+  Fallberichten (Don, Johnson) gut dokumentiert, ihr Ausmaß im Einzelfall hängt von Technik und Zellzahl ab.
+
+  **Grad B** für die Ungeeignetheit von Kapillarblut. Die Studie von Murray ist klein und gerätespezifisch, die
+  Richtung passt zum Mechanismus.
+
+  Für einen Referenzbereich mit Primärquelle und für die Schwellen der Hyper- und Hypokaliämie liegt hier keine
+  geprüfte Quelle vor.
+evidence: A
+faq:
+  - question: Warum ist mein Kalium erhöht, obwohl ich gesund bin?
+    answer: Meist wegen der Entnahme. Faustschluss, lange Stauung, Hämolyse oder lange Lagerung der Probe setzen Kalium aus Zellen frei. Eine Wiederholung ohne Faustschluss und mit zügiger Zentrifugation klärt das.
+  - question: Taugt ein Heimtest per Fingerprick für Kalium?
+    answer: Nein. Kapillarblut liefert durch Gewebsquetschung und Hämolyse systematisch zu hohe Werte, in einer Vergleichsstudie im Mittel um 0,66 mmol/l.
+  - question: Was ist der Unterschied zwischen Serum- und Plasmakalium?
+    answer: Beim Gerinnen geben Thrombozyten Kalium ab, Serum liegt daher höher als Heparinplasma. Im Fallbericht von Johnson betrug der Unterschied bei Thrombozytose 2 mmol/l.
+sources:
+  - clase-2020
+  - meng-2015
+  - saleh-anaraki-2022
+  - don-1990
+  - johnson-2001
+  - murray-2023
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich sowie Schwellen für Hyper- und Hypokaliämie mit Leitlinienquelle ergänzen, etwa im Volltext von Clase 2020
+  - field: summary
+    note: Anteil von rund 98 Prozent intrazellulärem Kalium und Gradient von etwa 140 zu 4 mmol/l mit einer Primärquelle belegen
+  - field: mechanism
+    note: Ausmaß des Kaliumanstiegs durch Faustschluss aus dem Volltext von Don 1990 übernehmen, das Abstract fehlt
+  - field: lowCauses
+    note: Renaler Kaliumverlust bei Magnesiummangel über fehlende ROMK-Hemmung mit einer Primärquelle belegen
+  - field: pedTrtContext
+    note: Arrhythmierisiko bei diuretikabedingter Hypokaliämie im Wettkampfkontext mit einer Quelle belegen

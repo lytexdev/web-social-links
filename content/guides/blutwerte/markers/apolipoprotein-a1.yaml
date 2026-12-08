@@ -1,0 +1,184 @@
+slug: apolipoprotein-a1
+name: Apolipoprotein A1
+abbreviations:
+  - ApoA1
+  - ApoA-I
+  - apo A-I
+  - Apo-A1
+synonyms:
+  - Apolipoprotein A-I
+  - HDL-Strukturprotein
+  - ApoB/ApoA1-Quotient
+  - apolipoprotein A1
+englishName: Apolipoprotein A-I
+category: lipide
+matrix: Serum
+tube: Serum oder EDTA-Plasma, nicht nüchtern erforderlich
+conversion: apolipoprotein
+ranges: []
+summary: >-
+  ApoA1 ist das Strukturprotein von HDL und startet den Rücktransport von Cholesterin aus Zellen zur Leber. Jedes
+  HDL-Partikel trägt mehrere ApoA1-Moleküle, der Wert spiegelt deshalb grob die Menge an HDL-Partikeln. Allein ist
+  ApoA1 ein mäßiger Marker, als Quotient ApoB/ApoA1 bildet es aber in AMORIS und INTERHEART das Gleichgewicht
+  zwischen atherogenen und antiatherogenen Partikeln besser ab als jeder Cholesterinquotient. Androgene, besonders
+  orale, senken ApoA1 stark.
+metaDescription: ApoA1 als Strukturprotein von HDL, der ApoB/ApoA1-Quotient aus AMORIS und INTERHEART und der starke Abfall unter oralen Androgenen.
+physiology: >-
+  ApoA1 wird in Leber und Dünndarm gebildet und lipidarm sezerniert. Über den Transporter ABCA1 nimmt es
+  Phospholipide und freies Cholesterin aus peripheren Zellen und Makrophagen auf und bildet ein scheibenförmiges
+  Prä-beta-HDL. ApoA1 aktiviert die Lecithin-Cholesterin-Acyltransferase (LCAT), die Cholesterin verestert und in
+  den Kern des Partikels verlagert, wodurch reifes, kugelförmiges HDL entsteht. Die Cholesterinester gelangen
+  direkt über den Scavenger-Rezeptor SR-BI in die Leber oder werden über CETP gegen Triglyceride auf
+  ApoB-Partikel übertragen.
+
+  Gemessen wird ApoA1 immunturbidimetrisch. Anders als HDL-C zählt es Protein und nicht den Cholesteringehalt,
+  der je Partikel stark schwankt. Der ApoB/ApoA1-Quotient setzt die Zahl atherogener Partikel (ein ApoB je
+  Partikel) ins Verhältnis zum HDL-Protein. Der [ApoB/ApoA1-Rechner](/guides/blutwerte/rechner) bildet ihn aus
+  beiden Werten.
+mechanism: >-
+  **ApoA1 und Quotient als Risikomarker.** In AMORIS mit 175 553 schwedischen Teilnehmern waren ApoB und der
+  Quotient ApoB/ApoA1 stark mit tödlichem Myokardinfarkt assoziiert, ApoA1 selbst wirkte protektiv, und ApoB war
+  ein stärkerer Prädiktor als LDL-C. In der Fall-Kontroll-Studie INTERHEART mit 52 Ländern hatte der nicht nüchtern
+  gemessene Quotient ApoB/ApoA1 das höchste populationsattributable Risiko aller Lipidmaße (54 Prozent, Odds Ratio
+  1,59 je Standardabweichung) gegenüber 32 Prozent für Gesamtcholesterin/HDL-C, konsistent über Ethnien,
+  Geschlechter und Altersgruppen. Die Emerging Risk Factors Collaboration fand dagegen für den Quotienten ApoB/ApoA1
+  (Hazard Ratio 1,49) praktisch dieselbe Vorhersagekraft wie für Non-HDL-C/HDL-C (1,50). Der Vorsprung der
+  Apolipoproteine hängt also vom Studiendesign ab.
+
+  **Assoziation ist nicht Kausalität.** Für HDL-C zeigt die Mendelsche Randomisierung von Voight, dass genetisch
+  höheres HDL-C das Infarktrisiko nicht senkt (Odds Ratio 0,93 je Standardabweichung über einen Genscore), während
+  die Beobachtungsdaten eine Odds Ratio von 0,62 nahelegten. Medikamente, die HDL-C anheben, blieben ohne Nutzen:
+  Dalcetrapib, Niacin in AIM-HIGH und Niacin mit Laropiprant in HPS2-THRIVE. Sehr hohes HDL-C war bei Madsen sogar
+  mit höherer Mortalität verbunden. ApoA1 ist plausibel der funktionell relevantere Teil von HDL, eine kausale
+  Schutzwirkung eines höheren Spiegels ist aber nicht belegt.
+
+  **Androgene.** Orale 17-alpha-alkylierte Steroide durchlaufen die Leber zuerst und induzieren die hepatische
+  Lipase, die HDL hydrolysiert und verkleinert. In der Crossover-Studie von Thompson senkte Stanozolol ApoA1 um 40
+  Prozent, intramuskuläres Testosteronenanthat nur um 8 Prozent. Unter mehreren Steroiden gleichzeitig fiel ApoA1
+  bei Hartgens von 1,41 auf 0,71 g/l, während ApoB von 0,96 auf 1,32 g/l stieg, und beide Werte waren sechs Wochen
+  nach dem Absetzen noch nicht zum Ausgangswert zurückgekehrt. Nandrolondecanoat allein veränderte ApoA1 in acht
+  Wochen nicht. Herbst zeigte unter supraphysiologischem Testosteron einen Anstieg der hepatischen Lipase um mehr
+  als 60 Prozent in drei Wochen. Der Quotient ApoB/ApoA1 erfasst beide Seiten dieser Verschiebung und eignet sich
+  deshalb zum Monitoring. Siehe auch [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b) und
+  [HDL-Cholesterin](/guides/blutwerte/hdl-cholesterin).
+highCauses:
+  - text: Östrogene, besonders orale Präparate
+    mechanism: Gesteigerte hepatische ApoA1-Synthese und geringere Aktivität der hepatischen Lipase
+    frequency: gelegentlich
+  - text: Regelmäßiger Alkoholkonsum
+    mechanism: Gesteigerte hepatische Produktion von ApoA1 und HDL
+    frequency: häufig
+  - text: Ausdauertraining und Gewichtsabnahme
+    mechanism: Höhere Lipoproteinlipase-Aktivität liefert mehr Oberflächenmaterial für HDL
+    frequency: häufig
+  - text: Genetische Varianten mit hohem HDL, etwa CETP-Defizienz
+    mechanism: Verminderter Austausch von Cholesterinestern verlängert die HDL-Verweildauer
+    frequency: selten
+lowCauses:
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: In der Crossover-Studie von Thompson fiel ApoA1 unter Stanozolol um 40 Prozent, getragen von einer Induktion der hepatischen Lipase um 123 Prozent
+    frequency: gelegentlich
+  - text: Kombinierter Gebrauch mehrerer anaboler Steroide
+    mechanism: Bei Hartgens fiel ApoA1 von 1,41 auf 0,71 g/l und war sechs Wochen nach dem Absetzen noch nicht zurück
+    frequency: gelegentlich
+  - text: Insulinresistenz, viszerale Adipositas, hohe Triglyceride
+    mechanism: CETP tauscht Cholesterinester gegen Triglyceride, triglyceridreiches HDL wird von der hepatischen Lipase verkleinert und ApoA1 schneller renal ausgeschieden
+    frequency: häufig
+  - text: Rauchen und Bewegungsmangel
+    mechanism: Geringere Lipoproteinlipase-Aktivität und weniger HDL-Reifung
+    frequency: häufig
+  - text: Akute Entzündung und Infekt
+    mechanism: Serumamyloid A verdrängt ApoA1 aus dem HDL-Partikel
+    frequency: gelegentlich
+  - text: Seltene Defekte wie Tangier-Krankheit, LCAT-Mangel oder ApoA1-Mutationen
+    mechanism: Fehlender Cholesterinefflux über ABCA1 oder fehlende Veresterung, unreifes ApoA1 wird rasch abgebaut
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    ApoA1 und der Quotient ApoB/ApoA1 änderten sich in der Copenhagen General Population Study nach üblichen
+    Mahlzeiten nicht. Eine Abnahme ohne Nüchternheit ist ausreichend
+  interferences:
+    - Immunturbidimetrische Assays sind standardisiert, Herstellerunterschiede bleiben aber möglich
+    - Starke Lipämie kann turbidimetrische Messungen stören
+confounders:
+  - Akute Entzündung oder Infekt in den Wochen vor der Messung
+  - Orale Kontrazeptiva oder Hormonersatz
+  - Alkoholkonsum in den Tagen davor
+  - Androgene, besonders oral wirksame Substanzen
+  - Starke Gewichtsveränderung
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für ApoA1 aus Kapillarblut oder Trockenblut gegen venöses Serum vor. Als
+    stabiles Protein ist eine gute Eignung plausibel, ohne Vergleichsdaten bleibt die Einstufung offen.
+clusterWith:
+  - apolipoprotein-b
+  - hdl-cholesterin
+  - non-hdl-cholesterin
+  - ldl-cholesterin
+  - triglyceride
+  - lipoprotein-a
+  - testosteron
+  - estradiol
+calculators:
+  - apob-apoa1
+figures:
+  - lipoproteine
+tags:
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein hohes ApoA1 ist kein Freibrief, genetisch oder medikamentös angehobenes HDL senkte das Risiko in Studien nicht
+  - Unter oralen Androgenen fällt ApoA1 drastisch, der Wert erholt sich nach dem Absetzen erst über Wochen
+  - Der Quotient ApoB/ApoA1 hängt von zwei Assays ab, Verläufe im gleichen Labor messen
+  - g/l und mg/dl unterscheiden sich um den Faktor 100, 1,4 g/l sind 140 mg/dl
+  - Akute Entzündung senkt ApoA1 vorübergehend, Messungen in dieser Phase unterschätzen den Ausgangswert
+evidenceSummary: >-
+  **Grad A** für den Quotienten ApoB/ApoA1 als Risikomarker. AMORIS und INTERHEART zeigen in sehr großen
+  Kollektiven eine starke, ethnienübergreifende Assoziation mit Myokardinfarkt, die Emerging Risk Factors
+  Collaboration bestätigt die Größenordnung.
+
+  **Grad B** für die Überlegenheit gegenüber Cholesterinquotienten. INTERHEART sieht einen klaren Vorsprung, die
+  Emerging Risk Factors Collaboration nicht. Der Unterschied ist vom Design abhängig.
+
+  **Grad C** für ApoA1 als eigenständiges Ziel. Mendelsche Randomisierung und Interventionsstudien zum HDL-Anstieg
+  sprechen gegen eine einfache kausale Schutzwirkung höherer Spiegel. Es gibt keine Leitlinie mit einem
+  ApoA1-Zielwert, deshalb sind hier keine Bereiche angelegt.
+
+  **Grad B** für die Androgeneffekte: kleine, aber kontrollierte Studien (Thompson als Crossover, Hartgens mit
+  randomisiertem Arm) mit konsistentem Mechanismus über die hepatische Lipase.
+evidence: B
+faq:
+  - question: Was sagt der ApoB/ApoA1-Quotient aus?
+    answer: Er setzt die Zahl atherogener Partikel ins Verhältnis zum HDL-Protein. In INTERHEART hatte er das höchste populationsattributable Infarktrisiko aller Lipidmaße.
+  - question: Ist ein hohes ApoA1 schützend?
+    answer: In Beobachtungsstudien ja, kausal ist das nicht belegt. Genetisch höheres HDL-C senkte das Infarktrisiko in der Mendelschen Randomisierung nicht, und HDL-anhebende Medikamente blieben ohne Nutzen.
+  - question: Warum fällt ApoA1 unter Steroiden?
+    answer: Orale 17-alpha-alkylierte Substanzen induzieren in der Leber die hepatische Lipase, die HDL abbaut. Unter Stanozolol fiel ApoA1 um 40 Prozent, unter injiziertem Testosteron um 8 Prozent.
+sources:
+  - walldius-2001
+  - mcqueen-2008
+  - langsted-2008
+  - erfc-2009
+  - voight-2012
+  - madsen-2017
+  - schwartz-2012
+  - hps2-thrive-2014
+  - aim-high-2011
+  - thompson-1989
+  - hartgens-2004
+  - herbst-2003
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Kein Referenzbereich und kein Grenzwert für ApoA1 oder den Quotienten angelegt. Eine Leitlinie oder große Referenzstudie mit Grenzwerten (etwa die von Walldius vorgeschlagenen Quotientengrenzen) suchen und belegen
+  - field: highCauses
+    note: Östrogene, Alkohol, Ausdauertraining und CETP-Defizienz als Ursachen hohen ApoA1 sind Lehrbuchwissen ohne zitierte Primärquelle
+  - field: lowCauses
+    note: Verdrängung von ApoA1 durch Serumamyloid A in der Akute-Phase-Reaktion, Rauchen sowie die seltenen genetischen Defekte mit Primärquellen belegen
+  - field: physiology
+    note: Bildungsorte, ABCA1, LCAT, SR-BI und CETP sind Lehrbuchwissen, Übersichtsarbeit als Quelle ergänzen
+  - field: capillary
+    note: Validierungsdaten für ApoA1 aus Kapillarblut gegen venöses Serum suchen

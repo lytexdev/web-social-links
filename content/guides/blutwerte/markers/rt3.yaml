@@ -1,0 +1,187 @@
+slug: rt3
+name: rT3
+abbreviations:
+  - rT3
+  - revT3
+synonyms:
+  - reverses T3
+  - reverses Trijodthyronin
+  - 3,3',5'-Trijodthyronin
+  - reverse triiodothyronine
+englishName: Reverse triiodothyronine
+category: schilddruese
+matrix: Serum
+tube: Serum, Assay nach Vorgabe des Labors
+conversion: rt3
+ranges: []
+summary: >-
+  rT3 entsteht, wenn die Deiodinase 3 am inneren Ring von T4 ein Jodatom entfernt. Es bindet den
+  Thyreoidhormonrezeptor praktisch nicht und ist damit ein Marker für die Richtung der Deiodinierung, nicht für die
+  Hormonwirkung. Als Messgröße ist rT3 bei kritischer Krankheit mechanistisch gut belegt. Die verbreiteten
+  Anwendungen in der Selbstdiagnostik, etwa ein hoher rT3-Wert oder ein niedriges Verhältnis fT3 zu rT3 als
+  Begründung einer Therapie, sind dagegen nicht durch Evidenz gedeckt.
+metaDescription: rT3, Deiodinase 3, Aussagekraft bei kritischer Krankheit, Low-T3-Syndrom und warum verbreitete rT3-Anwendungen nicht belegt sind.
+physiology: >-
+  T4 hat zwei Abbauwege. Die Deiodinase 1 und die Deiodinase 2 entfernen ein Jodatom am äußeren Ring und erzeugen
+  das rezeptoraktive [fT3](/guides/blutwerte/ft3). Die Deiodinase 3 entfernt ein Jodatom am inneren Ring und
+  erzeugt rT3, das am Rezeptor keine nennenswerte Aktivität zeigt. rT3 wird selbst weiter deiodiniert, überwiegend
+  durch die Deiodinase 1. Die Serumkonzentration ist deshalb das Ergebnis von zwei Flüssen: Bildung durch die
+  Deiodinase 3 und Abbau durch die Deiodinase 1.
+
+  Daraus folgt die wichtigste Einschränkung der Interpretation: Ein hoher rT3-Wert kann eine gesteigerte Bildung
+  bedeuten oder einen verminderten Abbau, und beides tritt bei denselben Zuständen gemeinsam auf. Aus der
+  Konzentration allein lässt sich nicht ablesen, welcher der beiden Flüsse sich geändert hat.
+mechanism: >-
+  **Was belegt ist.** Bei kritischer Krankheit verschiebt sich die Deiodinierung messbar. In Leber- und
+  Muskelbiopsien von 80 Intensivpatienten war die Deiodinase 1 in der Leber herunterreguliert und die Deiodinase 3
+  in Leber und Skelettmuskel induziert, obwohl sie in diesen Geweben bei Gesunden nicht nachweisbar ist. Parallel
+  waren TSH, T4 und T3 sowie das Verhältnis T3 zu rT3 niedriger als bei Gesunden und rT3 höher. Das Verhältnis T3
+  zu rT3 korrelierte positiv mit der Deiodinase-1-Aktivität in der Leber, und die Veränderung war am stärksten bei
+  Patienten mit schlechter Gewebeperfusion, während Patienten mit schwerem Hirnschaden die höchsten Werte zeigten.
+  Hier ist rT3 also tatsächlich ein Abbild eines Gewebeprozesses, allerdings in einer Situation, in der die
+  klinische Lage längst offensichtlich ist.
+
+  **Was nicht belegt ist.** Ein hoher rT3-Wert als eigenständige Diagnose und das Verhältnis fT3 zu rT3 als
+  Steuergröße einer Behandlung haben keine validierte Grundlage. Die Auswertung eines nationalen Referenzlabors
+  über ein Jahr umfasste 402 386 Anforderungen für Schilddrüsenwerte, darunter 91 767 Anforderungen für rT3. Nur
+  20 Prozent der anfordernden Behandler bestellten überhaupt einmal rT3, und 95 Prozent von ihnen höchstens
+  zweimal. Dagegen entfielen 29,5 Prozent aller rT3-Anforderungen auf 100 Behandler, also auf 0,1 Prozent aller
+  Anforderer, und von den 100 Behandlern mit dem höchsten Volumen wurden 60 der funktionellen Medizin zugeordnet.
+  Die begleitende systematische Literaturübersicht fand wenig Evidenz, die diese Anforderungsmengen stützt,
+  während auf den untersuchten Webseiten rT3 als Werkzeug zur Diagnose einer rT3-Dominanz und zur Steuerung einer
+  T3-Gabe beschrieben wurde. Die Übersicht von Gomes-Lima und Burman fasst den Stand nach vier Jahrzehnten
+  Forschung als weiterhin unklar zusammen.
+
+  **Das Kaloriendefizit.** In der Kohorte von Fontana mit langjähriger Kalorienrestriktion war T3 deutlich
+  niedriger als in beiden Vergleichsgruppen, während rT3 zwischen den Gruppen vergleichbar blieb. Das Low-T3 des
+  Energiedefizits ist also nicht zwangsläufig ein Hoch-rT3. Die beiden Muster, Energiedefizit und akute Krankheit,
+  unterscheiden sich im rT3, und wer rT3 in der Diätphase als Erklärung für Erschöpfungssymptome anführt, stützt
+  sich auf einen Befund, den diese Kohorte nicht zeigt.
+
+  **Methodik.** rT3 wird in sehr niedrigen Konzentrationen gemessen, die Verfahren sind nicht harmonisiert, und
+  ein international anerkanntes Referenzintervall ist mir nicht bekannt. Dieselben Interferenzen wie bei den
+  anderen Schilddrüsenparametern gelten auch hier, zusätzlich fehlt für rT3 die Qualitätssicherung über
+  Ringversuche, wie sie für TSH und fT4 etabliert ist. Ein Zahlenwert ohne Angabe von Labor und Methode ist
+  deshalb nicht übertragbar.
+halfLife: >-
+  Für rT3 wird eine Halbwertszeit deutlich kürzer als die von T4 angegeben, was hier nicht mit einer Primärquelle
+  belegt ist. Mechanistisch folgt die kurze Verweildauer daraus, dass rT3 ein bevorzugtes Substrat der Deiodinase 1
+  ist, weshalb jede Hemmung dieses Enzyms die Konzentration steigen lässt, ohne dass die Bildung zunehmen muss.
+highCauses:
+  - text: Kritische Krankheit, Sepsis, Operation, schlechte Gewebeperfusion
+    mechanism: Induktion der Deiodinase 3 in Leber und Muskel bei gleichzeitiger Herunterregulierung der Deiodinase 1, Bildung steigt und Abbau sinkt
+    frequency: häufig
+  - text: Zufuhr von T4 in höherer Dosis
+    mechanism: Mehr Substrat für beide Abbauwege, der inaktive Metabolit steigt mit
+    frequency: häufig
+  - text: Lebererkrankung
+    mechanism: Die Deiodinase 1 der Leber trägt den Abbau, bei eingeschränkter Leberfunktion steigt die Konzentration
+    frequency: gelegentlich
+  - text: Amiodaron
+    mechanism: Hemmung der Deiodinierung, beschrieben als Klasseneffekt des jodhaltigen Moleküls
+    frequency: gelegentlich
+lowCauses:
+  - text: Hypothyreose
+    mechanism: Weniger Substrat für beide Abbauwege
+    frequency: gelegentlich
+  - text: Schwerer Jodmangel
+    mechanism: Verminderte Hormonsynthese und damit weniger Substrat
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens und konsistent, analog zu den anderen Schilddrüsenparametern. Eine eigene Untersuchung zur Tagesrhythmik von rT3 liegt mir nicht vor
+  trainingPause: Keine belegte Vorgabe. Da akute Belastung die Achse insgesamt verschiebt, gilt dieselbe Zurückhaltung wie bei fT3
+  interferences:
+    - Die Verfahren sind nicht harmonisiert, ein übergreifendes Referenzintervall existiert nicht
+    - Für rT3 fehlt die Qualitätssicherung über Ringversuche, die für TSH und fT4 etabliert ist
+    - Dieselben Immunoassay-Interferenzen wie bei den anderen Schilddrüsenparametern gelten auch hier
+    - Zahlenwerte sind nur innerhalb desselben Labors und derselben Methode vergleichbar
+confounders:
+  - Akute Erkrankung und Intensivbehandlung
+  - Leberfunktion
+  - Zufuhr von Schilddrüsenhormon
+  - Amiodaron
+  - Verwendetes Verfahren und Labor
+pedTrtContext: >-
+  rT3 wird im Umfeld von Leistungssport und Körperoptimierung häufig als Erklärung für Erschöpfung in der
+  Diätphase angeführt. Die Datenlage stützt das nicht: In der Kalorienrestriktionskohorte fiel T3, während rT3
+  vergleichbar blieb. Wer in der Diät ein niedriges [fT3](/guides/blutwerte/ft3) findet, hat damit die Anpassung
+  beschrieben, und ein zusätzlicher rT3-Wert fügt keine Information hinzu, die eine Entscheidung ändert.
+
+  Unter Zufuhr von T4 steigt rT3 erwartbar, weil mehr Substrat für beide Abbauwege vorliegt. Ein hoher rT3-Wert
+  unter Substitution ist deshalb kein Hinweis auf eine Konversionsstörung, sondern die Folge des Angebots. Die
+  Anforderungsanalyse eines Referenzlabors zeigt, dass ein kleiner Teil der Behandler die große Mehrheit der
+  rT3-Bestimmungen veranlasst und dass die zugehörige Begründung aus Webseiten und nicht aus der
+  Primärliteratur stammt.
+capillary:
+  fingerprick: ungeeignet
+  tasso: ungeeignet
+  note: >-
+    Die Einstufung folgt hier nicht aus einer Matrixvalidierung, sondern aus der fehlenden Standardisierung der
+    Methode: Ohne harmonisiertes Verfahren und ohne Referenzintervall ist ein Zahlenwert aus Kapillarblut nicht
+    einordenbar, und es existiert kein Vergleichsmaßstab, gegen den eine Validierung erfolgen könnte. Solange die
+    diagnostische Fragestellung selbst nicht belegt ist, ändert eine bequemere Entnahmeart daran nichts.
+clusterWith:
+  - tsh
+  - ft4
+  - ft3
+calculators: []
+figures:
+  - hpt-achse
+tags:
+  - kraftsport
+pitfalls:
+  - Ein hoher rT3-Wert kann gesteigerte Bildung oder verminderten Abbau bedeuten, die Konzentration allein trennt das nicht
+  - Das Verhältnis fT3 zu rT3 hat keine validierten Grenzwerte und keine Endpunktdaten
+  - Unter Zufuhr von T4 steigt rT3 erwartbar, das ist Substratwirkung und keine Konversionsstörung
+  - Im Kaloriendefizit fällt T3, ohne dass rT3 zwangsläufig steigt, die beiden Muster sind nicht identisch
+  - Die Verfahren sind nicht harmonisiert, Werte verschiedener Labore sind nicht vergleichbar
+  - Bei kritischer Krankheit ist der Befund erwartbar und ändert die Behandlung der Grunderkrankung nicht
+  - nmol/l, ng/dl und pg/ml unterscheiden sich um Faktoren von 65 und mehr, Einheitenverwechslungen sind hier besonders häufig
+evidenceSummary: >-
+  **Grad B** für rT3 als Abbild der Deiodinierung bei kritischer Krankheit. Die Gewebeuntersuchung verbindet
+  Enzymaktivität, mRNA und Serumwerte in derselben Population und ist mechanistisch stark, bezieht sich aber auf
+  verstorbene Intensivpatienten und nicht auf ambulante Fragestellungen.
+
+  **Grad D** für die verbreiteten Anwendungen: rT3-Dominanz als Diagnose, ein hoher rT3-Wert als Begründung einer
+  Hormongabe und das Verhältnis fT3 zu rT3 als Steuergröße. Die Anforderungsanalyse eines nationalen
+  Referenzlabors zeigt eine extreme Konzentration der Anforderungen auf wenige Behandler, die systematische
+  Literatursuche derselben Arbeit findet wenig stützende Evidenz, und die zugehörige Begründung wurde auf
+  Webseiten und nicht in der Primärliteratur gefunden. Eine Übersicht zum Thema beschreibt den Stand nach vier
+  Jahrzehnten als weiterhin unklar.
+
+  **Keine Angabe möglich** zum Referenzbereich. Ein harmonisiertes Verfahren und ein übergreifendes
+  Referenzintervall sind mir nicht bekannt, deshalb wird hier bewusst kein Bereich geführt.
+
+  **Grad B** dafür, dass das Low-T3 der Energierestriktion nicht mit einem Anstieg von rT3 einhergeht. Die
+  Kohorte von Fontana zeigt vergleichbare rT3-Werte zwischen Restriktions-, Western- und Trainingsgruppe, ist aber
+  klein und im Querschnitt angelegt.
+evidence: D
+faq:
+  - question: Zeigt ein hoher rT3-Wert eine Konversionsstörung?
+    answer: Nicht zuverlässig. Die Konzentration ist das Ergebnis von Bildung durch die Deiodinase 3 und Abbau durch die Deiodinase 1, und bei denselben Zuständen ändern sich beide. Unter Zufuhr von T4 steigt rT3 schon deshalb, weil mehr Substrat vorliegt.
+  - question: Ist das Verhältnis fT3 zu rT3 eine sinnvolle Messgröße?
+    answer: Für die Beschreibung der Deiodinierung in Forschungsarbeiten ja. Als diagnostische Größe nein, denn es gibt keine validierten Grenzwerte, keine Endpunktdaten und keine harmonisierte Methode für rT3.
+  - question: Erklärt rT3 meine Erschöpfung in der Diät?
+    answer: Die Datenlage stützt das nicht. In der untersuchten Kohorte mit langjähriger Kalorienrestriktion war T3 niedriger, rT3 aber vergleichbar mit beiden Kontrollgruppen. Das Low-T3 des Defizits ist nicht dasselbe wie das Muster bei akuter Krankheit.
+  - question: Warum nennt diese Seite keinen Referenzbereich?
+    answer: Weil für rT3 kein harmonisiertes Verfahren und kein übergreifendes Referenzintervall existiert. Ein Zahlenwert ohne Angabe von Labor und Methode wäre Scheinpräzision.
+sources:
+  - peeters-2003
+  - schmidt-2018
+  - gomes-lima-2018
+  - fontana-2006
+  - welsh-2016
+  - fliers-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von rT3 suchen, die Angabe bleibt hier qualitativ
+  - field: highCauses
+    note: Hemmung der Deiodinierung durch Amiodaron mit einer eigenen Primärquelle belegen
+  - field: ranges
+    note: Prüfen, ob ein methodenspezifisches Referenzintervall für rT3 aus einer Referenzdatenpublikation vorliegt, das sich sinnvoll angeben lässt
+  - field: preanalytics.timeOfDay
+    note: Untersuchung zur Tagesrhythmik von rT3 suchen, die Vorgabe ist hier von den anderen Schilddrüsenparametern übernommen
+  - field: capillary
+    note: Die Einstufung beruht auf fehlender Methodenstandardisierung und nicht auf einer Matrixvalidierung, bei Harmonisierung neu bewerten

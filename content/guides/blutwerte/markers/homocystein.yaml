@@ -1,0 +1,176 @@
+slug: homocystein
+name: Homocystein
+abbreviations:
+  - Hcy
+  - tHcy
+  - HCY
+synonyms:
+  - Gesamthomocystein
+  - Plasmahomocystein
+  - Hyperhomocysteinämie
+  - MTHFR
+  - homocysteine
+  - total homocysteine
+englishName: Total homocysteine
+category: vitamine
+matrix: Plasma
+tube: EDTA-Plasma, sofort gekühlt und zügig zentrifugiert. Spezielle Röhrchen mit Stabilisator werden von manchen Laboren gefordert
+conversion: homocysteine
+ranges:
+  - sex: all
+    low: 13
+    unit: µmol/l
+    type: risiko
+    label: In VITACOG die Gruppe, in der B-Vitamine die Hirnatrophie am stärksten bremsten, keine allgemeine Behandlungsschwelle
+    evidence: C
+    sourceIds:
+      - smith-2010
+summary: >-
+  Homocystein ist ein Zwischenprodukt des Methioninstoffwechsels und ein funktioneller Marker für Folat, B12 und B6.
+  Erhöhte Werte sind in Beobachtungsstudien mit Herzinfarkt und Schlaganfall assoziiert, doch die Senkung mit
+  B-Vitaminen hat in großen randomisierten Studien keine kardiovaskulären Ereignisse verhindert. Der Wert ist damit vor
+  allem ein Hinweis auf einen Vitaminmangel oder eine eingeschränkte Nierenfunktion, nicht ein eigenständiges
+  Therapieziel.
+metaDescription: Homocystein als Marker für Folat, B12 und B6, MTHFR, Niere, Präanalytik und warum die Senkung in Studien keine Herzinfarkte verhindert.
+physiology: >-
+  Homocystein entsteht, wenn Methionin über S-Adenosylmethionin seine Methylgruppe abgibt. Es hat zwei Abbauwege:
+  die **Remethylierung** zu Methionin über die Methioninsynthase mit 5-Methyltetrahydrofolat als Methylspender und B12
+  als Koenzym, alternativ in der Leber über Betain, und die **Transsulfuration** über die B6-abhängige
+  Cystathionin-beta-Synthase zu Cystathionin und Cystein. Gemessen wird das Gesamthomocystein, also freies,
+  proteingebundenes und als Disulfid vorliegendes Homocystein (**Refsum 2004**).
+
+
+  Die **Methylentetrahydrofolat-Reduktase (MTHFR)** liefert das 5-Methyl-THF für die Remethylierung. Die Variante
+  677C>T vermindert ihre Aktivität, der Effekt auf Homocystein hängt aber stark vom Folatangebot ab.
+mechanism: >-
+  Homocystein steigt, wenn einer der beiden Abbauwege stockt. Deshalb ist der Wert unspezifisch: Folatmangel,
+  B12-Mangel, B6-Mangel, eingeschränkte Nierenfunktion und Genotyp verschieben ihn in dieselbe Richtung. Die Trennung
+  gelingt über Folat, Methylmalonsäure als B12-spezifischen Marker und Kreatinin beziehungsweise eGFR.
+
+
+  Der MTHFR-Genotyp zeigt die Abhängigkeit vom Folatangebot besonders klar. Der Unterschied zwischen TT und CC beträgt
+  in Regionen mit niedriger Folatzufuhr in Asien 3,12 µmol/l, in Ländern mit Folsäureanreicherung nur 0,13 µmol/l, und
+  das Schlaganfallrisiko des TT-Genotyps folgt diesem Muster mit einer Odds Ratio von 1,68 gegenüber 1,03 (**Holmes
+  2011**). Ein MTHFR-Befund ohne Homocystein- und Folatwert hat damit wenig Aussagekraft.
+
+
+  Die Niere ist der wichtigste nicht-vitaminbedingte Faktor: Mit sinkender glomerulärer Filtrationsrate steigt
+  Homocystein, sodass ein erhöhter Wert bei eingeschränkter Nierenfunktion nicht auf einen Vitaminmangel schließen
+  lässt (**Refsum 2004**).
+halfLife: >-
+  Für Plasmahomocystein wird hier keine Halbwertszeit angegeben. Nach Beginn einer Folsäuretherapie sinkt der Wert
+  innerhalb von Wochen; in den großen Studien senkte Folsäure Homocystein im Mittel um 25 Prozent (**Clarke 2010**).
+highCauses:
+  - text: Folatmangel
+    mechanism: Fehlendes 5-Methyl-THF bremst die Remethylierung. Unter 10 nmol/l Serumfolat steigt Homocystein messbar unabhängig von B12
+    frequency: häufig
+  - text: B12-Mangel, auch durch Metformin, Säureblocker oder vegane Ernährung
+    mechanism: Ausfall der Methioninsynthase, gleichzeitig steigt Methylmalonsäure
+    frequency: häufig
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Verminderte renale Clearance und gestörter renaler Abbau, unabhängig vom Vitaminstatus
+    frequency: häufig
+  - text: MTHFR 677TT bei niedriger Folatzufuhr
+    mechanism: Verminderte Enzymaktivität fällt nur bei knappem Folat ins Gewicht, in angereicherten Ländern ist der Effekt nahezu null
+    frequency: gelegentlich
+  - text: Hohe Methionin- und Proteinzufuhr kurz vor der Messung
+    mechanism: Mehr Substrat für die Homocysteinbildung, der Effekt ist postprandial
+    frequency: gelegentlich
+  - text: Klassische Homocystinurie durch Cystathionin-beta-Synthase-Mangel
+    mechanism: Blockade der Transsulfuration mit massiv erhöhten Werten
+    frequency: selten
+  - text: Verzögerte Probenverarbeitung
+    mechanism: Erythrozyten geben in Vollblut bei Raumtemperatur weiter Homocystein ab, der Wert steigt im Röhrchen
+    frequency: häufig
+lowCauses:
+  - text: Hohe Folsäure- und B-Vitaminzufuhr
+    mechanism: Gesteigerte Remethylierung, in den großen Interventionsstudien rund 25 Prozent Senkung
+    frequency: häufig
+  - text: Schwangerschaft
+    mechanism: Hämodilution und gesteigerter Stoffwechsel senken die Konzentration
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Nüchtern am Morgen, weil proteinreiche Mahlzeiten den Wert erhöhen
+  trainingPause: Kein belastbarer Trainingseffekt bekannt, der hier zitiert werden könnte
+  interferences:
+    - Vollblut bei Raumtemperatur lässt Homocystein aus Erythrozyten nachströmen, Probe kühlen und zügig zentrifugieren
+    - Immunoassays und chromatographische Verfahren sind nicht vollständig vergleichbar
+confounders:
+  - Nierenfunktion, Kreatinin und eGFR immer mitlesen
+  - Folat-, B12- und B6-Status
+  - Supplemente mit Folsäure oder B-Vitaminen
+  - Letzte proteinreiche Mahlzeit
+  - Zeit zwischen Entnahme und Zentrifugation
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Homocystein aus Kapillarblut liegt keine hier zitierbare Validierung vor. Weil der Wert im ungekühlten
+    Vollblut durch Freisetzung aus Erythrozyten steigt, sind Verfahren mit längerer Transportzeit ohne Stabilisierung
+    vermutlich ungeeignet, belegt ist das hier nicht.
+clusterWith:
+  - folat
+  - vitamin-b12
+  - vitamin-b6
+  - kreatinin
+  - egfr
+  - cystatin-c
+  - ldl-cholesterin
+  - apolipoprotein-b
+calculators:
+  - units
+figures:
+  - zentrifuge
+  - nephron
+tags:
+  - longevity
+pitfalls:
+  - Ein erhöhter Wert ist ein Hinweis auf Mangel oder Niere, kein Beleg für ein Gefäßrisiko, das sich durch Senkung beheben ließe
+  - Ohne Kreatinin oder eGFR ist ein erhöhtes Homocystein nicht interpretierbar
+  - Verzögert zentrifugierte Proben liefern falsch hohe Werte
+  - Ein MTHFR-Genotyp allein begründet keine Therapie, entscheidend ist der Homocysteinwert bei bekanntem Folatstatus
+  - Normales Homocystein unter Folsäure schließt einen B12-Mangel nicht aus
+evidenceSummary: >-
+  **Grad B** für die Assoziation mit Gefäßereignissen. In der Meta-Analyse der Homocysteine Studies Collaboration mit
+  individuellen Daten aus 30 Studien war ein um 25 Prozent niedrigeres Homocystein, rund 3 µmol/l, in prospektiven
+  Studien mit 11 Prozent weniger koronarer Herzkrankheit und 19 Prozent weniger Schlaganfällen verbunden. Die Autoren
+  nennen Homocystein höchstens einen mäßigen unabhängigen Prädiktor (**Homocysteine Studies 2002**).
+
+
+  **Grad A gegen kardiovaskulären Nutzen der Senkung**. Die Meta-Analyse von acht randomisierten Studien mit 37 485
+  Personen senkte Homocystein mit Folsäure um 25 Prozent, ohne Effekt auf schwere vaskuläre Ereignisse (Rate Ratio
+  1,01), Krebs (1,05) oder Gesamtmortalität (1,02) über median 5 Jahre (**Clarke 2010**). Die genetische Analyse zur
+  MTHFR-Variante passt dazu: In Regionen mit Folatanreicherung sagen Gene und Studien übereinstimmend keinen Nutzen
+  voraus. Offen bleibt der Effekt in Regionen mit niedriger Folatzufuhr, in denen keine Studie lief (**Holmes 2011**).
+
+
+  **Grad C** für Hirnatrophie und Kognition. In VITACOG bremsten Folsäure, B12 und B6 bei 168 Personen über 70 mit
+  leichter kognitiver Störung die jährliche Hirnatrophie von 1,08 auf 0,76 Prozent, bei Homocystein über 13 µmol/l um
+  53 Prozent (**Smith 2010**). Das ist ein Surrogat-Endpunkt in einer kleinen Einzelstudie, ein Effekt auf Demenz ist
+  nicht gezeigt.
+evidence: B
+faq:
+  - question: Mein Homocystein ist erhöht, muss ich es senken?
+    answer: Zuerst die Ursache klären, also Folat, B12, B6 und Nierenfunktion. Ein Vitaminmangel gehört behandelt, die Senkung des Homocysteins selbst hat in großen Studien aber keine Herzinfarkte oder Schlaganfälle verhindert.
+  - question: Was bedeutet eine MTHFR-Mutation?
+    answer: Die häufige Variante 677C>T erhöht Homocystein vor allem bei knapper Folatzufuhr. In Ländern mit guter Folatversorgung ist der Effekt auf Homocystein und Schlaganfall nahezu null.
+  - question: Warum soll die Probe sofort gekühlt werden?
+    answer: Rote Blutkörperchen geben im Röhrchen weiter Homocystein ab. Eine Probe, die bei Raumtemperatur liegt, zeigt einen zu hohen Wert.
+sources:
+  - refsum-2004
+  - holmes-2011
+  - clarke-2010
+  - homocysteine-studies-2002
+  - smith-2010
+  - fedosov-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich und die verbreitete Schwelle von 15 µmol/l für Hyperhomocysteinämie mit dem Volltext von Refsum 2004 belegen und als Bereiche ergänzen
+  - field: preanalytics.interferences
+    note: Geschwindigkeit des Anstiegs im ungekühlten Vollblut je Stunde aus Refsum 2004 oder einer präanalytischen Studie belegen
+  - field: lowCauses
+    note: Senkung von Homocystein in der Schwangerschaft mit einer Quelle belegen
+  - field: highCauses
+    note: Postprandialen Anstieg nach proteinreicher Mahlzeit quantitativ belegen

@@ -1,0 +1,229 @@
+slug: hs-crp
+name: hochsensitives CRP
+abbreviations:
+  - hs-CRP
+  - hsCRP
+  - CRPhs
+  - us-CRP
+synonyms:
+  - hochsensitives C-reaktives Protein
+  - high-sensitivity CRP
+  - kardiales CRP
+  - cardio CRP
+  - stille Entzündung
+  - Silent Inflammation
+englishName: High-sensitivity C-reactive protein
+category: entzuendung
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: crp
+ranges:
+  - sex: all
+    high: 1
+    unit: mg/l
+    type: risiko
+    label: Niedriges kardiovaskuläres Risiko nach AHA/CDC, unter 1 mg/l
+    evidence: B
+    sourceIds:
+      - pearson-2003
+  - sex: all
+    low: 1
+    high: 3
+    unit: mg/l
+    type: risiko
+    label: Mittleres kardiovaskuläres Risiko nach AHA/CDC, 1 bis 3 mg/l
+    evidence: B
+    sourceIds:
+      - pearson-2003
+  - sex: all
+    low: 3
+    unit: mg/l
+    type: risiko
+    label: Hohes kardiovaskuläres Risiko nach AHA/CDC, über 3 mg/l, sofern eine akute Entzündung ausgeschlossen ist
+    evidence: B
+    sourceIds:
+      - pearson-2003
+  - sex: all
+    low: 2
+    unit: mg/l
+    type: klinische-schwelle
+    label: Einschlussschwelle in JUPITER und CANTOS, in denen eine Senkung des Ereignisrisikos gezeigt wurde
+    evidence: A
+    sourceIds:
+      - ridker-2008
+      - ridker-2017
+summary: >-
+  hs-CRP ist dasselbe Protein wie CRP, gemessen mit einem Assay, der den Bereich unter 3 mg/l präzise auflöst. In
+  diesem Bereich spiegelt es niedriggradige, chronische Entzündung, die mit Gefäßereignissen und Sterblichkeit
+  assoziiert ist. Die Assoziation ist robust, aber zu einem großen Teil durch klassische Risikofaktoren erklärt, und
+  ein einzelner Wert schwankt so stark, dass er für eine Risikoeinstufung wiederholt werden sollte.
+metaDescription: hs-CRP und Gefäßrisiko, Klassen unter 1, 1 bis 3 und über 3 mg/l nach AHA/CDC, JUPITER, CANTOS, Training und Schwankung.
+physiology: >-
+  Biologisch gilt alles, was auf der Seite [CRP](/guides/blutwerte/crp) steht: hepatische Synthese unter
+  Interleukin-6, konstante Clearance mit 19 Stunden Halbwertszeit. Der Unterschied liegt im Messbereich. Klassische
+  CRP-Assays sind auf die Akute-Phase-Reaktion ausgelegt und werden unterhalb von etwa 3 bis 5 mg/l unpräzise. Für die
+  kardiovaskuläre Fragestellung liegt der relevante Bereich jedoch genau dort, bei Gesunden findet Macy einen Median
+  von 0,64 mg/l.
+
+  Die Quellen niedriggradiger Entzündung sind vor allem viszerales Fettgewebe, das Interleukin-6 systemisch abgibt,
+  sowie Rauchen, Insulinresistenz und chronische lokale Entzündungsherde. hs-CRP ist dabei eher Zeiger als Ursache:
+  Die Mendelsche Randomisierung über den Interleukin-6-Rezeptor stützt eine kausale Rolle des
+  Interleukin-6-Signalwegs für die koronare Herzkrankheit, nicht des CRP-Moleküls selbst.
+mechanism: >-
+  **Risikoklassen.** Die gemeinsame Stellungnahme von AHA und CDC aus dem Jahr 2003 teilt hs-CRP in drei Klassen:
+  unter 1 mg/l niedrig, 1 bis 3 mg/l mittel, über 3 mg/l hoch. Die Grenzen sind Konvention, keine physiologischen
+  Schwellen.
+
+  **Größe der Assoziation.** Die individuelle Meta-Analyse der Emerging Risk Factors Collaboration mit 160 309
+  Personen aus 54 Kohorten findet eine nahezu log-lineare Beziehung. Je Standardabweichung des logarithmierten CRP,
+  also etwa einer Verdreifachung, steigt das Risiko für koronare Herzkrankheit um den Faktor 1,63 nach Adjustierung
+  für Alter und Geschlecht und nur noch um 1,37 nach Adjustierung für klassische Risikofaktoren, nach zusätzlicher
+  Adjustierung für Fibrinogen um 1,23. Die Assoziation mit nicht-vaskulärer Sterblichkeit ist ähnlich groß (1,54),
+  was gegen einen spezifisch vaskulären Mechanismus spricht.
+
+  **Intervention.** Zwei RCTs nutzen hs-CRP als Einschlusskriterium. In JUPITER senkte Rosuvastatin bei Personen mit
+  LDL unter 130 mg/dl und hs-CRP ab 2 mg/l das LDL um 50 Prozent und hs-CRP um 37 Prozent, die Ereignisrate fiel mit
+  einer Hazard Ratio von 0,56. Welcher Anteil auf LDL und welcher auf Entzündung entfällt, lässt das Design nicht
+  trennen. CANTOS prüfte erstmals eine rein antiinflammatorische Therapie: Canakinumab gegen Interleukin-1-beta senkte
+  hs-CRP ohne Lipideffekt und das Ereignisrisiko in der 150-mg-Gruppe mit einer Hazard Ratio von 0,85, bei mehr
+  tödlichen Infektionen und ohne Unterschied in der Gesamtsterblichkeit.
+
+  **Training und Gewicht.** Die Meta-Analyse von Fedewa mit 83 kontrollierten Studien findet eine Senkung durch
+  Training mit einer Effektstärke von 0,26, stärker bei gleichzeitigem Verlust an BMI oder Körperfett (0,38), aber
+  auch ohne Gewichtsverlust (0,19). Nach Selvin sinkt CRP im Mittel um 0,13 mg/l je Kilogramm Gewichtsverlust.
+  Akut hebt eine harte Einheit den Wert dagegen für Tage, ein Basiswert gehört deshalb in eine Trainingspause.
+halfLife: >-
+  Wie CRP rund 19 Stunden (**Vigushin 1993**). Für die Risikoabschätzung ist die Halbwertszeit weniger wichtig als
+  die intraindividuelle Variabilität von 42 Prozent, die Macy bei Gesunden gemessen hat. Zwei Werte müssen sich um mehr
+  als 118 Prozent unterscheiden, bevor die Differenz nicht mehr durch Zufall und Biologie erklärbar ist.
+highCauses:
+  - text: Viszerale Adipositas und metabolisches Syndrom
+    mechanism: Fettgewebe gibt Interleukin-6 systemisch ab, die arterielle Konzentration korreliert mit BMI und Körperfett
+    frequency: häufig
+  - text: Rauchen
+    mechanism: Chronische Atemwegsentzündung mit erhöhter Zytokinlast
+    frequency: häufig
+  - text: Orale Kontrazeptiva und orale Östrogentherapie
+    mechanism: Hepatischer First-Pass steigert die CRP-Synthese. Anwenderinnen hatten in der Studie von Cauci rund viermal häufiger Werte zwischen 3 und 10 mg/l
+    frequency: häufig
+  - text: Unerkannter oder abklingender Infekt, Zahnfleischentzündung
+    mechanism: Akute-Phase-Reaktion überlagert den Basalwert
+    frequency: häufig
+  - text: Harte Trainingseinheit in den Tagen vor der Messung
+    mechanism: Muskuläres Interleukin-6 induziert die hepatische Synthese, das Maximum liegt 24 bis 72 Stunden nach der Belastung
+    frequency: häufig
+  - text: Chronisch-entzündliche und Autoimmunerkrankungen
+    mechanism: Dauerhaft aktiver Interleukin-6-Signalweg
+    frequency: gelegentlich
+lowCauses:
+  - text: Regelmäßiges Ausdauer- und Krafttraining
+    mechanism: Weniger viszerales Fett und geringere basale Interleukin-6-Produktion, nach Fedewa auch unabhängig vom Gewichtsverlust
+    frequency: häufig
+  - text: Gewichtsverlust
+    mechanism: Rund minus 0,13 mg/l je Kilogramm in der Übersicht von Selvin
+    frequency: häufig
+  - text: Statine
+    mechanism: Minus 37 Prozent in JUPITER
+    frequency: gelegentlich
+  - text: Interleukin-1- oder Interleukin-6-Blockade
+    mechanism: Unterbrechung der Signalkette zur hepatischen Synthese
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Ohne relevante Tagesrhythmik
+  trainingPause: Mindestens drei Tage ohne harte oder lange Einheiten, nach Wettkämpfen länger, weil CRP 24 bis 72 Stunden nach der Belastung am höchsten ist
+  interferences:
+    - Nur ein als hochsensitiv ausgewiesener Assay misst den Bereich unter 3 mg/l zuverlässig
+    - Akute Infekte, Impfungen und Verletzungen der letzten zwei Wochen machen den Wert für die Risikoabschätzung unbrauchbar
+confounders:
+  - Infekt oder Impfung in den letzten zwei Wochen
+  - Harte Belastung in den letzten drei Tagen
+  - Orale Kontrazeptiva und orale Östrogene
+  - Statine und antientzündliche Medikamente
+  - Rauchen
+  - Starke Gewichtsveränderung in den letzten Monaten
+pedTrtContext: >-
+  Für Anwender ist hs-CRP vor allem dann aussagekräftig, wenn Trainingsbelastung und Injektionsstellen als Ursache
+  ausgeschlossen sind. Ein Wert über 3 mg/l nach einer Trainingspause und ohne Infekt ist ein Grund, die übrigen
+  Risikomarker ernst zu nehmen, weil Androgene gleichzeitig HDL senken, LDL und Apolipoprotein B anheben und den
+  Hämatokrit steigern können, siehe [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b). Orale Östrogene heben
+  hs-CRP über die Leber, ein Anstieg unter Östrogenmedikation ist deshalb kein eigenständiges Entzündungssignal. Für
+  die direkte Wirkung exogener Androgene auf hs-CRP liegt hier keine belastbare Quelle vor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für den hochsensitiven Messbereich ist die Präzision entscheidend. Eine Vergleichsstudie für hs-CRP aus
+    Kapillarblut oder Trockenblut gegen venöses Serum wurde für diesen Guide nicht ausgewertet, die Eignung bleibt
+    offen.
+clusterWith:
+  - crp
+  - interleukin-6
+  - apolipoprotein-b
+  - ldl-cholesterin
+  - lipoprotein-a
+  - homa-index
+  - nuechtern-insulin
+  - triglyceride
+  - hdl-cholesterin
+figures:
+  - akute-phase
+tags:
+  - longevity
+  - kraftsport
+pitfalls:
+  - Ein Einzelwert reicht für die Risikoeinstufung nicht, die biologische Schwankung liegt bei rund 40 Prozent
+  - Werte über 10 mg/l sind Akute-Phase-Reaktion und gehören nicht in die Risikoklassen
+  - Nach harten Trainingseinheiten ist hs-CRP für Tage erhöht, ein Basiswert braucht eine Pause
+  - Ein Großteil der Assoziation mit Herzinfarkt verschwindet nach Adjustierung für klassische Risikofaktoren
+  - hs-CRP ist ein Zeiger auf den Interleukin-6-Signalweg, das Molekül selbst ist nach genetischen Daten nicht die Ursache
+  - Orale Östrogene heben den Wert, ohne dass dies dieselbe Bedeutung hat wie eine entzündliche Erhöhung
+evidenceSummary: >-
+  **Grad A** für die prospektive Assoziation mit kardiovaskulären Ereignissen und Sterblichkeit. Die Meta-Analyse der
+  Emerging Risk Factors Collaboration ist mit 160 309 Personen und 27 769 Ereignissen die belastbarste Grundlage. Sie
+  zeigt aber auch, dass der Effekt nach Adjustierung deutlich schrumpft und dass nicht-vaskuläre Sterblichkeit ähnlich
+  stark assoziiert ist.
+
+  **Grad A** dafür, dass Absenken der Entzündung Ereignisse senken kann. CANTOS belegt das ohne Lipideffekt, die
+  genetischen Daten zum Interleukin-6-Rezeptor stützen einen kausalen Beitrag des Signalwegs. Ob das Senken von hs-CRP
+  selbst das Ziel sein sollte, ist damit nicht gezeigt.
+
+  **Grad B** für die Risikoklassen. Die Grenzen 1 und 3 mg/l der AHA/CDC-Stellungnahme sind pragmatisch gesetzt.
+  Die ACC/AHA-Leitlinie von 2019 führt hs-CRP ab 2 mg/l als risikoerhöhenden Faktor, also mit einer anderen Schwelle.
+  Wie stark hs-CRP die Risikovorhersage über klassische Faktoren hinaus verbessert, ist umstritten.
+
+  **Grad B** für Training und Gewicht. Die Meta-Analyse von Fedewa kombiniert randomisierte und nicht randomisierte
+  Studien, der Effekt ist konsistent, aber klein.
+evidence: B
+faq:
+  - question: Welcher hs-CRP-Wert ist gut?
+    answer: Unter 1 mg/l gilt nach AHA/CDC als niedriges, 1 bis 3 mg/l als mittleres und über 3 mg/l als hohes kardiovaskuläres Risiko. Das sind Konventionen, kein Zielwert mit Outcome-Beleg.
+  - question: Warum ist mein hs-CRP nach dem Training erhöht?
+    answer: Muskelarbeit setzt Interleukin-6 frei, die Leber antwortet mit CRP. Das Maximum liegt 24 bis 72 Stunden nach der Belastung. Für einen Basiswert sind drei oder mehr Tage Pause sinnvoll.
+  - question: Wie oft sollte man hs-CRP messen?
+    answer: Für eine Risikoeinstufung mindestens zweimal im Abstand einiger Wochen, weil der Wert intraindividuell um rund 40 Prozent schwankt. Werte über 10 mg/l werden verworfen und wiederholt.
+  - question: Senkt Training das hs-CRP?
+    answer: Ja, im Mittel moderat. Die Meta-Analyse von Fedewa zeigt einen Effekt auch ohne Gewichtsverlust, stärker mit Abnahme von Körperfett.
+sources:
+  - pearson-2003
+  - kaptoge-2010
+  - ridker-2008
+  - ridker-2017
+  - arnett-2019
+  - swerdlow-2012
+  - macy-1997
+  - vigushin-1993
+  - fedewa-2017
+  - selvin-2007
+  - kasapis-2005
+  - waskiewicz-2025
+  - mohamed-ali-1997
+  - cauci-2008
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Klassen unter 1, 1 bis 3 und über 3 mg/l sowie die Empfehlung, zwei Messungen im Abstand von etwa zwei Wochen zu mitteln, im Volltext von Pearson 2003 nachlesen. Der Volltext war über die PubMed-Werkzeuge nicht verfügbar
+  - field: evidenceSummary
+    note: Die Einstufung von hs-CRP ab 2 mg/l als risikoerhöhender Faktor in der ACC/AHA-Leitlinie 2019 im Volltext bestätigen, der Volltext war nicht abrufbar
+  - field: capillary
+    note: Validierung von hs-CRP aus Kapillarblut oder Trockenblut gegen venöses Serum suchen

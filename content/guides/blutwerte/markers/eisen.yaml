@@ -1,0 +1,175 @@
+slug: eisen
+name: Eisen im Serum
+abbreviations:
+  - Fe
+  - SI
+  - sFe
+synonyms:
+  - Serumeisen
+  - Eisenwert
+  - Plasmaeisen
+  - transferringebundenes Eisen
+  - serum iron
+englishName: Serum iron
+category: eisen
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, hämolysefrei, morgens nüchtern
+conversion: iron
+ranges: []
+summary: >-
+  Serumeisen misst das an Transferrin gebundene Transporteisen, einen kleinen, sehr schnell umgesetzten Pool. Der Wert
+  schwankt über den Tag deutlich, steigt nach Eisentabletten und fällt bei Entzündung innerhalb von Stunden, auch bei
+  vollen Speichern. Allein ist er für die Beurteilung des Eisenstatus ungeeignet; nützlich ist er als Rechengröße für
+  die Transferrinsättigung und im Verbund mit Ferritin und CRP.
+metaDescription: Serumeisen als schwankender Transportpool, Tagesrhythmik, Anstieg nach Eisentabletten, Abfall bei Entzündung, Auswertung nur mit TSAT und Ferritin.
+physiology: >-
+  Eisen zirkuliert im Plasma fast vollständig an **Transferrin** gebunden. Dieser Pool wird aus zwei Quellen gespeist:
+  aus der Resorption im Duodenum über den Exporter Ferroportin der Enterozyten und, mengenmäßig weit überwiegend, aus
+  Makrophagen, die gealterte Erythrozyten abbauen und das Eisen über Ferroportin freigeben. Abnehmer ist vor allem das
+  Knochenmark, das Transferrin über den Transferrinrezeptor aufnimmt (**Camaschella 2015**).
+
+
+  Der Pool ist klein im Verhältnis zum Umsatz. Nach einer intravenösen Gabe von Eisen an Gesunde wurde
+  transferringebundenes Eisen mit einer terminalen Halbwertszeit von 1,2 bis 2 Stunden aus dem Plasma entfernt
+  (**Pratt 2017**). Deshalb bildet Serumeisen den Fluss der letzten Stunden ab und nicht den Speicher.
+mechanism: >-
+  Den Zufluss steuert **Hepcidin**. Es bindet Ferroportin und führt zu dessen Abbau, Eisenresorption und Freisetzung aus
+  Makrophagen brechen ein. Interleukin-6 induziert Hepcidin, schon eine Infusion bei Gesunden senkt das Serumeisen
+  innerhalb von Stunden (**Nemeth 2004**). Das ist der Kern der Anämie bei chronischer Entzündung: niedriges Serumeisen
+  trotz gefüllter oder überfüllter Speicher (**Weiss 2005**).
+
+
+  Hepcidin selbst folgt einem Tagesgang und steigt im Serum vom Morgen zum Nachmittag (**Kroot 2009**), und das
+  Serumeisen zeigte unter Placebo eine ausgeprägte Tagesschwankung (**Pratt 2017**). Orales Eisen erhöht Hepcidin
+  nach Dosen ab 60 mg noch 24 Stunden später und senkt die fraktionelle Resorption der Folgedosis um 35 bis 45 Prozent
+  (**Moretti 2015**). Eine Messung am Morgen nach einer Eisentablette vom Vortag zeigt also einen Pool, der durch die
+  Tablette selbst und die nachfolgende Hepcidinantwort zugleich verschoben ist.
+
+
+  Für die Interpretation gilt die gleiche Matrix wie bei [Ferritin](/guides/blutwerte/ferritin): Serumeisen allein
+  unterscheidet Eisenmangel nicht von Entzündung, weil beide den Wert senken. Erst Transferrin beziehungsweise
+  [Transferrinsättigung](/guides/blutwerte/transferrinsaettigung), Ferritin und CRP trennen die Konstellationen.
+halfLife: >-
+  Transferringebundenes Eisen wird nach intravenöser Gabe mit einer Halbwertszeit von 1,2 bis 2 Stunden aus dem Plasma
+  entfernt (**Pratt 2017**). Der Wert reagiert damit innerhalb von Stunden auf Nahrung, Supplemente und Entzündung.
+highCauses:
+  - text: Eisentablette oder eisenreiche Mahlzeit vor der Entnahme
+    mechanism: Resorbiertes Eisen gelangt über Ferroportin direkt in den Transferrinpool und erhöht den Wert für Stunden
+    frequency: häufig
+  - text: Hereditäre Hämochromatose
+    mechanism: Hepcidinmangel lässt Ferroportin aktiv, Resorption und Makrophagenfreisetzung laufen ungebremst
+    frequency: selten
+  - text: Hämolyse in vivo oder in der Probe
+    mechanism: Freisetzung von Eisen aus Erythrozyten, in der Probe zusätzlich Störung der Photometrie
+    frequency: gelegentlich
+  - text: Akuter Leberzellschaden
+    mechanism: Freisetzung von Speichereisen aus Hepatozyten
+    frequency: gelegentlich
+  - text: Ineffektive Erythropoese und Transfusionen
+    mechanism: Supprimiertes Hepcidin bei gesteigerter, aber ineffektiver Blutbildung, dazu Eisenzufuhr aus Transfusionen
+    frequency: selten
+lowCauses:
+  - text: Eisenmangel durch Blutverlust, Blutspende, geringe Zufuhr oder Malabsorption
+    mechanism: Leerer Speicher liefert zu wenig Eisen in den Transportpool, Transferrin steigt kompensatorisch
+    frequency: häufig
+  - text: Akute oder chronische Entzündung, Infekt, Operation, intensive Belastung
+    mechanism: Interleukin-6 induziert Hepcidin, Ferroportin wird abgebaut, Eisen bleibt in Makrophagen und Enterozyten
+    frequency: häufig
+  - text: Probenentnahme am Nachmittag oder Abend
+    mechanism: Tagesgang des Serumeisens, parallel zum Anstieg des Hepcidins über den Tag
+    frequency: häufig
+  - text: Gesteigerte Erythropoese unter Testosteron oder Erythropoetin
+    mechanism: Erhöhte Eisenaufnahme ins Knochenmark leert den Transportpool und den Speicher
+    frequency: gelegentlich
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Morgens nüchtern, Verlaufswerte immer zur gleichen Uhrzeit, weil Serumeisen eine ausgeprägte Tagesrhythmik hat
+  trainingPause: Nach intensiver Belastung steigen Interleukin-6 und Hepcidin für Stunden, das Serumeisen fällt. Vor einer Statusbestimmung keine harte Einheit am Vortag
+  interferences:
+    - Hämolyse erhöht den Messwert
+    - Eisenpräparate in den 24 Stunden vor der Entnahme erhöhen den Wert direkt
+    - Intravenöse Eisengaben machen Serumeisen und TSAT für Tage nicht interpretierbar
+    - EDTA-Plasma ist ungeeignet, weil EDTA Eisen komplexiert
+confounders:
+  - Uhrzeit der Entnahme
+  - Letzte Mahlzeit und Eisenpräparate
+  - CRP und akute Infekte
+  - Training am Vortag
+  - Menstruation und Blutspende in den letzten Wochen
+pedTrtContext: >-
+  Testosteron steigert die Erythropoese über erhöhtes Erythropoetin und senkt Hepcidin; in einer randomisierten
+  Studie fielen Ferritin und Hepcidin nach einem und drei Monaten, und der lösliche Transferrinrezeptor stieg als
+  Zeichen vermehrter Eisenverwertung (**Bachman 2014**). Für das Serumeisen bedeutet das zwei gegenläufige Kräfte:
+  Niedriges Hepcidin öffnet die Resorption, der erhöhte Bedarf des Knochenmarks leert den Pool. Ein einzelner
+  Eisenwert ist in dieser Situation nicht aussagekräftig, maßgeblich sind Ferritin, TSAT und Hämatokrit im Verlauf.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Serumeisen aus Kapillarblut liegt keine hier zitierbare Validierung vor. Hämolyse, die bei Kapillarentnahmen
+    häufiger ist, erhöht den Wert, deshalb ist eine Verzerrung nach oben plausibel, aber hier nicht quantifiziert.
+clusterWith:
+  - ferritin
+  - transferrin
+  - transferrinsaettigung
+  - crp
+  - haemoglobin
+  - mcv
+  - rdw
+  - haematokrit
+calculators:
+  - tsat
+figures:
+  - eisenstoffwechsel
+  - zirkadian
+  - akute-phase
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Serumeisen allein sagt nichts über den Speicher, ein normaler Wert schließt Eisenmangel nicht aus
+  - Niedriges Serumeisen bei hohem CRP ist meist Entzündung und kein Mangel
+  - Ein Wert am Nachmittag oder nach dem Frühstück ist mit einem Nüchternwert vom Morgen nicht vergleichbar
+  - Nach Eisentabletten am Vortag ist der Wert erhöht und die Resorption gleichzeitig gedrosselt
+  - Hohe Einzelwerte sind ohne Transferrinsättigung und Ferritin kein Hinweis auf Hämochromatose
+evidenceSummary: >-
+  **Grad A** für den Mechanismus: Hepcidin steuert über Ferroportin den Zufluss in den Transportpool, und Interleukin-6
+  senkt Serumeisen über Hepcidin experimentell belegt (**Nemeth 2004**, **Camaschella 2015**).
+
+
+  **Grad B** für die präanalytischen Schwankungen. Die Tagesrhythmik des Serumeisens ist in einer kontrollierten
+  Studie unter Placebo dokumentiert (**Pratt 2017**), der parallele Hepcidinanstieg über den Tag ebenfalls
+  (**Kroot 2009**). Die Hepcidinantwort auf orales Eisen und die verminderte Resorption der Folgedosis sind in
+  Isotopenstudien belegt (**Moretti 2015**, **Stoffel 2017**). Die Größe der Tagesschwankung beim einzelnen Menschen
+  ist hier nicht beziffert.
+
+
+  Ein eigener Referenzbereich wird nicht angegeben, weil Serumeisen diagnostisch nur über die
+  Transferrinsättigung verwertet wird.
+evidence: B
+faq:
+  - question: Mein Eisenwert ist niedrig, habe ich Eisenmangel?
+    answer: Nicht unbedingt. Serumeisen fällt auch bei Entzündung, am Nachmittag und nach hartem Training. Ob ein Mangel vorliegt, zeigen Ferritin, Transferrinsättigung und CRP.
+  - question: Soll ich vor der Eisenmessung meine Eisentablette weglassen?
+    answer: Ja. Eine Tablette erhöht das Serumeisen direkt und hebt Hepcidin für mindestens 24 Stunden. Für einen verwertbaren Wert sollte die letzte Einnahme mindestens einen Tag zurückliegen.
+  - question: Warum soll Eisen morgens nüchtern bestimmt werden?
+    answer: Weil der Wert einen ausgeprägten Tagesgang hat und nach Mahlzeiten steigt. Nur standardisierte Morgenwerte sind untereinander vergleichbar.
+sources:
+  - camaschella-2015
+  - weiss-2005
+  - nemeth-2004
+  - pratt-2017
+  - kroot-2009
+  - moretti-2015
+  - stoffel-2017
+  - bachman-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Laborüblichen Referenzbereich für Serumeisen getrennt nach Geschlecht mit einer Quelle ergänzen
+  - field: preanalytics.timeOfDay
+    note: Amplitude der Tagesschwankung des Serumeisens beim Menschen und den Zeitpunkt des Maximums mit einer Primärquelle belegen, Pratt 2017 beschreibt die Schwankung nur qualitativ
+  - field: preanalytics.interferences
+    note: Dauer der Nichtverwertbarkeit nach intravenösem Eisen und die Ungeeignetheit von EDTA-Plasma mit Herstellerangaben oder Primärquelle belegen
+  - field: highCauses
+    note: Ausmaß und Dauer des Serumeisenanstiegs nach oraler Einnahme mit einer Absorptionsstudie belegen

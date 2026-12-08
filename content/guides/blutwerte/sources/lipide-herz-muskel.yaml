@@ -1,0 +1,259 @@
+- id: martin-2013
+  type: Kohorte
+  citation: Martin SS, Blaha MJ, Elshazly MB, et al. Comparison of a novel method vs the Friedewald equation for estimating low-density lipoprotein cholesterol levels from the standard lipid profile. JAMA 2013;310(19):2061-2068
+  doi: 10.1001/jama.2013.280532
+  pmid: '24240933'
+- id: miller-2010
+  type: Referenzdaten
+  citation: Miller WG, Myers GL, Sakurabayashi I, et al. Seven direct methods for measuring HDL and LDL cholesterol compared with ultracentrifugation reference measurement procedures. Clin Chem 2010;56(6):977-986
+  doi: 10.1373/clinchem.2009.142810
+  pmid: '20378768'
+- id: langlois-2020
+  type: Leitlinie
+  citation: Langlois MR, Nordestgaard BG, Langsted A, et al. Quantifying atherogenic lipoproteins for lipid-lowering strategies. Consensus-based recommendations from EAS and EFLM. Clin Chem Lab Med 2020;58(4):496-517
+  doi: 10.1515/cclm-2019-1253
+  pmid: '31855562'
+- id: langsted-2008
+  type: Kohorte
+  citation: Langsted A, Freiberg JJ, Nordestgaard BG. Fasting and nonfasting lipid levels. Influence of normal food intake on lipids, lipoproteins, apolipoproteins, and cardiovascular risk prediction. Circulation 2008;118(20):2047-2056
+  doi: 10.1161/CIRCULATIONAHA.108.804146
+  pmid: '18955664'
+- id: ference-2017
+  type: Leitlinie
+  citation: Ference BA, Ginsberg HN, Graham I, et al. Low-density lipoproteins cause atherosclerotic cardiovascular disease. 1. Evidence from genetic, epidemiologic, and clinical studies. A consensus statement from the European Atherosclerosis Society Consensus Panel. Eur Heart J 2017;38(32):2459-2472
+  doi: 10.1093/eurheartj/ehx144
+  pmid: '28444290'
+- id: ctt-2010
+  type: Meta-Analyse
+  citation: Cholesterol Treatment Trialists' (CTT) Collaboration. Efficacy and safety of more intensive lowering of LDL cholesterol. A meta-analysis of data from 170,000 participants in 26 randomised trials. Lancet 2010;376(9753):1670-1681
+  doi: 10.1016/S0140-6736(10)61350-5
+  pmid: '21067804'
+- id: boekholdt-2012
+  type: Meta-Analyse
+  citation: Boekholdt SM, Arsenault BJ, Mora S, et al. Association of LDL cholesterol, non-HDL cholesterol, and apolipoprotein B levels with risk of cardiovascular events among patients treated with statins. A meta-analysis. JAMA 2012;307(12):1302-1309
+  doi: 10.1001/jama.2012.366
+  pmid: '22453571'
+- id: erfc-2009
+  type: Meta-Analyse
+  citation: Emerging Risk Factors Collaboration, Di Angelantonio E, Sarwar N, et al. Major lipids, apolipoproteins, and risk of vascular disease. JAMA 2009;302(18):1993-2000
+  doi: 10.1001/jama.2009.1619
+  pmid: '19903920'
+- id: brunner-2019
+  type: Kohorte
+  citation: Brunner FJ, Waldeyer C, Ojeda F, et al. Application of non-HDL cholesterol for population-based cardiovascular risk stratification. Results from the Multinational Cardiovascular Risk Consortium. Lancet 2019;394(10215):2173-2183
+  doi: 10.1016/S0140-6736(19)32519-X
+  pmid: '31810609'
+- id: varbo-2013
+  type: Kohorte
+  citation: Varbo A, Benn M, Tybjaerg-Hansen A, et al. Remnant cholesterol as a causal risk factor for ischemic heart disease. J Am Coll Cardiol 2013;61(4):427-436
+  doi: 10.1016/j.jacc.2012.08.1026
+  pmid: '23265341'
+- id: miller-2011
+  type: Leitlinie
+  citation: Miller M, Stone NJ, Ballantyne C, et al. Triglycerides and cardiovascular disease. A scientific statement from the American Heart Association. Circulation 2011;123(20):2292-2333
+  doi: 10.1161/CIR.0b013e3182160726
+  pmid: '21502576'
+- id: voight-2012
+  type: Kohorte
+  citation: Voight BF, Peloso GM, Orho-Melander M, et al. Plasma HDL cholesterol and risk of myocardial infarction. A mendelian randomisation study. Lancet 2012;380(9841):572-580
+  doi: 10.1016/S0140-6736(12)60312-2
+  pmid: '22607825'
+- id: madsen-2017
+  type: Kohorte
+  citation: Madsen CM, Varbo A, Nordestgaard BG. Extreme high high-density lipoprotein cholesterol is paradoxically associated with high mortality in men and women. Two prospective cohort studies. Eur Heart J 2017;38(32):2478-2486
+  doi: 10.1093/eurheartj/ehx163
+  pmid: '28419274'
+- id: schwartz-2012
+  type: RCT
+  citation: Schwartz GG, Olsson AG, Abt M, et al. Effects of dalcetrapib in patients with a recent acute coronary syndrome. N Engl J Med 2012;367(22):2089-2099
+  doi: 10.1056/NEJMoa1206797
+  pmid: '23126252'
+- id: hps2-thrive-2014
+  type: RCT
+  citation: HPS2-THRIVE Collaborative Group, Landray MJ, Haynes R, et al. Effects of extended-release niacin with laropiprant in high-risk patients. N Engl J Med 2014;371(3):203-212
+  doi: 10.1056/NEJMoa1300955
+  pmid: '25014686'
+- id: aim-high-2011
+  type: RCT
+  citation: AIM-HIGH Investigators, Boden WE, Probstfield JL, et al. Niacin in patients with low HDL cholesterol levels receiving intensive statin therapy. N Engl J Med 2011;365(24):2255-2267
+  doi: 10.1056/NEJMoa1107579
+  pmid: '22085343'
+- id: herbst-2003
+  type: RCT
+  citation: Herbst KL, Amory JK, Brunzell JD, et al. Testosterone administration to men increases hepatic lipase activity and decreases HDL and LDL size in 3 wk. Am J Physiol Endocrinol Metab 2003;284(6):E1112-E1118
+  doi: 10.1152/ajpendo.00524.2002
+  pmid: '12736156'
+- id: basaria-2013
+  type: RCT
+  citation: Basaria S, Collins L, Dillon EL, et al. The safety, pharmacokinetics, and effects of LGD-4033, a novel nonsteroidal oral, selective androgen receptor modulator, in healthy young men. J Gerontol A Biol Sci Med Sci 2013;68(1):87-95
+  doi: 10.1093/gerona/gls078
+  pmid: '22459616'
+- id: walldius-2001
+  type: Kohorte
+  citation: Walldius G, Jungner I, Holme I, et al. High apolipoprotein B, low apolipoprotein A-I, and improvement in the prediction of fatal myocardial infarction (AMORIS study). A prospective study. Lancet 2001;358(9298):2026-2033
+  doi: 10.1016/S0140-6736(01)07098-2
+  pmid: '11755609'
+- id: mcqueen-2008
+  type: Kohorte
+  citation: McQueen MJ, Hawken S, Wang X, et al. Lipids, lipoproteins, and apolipoproteins as risk markers of myocardial infarction in 52 countries (the INTERHEART study). A case-control study. Lancet 2008;372(9634):224-233
+  doi: 10.1016/S0140-6736(08)61076-4
+  pmid: '18640459'
+- id: clarke-2009
+  type: Kohorte
+  citation: Clarke R, Peden JF, Hopewell JC, et al. Genetic variants associated with Lp(a) lipoprotein level and coronary disease. N Engl J Med 2009;361(26):2518-2528
+  doi: 10.1056/NEJMoa0902604
+  pmid: '20032323'
+- id: kamstrup-2009
+  type: Kohorte
+  citation: Kamstrup PR, Tybjaerg-Hansen A, Steffensen R, Nordestgaard BG. Genetically elevated lipoprotein(a) and increased risk of myocardial infarction. JAMA 2009;301(22):2331-2339
+  doi: 10.1001/jama.2009.801
+  pmid: '19509380'
+- id: harris-2004
+  type: Review
+  citation: Harris WS, von Schacky C. The Omega-3 Index. A new risk factor for death from coronary heart disease? Prev Med 2004;39(1):212-220
+  doi: 10.1016/j.ypmed.2004.02.030
+  pmid: '15208005'
+- id: harris-2018
+  type: Kohorte
+  citation: Harris WS, Tintle NL, Etherton MR, Vasan RS. Erythrocyte long-chain omega-3 fatty acid levels are inversely associated with mortality and with incident cardiovascular disease. The Framingham Heart Study. J Clin Lipidol 2018;12(3):718-727
+  doi: 10.1016/j.jacl.2018.02.010
+  pmid: '29559306'
+- id: harris-2021
+  type: Meta-Analyse
+  citation: Harris WS, Tintle NL, Imamura F, et al. Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies. Nat Commun 2021;12(1):2329
+  doi: 10.1038/s41467-021-22370-2
+  pmid: '33888689'
+- id: jackson-2019
+  type: Referenzdaten
+  citation: Jackson KH, Polreis JM, Tintle NL, et al. Association of reported fish intake and supplementation status with the omega-3 index. Prostaglandins Leukot Essent Fatty Acids 2019;142:4-10
+  doi: 10.1016/j.plefa.2019.01.002
+  pmid: '30773210'
+- id: manson-2019-omega3
+  type: RCT
+  citation: Manson JE, Cook NR, Lee IM, et al. Marine n-3 fatty acids and prevention of cardiovascular disease and cancer. N Engl J Med 2019;380(1):23-32
+  doi: 10.1056/NEJMoa1811403
+  pmid: '30415637'
+- id: bhatt-2019
+  type: RCT
+  citation: Bhatt DL, Steg PG, Miller M, et al. Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia. N Engl J Med 2019;380(1):11-22
+  doi: 10.1056/NEJMoa1812792
+  pmid: '30415628'
+- id: nicholls-2020
+  type: RCT
+  citation: Nicholls SJ, Lincoff AM, Garcia M, et al. Effect of high-dose omega-3 fatty acids vs corn oil on major adverse cardiovascular events in patients at high cardiovascular risk. The STRENGTH randomized clinical trial. JAMA 2020;324(22):2268-2280
+  doi: 10.1001/jama.2020.22258
+  pmid: '33190147'
+- id: ascend-2018
+  type: RCT
+  citation: ASCEND Study Collaborative Group, Bowman L, Mafham M, et al. Effects of n-3 fatty acid supplements in diabetes mellitus. N Engl J Med 2018;379(16):1540-1550
+  doi: 10.1056/NEJMoa1804989
+  pmid: '30146932'
+- id: gencer-2021
+  type: Meta-Analyse
+  citation: Gencer B, Djousse L, Al-Ramady OT, et al. Effect of long-term marine omega-3 fatty acids supplementation on the risk of atrial fibrillation in randomized controlled trials of cardiovascular outcomes. A systematic review and meta-analysis. Circulation 2021;144(25):1981-1990
+  doi: 10.1161/CIRCULATIONAHA.121.055654
+  pmid: '34612056'
+- id: mcdonagh-2021
+  type: Leitlinie
+  citation: McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021;42(36):3599-3726
+  doi: 10.1093/eurheartj/ehab368
+  pmid: '34447992'
+- id: mueller-2019
+  type: Leitlinie
+  citation: Mueller C, McDonald K, de Boer RA, et al. Heart Failure Association of the European Society of Cardiology practical guidance on the use of natriuretic peptide concentrations. Eur J Heart Fail 2019;21(6):715-731
+  doi: 10.1002/ejhf.1494
+  pmid: '31222929'
+- id: januzzi-2006
+  type: Kohorte
+  citation: Januzzi JL, van Kimmenade R, Lainchbury J, et al. NT-proBNP testing for diagnosis and short-term prognosis in acute destabilized heart failure. An international pooled analysis of 1256 patients. The International Collaborative of NT-proBNP Study. Eur Heart J 2006;27(3):330-337
+  doi: 10.1093/eurheartj/ehi631
+  pmid: '16293638'
+- id: anwaruddin-2006
+  type: Kohorte
+  citation: Anwaruddin S, Lloyd-Jones DM, Baggish A, et al. Renal function, congestive heart failure, and amino-terminal pro-brain natriuretic peptide measurement. Results from the ProBNP Investigation of Dyspnea in the Emergency Department (PRIDE) Study. J Am Coll Cardiol 2006;47(1):91-97
+  doi: 10.1016/j.jacc.2005.08.051
+  pmid: '16386670'
+- id: das-2005
+  type: Kohorte
+  citation: Das SR, Drazner MH, Dries DL, et al. Impact of body mass and body composition on circulating levels of natriuretic peptides. Results from the Dallas Heart Study. Circulation 2005;112(14):2163-2168
+  doi: 10.1161/CIRCULATIONAHA.105.555573
+  pmid: '16203929'
+- id: lam-2011
+  type: Kohorte
+  citation: Lam CS, Cheng S, Choong K, et al. Influence of sex and hormone status on circulating natriuretic peptides. J Am Coll Cardiol 2011;58(6):618-626
+  doi: 10.1016/j.jacc.2011.03.042
+  pmid: '21798425'
+- id: neilan-2006
+  type: Kohorte
+  citation: Neilan TG, Januzzi JL, Lee-Lewandrowski E, et al. Myocardial injury and ventricular dysfunction related to training levels among nonelite participants in the Boston marathon. Circulation 2006;114(22):2325-2333
+  doi: 10.1161/CIRCULATIONAHA.106.647461
+  pmid: '17101848'
+- id: myhre-2019
+  type: RCT
+  citation: Myhre PL, Vaduganathan M, Claggett B, et al. B-type natriuretic peptide during treatment with sacubitril/valsartan. The PARADIGM-HF trial. J Am Coll Cardiol 2019;73(11):1264-1272
+  doi: 10.1016/j.jacc.2019.01.018
+  pmid: '30846338'
+- id: stroes-2015
+  type: Leitlinie
+  citation: Stroes ES, Thompson PD, Corsini A, et al. Statin-associated muscle symptoms. Impact on statin therapy. European Atherosclerosis Society Consensus Panel Statement on Assessment, Aetiology and Management. Eur Heart J 2015;36(17):1012-1022
+  doi: 10.1093/eurheartj/ehv043
+  pmid: '25694464'
+- id: neal-2009
+  type: Referenzdaten
+  citation: Neal RC, Ferdinand KC, Ycas J, Miller E. Relationship of ethnic origin, gender, and age to blood creatine kinase levels. Am J Med 2009;122(1):73-78
+  doi: 10.1016/j.amjmed.2008.08.033
+  pmid: '19114174'
+- id: brewster-2007
+  type: Referenzdaten
+  citation: Brewster LM, Mairuhu G, Sturk A, van Montfrans GA. Distribution of creatine kinase in the general population. Implications for statin therapy. Am Heart J 2007;154(4):655-661
+  doi: 10.1016/j.ahj.2007.06.008
+  pmid: '17892987'
+- id: mougios-2007
+  type: Referenzdaten
+  citation: Mougios V. Reference intervals for serum creatine kinase in athletes. Br J Sports Med 2007;41(10):674-678
+  doi: 10.1136/bjsm.2006.034041
+  pmid: '17526622'
+- id: clarkson-2006
+  type: Kohorte
+  citation: Clarkson PM, Kearns AK, Rouzier P, et al. Serum creatine kinase levels and renal function measures in exertional muscle damage. Med Sci Sports Exerc 2006;38(4):623-627
+  doi: 10.1249/01.mss.0000210192.49210.fc
+  pmid: '16679975'
+- id: baird-2012
+  type: Review
+  citation: Baird MF, Graham SM, Baker JS, Bickerstaff GF. Creatine-kinase- and exercise-related muscle damage implications for muscle performance and recovery. J Nutr Metab 2012;2012:960363
+  doi: 10.1155/2012/960363
+  pmid: '22288008'
+- id: bosch-2009
+  type: Review
+  citation: Bosch X, Poch E, Grau JM. Rhabdomyolysis and acute kidney injury. N Engl J Med 2009;361(1):62-72
+  doi: 10.1056/NEJMra0801327
+  pmid: '19571284'
+- id: kraut-2014
+  type: Review
+  citation: Kraut JA, Madias NE. Lactic acidosis. N Engl J Med 2014;371(24):2309-2319
+  doi: 10.1056/NEJMra1309483
+  pmid: '25494270'
+- id: singer-2016
+  type: Leitlinie
+  citation: Singer M, Deutschman CS, Seymour CW, et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA 2016;315(8):801-810
+  doi: 10.1001/jama.2016.0287
+  pmid: '26903338'
+- id: jones-2007
+  type: RCT
+  citation: Jones AE, Leonard MM, Hernandez-Nino J, Kline JA. Determination of the effect of in vitro time, temperature, and tourniquet use on whole blood venous point-of-care lactate concentrations. Acad Emerg Med 2007;14(7):587-591
+  doi: 10.1197/j.aem.2007.03.1351
+  pmid: '17513689'
+- id: astles-1994
+  type: Referenzdaten
+  citation: Astles R, Williams CP, Sedor F. Stability of plasma lactate in vitro in the presence of antiglycolytic agents. Clin Chem 1994;40(7 Pt 1):1327-1330
+  pmid: '8013108'
+- id: robert-lourdes-2024
+  type: Referenzdaten
+  citation: Robert Lourdes TG, Chong ZL, Saminathan TA, et al. Diagnostic accuracy of CardioChek PA point-of-care testing (POCT) analyser with a 3-in-1 lipid panel for epidemiological surveys. Lipids Health Dis 2024;23(1):297
+  doi: 10.1186/s12944-024-02270-2
+  pmid: '39267137'
+- id: whitehead-2014
+  type: Referenzdaten
+  citation: Whitehead SJ, Ford C, Gama R. A combined laboratory and field evaluation of the Cholestech LDX and CardioChek PA point-of-care testing lipid and glucose analysers. Ann Clin Biochem 2014;51(Pt 1):54-67
+  doi: 10.1177/0004563213482890
+  pmid: '23880620'

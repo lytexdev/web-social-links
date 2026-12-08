@@ -1,0 +1,301 @@
+slug: neutrophile
+name: Neutrophile Granulozyten
+abbreviations:
+  - NEU
+  - ANC
+  - NEUT
+  - Neutro
+synonyms:
+  - Neutrophile
+  - segmentkernige Granulozyten
+  - Stabkernige
+  - absolute Neutrophilenzahl
+  - neutrophils
+  - absolute neutrophil count
+englishName: Neutrophils
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden, danach wird das Differentialblutbild unzuverlässig
+conversion: cellsGiga
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 2.04
+    high: 7.54
+    unit: 10^9/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    high: 1.5
+    unit: 10^9/l
+    type: klinische-schwelle
+    label: Grenze, bei deren Anwendung die ethnische benigne Neutropenie weltweit die häufigste Form der Neutropenie ist
+    evidence: B
+    sourceIds:
+      - palmblad-2018
+  - sex: all
+    high: 1
+    unit: 10^9/l
+    condition: zusammen mit Fieber ab 38 Grad Celsius oder anderen klinischen Zeichen
+    type: klinische-schwelle
+    label: Wert, ab dem die britische Leitlinie zur ACKR1-Genotypisierung unabhängig vom Genotyp eine hämatologische Beurteilung verlangt
+    evidence: B
+    sourceIds:
+      - murtough-2026
+summary: >-
+  Die absolute Neutrophilenzahl ist der Teil des Blutbilds, der am schnellsten und am stärksten
+  auf Verteilungsänderungen reagiert. Stress, Katecholamine, Glukokortikoide und Training heben
+  sie innerhalb von Minuten bis Stunden, ohne dass mehr Zellen produziert wurden. Ein dauerhaft
+  niedriger Wert ist bei Menschen afrikanischer und nahöstlicher Herkunft häufig durch die
+  Duffy-null-Variante erklärt und geht nicht mit erhöhter Infektanfälligkeit einher.
+metaDescription: Neutrophile Granulozyten, Referenzbereich, Neutrophilie durch Stress und Glukokortikoide, Duffy-null-bedingte benigne Neutropenie.
+physiology: >-
+  Neutrophile sind die häufigste Leukozytenpopulation und machen beim Erwachsenen rund 40 bis 74
+  Prozent aus (**Ozarda 2017**). Sie entstehen aus myeloischen Vorläufern im Knochenmark, das ein
+  großes Reservoir reifer, noch nicht freigesetzter Zellen hält. Im Blut verteilen sie sich auf
+  einen zirkulierenden und einen marginalen Pool an Gefäßwänden. Die gemessene Konzentration
+  beschreibt deshalb nur einen Teil der Gesamtzahl im Körper.
+
+  Die zirkulierende Lebensdauer ist umstritten. Aus Ex-vivo-Markierungen wurde lange ein Wert
+  unter einem Tag abgeleitet. Eine In-vivo-Markierung mit schwerem Wasser unter homöostatischen
+  Bedingungen ergab dagegen 5,4 Tage, also eine mindestens zehnfach längere Zeit, was die Autoren
+  als Anlass sehen, die funktionelle Rolle der Zelle neu zu bewerten (**Pillay 2010**). Für die
+  Laborinterpretation ist beides relevant: Bei kurzer Lebensdauer wäre jede Konzentrationsänderung
+  schnell produktionsbedingt, bei langer eher verteilungsbedingt.
+
+  Die Freisetzung aus dem Knochenmark und die Rückholung ins Gewebe laufen über
+  Chemokinrezeptoren, vor allem CXCR2 und CXCR4. Der atypische Chemokinrezeptor ACKR1 bindet
+  Chemokine ohne Signalweiterleitung und moduliert so deren Verfügbarkeit, was die Grundlage der
+  Duffy-null-assoziierten Neutropenie ist (**Rappoport 2019**).
+mechanism: >-
+  **Demarginierung in Minuten.** Katecholamine und akuter Stress lösen Zellen aus dem marginalen
+  Pool. Dieselbe Mechanik erklärt, warum ein Blutbild nach Aufregung, nach dem Treppensteigen
+  oder nach 20 Minuten Stehen höhere Werte liefert: In einer kontrollierten Serie stiegen vom
+  Liegen zum Stehen Leukozyten, Neutrophile und Lymphozyten klinisch relevant an
+  (**Lima-Oliveira 2017**).
+
+  **Glukokortikoide** erzeugen eine Neutrophilie bei gleichzeitiger Lymphopenie. Die Richtung ist
+  unstrittig, die zugrunde liegenden Einzelmechanismen, also verminderte Margination, Freisetzung
+  aus dem Knochenmarkreservoir und verzögerte Apoptose, sind in dieser Datei nicht mit
+  Primärquellen belegt und als offener Prüfpunkt vermerkt. Praktisch bedeutet es, dass eine
+  Kortisontherapie, auch als Stoßtherapie oder in hoher inhalativer Dosis, eine Neutrophilie
+  erzeugt, die nicht als Infektzeichen gelesen werden darf.
+
+  **Chronischer Stress** wirkt tiefer. Im Modell von Heidt senkte überschüssiges Noradrenalin über
+  Beta-3-Adrenozeptoren die CXCL12-Konzentration in der Knochenmarknische, hämatopoetische
+  Stammzellen proliferierten stärker, und die Ausschüttung von Neutrophilen und inflammatorischen
+  Monozyten stieg. Monozytose und Neutrophilie zeigten sich in derselben Arbeit auch bei Menschen
+  unter chronischer Belastung (**Heidt 2014**).
+
+  **Training.** Während und nach Belastung steigt die Neutrophilenzahl, oft über Stunden
+  (**Rowbottom 2000**). Der klassische Fehlschluss besteht darin, die anschließende
+  Verschiebung als Immunschwäche zu deuten. Die Neubewertung von Campbell und Turner zeigt, dass
+  die Zellzahlveränderungen eine zeitlich begrenzte Umverteilung darstellen und nicht eine
+  Suppression (**Campbell 2018**).
+
+  **Rauchen** ist der wichtigste chronische Störfaktor: In der niederländischen EPIC-Teilkohorte
+  lagen die Neutrophilen bei Rauchern dosisabhängig 7 bis 24 Prozent höher als bei Nichtrauchern
+  (**Van Tiel 2002**).
+
+  **Duffy-null und ethnische benigne Neutropenie.** Die Variante rs2814778 im ACKR1-Promotor
+  zerstört eine Bindungsstelle für den erythroiden Transkriptionsfaktor GATA1 und führt zum
+  ACKR1-Null-Phänotyp. In einer Analyse von 6005 afroamerikanischen Teilnehmern aus drei Kohorten
+  war rs2814778 über die reine Abstammungszuordnung hinaus mit Leukozyten- und Neutrophilenzahl
+  assoziiert (p = 3,8 x 10^-5) (**Reich 2009**). Legt man eine Grenze von 1,5 x 10^9/l an, ist
+  diese Konstellation weltweit die häufigste Form der Neutropenie (**Palmblad 2018**). Ob dabei
+  überhaupt eine Neutropenie im Sinne einer verminderten Gesamtkörperneutrophilenzahl vorliegt
+  oder nur eine veränderte Verteilung zwischen Blut und Gewebe, ist offen, und genau diese Frage
+  stellt die Übersichtsarbeit in den Mittelpunkt (**Palmblad 2018**).
+
+  **Praktische Konsequenz.** Die britische Leitlinie zur ACKR1-Genotypisierung bei
+  Clozapintherapie empfiehlt für Personen mit nachgewiesenem Duffy-null-Genotyp abgesenkte
+  Überwachungsschwellen, weil der Genotyp sonst unerkannt bleibt und zu unnötigen
+  Therapieabbrüchen führt. Unabhängig vom Genotyp ist eine hämatologische Beurteilung
+  vorgesehen, wenn Leukozyten unter 2,0 x 10^9/l oder Neutrophile unter 1,0 x 10^9/l liegen und
+  ein klinisches Zeichen wie anhaltendes Fieber ab 38 Grad Celsius besteht (**Murtough 2026**).
+halfLife: >-
+  Die zirkulierende Lebensdauer liegt nach In-vivo-Markierung bei 5,4 Tagen, nach älteren
+  Ex-vivo-Verfahren unter einem Tag (**Pillay 2010**). Für die Praxis sind die kürzeren Zeitskalen
+  wichtiger: Demarginierung läuft in Minuten, die Freisetzung aus dem Knochenmarkreservoir in
+  Stunden, die Antwort auf eine Infektion über Tage, und die Rückbildung einer
+  medikamentös ausgelösten Neutropenie dauert in der Regel ein bis drei Wochen.
+highCauses:
+  - text: Bakterielle Infektion
+    mechanism: Freisetzung aus dem Reservoir plus gesteigerte Granulopoese, im Ausstrich Linksverschiebung mit stabkernigen Formen
+    frequency: häufig
+  - text: Akuter Stress, Schmerz, Aufregung, Kälte
+    mechanism: Katecholaminvermittelte Demarginierung innerhalb von Minuten
+    frequency: häufig
+  - text: Glukokortikoide
+    mechanism: Neutrophilie bei gleichzeitigem Lymphozytenabfall, kein Infektzeichen
+    frequency: häufig
+  - text: Körperliche Belastung
+    mechanism: Mobilisierung und Umverteilung, Rückbildung über Stunden
+    frequency: häufig
+  - text: Rauchen
+    mechanism: Dosisabhängige Erhöhung um 7 bis 24 Prozent, Rückbildung innerhalb von zwei Jahren nach Rauchstopp
+    frequency: häufig
+  - text: Chronischer psychosozialer Stress
+    mechanism: Sympathische Aktivierung der Knochenmarknische über CXCL12-Senkung mit vermehrter Zellausschüttung
+    frequency: gelegentlich
+  - text: Gewebeschaden, Operation, Infarkt, Verbrennung
+    mechanism: Sterile Entzündung mit Freisetzung koloniestimulierender Faktoren
+    frequency: gelegentlich
+  - text: Myeloproliferative Neoplasien und chronische myeloische Leukämie
+    mechanism: Klonale Granulopoese, meist mit unreifen Vorstufen und Basophilie
+    frequency: selten
+lowCauses:
+  - text: Duffy-null-Genotyp
+    mechanism: Regulatorische Variante rs2814778 im ACKR1-Promotor mit Verlust der GATA1-Bindungsstelle, dauerhaft niedrige Blutneutrophilenzahl ohne erhöhte Infektanfälligkeit
+    frequency: häufig
+  - text: Virale Infektion
+    mechanism: Vorübergehende Margination und Verbrauch, meist über Tage
+    frequency: häufig
+  - text: Medikamentös induzierte Neutropenie oder Agranulozytose
+    mechanism: Immunologisch oder toxisch, relevant sind Metamizol, Thyreostatika, Clozapin, Sulfonamide und Zytostatika
+    frequency: gelegentlich
+  - text: Autoimmunneutropenie und Kollagenosen
+    mechanism: Antikörpervermittelter Abbau, bei Felty-Syndrom zusammen mit Splenomegalie
+    frequency: gelegentlich
+  - text: Hypersplenismus
+    mechanism: Sequestration und vermehrter Abbau in der vergrößerten Milz
+    frequency: gelegentlich
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Ineffektive Hämatopoese, im Ausstrich hypersegmentierte Neutrophile
+    frequency: gelegentlich
+  - text: Knochenmarkserkrankungen
+    mechanism: Verdrängung oder Reifungsstörung, in der Regel mit Anämie und Thrombozytopenie
+    frequency: selten
+  - text: Schwere Sepsis
+    mechanism: Verbrauch und Margination übersteigen die Nachproduktion, ein Warnzeichen und kein Entlastungsbefund
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Eine Tagesrhythmik ist beschrieben, hier aber nicht primär belegt. Praktisch entscheidend sind Ruhe vor der Entnahme, Körperlage und der Abstand zur letzten Belastung
+  trainingPause: Nach intensiver Belastung ist die Zahl über Stunden erhöht und die Verteilung verschoben. Für eine Statusbestimmung ist ein Tag ohne erschöpfende Belastung sinnvoll, eine standardisierte Vorgabe existiert nicht
+  interferences:
+    - Eine Standzeit über mehrere Stunden lässt Granulozyten fragmentieren, das Differentialblutbild wird unzuverlässig
+    - Kernhaltige Erythrozytenvorstufen können in den Granulozytenkanal einstreuen
+    - Entnahme nach langem Stehen oder nach Aufregung erhöht den Wert
+    - Automatisierte Differenzierungen unterscheiden stabkernige von segmentkernigen Formen nicht zuverlässig, dafür braucht es den mikroskopischen Ausstrich
+confounders:
+  - Rauchen
+  - Akuter Stress und körperliche Aktivität vor der Entnahme
+  - Körperlage
+  - Glukokortikoide und koloniestimulierende Faktoren
+  - Infekt in den letzten zwei Wochen
+  - Herkunft und Duffy-Genotyp
+  - Medikamente mit Agranulozytoserisiko
+pedTrtContext: >-
+  Ein belastbarer eigener Androgeneffekt auf die Neutrophilen ist nicht gezeigt, die Frage gilt in
+  der aktuellen Übersichtsarbeit als offen (**Warren 2022**). Im PED-Kontext kommen die
+  Verschiebungen von anderer Seite. Mitgeführte Glukokortikoide erzeugen eine Neutrophilie mit
+  Lymphopenie und heben damit auch die
+  [Neutrophilen-Lymphozyten-Ratio](/guides/blutwerte/nlr), ohne dass eine Entzündung vorliegt.
+  Hohe Trainingsumfänge und ein Blutbild am Tag nach einer harten Einheit verschieben die
+  Verteilung in dieselbe Richtung. Wer die Neutrophilen als Entzündungssignal nutzen will,
+  braucht deshalb standardisierte Bedingungen und einen Entzündungsmarker wie
+  [hs-CRP](/guides/blutwerte/hs-crp) daneben.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Für Granulozyten war der Variationskoeffizient aufeinanderfolgender Tropfen eines
+    Fingerstichs bis zu 7,7-fach höher als in venösen Kontrollen, der höchste Wert aller in dieser
+    Arbeit untersuchten Parameter. Erst ab einem Probenvolumen von 60 bis 100 µl lagen die
+    Schwankungen innerhalb der Gerätevariabilität (**Bond 2015**). Für eine
+    Verlaufsüberwachung an Entscheidungsgrenzen, etwa unter Clozapin oder Thyreostatika, ist eine
+    venöse Probe deshalb die belastbare Grundlage.
+clusterWith:
+  - leukozyten
+  - lymphozyten
+  - monozyten
+  - eosinophile
+  - basophile
+  - nlr
+  - crp
+  - hs-crp
+  - interleukin-6
+  - thrombozyten
+calculators:
+  - nlr
+figures:
+  - akute-phase
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Eine Neutrophilie unter Glukokortikoiden ist ein Medikamenteneffekt und kein Infektzeichen
+  - Ein Blutbild nach Belastung, Aufregung oder langem Stehen zeigt eine Umverteilung
+  - Eine dauerhaft niedrige Zahl bei Menschen afrikanischer oder nahöstlicher Herkunft ist häufig genetisch bedingt und kein Immundefekt
+  - Rauchen hebt den Wert dauerhaft um bis zu einem Viertel
+  - Nur die absolute Zahl zählt, Prozentangaben ohne Gesamtleukozyten sind irreführend
+  - Eine Neutropenie bei schwerer Infektion ist ein Warnzeichen
+  - Stabkernige Formen erkennt nur der mikroskopische Ausstrich zuverlässig
+evidenceSummary: >-
+  **Grad A** für die Duffy-null-Assoziation. Die Variante wurde in 6005 afroamerikanischen
+  Teilnehmern aus drei unabhängigen Kohorten als Prädiktor von Leukozyten- und Neutrophilenzahl
+  bestätigt, der Mechanismus über den Verlust der GATA1-Bindungsstelle ist molekular aufgeklärt,
+  und eine nationale Leitlinie leitet daraus abgesenkte Überwachungsschwellen ab.
+
+  **Grad A** für den Raucheffekt aus einer Querschnittskohorte mit über 16 000 Personen, bestätigt
+  als einziger praktisch relevanter Einflussfaktor in der unabhängigen Multicenterstudie zu
+  Referenzintervallen.
+
+  **Grad B** für das Referenzintervall aus einer CLSI-konformen Multicenterstudie ohne
+  erforderliche Geschlechtstrennung.
+
+  **Grad B** für die belastungs- und lagebedingte Umverteilung, belegt in Übersichtsarbeiten und
+  einer kontrollierten Serie an 19 Probanden.
+
+  **Grad C** für die Frage, ob die Duffy-null-assoziierte Neutropenie überhaupt eine verminderte
+  Gesamtkörperneutrophilenzahl bedeutet. Die Übersichtsarbeit von Palmblad stellt das ausdrücklich
+  infrage, Methoden zur Bestimmung der Gesamtkörperzahl fehlen.
+
+  **Grad C** für die zirkulierende Lebensdauer. Hier widersprechen sich die Methoden direkt, 5,4
+  Tage nach In-vivo-Markierung gegen weniger als einen Tag nach älteren Verfahren, und die
+  Diskrepanz ist nicht ausgeräumt.
+
+  **Grad C** für die Mechanismen der Glukokortikoid-Neutrophilie, die hier nicht mit
+  Primärquellen belegt sind.
+evidence: B
+faq:
+  - question: Sind dauerhaft niedrige Neutrophile gefährlich?
+    answer: Nicht automatisch. Bei Menschen afrikanischer und nahöstlicher Herkunft ist die Duffy-null-Variante die häufigste Ursache, und sie geht nicht mit mehr Infektionen einher. Entscheidend sind der Verlauf, Medikamente und ob klinische Zeichen wie anhaltendes Fieber bestehen.
+  - question: Warum sind meine Neutrophilen nach Kortison hoch?
+    answer: Glukokortikoide erzeugen eine Neutrophilie und senken gleichzeitig die Lymphozyten. Das ist eine Umverteilung und Freisetzung, kein Infektzeichen und keine verbesserte Abwehr.
+  - question: Wie lange nach dem Training soll ich Blut abnehmen lassen?
+    answer: Für eine Statusbestimmung mindestens einen Tag nach einer erschöpfenden Einheit. Unmittelbar danach sind Neutrophile erhöht und Lymphozyten verschoben, eine standardisierte Wartezeit ist nicht festgelegt.
+  - question: Prozent oder absolute Zahl?
+    answer: Immer die absolute Zahl. Ein Prozentwert kann bei verschobener Gesamtleukozytenzahl hoch sein, obwohl die absolute Neutrophilenzahl niedrig ist.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - pillay-2010
+  - reich-2009
+  - palmblad-2018
+  - rappoport-2019
+  - murtough-2026
+  - heidt-2014
+  - campbell-2018
+  - rowbottom-2000
+  - lima-oliveira-2017
+  - vantiel-2002
+  - warren-2022
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Mechanismen der Glukokortikoid-Neutrophilie, also verminderte Margination, Freisetzung aus dem Knochenmarkreservoir und verzögerte Apoptose, jeweils mit einer Primärquelle belegen
+  - field: physiology
+    note: Größe des marginalen Pools und des Knochenmarkreservoirs der Neutrophilen mit einer Primärquelle belegen
+  - field: preanalytics.timeOfDay
+    note: Tagesrhythmik der Neutrophilenzahl mit einer Primärquelle belegen oder die Aussage streichen
+  - field: halfLife
+    note: Rückbildungsdauer einer medikamentös ausgelösten Neutropenie mit einer Primärquelle belegen
+  - field: ranges
+    note: Abgesenkte Überwachungsschwellen für Personen mit Duffy-null-Genotyp aus der CERSI-PGx-Leitlinie als konkrete Zahlenwerte ergänzen, das Abstract nennt nur die Systematik

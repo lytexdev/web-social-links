@@ -1,0 +1,164 @@
+slug: insulin
+name: Insulin
+abbreviations:
+  - INS
+  - IRI
+synonyms:
+  - Insulinspiegel
+  - Seruminsulin
+  - Blutinsulin
+  - immunreaktives Insulin
+  - serum insulin
+englishName: Insulin
+category: glukose
+matrix: Serum
+tube: Serum, je nach Assay auch Plasma. Hämolyse vermeiden, Probe zügig zentrifugieren und kühlen
+conversion: insulin
+ranges: []
+summary: >-
+  Insulin ist das zentrale anabole Hormon der Betazelle. Im peripheren Blut misst man nur, was nach dem ersten
+  Leberdurchgang übrig bleibt, und das in Assays, die sich um den Faktor zwei unterscheiden können. Ein Insulinwert ist
+  deshalb immer an Zeitpunkt, Glukose und Labormethode gebunden. Für die Frage nach Insulinresistenz siehe
+  [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin), für die Eigenproduktion [C-Peptid](/guides/blutwerte/c-peptid).
+metaDescription: Insulin im Blut, First-Pass der Leber, Assayunterschiede, Umrechnung µU/ml in pmol/l, Hämolyse, Biotin und Abgrenzung zu C-Peptid.
+physiology: >-
+  Die Betazelle spaltet Proinsulin in Insulin und C-Peptid im Verhältnis eins zu eins. Insulin gelangt zuerst über die
+  Pfortader in die Leber, die nach Jones und Hattersley rund die Hälfte beim ersten Durchgang aufnimmt, und zwar in
+  wechselndem Ausmaß. Peripheres Insulin spiegelt die Sekretion deshalb nur unvollständig. Abgebaut wird Insulin
+  rezeptorvermittelt, überwiegend durch das insulin-degrading enzyme (IDE) in Leber und Niere (**Duckworth 1998**).
+
+  An Muskel und Fett fördert Insulin die Glukoseaufnahme über GLUT4, in der Leber hemmt es Glukoneogenese und
+  Glykogenolyse, im Fettgewebe die Lipolyse. Bei Insulinresistenz braucht es höhere Spiegel für denselben Effekt.
+mechanism: >-
+  **Assayheterogenität.** Manley verglich elf kommerzielle Assays an 150 Proben: Die Ergebnisse unterschieden sich um
+  den Faktor zwei, obwohl alle auf denselben Referenzstandard kalibriert waren. Die ADA-Arbeitsgruppe von Miller fand
+  bei sieben von zehn Methoden in 36 bis 100 Prozent der Einzelproben eine Abweichung von mehr als 15,5 Prozent gegen
+  die massenspektrometrische Referenz. Ein Insulinwert aus Labor A ist mit einem Grenzwert aus Studie B nur bedingt
+  vergleichbar.
+
+  **Einheiten.** Konventionell wird Insulin in µU/ml angegeben, eine Wirksamkeitseinheit, im SI-System in pmol/l. Im
+  Umlauf sind zwei Faktoren, 6,0 und 6,945 pmol/l je µU/ml. Knopp beschreibt, dass einer der beiden verbreitet falsch
+  verwendet wird und Werte um rund 15 Prozent verschiebt. Der Rechner hier nutzt 6,0. Bei der Umrechnung von
+  Literaturgrenzwerten zählt, welchen Faktor die Quelle verwendet hat.
+
+  **Präanalytik.** Hämolyse senkt Insulin, weil aus Erythrozyten freigesetzte Proteasen es abbauen. Garinet zeigte
+  einen negativen Fehler, der mit dem Hämolysegrad und der Zeit bis zur Messung wächst und bei 4 Grad geringer
+  ausfällt. Hochdosiertes Biotin stört Immunoassays mit Streptavidin-Biotin-Kopplung (**Li 2017**), ob der eigene
+  Insulinassay betroffen ist, hängt vom Hersteller ab.
+
+  **Exogenes Insulin.** Insulinassays erfassen auch injiziertes Insulin, Analoga je nach Antikörper unterschiedlich.
+  Hohes Insulin bei niedrigem C-Peptid spricht deshalb für exogene Zufuhr, weil endogene Sekretion beide Peptide im
+  gleichen Verhältnis freisetzt.
+halfLife: >-
+  Rund 3 bis 5 Minuten, gegenüber 20 bis 30 Minuten für C-Peptid (**Jones 2013**). Insulin folgt pulsatiler Sekretion
+  und Mahlzeiten deshalb sehr schnell, ein Einzelwert ist eine Momentaufnahme.
+highCauses:
+  - text: Mahlzeit vor der Entnahme
+    mechanism: Glukose und Aminosäuren stimulieren die Sekretion innerhalb von Minuten
+    frequency: häufig
+  - text: Insulinresistenz bei Übergewicht, Prädiabetes, polyzystischem Ovarsyndrom
+    mechanism: Kompensatorische Mehrsekretion hält die Glukose zunächst normal
+    frequency: häufig
+  - text: Wachstumshormon und Glukokortikoide
+    mechanism: Insulinantagonismus an Leber und Muskel erzwingt höhere Sekretion
+    frequency: gelegentlich
+  - text: Exogenes Insulin
+    mechanism: Wird vom Assay miterfasst, C-Peptid bleibt dabei niedrig
+    frequency: gelegentlich
+  - text: Insulinom und andere Formen des endogenen Hyperinsulinismus
+    mechanism: Autonome Sekretion, auch bei niedriger Glukose
+    frequency: selten
+lowCauses:
+  - text: Typ-1-Diabetes und fortgeschrittener Betazellverlust
+    mechanism: Fehlende Sekretion
+    frequency: gelegentlich
+  - text: Hämolysierte Probe
+    mechanism: Proteolytischer Abbau in der Probe, zunehmend mit der Standzeit
+    frequency: häufig
+  - text: Längeres Fasten, kohlenhydratarme Ernährung, Ausdauerbelastung
+    mechanism: Geringer Sekretionsreiz und alpha-adrenerge Hemmung der Betazelle bei Belastung
+    frequency: häufig
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Morgens nüchtern, sofern nicht ausdrücklich ein Stimulationstest geplant ist
+  trainingPause: Am Vortag keine erschöpfende Einheit, am Entnahmetag keine Belastung vor der Blutabnahme
+  interferences:
+    - Hämolyse senkt den Messwert, abhängig von Grad und Standzeit
+    - Hochdosiertes Biotin stört biotinbasierte Immunoassays
+    - Insulinanaloga werden je nach Assay unterschiedlich erkannt
+    - Insulin-Autoantikörper können die Messung stören
+    - Werte verschiedener Hersteller unterscheiden sich bis um den Faktor zwei
+confounders:
+  - Abstand zur letzten Mahlzeit
+  - Gleichzeitige Glukose
+  - Hämolyse und Transportzeit
+  - Labormethode
+  - Biotin
+pedTrtContext: >-
+  Für das Monitoring ist entscheidend, dass Insulinassays exogenes Insulin miterfassen. Ein Insulinwert unter
+  laufender Insulinzufuhr sagt nichts über die eigene Betazellfunktion, dafür ist C-Peptid der richtige Marker.
+  Wachstumshormon hebt über Insulinresistenz die Insulinspiegel (**Møller 2009**). Unter Testosteronsubstitution bei
+  Hypogonadismus beschreiben Kelly und Jones eine bessere Insulinsensitivität, für supraphysiologische Dosen liegt
+  hier keine belastbare Quelle vor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Insulin ist hämolyseempfindlich, und Kapillarentnahmen hämolysieren häufiger. Eine Validierungsstudie gegen
+    venöses Serum wurde für diesen Guide nicht ausgewertet.
+clusterWith:
+  - nuechtern-insulin
+  - c-peptid
+  - glukose
+  - nuechtern-glukose
+  - homa-index
+  - hba1c
+calculators:
+  - units
+figures:
+  - glukose-insulin
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Insulinwerte verschiedener Labore sind bis um den Faktor zwei verschieden, Verläufe nur im gleichen Labor
+  - Zwei Umrechnungsfaktoren (6,0 und 6,945) erzeugen rund 15 Prozent Unterschied in pmol/l
+  - Hämolyse senkt den Wert und kann eine normale Sekretion vortäuschen
+  - Unter Insulinzufuhr misst der Assay das injizierte Insulin mit
+  - Ein nicht nüchterner Insulinwert ist ohne Zeitbezug wertlos
+evidenceSummary: >-
+  **Grad A** für die mangelnde Vergleichbarkeit der Assays, gezeigt in zwei unabhängigen Methodenvergleichen.
+
+  **Grad B** für die Hämolyseinterferenz. Garinet belegt sie für einen Analysator, das Prinzip des proteolytischen
+  Abbaus gilt allgemein, die Größe ist methodenabhängig.
+
+  **Grad C** für jeden universellen Normalbereich. Laborbereiche gelten für den jeweiligen Assay. Hier ist kein
+  Bereich angegeben, weil ohne Harmonisierung keine Zahl übertragbar wäre.
+evidence: B
+faq:
+  - question: Wie rechne ich µU/ml in pmol/l um?
+    answer: Mit dem Faktor 6,0, den die ADA-Arbeitsgruppe zur Insulinstandardisierung verwendet. Ältere Tabellen nutzen 6,945, was rund 15 Prozent höhere pmol/l-Werte ergibt.
+  - question: Warum ist C-Peptid oft besser als Insulin?
+    answer: C-Peptid wird kaum von der Leber aufgenommen, hat eine längere Halbwertszeit und erfasst kein injiziertes Insulin. Es spiegelt die eigene Sekretion daher genauer.
+  - question: Kann Biotin den Insulinwert verfälschen?
+    answer: Bei Assays mit Streptavidin-Biotin-Kopplung ja. Ob das eigene Labor so misst, steht in der Methodenbeschreibung.
+sources:
+  - jones-2013
+  - duckworth-1998
+  - manley-2007
+  - miller-2009
+  - knopp-2019
+  - garinet-2014
+  - li-2017
+  - moller-2009
+  - kelly-2013
+  - polonsky-1984
+  - marliss-2002
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Knopp 2019 im Volltext lesen und klären, welcher der beiden Faktoren (6,0 oder 6,945) korrekt ist. Das Abstract nennt nur eine Verschiebung von rund 15 Prozent
+  - field: mechanism
+    note: Kreuzreaktivität aktueller Insulinassays mit Analoga mit einer Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Ob die Studie von Li 2017 einen Insulinassay einschloss, im Volltext prüfen

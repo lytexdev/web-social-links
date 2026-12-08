@@ -1,0 +1,207 @@
+slug: mch
+name: MCH
+abbreviations:
+  - MCH
+  - HbE
+synonyms:
+  - mittleres korpuskuläres Hämoglobin
+  - mittlerer Hämoglobingehalt
+  - Hämoglobin pro Erythrozyt
+  - Färbekoeffizient
+  - mean corpuscular haemoglobin
+englishName: Mean corpuscular haemoglobin
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+units:
+  - symbol: pg
+    system: SI
+    factorToBase: 1
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 25.2
+    high: 32.2
+    unit: pg
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+summary: >-
+  Das MCH ist die Hämoglobinmasse je Erythrozyt, berechnet aus Hämoglobinkonzentration und
+  Erythrozytenzahl. Es ist robuster als das [MCV](/guides/blutwerte/mcv), weil es nicht von
+  Zellschwellung durch Lagerung abhängt, und folgt im Wesentlichen denselben Mechanismen. Als
+  hypochrom gilt eine Erythrozytenpopulation mit niedrigem MCH, typisch für Eisenmangel und
+  Thalassämie-Merkmal.
+metaDescription: MCH als Hämoglobingehalt je Erythrozyt, Referenzbereich, Hypochromie bei Eisenmangel und Thalassämie, Abgrenzung zum MCV.
+physiology: >-
+  Das MCH ist ein Rechenwert aus zwei gemessenen Größen, der Hämoglobinkonzentration des Vollbluts
+  und der Erythrozytenzahl. Es gibt an, wie viel Hämoglobin eine durchschnittliche Zelle
+  tatsächlich enthält, und ist damit das direkte Maß für den Erfolg der Hämoglobinisierung im
+  Knochenmark.
+
+  Die Hämoglobinmenge je Zelle entsteht aus dem Zusammenspiel von Eisenangebot, Hämsynthese und
+  Globinkettensynthese. Fehlt Eisen, bricht die Hämsynthese an der Ferrochelatase-Reaktion ein.
+  Ist die Globinkettenproduktion vermindert, wie beim Thalassämie-Merkmal, limitiert der
+  Proteinanteil. In beiden Fällen sinkt das MCH, die Ursache ist aber eine andere.
+
+  Weil der Nenner der Rechnung die Zellzahl ist und nicht das Zellvolumen, ist das MCH gegenüber
+  Lagerungsartefakten weniger anfällig als das MCV. Schwellen die Zellen in EDTA, steigt das MCV,
+  das MCH bleibt stabil.
+mechanism: >-
+  **Hypochromie als Leitbefund.** Eisenmangel und Thalassämie-Merkmal senken das MCH, meist
+  parallel zum MCV. Die praktische Trennung läuft nicht über das MCH selbst, sondern über den
+  Kontext: Beim Thalassämie-Merkmal ist das MCH oft stärker gesenkt, als es die Höhe des
+  Hämoglobins erwarten lässt, und die Erythrozytenzahl ist normal oder hoch. Beim Eisenmangel
+  fallen Zellzahl und MCH gemeinsam, und das [RDW](/guides/blutwerte/rdw) steigt deutlicher.
+
+  **Reihenfolge der Veränderungen.** Bei zunehmendem Eisenmangel leert sich zuerst das
+  [Ferritin](/guides/blutwerte/ferritin), dann sinkt die Transferrinsättigung, dann entstehen
+  hypochrome Zellen, und erst danach fällt das Hämoglobin unter die Anämieschwelle. Deshalb kann
+  ein niedriges MCH bei noch normalem Hämoglobin der früheste Blutbildhinweis auf eine
+  eisenrestriktive Erythropoese sein.
+
+  **Rauchen** hebt das MCH leicht, in der niederländischen EPIC-Teilkohorte dosisabhängig um 0,8
+  bis 2 Prozent (**Van Tiel 2002**). Die Richtung ist dieselbe wie bei Hämoglobin, Hämatokrit und
+  MCV.
+
+  **Mischpopulationen.** Wie jeder Mittelwert verdeckt das MCH gemischte Bilder. Eine Kombination
+  aus Eisenmangel und Vitamin-B12-Mangel kann ein normales MCH bei deutlich erhöhtem RDW ergeben.
+halfLife: >-
+  Das MCH folgt dem Austausch des Erythrozytenpools über Wochen bis Monate. Unter einer wirksamen
+  Eisentherapie bilden sich erst normal beladene Retikulozyten, und der Mittelwert steigt
+  entsprechend langsam. Für das kurzfristige Therapieansprechen ist das Retikulozytenhämoglobin
+  der empfindlichere Parameter, für den Trend über Monate das MCH.
+highCauses:
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Große Zellen enthalten mehr Hämoglobin, MCH und MCV steigen gemeinsam
+    frequency: gelegentlich
+  - text: Alkoholkonsum
+    mechanism: Makrozytose mit entsprechend höherem Hämoglobingehalt je Zelle
+    frequency: häufig
+  - text: Retikulozytose bei Hämolyse oder nach Therapiebeginn
+    mechanism: Retikulozyten sind größer und enthalten mehr Hämoglobin als reife Zellen
+    frequency: gelegentlich
+  - text: Rauchen
+    mechanism: Dosisabhängiger Anstieg um 0,8 bis 2 Prozent, Mechanismus über die funktionelle Hypoxie
+    frequency: häufig
+  - text: Myelodysplastisches Syndrom
+    mechanism: Klonale Reifungsstörung mit makrozytären Zellen
+    frequency: selten
+  - text: Falsch hohes Hämoglobin durch Lipämie oder starke Leukozytose
+    mechanism: Der Zähler der Rechnung ist zu hoch, das MCH steigt rechnerisch
+    frequency: selten
+lowCauses:
+  - text: Eisenmangel
+    mechanism: Limitierte Hämsynthese, hypochrome Zellen entstehen vor dem Abfall des Hämoglobins
+    frequency: häufig
+  - text: Thalassämie-Merkmal
+    mechanism: Verminderte Globinkettensynthese, das MCH ist oft stärker gesenkt, als die Höhe des Hämoglobins erwarten lässt
+    frequency: gelegentlich
+  - text: Entzündungsanämie
+    mechanism: Hepcidinvermittelte Eisenrestriktion bei gefüllten Speichern
+    frequency: häufig
+  - text: Sideroblastische Anämien und Bleiexposition
+    mechanism: Störung einzelner Enzymschritte der Hämbiosynthese
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine Tagesrhythmik. Volumeneffekte durch Körperlage oder Dehydratation betreffen Hämoglobin und Zellzahl gleichsinnig und kürzen sich im Quotienten weitgehend heraus
+  trainingPause: Keine direkte Trainingsabhängigkeit. Das MCH ist deshalb bei Sportlern robuster als Hämoglobin oder Hämatokrit
+  interferences:
+    - Lipämische oder stark leukozytäre Proben erhöhen die photometrische Hämoglobinmessung und damit rechnerisch das MCH
+    - Kälteagglutinine senken die gezählte Erythrozytenzahl und heben das MCH falsch an
+    - Nach einer Transfusion ist der Wert eine Mischung aus eigenen und fremden Zellen
+    - Analysatoren verschiedener Hersteller sind nicht harmonisiert, Verläufe gehören ins gleiche Labor
+confounders:
+  - Rauchen
+  - Alkoholkonsum
+  - Laufende Eisen- oder Vitamintherapie
+  - Transfusionen in den letzten Monaten
+  - Analysatortyp des Labors
+pedTrtContext: >-
+  Ein direkter Androgeneffekt auf das MCH ist nicht belegt. Interessant ist es unter TRT trotzdem,
+  weil es Volumeneffekte herauskürzt: Steigen Hämoglobin und Erythrozytenzahl gemeinsam durch
+  Hämokonzentration, bleibt das MCH unverändert. Fällt das MCH dagegen über Monate, während
+  Hämatokrit und Hämoglobin hoch sind, spricht das für eine eisenrestriktive Erythropoese bei
+  erschöpftem Speicher, etwa unter der Kombination von androgenstimulierter Erythropoese und
+  regelmäßigen Aderlässen. Diese Interpretation ist mechanistisch abgeleitet und hier nicht mit
+  einer eigenen Primärquelle belegt.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Das MCH ist der Quotient aus zwei Größen, deren Präzision aus kleinen Kapillarvolumina
+    schlechter ist als venös. Bei aufeinanderfolgenden Tropfen eines Fingerstichs lag der
+    Variationskoeffizient für Hämoglobin bis zu 3,4-fach über dem venösen Wert, Schwankungen
+    glichen sich erst ab 60 bis 100 µl aus (**Bond 2015**). Günstig ist, dass sich Fehler in
+    Zähler und Nenner teilweise kompensieren, wenn beide aus derselben Probe stammen. Eine
+    Validierungsstudie für kapilläres MCH gegen venöses EDTA-Vollblut liegt mir nicht vor.
+clusterWith:
+  - mcv
+  - mchc
+  - rdw
+  - haemoglobin
+  - erythrozyten
+  - haematokrit
+  - ferritin
+  - eisen
+  - transferrinsaettigung
+  - vitamin-b12
+  - folat
+figures:
+  - erythrozyten-lebenszyklus
+  - eisenstoffwechsel
+tags: []
+pitfalls:
+  - Das MCH ist ein Rechenwert, Fehler bei Hämoglobin oder Zellzahl erscheinen als Indexveränderung
+  - Ein niedriges MCH bei normalem Hämoglobin kann der früheste Blutbildhinweis auf eisenrestriktive Erythropoese sein
+  - Beim Thalassämie-Merkmal ist das MCH oft stärker gesenkt als beim Eisenmangel gleicher Hämoglobinhöhe, beweisend ist das nicht
+  - Gemischte Mangelzustände ergeben ein normales MCH bei erhöhtem RDW
+  - Nach Transfusion ist der Wert eine Mischung und nicht der eigene Status
+  - Werte verschiedener Analysatoren sind nicht austauschbar
+evidenceSummary: >-
+  **Grad A** für die Grundaussage, dass Eisenmangel und Thalassämie-Merkmal hypochrome Zellen
+  erzeugen. Das ist etablierte Hämatologie und in jeder Abklärungsübersicht gleich beschrieben.
+
+  **Grad B** für das Referenzintervall. Es stammt aus einer CLSI-konformen Multicenterstudie mit
+  rund 2400 ausgewerteten Personen, in der für das MCH keine Geschlechtstrennung erforderlich war.
+
+  **Grad B** für den Raucheffekt, belegt in einer Querschnittskohorte mit über 16 000 Personen.
+
+  **Grad C** für die Verwendung des MCH zur Unterscheidung von Eisenmangel und
+  Thalassämie-Merkmal. Die publizierten Diskriminanzformeln aus Zellzahl, MCV, MCH und RDW zeigen
+  je nach Population unterschiedliche Trennschärfe, eine allgemein gültige Schwelle existiert
+  nicht.
+
+  **Grad C** für die Darstellung unter Androgenzufuhr, die aus der Eisenbilanz abgeleitet und
+  nicht eigenständig belegt ist.
+evidence: B
+faq:
+  - question: Was sagt das MCH, was das MCV nicht sagt?
+    answer: Es misst die Hämoglobinmasse je Zelle statt des Zellvolumens und ist deshalb unempfindlich gegen Zellschwellung durch Lagerung. Bei widersprüchlichen Indizes ist das MCH der stabilere Wert.
+  - question: Mein MCH ist niedrig, mein Hämoglobin normal. Was heißt das?
+    answer: Die Zellen werden bereits mit zu wenig Hämoglobin beladen, obwohl die Gesamtkonzentration noch ausreicht. Häufigste Ursachen sind beginnender Eisenmangel, Entzündungsanämie und ein Thalassämie-Merkmal. Ferritin, Transferrinsättigung und ein Entzündungsmarker klären weiter.
+  - question: Kann ein hohes MCH harmlos sein?
+    answer: Ja. Alkoholkonsum und Rauchen heben den Wert leicht, ebenso eine Retikulozytose nach Beginn einer Eisentherapie. Erst zusammen mit Anämie, auffälligem Ausstrich oder B12- und Folatmangel wird es diagnostisch relevant.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - kujovich-2016
+  - kaferle-2009
+  - saboor-2021
+  - al-numan-2021
+  - vantiel-2002
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Aussage, dass das MCH beim Thalassämie-Merkmal stärker gesenkt ist als beim Eisenmangel gleicher Hämoglobinhöhe, mit einer quantitativen Primärquelle belegen
+  - field: physiology
+    note: Reihenfolge der Veränderungen bei zunehmendem Eisenmangel (Ferritin, Transferrinsättigung, Hypochromie, Hämoglobin) mit einer Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für kapilläres MCH gegen venöses EDTA-Vollblut suchen
+  - field: pedTrtContext
+    note: Verlaufsdaten zu MCH und MCV unter Testosterontherapie mit Aderlassbehandlung suchen

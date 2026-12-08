@@ -1,0 +1,263 @@
+slug: nlr
+name: Neutrophilen-Lymphozyten-Ratio
+abbreviations:
+  - NLR
+  - N/L
+  - NLQ
+synonyms:
+  - Neutrophilen-Lymphozyten-Verhältnis
+  - Neutrophilen-Lymphozyten-Quotient
+  - neutrophil-to-lymphocyte ratio
+englishName: Neutrophil-to-lymphocyte ratio
+category: blutbild
+matrix: berechnet
+tube: Berechnet aus dem Differentialblutbild derselben EDTA-Probe, beide Werte als Absolutzahlen
+units:
+  - symbol: Quotient
+    system: SI
+    factorToBase: 1
+ranges:
+  - sex: all
+    low: 0.78
+    high: 3.53
+    unit: Quotient
+    type: referenz
+    label: Bereich aus Mittelwert plus minus 1,96 Standardabweichungen bei 413 gesunden Berufstätigen, Mittelwert 1,65
+    evidence: B
+    sourceIds:
+      - forget-2017
+  - sex: all
+    ageMin: 18
+    ageMax: 79
+    low: 0.88
+    high: 4
+    unit: Quotient
+    type: referenz
+    label: Referenzintervall aus einer Multicenterstudie an 5969 gesunden Erwachsenen, ohne Geschlechts- oder Altersabhängigkeit
+    evidence: B
+    sourceIds:
+      - luo-2019
+summary: >-
+  Die NLR ist der Quotient aus absoluter Neutrophilen- und Lymphozytenzahl und fasst die
+  Verschiebung zwischen angeborener und erworbener Immunzelllinie in eine Zahl. In großen
+  Kohorten ist eine hohe NLR unabhängig mit Sterblichkeit assoziiert. Als Einzelwert ist sie
+  anfällig, weil Stress, Glukokortikoide und die Stunden nach dem Training beide Zahlen
+  gegenläufig verschieben.
+metaDescription: Neutrophilen-Lymphozyten-Ratio, Normalbereiche aus zwei Kohorten, Assoziation mit Sterblichkeit, Störfaktoren Stress und Steroide.
+physiology: >-
+  Die NLR ist kein Messwert, sondern ein Quotient aus zwei Absolutzahlen desselben
+  Differentialblutbilds. Ihr Informationsgewinn liegt darin, dass sie zwei gegenläufig regulierte
+  Systeme in Beziehung setzt: Die [Neutrophilen](/guides/blutwerte/neutrophile) steigen bei
+  Entzündung, Stress und unter Glukokortikoiden, die [Lymphozyten](/guides/blutwerte/lymphozyten)
+  fallen in genau diesen Situationen. Beide Effekte addieren sich im Quotienten, weshalb die NLR
+  empfindlicher reagiert als jede der beiden Zahlen allein.
+
+  Genau diese Verstärkung ist auch ihre Schwäche. Jeder Störfaktor, der eine der beiden Zahlen
+  verschiebt, verschiebt den Quotienten doppelt, und aus dem Ergebnis lässt sich nicht ablesen,
+  welcher der beiden Zähler sich verändert hat. Eine NLR von 4 kann aus 6,0 zu 1,5 oder aus 3,2
+  zu 0,8 entstehen, und das sind klinisch verschiedene Situationen.
+
+  Für die Berechnung gilt deshalb die Mindestanforderung, immer beide Ausgangswerte mitzuführen.
+  Der Rechner dieses Guides arbeitet mit Absolutzahlen in 10^9/l und bildet den reinen Quotienten,
+  eine Primärquelle für diese Rechenvorschrift ist in der Rechnerdokumentation als offener
+  Prüfpunkt vermerkt.
+mechanism: >-
+  **Normalbereiche.** Zwei unabhängige Arbeiten liefern Bereiche, die sich überlappen, aber nicht
+  deckungsgleich sind. In einer belgischen Untersuchung an 413 gesunden Berufstätigen zwischen 21
+  und 66 Jahren lag der Mittelwert bei 1,65 und der Bereich aus Mittelwert plus minus 1,96
+  Standardabweichungen bei 0,78 bis 3,53, bestätigt an einer zweiten unabhängigen Stichprobe von
+  29 Freiwilligen und unabhängig vom verwendeten Analysator (**Forget 2017**). Eine
+  Multicenterstudie an 5969 gesunden Erwachsenen aus Westchina ermittelte nach CLSI-Vorgaben ein
+  Referenzintervall von 0,88 bis 4,0 und fand dabei weder eine Geschlechts- noch eine
+  Altersabhängigkeit, während das Thrombozyten-Lymphozyten-Verhältnis, das
+  Lymphozyten-Monozyten-Verhältnis und der systemische Immunentzündungsindex beides zeigten
+  (**Luo 2019**). Die Spannweite der oberen Grenze von 3,53 bis 4,0 ist der Betrag, um den sich
+  Methodik und Population unterscheiden.
+
+  **Prognostische Assoziation.** In der Rotterdam-Studie mit 8715 Personen und 11,7 Jahren
+  Nachbeobachtung war die NLR in der multivariablen Analyse unabhängig mit der Gesamtmortalität
+  assoziiert, mit einer Hazard Ratio von 1,64 (95-Prozent-Konfidenzintervall 1,44 bis 1,86), für
+  kardiovaskuläre Mortalität 1,92 und für andere Ursachen 1,86. Für Krebsmortalität war der
+  Zusammenhang nicht signifikant, mit 1,20 (0,95 bis 1,51). Die Überlebenskurven des dritten bis
+  fünften Quintils lagen deutlich unter dem ersten. Die Autoren stellen fest, dass der klinische
+  Nutzen in weiteren Studien zu belegen ist (**Fest 2019**). In einer NHANES-Auswertung bei
+  Personen mit Sarkopenie lagen die Hazard Ratios für das höchste gegenüber dem niedrigsten
+  Quartil bei 1,336 für die Gesamtmortalität, wobei dort das Monozyten-Lymphozyten-Verhältnis der
+  stärkere Prädiktor war (**Guo 2024**).
+
+  **Was die NLR nicht leistet.** Sie unterscheidet nicht zwischen Entzündung und
+  Verteilungseffekt. Glukokortikoide heben die Neutrophilen und senken die Lymphozyten und
+  erzeugen damit eine hohe NLR ohne Entzündung. Dieselbe Richtung haben akuter Stress, eine
+  Entnahme nach dem Treppensteigen und die Stunden nach intensiver Belastung, in denen der
+  Lymphozytenabfall eine Umverteilung darstellt und keine Suppression (**Campbell 2018**).
+  Rauchen hebt beide Zahlen, Neutrophile um 7 bis 24 und Lymphozyten um 4 bis 14 Prozent
+  (**Van Tiel 2002**), sodass der Quotient netto steigt.
+
+  **Konsequenz für die Verwendung.** Eine einzelne NLR ohne Angaben zu Steroiden, letzter
+  Belastung, akutem Infekt und Rauchstatus ist nicht bewertbar. Als Verlaufsgröße unter
+  standardisierten Bedingungen, zusammen mit [hs-CRP](/guides/blutwerte/hs-crp) und den beiden
+  Ausgangszahlen, ist sie dagegen ein brauchbarer Zusatzparameter.
+halfLife: >-
+  Die NLR erbt die Zeitkonstanten ihrer beiden Bestandteile. Stress und Lagewechsel wirken in
+  Minuten, der belastungsbedingte Verlauf über Stunden mit einem Maximum ein bis zwei Stunden nach
+  der Einheit, ein Infekt über Tage, und die rauchbedingte Verschiebung bildet sich über Jahre
+  zurück. Als Verlaufsmarker ist die NLR deshalb nur bei vergleichbaren Bedingungen sinnvoll.
+highCauses:
+  - text: Bakterielle Infektion und systemische Entzündung
+    mechanism: Neutrophilie und gleichzeitige Lymphopenie, beide Effekte verstärken den Quotienten
+    frequency: häufig
+  - text: Glukokortikoide
+    mechanism: Neutrophilie plus Lymphopenie ohne Entzündung, der häufigste Grund für eine falsch hohe NLR
+    frequency: häufig
+  - text: Akuter Stress, Schmerz, Operation, Trauma
+    mechanism: Katecholamine demarginieren Neutrophile, endogenes Kortisol senkt Lymphozyten
+    frequency: häufig
+  - text: Ein bis zwei Stunden nach intensiver Belastung
+    mechanism: Neutrophilie bei gleichzeitigem Lymphozytentief durch Umverteilung ins Gewebe
+    frequency: häufig
+  - text: Rauchen
+    mechanism: Beide Zahlen steigen, die Neutrophilen stärker, der Quotient netto höher
+    frequency: häufig
+  - text: Chronische Erkrankungen, Tumorerkrankungen, Herz- und Niereninsuffizienz
+    mechanism: Chronische Entzündung mit gleichzeitiger Lymphopenie
+    frequency: häufig
+  - text: Höheres Alter und niedriger sozioökonomischer Status
+    mechanism: In der Rotterdam-Studie war die NLR in höheren Alterskategorien, bei Männern, bei Rauchern und bei Personen mit niedrigerem sozioökonomischem Status höher
+    frequency: häufig
+lowCauses:
+  - text: Virusinfektion mit Lymphozytose
+    mechanism: Reaktive Lymphozytose senkt den Quotienten, etwa bei infektiöser Mononukleose
+    frequency: gelegentlich
+  - text: Duffy-null-Genotyp
+    mechanism: Dauerhaft niedrige Neutrophilenzahl bei normalen Lymphozyten senkt den Quotienten, ohne dass ein Immundefekt besteht
+    frequency: häufig
+  - text: Unmittelbar während körperlicher Belastung
+    mechanism: Katecholaminvermittelte Lymphozytenmobilisierung, vor allem natürlicher Killerzellen
+    frequency: gelegentlich
+  - text: Medikamentös induzierte Neutropenie
+    mechanism: Der Zähler fällt, der Quotient sinkt, die klinische Lage kann dabei ernst sein
+    frequency: gelegentlich
+  - text: Chronische lymphatische Leukämie
+    mechanism: Klonale Lymphozytose erhöht den Nenner massiv, der Quotient wird bedeutungslos
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine eigene Tagesrhythmik belegt. Praktisch gilt die Anforderung, Verläufe zur gleichen Tageszeit und nach vergleichbarer Ruhezeit zu messen
+  trainingPause: Ein bis zwei Stunden nach intensiver Belastung ist der Quotient am höchsten, weil Neutrophile oben und Lymphozyten unten sind. Für eine Statusbestimmung ist ein Tag ohne erschöpfende Belastung sinnvoll
+  interferences:
+    - Beide Ausgangszahlen müssen aus derselben Probe stammen und als Absolutzahlen vorliegen
+    - Prozentangaben führen zu einem anderen Quotienten als Absolutzahlen und sind nicht vergleichbar
+    - Eine Standzeit der Probe über mehrere Stunden macht die Differenzierung und damit den Quotienten unzuverlässig
+    - Eine Entnahme nach Aufregung, Treppensteigen oder langem Stehen erhöht den Wert
+confounders:
+  - Glukokortikoide in jeder Form
+  - Zeitpunkt relativ zur letzten Trainingseinheit
+  - Akuter Stress und Körperlage
+  - Rauchen
+  - Infekt in den letzten zwei Wochen
+  - Alter und Geschlecht
+  - Duffy-Genotyp
+pedTrtContext: >-
+  Die NLR wird im Biohacking- und Kraftsportumfeld als einfacher Entzündungsmarker verwendet, und
+  genau dort ist sie besonders störanfällig. Mitgeführte Glukokortikoide heben sie ohne jede
+  Entzündung, weil sie Neutrophile anheben und Lymphozyten senken. Hohe Trainingsumfänge,
+  Schlafmangel und Diätphasen wirken in dieselbe Richtung. Für Androgene selbst ist kein eigener
+  Effekt auf weiße Blutzellen belegt, die Frage gilt in der aktuellen Übersichtsarbeit als offen
+  (**Warren 2022**).
+
+  Wer die NLR im Monitoring nutzen will, braucht drei Dinge: standardisierte Bedingungen mit
+  mindestens einem Tag Abstand zur letzten harten Einheit, die beiden Absolutzahlen im Befund und
+  einen unabhängigen Entzündungsmarker wie [hs-CRP](/guides/blutwerte/hs-crp) daneben. Ein
+  Einzelwert ohne diese Angaben trägt keine Information über den Entzündungsstatus.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Die NLR multipliziert die Unsicherheit beider Zählungen. In der Untersuchung
+    aufeinanderfolgender Tropfen eines Fingerstichs lag der Variationskoeffizient für Granulozyten
+    bis zu 7,7-fach und für Lymphozyten bis zu 3-fach über den venösen Kontrollen
+    (**Bond 2015**). Ein Quotient aus zwei so streuenden Größen ist für Verläufe nicht brauchbar,
+    zumal die diagnostisch diskutierten Unterschiede im Bereich weniger Zehntel liegen. Für
+    größere Kapillarvolumina ab 60 bis 100 µl in ein EDTA-Gefäß ist die Lage besser, eigene
+    Validierungsdaten für die NLR liegen mir nicht vor.
+clusterWith:
+  - neutrophile
+  - lymphozyten
+  - leukozyten
+  - monozyten
+  - crp
+  - hs-crp
+  - interleukin-6
+  - rdw
+calculators:
+  - nlr
+figures:
+  - akute-phase
+tags:
+  - kraftsport
+  - longevity
+  - trt-ped
+pitfalls:
+  - Dieselbe NLR entsteht aus völlig verschiedenen Zahlenpaaren, ohne die beiden Absolutwerte ist sie nicht interpretierbar
+  - Glukokortikoide heben die NLR ohne jede Entzündung
+  - Ein Wert ein bis zwei Stunden nach dem Training ist systematisch erhöht
+  - Prozentangaben ergeben einen anderen Quotienten als Absolutzahlen
+  - Die beiden publizierten Normalbereiche enden bei 3,53 und bei 4,0, eine einheitliche obere Grenze existiert nicht
+  - Bei Duffy-null-Genotyp ist die NLR niedrig, ohne dass das eine Aussage über Entzündung erlaubt
+  - Die Mortalitätsassoziation ist robust, ein kausaler Zusammenhang und ein klinischer Nutzen sind nicht belegt
+evidenceSummary: >-
+  **Grad B** für die Normalbereiche. Zwei unabhängige Arbeiten mit unterschiedlicher Methodik und
+  Population liefern Bereiche von 0,78 bis 3,53 und 0,88 bis 4,0. Die kleinere Arbeit hat nur 413
+  Teilnehmer und eine Validierungsstichprobe von 29 Personen, die größere 5969 Teilnehmer und ein
+  CLSI-konformes Vorgehen, ist aber auf eine Bevölkerungsgruppe begrenzt. Eine
+  methodenübergreifende Harmonisierung gibt es nicht.
+
+  **Grad B** für die Assoziation mit Sterblichkeit. Grundlage ist eine bevölkerungsbasierte
+  prospektive Kohorte mit 8715 Teilnehmern und 11,7 Jahren Nachbeobachtung mit adjustierten
+  Hazard Ratios von 1,64 für die Gesamtmortalität und 1,92 für kardiovaskuläre Mortalität. Für
+  Krebsmortalität war der Zusammenhang nicht signifikant. Die Autoren selbst halten den klinischen
+  Nutzen für noch nicht etabliert.
+
+  **Grad C** für jeden Grenzwert, der eine Entzündung anzeigen soll. Die beiden
+  Referenzarbeiten enden bei unterschiedlichen oberen Grenzen, und keine Studie hat eine NLR-Grenze
+  gegen eine andere auf einen klinischen Endpunkt geprüft.
+
+  **Grad C** für die Verwendung als persönlicher Verlaufsmarker. Mechanistisch plausibel, aber
+  durch Steroide, Training, Stress und Rauchen so stark störbar, dass ohne Standardisierung kein
+  Signal bleibt.
+
+  **Grad D** für die Darstellung der NLR als allgemeiner Entzündungs- oder Alterungsmarker, der
+  ohne Kontext und ohne die beiden Ausgangszahlen interpretiert wird.
+evidence: B
+faq:
+  - question: Welcher NLR-Wert ist normal?
+    answer: Die beiden vorliegenden Referenzarbeiten nennen 0,78 bis 3,53 und 0,88 bis 4,0. Eine einheitliche obere Grenze existiert nicht, und Werte nahe der Grenze sind ohne Angaben zu Stress, Training und Medikamenten nicht bewertbar.
+  - question: Taugt die NLR als Entzündungsmarker?
+    answer: Nur unter standardisierten Bedingungen und zusammen mit den beiden Absolutzahlen. Glukokortikoide, akuter Stress und die Stunden nach dem Training heben sie ohne Entzündung.
+  - question: Sagt die NLR etwas über das Sterberisiko?
+    answer: In einer Bevölkerungskohorte mit fast 9000 Personen war eine höhere NLR unabhängig mit Gesamt- und kardiovaskulärer Sterblichkeit assoziiert, nicht aber mit Krebsmortalität. Ein kausaler Zusammenhang ist damit nicht gezeigt, und einen belegten klinischen Nutzen hat der Wert bisher nicht.
+  - question: Warum ist meine NLR nach dem Training hoch?
+    answer: Weil Neutrophile mobilisiert werden und Lymphozyten ein bis zwei Stunden nach der Belastung umverteilt sind. Beide Effekte verstärken den Quotienten, und mit der Rückkehr der Zellen normalisiert er sich.
+sources:
+  - forget-2017
+  - luo-2019
+  - fest-2019
+  - guo-2024
+  - zidar-2019
+  - campbell-2018
+  - vantiel-2002
+  - lima-oliveira-2017
+  - ozarda-2017
+  - warren-2022
+  - bond-2015
+  - reich-2009
+lastReviewed: '2026-12-07'
+verify:
+  - field: units
+    note: Primärquelle für die Berechnung als reiner Quotient der Absolutzahlen ergänzen, dieselbe Lücke ist in der Rechnerdefinition vermerkt
+  - field: ranges
+    note: Prüfen, ob eine Arbeit mit harmonisierten Referenzbereichen über mehrere Bevölkerungen vorliegt, bisher nur zwei nicht deckungsgleiche Einzelkohorten
+  - field: mechanism
+    note: Effekt von Glukokortikoiden auf die NLR quantitativ mit einer Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für die NLR aus Kapillar- oder Tasso-Proben gegen venöses EDTA-Vollblut suchen

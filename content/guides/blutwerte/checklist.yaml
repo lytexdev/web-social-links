@@ -1,1 +1,148 @@
-[]
+- id: biotin-pause
+  text: Hoch dosiertes Biotin vor der Entnahme pausieren und angeben
+  detail: Viele Immunoassays koppeln Antikörper über Biotin und Streptavidin. Freies Biotin im Blut blockiert diese Bindung. In Sandwich-Assays wie TSH, LH, FSH oder Troponin fällt der Wert dann falsch niedrig aus, in kompetitiven Assays wie fT4, fT3, Testosteron oder Östradiol falsch hoch. In der Studie von Li und Kollegen veränderte Biotin in hoher Dosis Ergebnisse gesunder Probanden relevant.
+  markers:
+    - tsh
+    - ft4
+    - ft3
+    - testosteron
+    - estradiol
+    - lh
+    - fsh
+  sources:
+    - li-2017
+    - favresse-2018
+
+- id: trainingspause
+  text: Intensives und ungewohntes Training vor der Entnahme pausieren
+  detail: Muskelarbeit setzt CK, GOT, GPT, LDH und Myoglobin frei. Nach einer einstündigen Krafttrainingseinheit bei Männern ohne Krafttrainingserfahrung blieben GOT und GPT mindestens sieben Tage erhöht. Für Verlaufsmessungen zählt vor allem, dass die Belastung vor jeder Messung vergleichbar ist.
+  markers:
+    - creatinkinase
+    - got
+    - gpt
+    - ldh
+    - kreatinin
+  sources:
+    - pettersson-2008
+
+- id: nuechtern
+  text: Nüchtern zur Entnahme kommen, wenn Glukose, Insulin oder Triglyceride gefragt sind
+  detail: Die EFLM-Arbeitsgruppe definiert Nüchternheit als 12 Stunden ohne Nahrung, Wasser ist erlaubt, Kaffee, Tee und Rauchen am Morgen nicht. Für das Lipidprofil ist Nüchternheit nach EAS und EFLM nicht nötig, weil sich LDL-C, HDL-C und ApoB nach normalen Mahlzeiten kaum ändern; bei Triglyceriden über 5 mmol/l wird nüchtern wiederholt. Nüchternglukose und Nüchterninsulin sind nur nüchtern definiert.
+  markers:
+    - nuechtern-glukose
+    - nuechtern-insulin
+    - homa-index
+    - triglyceride
+  sources:
+    - simundic-2014
+    - nordestgaard-2016
+    - ada-2026
+
+- id: morgens
+  text: Hormone am Morgen abnehmen lassen
+  detail: Testosteron folgt einem Tagesrhythmus mit Gipfel am Morgen und fällt nach Glukose oder einer Mahlzeit akut ab. Die Endocrine-Society-Leitlinie verlangt deshalb morgendliche Nüchternwerte. Die EFLM empfiehlt Entnahmen allgemein zwischen 7 und 9 Uhr, damit Werte vergleichbar bleiben.
+  markers:
+    - testosteron
+    - lh
+    - tsh
+  sources:
+    - brambilla-2009
+    - caronia-2013
+    - bhasin-2018
+    - simundic-2014
+
+- id: wasser-trinken
+  text: Wasser normal trinken
+  detail: Wasser bricht die Nüchternheit nicht.
+  markers:
+    - haematokrit
+    - haemoglobin
+    - natrium
+  sources:
+    - simundic-2014
+
+- id: faust-nicht-pumpen
+  text: Bei der Entnahme die Faust nicht pumpen und die Stauung kurz halten
+  detail: Wiederholter Faustschluss unter Stauung setzt Kalium aus der arbeitenden Unterarmmuskulatur frei und kann eine Hyperkaliämie vortäuschen. Die EFLM-Empfehlung zur venösen Entnahme regelt Stauung und Faustschluss deshalb ausdrücklich. Hämolyse, lange Lagerung und Kühlung vor dem Zentrifugieren wirken in dieselbe Richtung.
+  markers:
+    - kalium
+  sources:
+    - don-1990
+    - simundic-2018
+    - meng-2015
+
+- id: alkohol-pause
+  text: Am Tag vor der Entnahme keinen Alkohol trinken
+  detail: Die EFLM-Arbeitsgruppe empfiehlt 24 Stunden Alkoholkarenz. Alkohol beeinflusst unter anderem Triglyceride und Leberenzyme, regelmäßiger Konsum hebt GGT und MCV.
+  markers:
+    - triglyceride
+    - ggt
+    - mcv
+  sources:
+    - simundic-2014
+    - kaferle-2009
+
+- id: medikamente-dokumentieren
+  text: Medikamente, Hormone und Supplements mit Dosis und letzter Einnahme notieren
+  detail: Viele Werte sind ohne diese Angabe nicht lesbar. Exogenes Testosteron unterdrückt LH und FSH, Levothyroxin senkt TSH, Biotin stört Immunoassays. Bei Testosterontherapie hängt der Messzeitpunkt von der Darreichungsform ab, deshalb Abstand zur letzten Gabe festhalten.
+  markers:
+    - testosteron
+    - lh
+    - fsh
+    - tsh
+  sources:
+    - bhasin-2018
+    - li-2017
+
+- id: zyklustag
+  text: Zyklustag und hormonelle Verhütung angeben
+  detail: LH, FSH, Östradiol und Progesteron haben je nach Zyklusphase eigene Referenzbereiche und schwanken auch zwischen Zyklen. Hormonelle Kontrazeptiva unterdrücken die Achse und erhöhen SHBG, was Androgenwerte verändert.
+  markers:
+    - lh
+    - fsh
+    - estradiol
+    - progesteron
+    - shbg
+    - testosteron
+  sources:
+    - stricker-2006
+    - teede-2023
+
+- id: infekt-abwarten
+  text: Nach einem Infekt einige Wochen bis zur Messung abwarten
+  detail: Die Akute-Phase-Reaktion hebt CRP und Ferritin, senkt Serumeisen und Transferrinsättigung und kann fT3 senken. Ferritin bleibt in der Erholungsphase erhöht, nachdem CRP schon gefallen ist. Werte aus dieser Phase bilden den Infekt ab, nicht den Grundzustand.
+  markers:
+    - crp
+    - hs-crp
+    - ferritin
+    - transferrinsaettigung
+    - ft3
+    - leukozyten
+  sources:
+    - thurnham-2010
+    - nemeth-2004
+    - fliers-2015
+
+- id: blutspende-angeben
+  text: Blutspenden und Aderlässe der letzten Monate angeben
+  detail: Jede Vollblutspende entzieht Eisen. Wiederholte Spender haben häufig leere Speicher, was Ferritin, MCV und Hämoglobin verändert.
+  markers:
+    - ferritin
+    - haemoglobin
+    - haematokrit
+    - mcv
+  sources:
+    - cable-2012
+
+- id: gleiches-labor
+  text: Verläufe im selben Labor zur selben Uhrzeit messen
+  detail: Immunoassays verschiedener Hersteller liefern für denselben Analyten systematisch unterschiedliche Werte, Testosteron ist dafür ein bekanntes Beispiel. Ein Wechsel des Labors kann eine Änderung vortäuschen, die biologisch nicht stattgefunden hat.
+  markers:
+    - testosteron
+    - tsh
+    - nuechtern-insulin
+    - estradiol
+  sources:
+    - rosner-2007
+    - travison-2017
+    - miller-2009

@@ -1,0 +1,208 @@
+slug: harnsaeure
+name: Harnsäure
+abbreviations:
+  - HS
+  - UA
+  - SUA
+  - SU
+synonyms:
+  - Urat
+  - Serumharnsäure
+  - Serumurat
+  - Gichtwert
+  - Hyperurikämie
+  - uric acid
+  - serum urate
+englishName: Uric acid
+category: niere
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: uricAcid
+ranges:
+  - sex: all
+    high: 6
+    unit: mg/dl
+    condition: bei Gicht unter harnsäuresenkender Therapie
+    type: klinische-schwelle
+    label: Zielwert der Treat-to-Target-Strategie nach ACR 2020 und EULAR 2016, entspricht 360 µmol/l
+    evidence: A
+    sourceIds:
+      - fitzgerald-2020
+      - richette-2017
+  - sex: all
+    high: 5
+    unit: mg/dl
+    condition: bei schwerer Gicht mit Tophi, chronischer Arthropathie oder häufigen Schüben
+    type: klinische-schwelle
+    label: Strengerer Zielwert nach EULAR 2016, entspricht 300 µmol/l
+    evidence: B
+    sourceIds:
+      - richette-2017
+summary: >-
+  Harnsäure ist beim Menschen das Endprodukt des Purinabbaus, weil das Enzym Uricase fehlt. Die Serumkonzentration
+  ergibt sich aus Bildung über die Xanthinoxidase und renaler Ausscheidung, und die Niere ist der größere Hebel. Fruktose,
+  Alkohol, insbesondere Bier, Diuretika und Gewichtsabnahme mit Ketose heben den Wert. Bei Gicht ist ein Zielwert
+  unter 6 mg/dl Leitlinienstandard, außerhalb von Gicht ist der Nutzen einer Senkung asymptomatischer Werte
+  nicht belegt.
+metaDescription: Harnsäure verstehen. Purinabbau, Fruktose, Alkohol, Diuretika, Gicht-Zielwert unter 6 mg/dl und was hohe Werte ohne Gicht bedeuten.
+physiology: >-
+  Purine aus Nukleinsäuren des Zellumsatzes und aus der Nahrung werden über Hypoxanthin und Xanthin durch die
+  Xanthinoxidase zu Harnsäure oxidiert. Die meisten Säugetiere bauen Harnsäure mit der Uricase weiter zu Allantoin
+  ab, beim Menschen ist das Gen inaktiviert. Harnsäure liegt im Blut bei physiologischem pH überwiegend als
+  Mononatriumurat vor, dessen Löslichkeit begrenzt ist. Oberhalb dieser Grenze können Kristalle in Gelenken und
+  Weichteilen ausfallen, was Gicht verursacht.
+
+  Rund zwei Drittel der Harnsäure werden renal ausgeschieden, der Rest über den Darm. In der Niere wird Urat
+  glomerulär filtriert und im proximalen Tubulus über Transporter wie URAT1 und GLUT9 größtenteils resorbiert,
+  ein Teil wird sezerniert. Die Mehrzahl der Hyperurikämien beruht auf verminderter renaler Ausscheidung, nicht auf
+  Überproduktion.
+mechanism: >-
+  **Fruktose.** Die Phosphorylierung von Fruktose durch die Fruktokinase verbraucht ATP schnell und ohne
+  Rückkopplung, das entstehende AMP wird zu Harnsäure abgebaut. In der Health Professionals Follow-up Study von
+  Choi stieg das Gichtrisiko mit dem Konsum zuckergesüßter Softdrinks, auf ein relatives Risiko von 1,85 bei zwei
+  oder mehr Portionen täglich, und im höchsten Fruktose-Fünftel auf 2,02. Diät-Softdrinks zeigten keinen
+  Zusammenhang, fruktosereiche Säfte und Früchte schon.
+
+  **Alkohol.** Ethanolabbau erhöht Laktat, das mit Urat um die tubuläre Ausscheidung konkurriert, und steigert den
+  ATP-Umsatz. Bier enthält zusätzlich Purine. In derselben Kohorte lag das relative Gichtrisiko bei 50 g Alkohol
+  täglich oder mehr bei 2,53, je täglichem Bier bei 1,49, je Spirituose bei 1,15. Moderater Weinkonsum war nicht
+  mit höherem Risiko verbunden.
+
+  **Diuretika.** Volumenkontraktion steigert die proximale Resorption, und Schleifen- wie Thiaziddiuretika
+  konkurrieren um Sekretionswege. In einer taiwanischen Hypertoniekohorte hatten 44 Prozent der Patienten unter
+  Thiaziden und 56 Prozent unter Schleifendiuretika eine Hyperurikämie. Für Gicht ist das Bild weniger eindeutig:
+  In der UK Biobank war die Einnahme von Schleifendiuretika mit einer Odds Ratio von 2,34 für Gicht verbunden,
+  Thiazide dagegen mit 0,60. Das widerspricht der verbreiteten Annahme und kann Confounding durch Indikation
+  sein; die Harnsäure selbst steigt unter beiden Klassen.
+
+  **Gicht-Zielwert.** ACR 2020 empfiehlt bei harnsäuresenkender Therapie stark eine Treat-to-Target-Strategie mit
+  Dosistitration bis unter 6 mg/dl, EULAR 2016 ebenso und bei schwerer Gicht unter 5 mg/dl, damit vorhandene
+  Kristalle wieder in Lösung gehen.
+halfLife: >-
+  Harnsäure reagiert auf Ernährungs- und Medikamentenänderungen innerhalb von Tagen. Nach Beginn einer
+  harnsäuresenkenden Therapie titrieren die Leitlinien in Abständen von einigen Wochen anhand wiederholter
+  Messungen, bis der Zielwert erreicht ist.
+highCauses:
+  - text: Verminderte renale Ausscheidung, auch bei normaler Nierenfunktion
+    mechanism: Genetisch erhöhte tubuläre Resorption über URAT1 und GLUT9, häufigste Ursache
+    frequency: häufig
+  - text: Fruktosereiche Getränke und Säfte
+    mechanism: Schneller ATP-Verbrauch der Fruktokinase, Abbau von AMP zu Harnsäure
+    frequency: häufig
+  - text: Alkohol, vor allem Bier und Spirituosen
+    mechanism: Laktat hemmt die Uratausscheidung, Bier liefert zusätzlich Purine
+    frequency: häufig
+  - text: Diuretika
+    mechanism: Volumenkontraktion steigert die proximale Resorption, Konkurrenz um Sekretionswege
+    frequency: häufig
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Weniger Filtration und Sekretion
+    frequency: häufig
+  - text: Ketose bei Fasten oder ketogener Ernährung
+    mechanism: Ketonkörper konkurrieren mit Urat um die tubuläre Sekretion
+    frequency: gelegentlich
+  - text: Hoher Zellumsatz bei Hämolyse, Psoriasis oder Tumorlyse
+    mechanism: Vermehrter Purinanfall
+    frequency: selten
+  - text: Adipositas und Insulinresistenz
+    mechanism: Insulin steigert die renale Uratresorption
+    frequency: häufig
+lowCauses:
+  - text: Xanthinoxidase-Hemmer
+    mechanism: Allopurinol und Febuxostat blockieren die Bildung
+    frequency: gelegentlich
+  - text: Urikosurische Medikamente, auch Losartan und SGLT2-Hemmer
+    mechanism: Gesteigerte renale Ausscheidung
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Erhöhte GFR steigert die Ausscheidung
+    frequency: häufig
+  - text: SIADH und Hyponatriämie
+    mechanism: Volumenexpansion senkt die proximale Resorption
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens, ohne vorausgehenden Alkohol und ohne große Fruktose- oder Purinmahlzeit am Vortag
+  trainingPause: Keine intensive Belastung in den 24 Stunden vorher, weil Laktat die Ausscheidung hemmt
+  interferences:
+    - Uricase-Methoden sind Standard, unter Rasburicase-Therapie baut die Probe Harnsäure im Röhrchen weiter ab
+    - Starke Hämolyse kann je nach Methode stören
+confounders:
+  - Alkohol in den Tagen vor der Messung
+  - Fruktosereiche Ernährung
+  - Diuretika
+  - Ketogene Ernährung oder Fasten
+  - Nierenfunktion
+  - Während eines akuten Gichtanfalls kann der Wert normal sein
+pedTrtContext: >-
+  Im Kraftsport treffen mehrere Faktoren zusammen: hohe Protein- und Fleischzufuhr mit Purinen, Diuretikagebrauch
+  vor Wettkämpfen, Ketose in Diätphasen und intensive Belastung mit Laktatanstieg. Jeder davon verschiebt
+  Harnsäure nach oben. Zu direkten Effekten von Androgenen auf die Harnsäure liegt mir keine belastbare
+  Humanstudie vor. Für die Interpretation hilft der zeitliche Bezug: Ein hoher Wert in einer Diätphase mit
+  Diuretika ist nicht derselbe Befund wie ein hoher Wert in Ruhe. Gleichzeitig gehören bei hoher Harnsäure
+  [Kreatinin](/guides/blutwerte/kreatinin), [eGFR](/guides/blutwerte/egfr) und Blutdruck in den Blick.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Point-of-Care-Geräte für Harnsäure aus Kapillarblut existieren, eine methodische Vergleichsstudie gegen
+    venöses Serum liegt mir nicht vor.
+clusterWith:
+  - kreatinin
+  - egfr
+  - triglyceride
+  - nuechtern-insulin
+  - homa-index
+  - ggt
+  - glukose
+figures:
+  - nephron
+tags:
+  - kraftsport
+  - longevity
+pitfalls:
+  - Während eines Gichtanfalls kann die Harnsäure im Normbereich liegen, weil Urat in die Kristalle wandert
+  - Alkohol und Fruktose am Vortag verfälschen eine Einzelmessung
+  - Diuretika vor Wettkämpfen heben die Harnsäure kurzfristig an
+  - Hohe Harnsäure ohne Gicht ist kein etabliertes Behandlungsziel
+  - Der Zielwert von 6 mg/dl gilt für Gicht unter Therapie, nicht als Referenzbereich der Bevölkerung
+evidenceSummary: >-
+  **Grad A** für den Zielwert unter 6 mg/dl bei Gicht, starke Empfehlung in ACR 2020 und Empfehlung in EULAR 2016.
+  Der strengere Wert unter 5 mg/dl bei schwerer Gicht ist eine EULAR-Empfehlung ohne entsprechenden Konsens in der
+  ACR-Leitlinie, daher Grad B.
+
+  **Grad B** für Fruktose und Alkohol als Risikofaktoren der Gicht. Die prospektiven Kohorten von Choi sind groß,
+  aber auf Männer im Gesundheitswesen beschränkt und beruhen auf Fragebögen.
+
+  **Grad B** für den Anstieg der Harnsäure unter Diuretika. Die Richtung für das Gichtrisiko ist bei Thiaziden
+  widersprüchlich (UK Biobank, Narang), möglicherweise durch Confounding.
+
+  **Grad C** für einen kausalen Nutzen der Senkung asymptomatischer Hyperurikämie auf Herz- oder
+  Nierenendpunkte. Assoziationen sind dokumentiert, Interventionsdaten fehlen in den hier ausgewerteten Quellen.
+evidence: B
+faq:
+  - question: Ab welchem Wert ist Harnsäure zu hoch?
+    answer: Laborbereiche unterscheiden sich nach Methode und Geschlecht. Bei Gicht gilt als Therapieziel unter 6 mg/dl oder 360 µmol/l, bei schwerer Gicht nach EULAR unter 5 mg/dl.
+  - question: Erhöht Fruktose die Harnsäure?
+    answer: Ja. Fruktose wird unter schnellem ATP-Verbrauch phosphoryliert, das anfallende AMP wird zu Harnsäure abgebaut. Zuckergesüßte Getränke waren mit fast doppeltem Gichtrisiko verbunden, Diätgetränke nicht.
+  - question: Ist Wein bei Gicht besser als Bier?
+    answer: In der Kohorte von Choi war Bier am stärksten mit Gicht verbunden, Spirituosen schwächer, moderater Weinkonsum nicht. Das sind Beobachtungsdaten.
+sources:
+  - fitzgerald-2020
+  - richette-2017
+  - choi-2008
+  - choi-2004
+  - narang-2020
+  - lin-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Bevölkerungsreferenzbereich getrennt nach Geschlecht mit Quelle ergänzen
+  - field: physiology
+    note: Anteil renaler Ausscheidung von rund zwei Dritteln, Löslichkeitsgrenze von Mononatriumurat und Rolle von URAT1 und GLUT9 mit Primärquelle belegen
+  - field: mechanism
+    note: Mechanismus der Fruktose über Fruktokinase und AMP-Abbau sowie Laktat-Konkurrenz bei Alkohol mit Primärquellen belegen
+  - field: highCauses
+    note: Ketose, Insulinwirkung auf die Uratresorption und Effekt von Losartan und SGLT2-Hemmern mit Primärquellen belegen
+  - field: preanalytics
+    note: In-vitro-Abbau unter Rasburicase und empfohlene Probenbehandlung mit einer Primärquelle belegen

@@ -1,0 +1,270 @@
+slug: leukozyten
+name: Leukozyten
+abbreviations:
+  - WBC
+  - Leuko
+  - Leukos
+  - LEU
+synonyms:
+  - weiße Blutkörperchen
+  - weiße Blutzellen
+  - Leukozytenzahl
+  - white blood cell count
+  - white cell count
+englishName: White blood cell count
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: cellsGiga
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 4.39
+    high: 11.59
+    unit: 10^9/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    high: 2
+    unit: 10^9/l
+    condition: zusammen mit Fieber ab 38 Grad Celsius oder anderen klinischen Zeichen
+    type: klinische-schwelle
+    label: Wert, ab dem die britische Leitlinie zur ACKR1-Genotypisierung unabhängig vom Genotyp eine hämatologische Beurteilung verlangt
+    evidence: B
+    sourceIds:
+      - murtough-2026
+summary: >-
+  Die Leukozytenzahl ist eine Summe aus fünf Populationen mit völlig verschiedener Regulation und
+  ohne Differenzierung kaum interpretierbar. Sie reagiert innerhalb von Minuten auf Stress,
+  Katecholamine und Glukokortikoide, innerhalb von Stunden auf Training und über Jahre auf
+  Rauchen. Ein dauerhaft niedriger Wert ist in vielen Bevölkerungsgruppen genetisch bedingt und
+  kein Immundefekt.
+metaDescription: Leukozytenzahl im Blutbild, Referenzbereich, Einfluss von Stress, Training, Glukokortikoiden und Rauchen, ethnische Neutropenie.
+physiology: >-
+  Die Leukozytenzahl summiert [Neutrophile](/guides/blutwerte/neutrophile),
+  [Lymphozyten](/guides/blutwerte/lymphozyten), [Monozyten](/guides/blutwerte/monozyten),
+  [Eosinophile](/guides/blutwerte/eosinophile) und [Basophile](/guides/blutwerte/basophile). Beim
+  Erwachsenen machen Neutrophile rund 40 bis 74 Prozent und Lymphozyten rund 17 bis 47 Prozent aus,
+  die übrigen drei Populationen zusammen meist unter 20 Prozent (**Ozarda 2017**).
+
+  Entscheidend für das Verständnis ist, dass das Blut nur ein Transportkompartiment ist. Die
+  Mehrheit der Neutrophilen liegt im Knochenmarkreservoir und im marginalen Pool an
+  Gefäßwänden, Lymphozyten zirkulieren zwischen Blut, Lymphknoten und Gewebe. Eine veränderte
+  Blutkonzentration bedeutet deshalb zuerst eine veränderte Verteilung und erst in zweiter Linie
+  eine veränderte Produktion.
+
+  Die zirkulierende Lebensdauer der Neutrophilen wurde lange mit unter einem Tag angegeben. Eine
+  Markierung mit schwerem Wasser unter homöostatischen Bedingungen ergab dagegen 5,4 Tage
+  (**Pillay 2010**). Die Diskrepanz ist methodisch und bis heute nicht ausgeräumt.
+mechanism: >-
+  **Verteilung statt Produktion.** Akuter Stress und Katecholamine mobilisieren Zellen aus dem
+  marginalen Pool innerhalb von Minuten. Chronischer Stress wirkt anders und tiefer: Im Modell von
+  Heidt senkte Noradrenalin über Beta-3-Adrenozeptoren die CXCL12-Produktion der
+  Knochenmarkstromazellen, hämatopoetische Stammzellen proliferierten stärker und gaben mehr
+  Neutrophile und inflammatorische Monozyten ab. Die Arbeit zeigt dieselbe Monozytose und
+  Neutrophilie auch beim Menschen unter chronischer Belastung (**Heidt 2014**).
+
+  **Glukokortikoide** erhöhen die Gesamtzahl über eine Neutrophilie und senken gleichzeitig die
+  Lymphozytenzahl. Die Gesamtzahl kann dabei deutlich steigen, obwohl die Immunfunktion nicht
+  verbessert ist. Die Einzelmechanismen sind in dieser Datei nicht mit Primärquellen belegt und
+  als offener Prüfpunkt vermerkt.
+
+  **Training.** Während und nach körperlicher Belastung steigt die Leukozytenzahl, und die
+  Anteile der Populationen verschieben sich (**Rowbottom 2000**). Der anschließende Abfall der
+  Lymphozyten eine bis zwei Stunden nach Belastung galt lange als Immunsuppression. Die
+  Neubewertung von Campbell und Turner deutet ihn als zeitlich begrenzte Umverteilung in
+  peripheres Gewebe mit erhöhter Immunüberwachung und nicht als Suppression (**Campbell 2018**).
+  Für die Laborinterpretation heißt das: Ein Blutbild direkt nach dem Training misst eine
+  Verteilung und keinen Immunstatus.
+
+  **Körperlage.** Vom Liegen zum Stehen stiegen in einer kontrollierten Serie Leukozyten,
+  Neutrophile, Lymphozyten und Basophile klinisch relevant an (**Lima-Oliveira 2017**).
+
+  **Rauchen** ist der stärkste dauerhafte Störfaktor. In der niederländischen EPIC-Teilkohorte
+  lagen die Leukozyten bei Rauchern dosisabhängig 6 bis 19 Prozent höher, Neutrophile 7 bis 24
+  Prozent, Lymphozyten 4 bis 14 Prozent und Monozyten 3 bis 9 Prozent. Nach dem Rauchstopp waren
+  die meisten Parameter innerhalb von zwei Jahren normal, Lymphozyten und Monozyten erst nach zwei
+  bis fünf Jahren (**Van Tiel 2002**). In derselben Multicenterstudie, aus der die
+  Referenzintervalle stammen, war Rauchen bei Männern der einzige Faktor mit praktisch
+  relevantem Einfluss auf die Leukozytenzahl (**Ozarda 2017**).
+
+  **Genetisch niedrige Werte.** Die Duffy-null-Variante rs2814778 im ACKR1-Promotor senkt
+  Leukozyten- und Neutrophilenzahl, ohne die Infektanfälligkeit zu erhöhen, siehe
+  [Neutrophile](/guides/blutwerte/neutrophile).
+halfLife: >-
+  Die Leukozytenzahl hat keine einheitliche Zeitkonstante, weil sie fünf Populationen
+  zusammenfasst. Mobilisierungseffekte laufen in Minuten, der belastungsbedingte Verlauf über
+  Stunden, eine Reaktion auf Infektion über Tage, und die Rückbildung der rauchbedingten
+  Erhöhung dauert bei Lymphozyten und Monozyten zwei bis fünf Jahre.
+highCauses:
+  - text: Bakterielle Infektion
+    mechanism: Freisetzung aus dem Knochenmarkreservoir und gesteigerte Granulopoese, meist mit Linksverschiebung
+    frequency: häufig
+  - text: Akuter körperlicher oder psychischer Stress
+    mechanism: Katecholaminvermittelte Demarginierung innerhalb von Minuten
+    frequency: häufig
+  - text: Körperliche Belastung
+    mechanism: Mobilisierung und Umverteilung der Populationen, am stärksten unmittelbar nach der Belastung
+    frequency: häufig
+  - text: Glukokortikoide
+    mechanism: Neutrophilie bei gleichzeitiger Lymphopenie, die Summe steigt
+    frequency: häufig
+  - text: Rauchen
+    mechanism: Dosisabhängige Erhöhung um 6 bis 19 Prozent, Rückbildung über Jahre
+    frequency: häufig
+  - text: Chronischer Stress
+    mechanism: Sympathische Aktivierung der hämatopoetischen Stammzellen über CXCL12-Senkung im Knochenmark
+    frequency: gelegentlich
+  - text: Gewebeschaden, Operation, Verbrennung, Infarkt
+    mechanism: Sterile Entzündung mit Freisetzung von Wachstumsfaktoren
+    frequency: gelegentlich
+  - text: Leukämien und myeloproliferative Neoplasien
+    mechanism: Klonale Proliferation, meist mit auffälligem Differentialblutbild oder unreifen Vorstufen
+    frequency: selten
+  - text: Entnahme im Stehen
+    mechanism: Plasmavolumenverschiebung, die Zellkonzentration steigt
+    frequency: häufig
+lowCauses:
+  - text: Duffy-null-Genotyp
+    mechanism: Regulatorische Variante im ACKR1-Promotor, dauerhaft niedrige Neutrophilen- und Leukozytenzahl ohne erhöhte Infektanfälligkeit
+    frequency: häufig
+  - text: Virale Infektion
+    mechanism: Vorübergehende Lymphopenie und Margination, oft über Tage
+    frequency: häufig
+  - text: Medikamentös induzierte Neutropenie
+    mechanism: Toxisch oder immunologisch, zu den relevanten Substanzen gehören Metamizol, Thyreostatika, Clozapin und Zytostatika
+    frequency: gelegentlich
+  - text: Autoimmunerkrankungen und Hypersplenismus
+    mechanism: Antikörpervermittelter Abbau oder Sequestration in der Milz
+    frequency: gelegentlich
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Ineffektive Hämatopoese aller drei Zellreihen
+    frequency: gelegentlich
+  - text: Knochenmarkserkrankungen
+    mechanism: Verdrängung oder Reifungsstörung, meist mit Veränderungen auch an Erythrozyten und Thrombozyten
+    frequency: selten
+  - text: Sepsis
+    mechanism: Verbrauch und Margination übersteigen die Nachproduktion, eine Leukopenie ist hier ein Warnzeichen und kein Entlastungsbefund
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Eine Tagesrhythmik ist beschrieben, in dieser Datei aber nicht primär belegt. Praktisch wichtiger sind Körperlage, akuter Stress und der Abstand zur letzten Trainingseinheit
+  trainingPause: Nach intensiver Belastung sind Gesamtzahl und Verteilung über Stunden verändert. Für eine Statusbestimmung sind 24 Stunden ohne erschöpfende Belastung sinnvoll, eine standardisierte Vorgabe existiert nicht
+  interferences:
+    - Kernhaltige Erythrozytenvorstufen und Thrombozytenaggregate können als Leukozyten gezählt werden
+    - Starke Lyseresistenz von Erythrozyten, etwa bei Hämoglobinopathien, erhöht den Messwert
+    - Lange Lagerung lässt Granulozyten fragmentieren, die Zahl fällt und das Differentialblutbild wird unbrauchbar
+    - Entnahme nach langem Stehen erhöht den Wert
+confounders:
+  - Rauchen
+  - Akuter Stress vor und während der Entnahme
+  - Letzte Trainingseinheit
+  - Körperlage
+  - Glukokortikoide, auch inhalativ oder lokal in hoher Dosis
+  - Infekt in den letzten zwei Wochen
+  - Herkunft und Duffy-Genotyp
+pedTrtContext: >-
+  Ob Androgene die Leukozytenzahl klinisch relevant verändern, ist nicht geklärt. Die
+  Übersichtsarbeit von Warren und Grossmann hält ausdrücklich fest, dass die Wirkung von Androgenen
+  auf weiße Blutzellen und Thrombozyten weitere Untersuchung braucht, während der Effekt auf die
+  Erythropoese gesichert ist (**Warren 2022**).
+
+  Praktisch relevant sind im PED-Kontext andere Einflüsse. Glukokortikoide, die in manchen
+  Protokollen mitgeführt werden, erzeugen eine Neutrophilie mit Lymphopenie und heben die Summe.
+  Hohe Trainingsumfänge verschieben die Verteilung, und ein Blutbild direkt nach der Einheit misst
+  eine Umverteilung. Für die Interpretation ist deshalb das Differentialblutbild entscheidend und
+  nicht die Gesamtzahl, siehe auch die
+  [Neutrophilen-Lymphozyten-Ratio](/guides/blutwerte/nlr).
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Die Leukozytenzahl war in der Untersuchung aufeinanderfolgender Tropfen eines Fingerstichs der
+    am stärksten streuende Parameter, der Variationskoeffizient lag bis zu 5,7-fach über dem
+    venösen Wert, für Granulozyten bis zu 7,7-fach. Ab einem Probenvolumen von 60 bis 100 µl
+    lagen die Schwankungen innerhalb der Gerätevariabilität (**Bond 2015**). Für eine
+    Orientierung über die Größenordnung kann eine ausreichend große Kapillarprobe genügen, für
+    Verlaufsbeurteilung an Entscheidungsgrenzen, etwa bei medikamentenassoziierter Neutropenie,
+    ist eine venöse Probe die belastbarere Grundlage.
+clusterWith:
+  - neutrophile
+  - lymphozyten
+  - monozyten
+  - eosinophile
+  - basophile
+  - nlr
+  - thrombozyten
+  - haemoglobin
+  - crp
+  - hs-crp
+  - interleukin-6
+calculators:
+  - nlr
+figures:
+  - akute-phase
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Die Gesamtzahl ohne Differentialblutbild sagt fast nichts, weil fünf verschieden regulierte Populationen summiert werden
+  - Ein Blutbild direkt nach dem Training misst eine Umverteilung und keinen Immunstatus
+  - Glukokortikoide heben die Gesamtzahl, obwohl die Lymphozyten fallen
+  - Rauchen erhöht den Wert dauerhaft, bei Lymphozyten und Monozyten über Jahre nach dem Rauchstopp
+  - Ein dauerhaft niedriger Wert bei Personen afrikanischer oder nahöstlicher Herkunft ist häufig genetisch und kein Immundefekt
+  - Eine Leukopenie bei schwerer Infektion ist ein Warnzeichen und kein beruhigender Befund
+  - Die Einheiten 10^9/l, /nl und Tausend je µl bezeichnen denselben Zahlenwert
+evidenceSummary: >-
+  **Grad A** für den Raucheffekt. Die Richtung und Größenordnung stammen aus einer
+  Querschnittskohorte mit 16 254 Personen, und in der unabhängigen Multicenterstudie zu
+  Referenzintervallen war Rauchen bei Männern der einzige Faktor mit praktisch relevantem
+  Einfluss auf die Leukozytenzahl.
+
+  **Grad B** für das Referenzintervall aus einer CLSI-konformen Multicenterstudie, in der für die
+  Leukozytenzahl keine Geschlechtstrennung erforderlich war.
+
+  **Grad B** für die belastungsbedingte Umverteilung. Die Richtung ist in zwei Übersichtsarbeiten
+  konsistent, die Neubewertung als Umverteilung statt Suppression ist gut begründet, aber eine
+  Interpretation vorhandener Daten und keine eigene Interventionsstudie.
+
+  **Grad B** für die Lageabhängigkeit, belegt in einer kontrollierten Serie an 19 Probanden.
+
+  **Grad C** für die Darstellung der Glukokortikoidwirkung. Die Richtung ist unstrittig, die
+  Mechanismen sind hier nicht mit Primärquellen belegt.
+
+  **Grad C** für die Übertragung des Mausmodells zum chronischen Stress auf den Menschen. Die
+  Arbeit zeigt Monozytose und Neutrophilie auch bei Menschen, die mechanistische Kette über
+  CXCL12 stammt aus dem Tiermodell.
+evidence: B
+faq:
+  - question: Was bedeutet eine erhöhte Leukozytenzahl?
+    answer: Zuerst an die naheliegenden Gründe denken, also Infekt, Training am gleichen Tag, akuten Stress, Rauchen und Glukokortikoide. Erst eine Erhöhung ohne solche Erklärung, mit auffälligem Differentialblutbild oder über Wochen bestehend, führt in die hämatologische Abklärung.
+  - question: Sind niedrige Leukozyten gefährlich?
+    answer: Nicht automatisch. Bei einem Teil der Bevölkerung, besonders bei Menschen afrikanischer oder nahöstlicher Herkunft, liegt eine genetisch bedingt niedrige Neutrophilenzahl vor, ohne dass Infektionen häufiger sind. Entscheidend sind der absolute Neutrophilenwert, der Verlauf und Medikamente.
+  - question: Wie lange soll ich nach dem Training warten?
+    answer: Für eine Statusbestimmung mindestens einen Tag ohne erschöpfende Belastung. Unmittelbar nach dem Training sind Gesamtzahl und Verteilung verschoben, und eine standardisierte Wartezeit ist nicht festgelegt.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - vantiel-2002
+  - heidt-2014
+  - campbell-2018
+  - rowbottom-2000
+  - lima-oliveira-2017
+  - murtough-2026
+  - reich-2009
+  - warren-2022
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Mechanismen der Glukokortikoid-Neutrophilie, also Demarginierung, Freisetzung aus dem Knochenmark und verzögerte Apoptose, jeweils mit einer Primärquelle belegen
+  - field: preanalytics.timeOfDay
+    note: Tagesrhythmik der Leukozytenzahl mit einer Primärquelle belegen oder die Aussage streichen
+  - field: physiology
+    note: Größe des marginalen und des Knochenmarkpools der Neutrophilen mit einer Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Ausmaß der Fehlzählung durch kernhaltige Erythrozytenvorstufen, Thrombozytenaggregate und lyseresistente Erythrozyten mit Primärquellen belegen

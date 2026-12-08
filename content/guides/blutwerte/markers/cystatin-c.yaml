@@ -1,0 +1,189 @@
+slug: cystatin-c
+name: Cystatin C
+abbreviations:
+  - CysC
+  - Cys C
+  - CST3
+synonyms:
+  - Cystatin
+  - Zystatin C
+  - Serum-Cystatin C
+  - Nierenwert ohne Muskeleinfluss
+  - cystatin C
+englishName: Cystatin C
+category: niere
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, je nach Assay
+units:
+  - symbol: mg/l
+    system: SI
+    factorToBase: 1
+ranges:
+  - sex: all
+    low: 0.63
+    high: 1.33
+    unit: mg/l
+    type: referenz
+    label: Laborreferenz in der Studie von Fricker, vor der IFCC-Standardisierung und assayabhängig
+    evidence: C
+    sourceIds:
+      - fricker-2003
+summary: >-
+  Cystatin C ist ein kleines Protein, das alle kernhaltigen Zellen mit annähernd konstanter Rate bilden und das
+  fast vollständig glomerulär filtriert wird. Anders als Kreatinin hängt es kaum von Muskelmasse, Fleischzufuhr oder
+  Kreatin ab und ist deshalb der Filtrationsmarker der Wahl bei Kraftsportlern und bei sehr wenig Muskelmasse. Es
+  ist aber nicht frei von Störgrößen: Glukokortikoide und Hyperthyreose erhöhen es, Hypothyreose senkt es, und
+  Entzündung verschiebt es ebenfalls.
+metaDescription: Cystatin C als muskelunabhängiger Nierenwert. Wann er Kreatinin schlägt, was ihn verfälscht (Kortison, Schilddrüse) und eGFR-Berechnung.
+physiology: >-
+  Cystatin C ist ein Cysteinprotease-Inhibitor aus 120 Aminosäuren. Es wird von praktisch allen kernhaltigen
+  Zellen sezerniert, frei glomerulär filtriert und anschließend im proximalen Tubulus resorbiert und abgebaut, es
+  gelangt also nicht unverändert in den Urin. Eine Clearance im Urin lässt sich deshalb nicht berechnen, die
+  Serumkonzentration ist allein ein Maß für die Filtration.
+
+  Der zentrale Unterschied zu [Kreatinin](/guides/blutwerte/kreatinin) ist die Bildungsquelle. In der Kohorte von
+  Baxmann korrelierte Cystatin C weder mit dem Körpergewicht noch mit der fettfreien Masse, und körperlich Aktive
+  mit höherer Magermasse hatten höheres Kreatinin, aber kein höheres Cystatin C. In der Studie von Preiss blieb
+  Cystatin C nach einer Fleischmahlzeit weitgehend unverändert, während Kreatinin deutlich stieg.
+
+  Seit 2010 gibt es mit ERM-DA471/IFCC ein zertifiziertes Referenzmaterial, auf das die Assays kalibriert werden.
+  Ältere Werte und Referenzbereiche sind deshalb nur eingeschränkt mit heutigen vergleichbar.
+mechanism: >-
+  Cystatin C hat andere Störgrößen als Kreatinin, und genau deshalb ergänzen sich beide.
+
+  **Glukokortikoide** erhöhen Cystatin C ohne Abnahme der Filtration. Bei Zhai stieg es unter Prednison bei
+  Herzinsuffizienz innerhalb von etwa zwei Wochen von 1,24 auf 1,61 mg/l, während das Kreatinin fiel und die
+  gemessene Kreatinin-Clearance tendenziell zunahm. In der finnischen Kohorte älterer Menschen von Wasén war
+  Glukokortikoidtherapie bei Männern und Frauen ein unabhängiger Prädiktor höherer Cystatin-C-Werte. Vermutet
+  wird eine gesteigerte Bildung.
+
+  **Schilddrüse.** Fricker verfolgte 22 Patienten bis zur Normalisierung des fT4. Bei Hypothyreose stieg Cystatin C
+  unter Levothyroxin von 0,84 auf 1,1 mg/l, bei Hyperthyreose fiel es nach Behandlung von 1,32 auf 0,95 mg/l.
+  Kreatinin verhielt sich jeweils gegenläufig. Schilddrüsenhormon steigert offenbar die Cystatin-C-Bildung, eine
+  manifeste Funktionsstörung macht den Wert als Filtrationsmarker unbrauchbar.
+
+  **Weitere Faktoren.** In der gepoolten Analyse von Stevens an 3418 Personen mit gemessener GFR lag Cystatin C bei
+  gleicher GFR um 4,3 Prozent niedriger je 20 Lebensjahre, um 9,2 Prozent niedriger bei Frauen und um 8,5 Prozent
+  höher bei Diabetes. Höheres CRP, höhere Leukozytenzahl und niedrigeres Albumin gingen mit höherem Cystatin C
+  einher, aber mit niedrigerem Kreatinin.
+
+  **Kombination.** Weil die Störgrößen beider Marker weitgehend unabhängig sind, ist die gemeinsame Gleichung
+  CKD-EPI Kreatinin-Cystatin C genauer als jeder Einzelmarker. Das zeigten Inker 2012 und erneut die Gleichungen
+  ohne Ethnie-Koeffizienten von Inker 2021. Die KDIGO-Leitlinie 2024 empfiehlt Cystatin C, wenn die
+  kreatininbasierte eGFR als ungenau gilt, ausdrücklich bei abweichender Muskelmasse.
+highCauses:
+  - text: Eingeschränkte glomeruläre Filtration
+    mechanism: Weniger Filtration bei konstanter Bildung erhöht die Serumkonzentration
+    frequency: häufig
+  - text: Glukokortikoidtherapie
+    mechanism: Vermutlich gesteigerte Bildung, die Filtration bleibt gleich
+    frequency: gelegentlich
+  - text: Hyperthyreose
+    mechanism: Schilddrüsenhormon steigert die Bildung, Normalisierung senkt den Wert
+    frequency: gelegentlich
+  - text: Systemische Entzündung mit erhöhtem CRP
+    mechanism: Assoziation mit höherem Cystatin C bei gleicher GFR, Mechanismus nicht geklärt
+    frequency: gelegentlich
+  - text: Diabetes
+    mechanism: Bei gleicher gemessener GFR um rund 8,5 Prozent höhere Werte
+    frequency: gelegentlich
+lowCauses:
+  - text: Hypothyreose
+    mechanism: Verminderte Bildung, nach Substitution steigt der Wert
+    frequency: gelegentlich
+  - text: Glomeruläre Hyperfiltration
+    mechanism: Mehr Filtration senkt die Konzentration
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Beliebig, eine Fleischmahlzeit verändert den Wert kaum
+  interferences:
+    - Werte vor und nach der IFCC-Standardisierung von 2010 sind nicht direkt vergleichbar
+    - Nephelometrische und turbidimetrische Assays verschiedener Hersteller unterscheiden sich
+    - Ausgeprägte Lipämie, Hämolyse und Rheumafaktor können je nach Assay stören
+confounders:
+  - Glukokortikoide
+  - Schilddrüsenfunktionsstörungen
+  - Akute Entzündung
+  - Diabetes
+  - Alter und Geschlecht
+pedTrtContext: >-
+  Für Anwender von Anabolika ist Cystatin C der wichtigste Ergänzungsmarker, weil die Muskelmasse die
+  kreatininbasierte eGFR systematisch nach unten zieht. Eine eGFR aus Kreatinin und Cystatin C zusammen trennt
+  Bildungseffekt und Filtrationsverlust. In der kleinen Studie von Ozkurt war die cystatinbasierte eGFR bei
+  Bodybuildern mit Anabolika etwas niedriger als bei solchen ohne, die kreatininbasierte eGFR unterschied sich
+  nicht. Zwei Störgrößen sind in diesem Umfeld häufig und gehören zur Interpretation: Glukokortikoide heben
+  Cystatin C an, und eine Schilddrüsenhormonzufuhr ebenso. Ob Androgene selbst die Cystatin-C-Bildung
+  verändern, ist nicht untersucht. Kreatin verändert Cystatin C nicht, bei Gualano sank es unter Kreatin genauso
+  wie unter Placebo.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Cystatin C lässt sich grundsätzlich auch aus Kapillarblut bestimmen, eine Vergleichsstudie mit venösem Serum
+    für Fingerprick- oder Tasso-Entnahme liegt mir nicht vor.
+clusterWith:
+  - kreatinin
+  - egfr
+  - uacr
+  - tsh
+  - ft4
+  - crp
+calculators:
+  - egfr
+figures:
+  - nephron
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Unter Glukokortikoiden steigt Cystatin C ohne Abnahme der Filtration
+  - Bei Hyperthyreose zu hoch, bei Hypothyreose zu niedrig, vor der Interpretation TSH kennen
+  - Cystatin C allein ist nicht besser als Kreatinin allein, die Kombination ist das genaueste Verfahren
+  - Ältere Referenzbereiche stammen aus der Zeit vor der IFCC-Kalibrierung
+  - Kreatin und Fleisch beeinflussen Cystatin C kaum, genau dafür ist es da
+evidenceSummary: >-
+  **Grad A** für Cystatin C als Filtrationsmarker und für die höhere Genauigkeit der kombinierten Gleichung. Das
+  zeigen Inker 2012 und Inker 2021 an großen Kohorten mit gemessener GFR, und KDIGO 2024 empfiehlt die Bestimmung,
+  wenn die kreatininbasierte eGFR ungenau ist.
+
+  **Grad B** für die Unabhängigkeit von Muskelmasse (Baxmann, Querschnitt mit Körperzusammensetzung) und von
+  Fleisch (Preiss, kleine kontrollierte Studie).
+
+  **Grad B** für die Störgrößen Schilddrüse und Glukokortikoide. Fricker ist eine prospektive Fallserie mit 22
+  Personen, Zhai eine unkontrollierte Studie bei Herzinsuffizienz, Wasén ein Querschnitt. Die Richtung ist
+  konsistent, die Größenordnung bei Gesunden mit niedrigen Steroiddosen ist unbekannt.
+
+  **Grad C** für die Referenzgrenzen. Ein einheitlicher, auf ERM-DA471/IFCC bezogener Bereich liegt mir nicht mit
+  Primärquelle vor, der hier angegebene Bereich ist eine einzelne Laborreferenz.
+evidence: A
+faq:
+  - question: Wann ist Cystatin C besser als Kreatinin?
+    answer: Wenn die Muskelmasse ungewöhnlich ist, also bei Kraftsportlern, Bodybuildern, Amputierten oder sehr wenig Muskulatur, sowie unter Kreatin oder bei hoher Fleischzufuhr. Am genauesten ist die eGFR aus beiden Markern zusammen.
+  - question: Verfälscht Kortison den Cystatin-C-Wert?
+    answer: Ja, nach oben. Unter Prednison stieg Cystatin C bei Zhai deutlich, obwohl die Nierenfunktion gleich blieb. Unter Glukokortikoiden ist die Kreatinin-basierte oder kombinierte eGFR verlässlicher.
+  - question: Beeinflusst die Schilddrüse Cystatin C?
+    answer: Deutlich. Bei Hyperthyreose ist es erhöht, bei Hypothyreose erniedrigt, und beides normalisiert sich mit der Behandlung.
+sources:
+  - fricker-2003
+  - baxmann-2008
+  - preiss-2007
+  - stevens-2009
+  - zhai-2016
+  - wasen-2003
+  - grubb-2010
+  - gualano-2008
+  - ozkurt-2023
+  - inker-2012
+  - inker-2021
+  - kdigo-2024
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Einen auf ERM-DA471/IFCC kalibrierten Referenzbereich für Erwachsene mit Primärquelle ergänzen, der Bereich von Fricker stammt aus 2003
+  - field: physiology
+    note: Tubuläre Resorption und Abbau von Cystatin C im proximalen Tubulus mit einer Primärquelle belegen
+  - field: mechanism
+    note: Den Wortlaut der KDIGO-2024-Empfehlung zu Cystatin C bei abweichender Muskelmasse im Volltext prüfen
+  - field: preanalytics
+    note: Assay-Interferenzen durch Lipämie, Hämolyse und Rheumafaktor mit einer Primärquelle belegen

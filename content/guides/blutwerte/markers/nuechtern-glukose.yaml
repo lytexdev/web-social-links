@@ -1,0 +1,195 @@
+slug: nuechtern-glukose
+name: Nüchtern-Glukose
+abbreviations:
+  - NBZ
+  - FPG
+  - FBG
+  - IFG
+synonyms:
+  - Nüchternblutzucker
+  - Nüchternglukose
+  - Blutzucker nüchtern
+  - Morgenzucker
+  - gestörte Nüchternglukose
+  - fasting plasma glucose
+englishName: Fasting plasma glucose
+category: glukose
+matrix: Plasma
+tube: Venöses Plasma mit sofort wirksamer Glykolysehemmung (Citratpuffer mit Natriumfluorid), sonst Natriumfluorid-Röhrchen mit zügiger Verarbeitung
+conversion: glucose
+ranges:
+  - sex: all
+    high: 99
+    unit: mg/dl
+    type: referenz
+    label: Normaler Nüchternwert nach den ADA-Standards, unter 100 mg/dl
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 100
+    high: 125
+    unit: mg/dl
+    type: klinische-schwelle
+    label: Gestörte Nüchternglukose (Prädiabetes) nach den ADA-Standards
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 126
+    unit: mg/dl
+    type: klinische-schwelle
+    label: Diabetes nach den ADA-Standards, Bestätigung durch eine zweite Messung erforderlich
+    evidence: A
+    sourceIds:
+      - ada-2026
+summary: >-
+  Die Nüchtern-Glukose zeigt, wie gut die Leber ihre Glukoseabgabe über Nacht an den Bedarf anpasst. Sie ist damit vor
+  allem ein Marker der hepatischen Insulinwirkung, während die Werte nach Belastung eher die Muskelaufnahme abbilden.
+  Die Schwellen 100 und 126 mg/dl stammen aus den ADA-Standards. Weil Glukose im Röhrchen weiter verbraucht wird, sind
+  Röhrchentyp und Verarbeitungszeit Teil des Ergebnisses.
+metaDescription: Nüchtern-Glukose, ADA-Schwellen 100 und 126 mg/dl, Glykolyse im Röhrchen, Dawn-Phänomen, HOMA-Index und typische Fehlerquellen.
+physiology: >-
+  Nach einer nächtlichen Fastenperiode stammt praktisch die gesamte Plasmaglukose aus der Leber, zunächst aus
+  Glykogen, mit zunehmender Dauer aus Glukoneogenese. Die Abgabe wird durch das Verhältnis von Glukagon zu Insulin im
+  Pfortaderblut gesteuert. Bei Insulinresistenz der Leber bleibt die Glukoseproduktion trotz hoher Insulinspiegel
+  erhöht, die Nüchtern-Glukose steigt, meist erst nachdem das Nüchtern-Insulin schon länger erhöht war.
+
+  Wachstumshormon wird nachts pulsatil ausgeschüttet und antagonisiert Insulin an Leber und Muskel. Møller und
+  Jørgensen nennen diesen Effekt als mögliche Erklärung für das Dawn-Phänomen, den frühmorgendlichen Anstieg des
+  Insulinbedarfs.
+mechanism: >-
+  **Schwellen.** Die ADA-Standards von 2026 definieren unter 100 mg/dl (5,6 mmol/l) als normal, 100 bis 125 mg/dl
+  als gestörte Nüchternglukose und ab 126 mg/dl (7,0 mmol/l) als Diabetes, jeweils mit Bestätigung. Nüchtern
+  bedeutet mindestens acht Stunden ohne Kalorienzufuhr. Die WHO setzt die Untergrenze der gestörten Nüchternglukose
+  höher an, die Klassifikation hängt also von der verwendeten Leitlinie ab.
+
+  **Präanalytik.** Ohne sofortige Glykolysehemmung verliert die Probe 5 bis 7 Prozent pro Stunde (**Bruns 2009**).
+  Bei einem wahren Wert von 105 mg/dl reichen zwei Stunden im Fluoridröhrchen, um ihn unter 100 mg/dl zu drücken.
+  Citratgepufferte Röhrchen stabilisieren sofort, Gambino maß darin nach zwei Stunden nur 0,3 Prozent Verlust. Die
+  Schwellen selbst wurden aber an überwiegend nicht sofort stabilisierten Proben gewonnen, bessere Stabilisierung
+  verschiebt also Messwerte und Diagnosen nach oben. Diesen Widerspruch löst derzeit keine Leitlinie vollständig.
+
+  **Einordnung.** Nüchtern-Glukose allein erkennt eine gestörte Glukosetoleranz nach Mahlzeiten nicht. Zusammen mit
+  [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin) ergibt sie den
+  [HOMA-Index](/guides/blutwerte/homa-index), mit [HbA1c](/guides/blutwerte/hba1c) die Langzeitperspektive.
+halfLife: >-
+  Keine Halbwertszeit im eigentlichen Sinn. In der unbehandelten Probe gehen 5 bis 7 Prozent pro Stunde verloren, das
+  ist für die Nüchtern-Glukose der praktisch wichtigste Zeitfaktor.
+highCauses:
+  - text: Hepatische Insulinresistenz bei Prädiabetes und Typ-2-Diabetes
+    mechanism: Die Leber gibt trotz Insulin zu viel Glukose ab
+    frequency: häufig
+  - text: Nicht eingehaltene Nüchternphase
+    mechanism: Resorbierte Kohlenhydrate oder kalorienhaltige Getränke heben den Wert
+    frequency: häufig
+  - text: Dawn-Phänomen
+    mechanism: Nächtliches Wachstumshormon und morgendliches Cortisol antagonisieren Insulin
+    frequency: gelegentlich
+  - text: Akuter Stress, Infekt, kurze Nacht
+    mechanism: Gegenregulatorische Hormone steigern die Glukoneogenese
+    frequency: häufig
+  - text: Glukokortikoide, Wachstumshormon
+    mechanism: Gesteigerte Glukoneogenese und Insulinantagonismus
+    frequency: gelegentlich
+lowCauses:
+  - text: Verzögerte Verarbeitung im Röhrchen
+    mechanism: Glykolyse der Blutzellen, Fluorid wirkt erst nach ein bis zwei Stunden
+    frequency: häufig
+  - text: Verlängertes Fasten oder sehr kohlenhydratarme Ernährung bei hohem Trainingsumfang
+    mechanism: Weniger Leberglykogen, Abhängigkeit von Glukoneogenese
+    frequency: gelegentlich
+  - text: Insulin oder insulinsekretionsfördernde Medikamente
+    mechanism: Hemmung der hepatischen Glukoseabgabe
+    frequency: gelegentlich
+  - text: Endogener Hyperinsulinismus
+    mechanism: Autonome Insulinsekretion ohne Rückkopplung
+    frequency: selten
+preanalytics:
+  fasting: zwingend
+  timeOfDay: Morgens nach mindestens acht Stunden ohne Kalorienzufuhr, Wasser ist erlaubt
+  trainingPause: Am Vortag keine erschöpfende Einheit, am Morgen keine Belastung vor der Entnahme
+  interferences:
+    - Röhrchen ohne sofortige Glykolysehemmung ergeben zu niedrige Werte
+    - Vollblut liegt rund 11 Prozent unter Plasma, Kapillarwerte aus Messgeräten sind nicht diagnostisch
+    - Lange Stauung und Transportzeiten verstärken den Verlust
+confounders:
+  - Länge der Nüchternphase
+  - Röhrchentyp und Zeit bis zur Zentrifugation
+  - Schlafdauer und akuter Stress
+  - Infekt
+  - Glukokortikoide
+pedTrtContext: >-
+  Wachstumshormon und seine Sekretagoga heben die Nüchtern-Glukose über die Insulinresistenz an der Leber (**Møller
+  2009**). Für Testosteronmangel beschreibt die Übersicht von Kelly und Jones eine verminderte Insulinsensitivität, die
+  sich unter Substitution bessert. Für supraphysiologische Androgendosen liegt hier keine belastbare Quelle zur
+  Richtung des Effekts vor. Weil Androgene über die Erythropoese HbA1c senken können, ist die Nüchtern-Glukose in
+  diesem Kontext oft der verlässlichere Glukosemarker, siehe [HbA1c](/guides/blutwerte/hba1c).
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Messgeräte zur Selbstkontrolle sind zur Verlaufsbeobachtung geeignet, zur Diagnose nach Bruns und Knowler nicht.
+    Kapillar- und Vollblutwerte müssen in Plasmaäquivalente umgerechnet werden, die IFCC nutzt dafür den Faktor 1,11.
+    Nüchtern ist die Differenz zwischen kapillar und venös kleiner als nach einer Mahlzeit, eine Quantifizierung für
+    den Nüchternzustand liegt hier nicht vor. Für Tasso-Systeme gibt es keine ausgewertete Studie, zudem fehlt dort
+    die sofortige Glykolysehemmung.
+clusterWith:
+  - glukose
+  - hba1c
+  - nuechtern-insulin
+  - insulin
+  - homa-index
+  - c-peptid
+  - triglyceride
+  - hdl-cholesterin
+calculators:
+  - homa
+figures:
+  - glukose-insulin
+  - zentrifuge
+tags:
+  - longevity
+pitfalls:
+  - Ein Fluoridröhrchen, das stundenlang liegt, ergibt einen zu niedrigen Wert, Grenzbefunde um 100 mg/dl sind dafür besonders anfällig
+  - Kaffee mit Milch oder Zucker bricht die Nüchternphase
+  - Eine normale Nüchtern-Glukose schließt eine gestörte Glukosetoleranz nach Mahlzeiten nicht aus
+  - Werte aus dem Messgerät sind nicht diagnostisch
+  - Eine einzelne Messung über 126 mg/dl ist ohne Bestätigung keine Diagnose
+evidenceSummary: >-
+  **Grad A** für die Schwellen 100 und 126 mg/dl. Sie sind in den ADA-Standards von 2026 festgelegt und beruhen auf
+  dem Zusammenhang mit diabetischen Folgeschäden.
+
+  **Grad A** für die Präanalytik. Glukoseverlust im Röhrchen und die verzögerte Wirkung von Fluorid sind in mehreren
+  Vergleichsstudien konsistent gemessen. Offen ist, wie die Schwellen an sofort stabilisierte Proben angepasst werden
+  sollten, darauf weisen Bruns und Knowler ausdrücklich hin.
+
+  **Grad C** für engere Optimalbereiche innerhalb des Normalbereichs. Hier ist keiner angegeben, weil für den Bereich
+  unter 100 mg/dl keine Interventionsdaten vorliegen, die einen Zielwert begründen.
+evidence: A
+faq:
+  - question: Ab welchem Nüchternblutzucker liegt ein Diabetes vor?
+    answer: Nach den ADA-Standards ab 126 mg/dl (7,0 mmol/l), bestätigt durch eine zweite Messung. 100 bis 125 mg/dl gelten als gestörte Nüchternglukose.
+  - question: Warum ist mein Nüchternzucker morgens höher als am Abend?
+    answer: Nachts ausgeschüttetes Wachstumshormon und morgendliches Cortisol wirken Insulin entgegen. Dieses Dawn-Phänomen hebt die Glukose in den frühen Morgenstunden.
+  - question: Kann das Röhrchen den Wert verfälschen?
+    answer: Ja. Ohne sofortige Glykolysehemmung verliert die Probe 5 bis 7 Prozent pro Stunde. Citratgepufferte Röhrchen stoppen den Verlust sofort, reines Fluorid erst nach ein bis zwei Stunden.
+sources:
+  - ada-2026
+  - bruns-2009
+  - gambino-2009
+  - chan-1989
+  - fobker-2014
+  - dorazio-2005
+  - sacks-2023
+  - moller-2009
+  - kelly-2013
+  - matthews-1985
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Die abweichende Untergrenze der gestörten Nüchternglukose nach WHO (110 mg/dl) mit der WHO-Publikation belegen, die hier nicht abgerufen wurde
+  - field: capillary
+    note: Differenz zwischen kapillarer und venöser Glukose im Nüchternzustand mit einer Primärquelle quantifizieren
+  - field: preanalytics.timeOfDay
+    note: Die Definition nüchtern als mindestens acht Stunden ohne Kalorienzufuhr im Volltext der ADA-Standards 2026 bestätigen

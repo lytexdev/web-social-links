@@ -1,0 +1,225 @@
+slug: bilirubin
+name: Bilirubin
+abbreviations:
+  - Bili
+  - TBIL
+  - DBIL
+  - IBIL
+synonyms:
+  - Gesamtbilirubin
+  - direktes Bilirubin
+  - indirektes Bilirubin
+  - konjugiertes Bilirubin
+  - unkonjugiertes Bilirubin
+  - Gallenfarbstoff
+  - Gelbsucht
+  - Morbus Meulengracht
+  - Gilbert-Syndrom
+  - total bilirubin
+englishName: Bilirubin
+category: leber
+matrix: Serum
+tube: Serum ohne Zusatz oder Serum-Gel, lichtgeschützt transportieren, weil Bilirubin unter Licht zerfällt
+conversion: bilirubin
+ranges: []
+summary: >-
+  Bilirubin ist das Abbauprodukt von Häm und wird in der Leber über UGT1A1 an Glucuronsäure gekoppelt und mit der
+  Galle ausgeschieden. Ein erhöhter unkonjugierter Anteil spricht für Hämolyse oder verminderte Konjugation, am
+  häufigsten für das harmlose Gilbert-Syndrom, ein erhöhter konjugierter Anteil für Leberschaden oder Gallestau.
+  Fasten hebt Bilirubin bei Gilbert-Trägern deutlich an. Leicht höhere Werte sind epidemiologisch mit weniger
+  Herzinfarkten verbunden.
+metaDescription: Bilirubin direkt und indirekt, Gilbert-Syndrom und UGT1A1, Anstieg beim Fasten, Cholestase unter oralen Androgenen.
+physiology: >-
+  Der größte Teil des Bilirubins stammt aus dem Hämoglobin gealterter Erythrozyten. Hämoxygenase öffnet den
+  Häm-Ring zu Biliverdin, Biliverdinreduktase bildet daraus unkonjugiertes Bilirubin. Dieses ist wasserunlöslich,
+  wird an Albumin gebunden zur Leber transportiert, dort aufgenommen und von der UDP-Glucuronosyltransferase 1A1
+  zu Glucuroniden konjugiert. Erst das konjugierte Bilirubin ist wasserlöslich und wird aktiv in die Galle
+  ausgeschieden.
+
+  Die Labormethoden spiegeln diese Teilung. Das **direkte** Bilirubin reagiert ohne Beschleuniger und entspricht
+  näherungsweise dem konjugierten Anteil, das **indirekte** wird als Differenz aus Gesamt und direkt berechnet.
+  Die ACG fordert, ein erhöhtes Gesamtbilirubin zu fraktionieren, weil der größte Teil normalerweise unkonjugiert
+  zirkuliert und ein erhöhtes konjugiertes Bilirubin in den meisten Fällen hepatozellulären Schaden oder eine
+  Gallenwegsobstruktion bedeutet (**Kwo 2017**).
+mechanism: >-
+  **Gilbert-Syndrom.** Die häufigste Ursache eines leicht erhöhten unkonjugierten Bilirubins ist eine genetisch
+  verminderte Expression von UGT1A1. Bosma fand bei allen zehn untersuchten Betroffenen eine Verlängerung des
+  TATA-Elements im Promotor, also A(TA)7TAA anstelle von A(TA)6TAA, bei normaler kodierender Sequenz. Im
+  Reportergen-Versuch senkte das längere Element die Expression, und die drei homozygoten Männer der
+  Kontrollgruppe hatten signifikant höhere Bilirubinwerte als die übrigen 52 Kontrollen. Das Allel war bei 40
+  Prozent der Kontrollen vorhanden, die Promotorvariante allein erklärt die Ausprägung also nicht vollständig
+  (**Bosma 1995**). In der tschechischen Allgemeinbevölkerung lag die Prävalenz des Gilbert-Syndroms bei 8,9
+  Prozent, bei Männern mit 11,6 gegenüber 6,1 Prozent bei Frauen (**Eremiasova 2020**).
+
+  **Fasten.** Eine Reduktion der Kalorienzufuhr hebt das unkonjugierte Bilirubin bei Gilbert-Syndrom deutlich
+  stärker als bei Gesunden oder bei hämolytischem Ikterus. Entscheidend ist die verminderte
+  Glucuronyltransferase-Aktivität und nicht der Ausgangswert, der Fastentest trennte beide Gruppen unabhängig von
+  der Bilirubinhöhe vor dem Test (**Felsher 1975**). Ein systematischer Review von 19 klinischen Studien kommt
+  zum Schluss, dass starke Kalorienrestriktion Ikterusepisoden begünstigt (**Goluch 2024**). In einer
+  Längsschnittstudie waren Nahrungskarenz über 12 Stunden, kalorienarme Abnehmpläne, Narkose, Schwangerschaft,
+  Infekte und intensive körperliche Belastung die ausgelösenden Faktoren klinischer Ikterusepisoden (**Kamal
+  2019**). Für die Praxis heißt das, dass eine Diätphase oder eine ungewöhnlich lange Nüchternzeit den Wert nach
+  oben verschiebt.
+
+  **Was ein Anstieg trennt.** Unkonjugiert erhöht spricht für Hämolyse, ineffektive Erythropoese oder
+  Konjugationsstörung, dann sind Transaminasen, GGT und alkalische Phosphatase normal. Konjugiert erhöht spricht
+  für hepatozellulären Schaden oder Cholestase, dann steigen Transaminasen oder alkalische Phosphatase und GGT
+  mit. Bei akuter Leberschädigung sind Prothrombinzeit und Bilirubin die besten Indikatoren der Schwere, nicht die
+  Transaminasenhöhe (**Dufour 2000**).
+
+  **Niedrige Werte und Risiko.** In zwei tschechischen Bevölkerungskohorten mit insgesamt 3311 Personen lagen die
+  Mediane des Gesamtbilirubins bei 9,6 und 9,8 µmol/l, bei Männern bei 10,7 und 11,3 und bei Frauen bei 8,3 und
+  8,8 µmol/l. Männer nach Herzinfarkt hatten mit 7,7 µmol/l signifikant niedrigere Werte, und das Gilbert-Syndrom
+  war bei ihnen fast fünfmal seltener (**Eremiasova 2020**). Das ist eine Querschnittsbeobachtung und kein Beleg
+  für eine schützende Wirkung.
+halfLife: >-
+  Eine belegte Plasmahalbwertszeit für Bilirubin liegt hier nicht vor. Beobachtbar ist die Trägheit nach akuter
+  Leberschädigung, bei der Bilirubin später als die Transaminasen steigt und später wieder fällt. Bei
+  Gilbert-Syndrom schwankt der Wert dagegen innerhalb von Tagen mit Nahrungszufuhr, Infekt und Belastung.
+highCauses:
+  - text: Gilbert-Syndrom mit verminderter UGT1A1-Expression
+    mechanism: Die verlängerte TATA-Box im Promotor senkt die Enzymexpression auf etwa ein Drittel, betroffen ist nur das unkonjugierte Bilirubin
+    frequency: häufig
+  - text: Fasten, Kalorienrestriktion und lange Nüchternphasen
+    mechanism: Bei verminderter Konjugationskapazität steigt das unkonjugierte Bilirubin deutlich stärker als bei Gesunden
+    frequency: häufig
+  - text: Hämolyse, auch belastungs- oder klappenbedingt
+    mechanism: Erhöhter Häm-Umsatz übersteigt die Konjugationskapazität, LDH steigt mit, Haptoglobin fällt
+    frequency: gelegentlich
+  - text: Cholestase innerhalb oder außerhalb der Leber
+    mechanism: Rückstau des bereits konjugierten Bilirubins, begleitet von erhöhter alkalischer Phosphatase und GGT
+    frequency: gelegentlich
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: Cholestatischer oder hepatozellulärer Schaden mit auffällig hohen Bilirubinwerten, in cholestatischen Fällen stiegen Bilirubin und Kreatinin gemeinsam
+    frequency: gelegentlich
+  - text: Akute und chronische Hepatitis sowie Zirrhose
+    mechanism: Eingeschränkte Aufnahme, Konjugation und Ausscheidung, bei akuter Schädigung ein Schweremarker
+    frequency: gelegentlich
+  - text: Crigler-Najjar-Syndrom und Dubin-Johnson-Syndrom
+    mechanism: Schwerer Konjugationsdefekt oder gestörter kanalikulärer Transport des konjugierten Bilirubins
+    frequency: selten
+lowCauses:
+  - text: Niedrige Werte sind kein Krankheitszeichen
+    mechanism: Es gibt keine klinisch relevante Untergrenze, epidemiologisch sind niedrige Werte bei Männern mit mehr Herzinfarkten assoziiert
+    frequency: häufig
+  - text: Lichtexposition der Probe
+    mechanism: Bilirubin zerfällt photochemisch, ein zu niedriger Wert kann ein Transportartefakt sein
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik beschrieben
+  trainingPause: Krafttraining erhöht Bilirubin nicht, in der Belastungsstudie blieb es im Normbereich. Bei ausgeprägter belastungsbedingter Hämolyse kann das unkonjugierte Bilirubin dennoch steigen, dann hilft ein Abstand von einigen Tagen
+  interferences:
+    - Lichtexposition senkt den Messwert, Proben lichtgeschützt transportieren
+    - Hämolyse der Probe verfälscht die Fraktionierung
+    - Direktes und indirektes Bilirubin sind methodisch nicht scharf gegen konjugiert und unkonjugiert abgegrenzt
+    - mg/dl und µmol/l unterscheiden sich um den Faktor 17,1
+confounders:
+  - Lange Nüchternphase oder Diätphase vor der Entnahme
+  - Akuter Infekt
+  - Intensive körperliche Belastung mit Hämolyse
+  - Schwangerschaft
+  - Alkoholkonsum
+  - Gilbert-Genotyp, der bei Männern häufiger zum Tragen kommt
+pedTrtContext: >-
+  Bilirubin ist der aussagekräftigste Einzelwert, wenn es um die Leberbelastung durch orale 17-alpha-alkylierte
+  Androgene geht. Im spanischen und lateinamerikanischen DILI-Register verursachten diese Substanzen unabhängig
+  vom Schadenstyp deutlich höhere Bilirubinwerte als andere Auslöser. Betroffen waren überwiegend junge Männer mit
+  einem Durchschnittsalter von 32 Jahren, meist mit hepatozellulärem Schaden und Ikterus und mit
+  Krankenhausbehandlung. In den cholestatischen Fällen waren Bilirubin und Kreatinin am höchsten, und die
+  Kombination aus cholestatischem Muster und starkem Ikterus sagte ein akutes Nierenversagen voraus (**Robles-Diaz
+  2015**). Mechanistisch passt das zu den beschriebenen Folgen der 17-alpha-Alkylierung, nämlich Cholestase,
+  Peliosis hepatis, Adenomen und Karzinomen, wobei eine ausgeprägte Hyperbilirubinämie über eine cholämische
+  Nephrose zum Nierenversagen führen kann (**Nieschlag 2015**, **Solimini 2017**).
+
+  Für die Interpretation sind zwei Abgrenzungen wichtig. Erstens heben Androgene über die gesteigerte Erythropoese
+  den [Hämatokrit](/guides/blutwerte/haematokrit), und bei starker Erythrozytenumsatzsteigerung kann das
+  unkonjugierte Bilirubin leicht steigen, ohne dass die Leber betroffen ist. Zweitens ist ein isoliert leicht
+  erhöhtes unkonjugiertes Bilirubin bei normalen [Transaminasen](/guides/blutwerte/gpt),
+  [GGT](/guides/blutwerte/ggt) und [alkalischer Phosphatase](/guides/blutwerte/alkalische-phosphatase) in der
+  Regel ein Gilbert-Syndrom und kein Substanzeffekt.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Für Bilirubin aus Kapillarblut liegt mir keine Validierungsstudie gegen venöses Serum vor. Die Einstufung als
+    ungeeignet folgt aus dem Mechanismus: Hämolyse verfälscht die Fraktionierung in direkt und indirekt, und
+    Kapillarentnahmen aus der Fingerbeere sind hämolyseanfällig. Für Tasso-Geräte fehlen Daten vollständig.
+clusterWith:
+  - gpt
+  - got
+  - ggt
+  - alkalische-phosphatase
+  - ldh
+  - albumin
+  - cholinesterase
+  - haemoglobin
+  - haematokrit
+figures:
+  - leberzonierung
+  - erythrozyten-lebenszyklus
+tags:
+  - trt-ped
+pitfalls:
+  - Ein erhöhtes Gesamtbilirubin ohne Fraktionierung ist nicht interpretierbar
+  - Leicht erhöhtes unkonjugiertes Bilirubin bei sonst normalen Leberwerten ist meist ein Gilbert-Syndrom und keine Lebererkrankung
+  - Eine lange Nüchternphase oder eine Diätphase hebt den Wert bei Gilbert-Trägern und erzeugt einen Scheinbefund
+  - Bei Hämolyse steigt Bilirubin ohne Leberbeteiligung, LDH und Haptoglobin trennen das
+  - Proben müssen lichtgeschützt transportiert werden, sonst fällt der Wert zu niedrig aus
+  - Die Transaminasenhöhe sagt nichts über die Schwere einer akuten Leberschädigung, Bilirubin und Prothrombinzeit tun es
+  - mg/dl und µmol/l unterscheiden sich um den Faktor 17,1
+evidenceSummary: >-
+  **Grad A** für die Notwendigkeit der Fraktionierung und für die Zuordnung eines erhöhten konjugierten
+  Bilirubins zu Leberschaden oder Gallestau, beides Leitlinienaussage der ACG und der AACC.
+
+  **Grad A** für Bilirubin als Schweremarker der akuten Leberschädigung, zusammen mit der Prothrombinzeit.
+
+  **Grad B** für die genetische Grundlage des Gilbert-Syndroms. Die Promotorvariante ist mechanistisch belegt und
+  im Reportergen-Versuch funktional gezeigt, sie erklärt das Syndrom aber nicht allein, weil das Allel bei 40
+  Prozent der Kontrollen vorkam.
+
+  **Grad B** für den Fasteneffekt. Felsher zeigt ihn an kleinen, aber klar getrennten Gruppen, Kamal bestätigt
+  Fasten und Kalorienrestriktion als Auslöser in einer Längsschnittkohorte, und ein systematischer Review
+  bewertet die Studienqualität insgesamt als begrenzt.
+
+  **Grad C** für eine schützende Wirkung höherer Bilirubinwerte auf Herz-Kreislauf-Ereignisse. Die tschechischen
+  Daten sind ein Querschnitt mit niedrigeren Werten bei Infarktpatienten, ein Interventionsbeleg existiert nicht,
+  und die Richtung der Kausalität bleibt offen.
+
+  **Grad B** für die Androgen-Cholestase. Die Registerdaten umfassen 25 Fälle, sind also klein, aber im
+  Schadensmuster konsistent und durch Übersichtsarbeiten gestützt.
+evidence: B
+faq:
+  - question: Was bedeutet ein leicht erhöhtes Bilirubin ohne weitere auffällige Leberwerte?
+    answer: Meist ein Gilbert-Syndrom, also eine genetisch verminderte Aktivität von UGT1A1. In der tschechischen Allgemeinbevölkerung lag die Prävalenz bei 8,9 Prozent, bei Männern bei 11,6 Prozent. Erhöht ist dabei nur das unkonjugierte Bilirubin.
+  - question: Warum steigt mein Bilirubin, wenn ich faste oder in der Diät bin?
+    answer: Bei verminderter Konjugationskapazität hebt Kalorienrestriktion das unkonjugierte Bilirubin deutlich stärker als bei Gesunden. Das ist der Grund, warum der Fastentest Gilbert-Syndrom von hämolytischem Ikterus trennt.
+  - question: Was ist der Unterschied zwischen direktem und indirektem Bilirubin?
+    answer: Direktes Bilirubin entspricht näherungsweise dem in der Leber konjugierten Anteil, indirektes wird als Differenz berechnet und entspricht dem unkonjugierten. Ein erhöhter indirekter Anteil deutet auf Hämolyse oder Konjugationsstörung, ein erhöhter direkter auf Leberschaden oder Gallestau.
+  - question: Ist höheres Bilirubin gut für das Herz?
+    answer: Unklar. Männer nach Herzinfarkt hatten in zwei tschechischen Kohorten niedrigere Bilirubinwerte und seltener ein Gilbert-Syndrom. Das ist eine Beobachtung ohne Interventionsbeleg.
+sources:
+  - kwo-2017
+  - dufour-2000-use
+  - bosma-1995
+  - felsher-1975
+  - goluch-2024
+  - kamal-2019
+  - eremiasova-2020
+  - robles-diaz-2015
+  - nieschlag-2015
+  - solimini-2017
+  - pettersson-2008
+  - lippi-2006
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Geschlechtsspezifisches Laborreferenzintervall und die Schwelle für sichtbaren Ikterus mit einer zitierbaren Quelle ergänzen, NORIP nach Rustad 2004 enthält Bilirubin, die Zahlen stehen nur im Volltext
+  - field: physiology
+    note: Den Anteil des Bilirubins aus dem Erythrozytenabbau mit einer Primärquelle belegen, hier bewusst ohne Prozentzahl formuliert
+  - field: mechanism
+    note: Die Restaktivität der Glucuronidierung bei Gilbert-Syndrom von etwa 30 Prozent steht im Hintergrundtext von Bosma 1995 und ist im Volltext zu bestätigen
+  - field: halfLife
+    note: Primärquelle für die Plasmahalbwertszeit von unkonjugiertem und konjugiertem Bilirubin suchen
+  - field: capillary
+    note: Validierungsstudie für Bilirubin aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen, die Einstufung beruht bisher nur auf der Hämolyseanfälligkeit

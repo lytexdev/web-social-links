@@ -1,0 +1,218 @@
+slug: amh
+name: Anti-Müller-Hormon
+abbreviations:
+  - AMH
+  - MIS
+synonyms:
+  - Anti-Muellerian-Hormon
+  - Müller-Hemmsubstanz
+  - anti-Mullerian hormone
+  - Eierstockreserve
+  - Eizellreserve
+englishName: Anti-Mullerian hormone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz. Das verwendete Assaysystem gehört zum Befund, weil ein internationaler Standard fehlt
+conversion: amh
+ranges:
+  - sex: f
+    ageMin: 30
+    ageMax: 44
+    high: 0.7
+    unit: ng/ml
+    type: klinische-schwelle
+    label: >-
+      Schwelle, unterhalb derer in der Kohorte von Steiner eine verminderte ovarielle Reserve definiert wurde.
+      Die Fruchtbarkeit war in dieser Gruppe nicht geringer als bei normalen Werten, der Wert grenzt also eine
+      Reserve ab und keine Prognose
+    evidence: B
+    sourceIds:
+      - steiner-2017
+summary: >-
+  AMH wird von den Granulosazellen kleiner Follikel gebildet und spiegelt deren Zahl. Es ist damit ein Maß für die
+  ovarielle Reserve, nicht für die Fruchtbarkeit: In einer prospektiven Kohorte von Frauen ohne
+  Fertilitätsvorgeschichte war ein niedriger Wert nicht mit einer geringeren Schwangerschaftsrate verbunden.
+  Hoch ist AMH beim polyzystischen Ovarsyndrom, wo es in der aktuellen Leitlinie bei Erwachsenen als Alternative
+  zur Ultraschallzählung dient. Ein internationaler Standard für die Assays fehlt.
+metaDescription: AMH, ovarielle Reserve statt Fertilitätsprognose, Rolle beim PCOS, fehlende Assay-Standardisierung und Einfluss hormoneller Kontrazeption.
+physiology: >-
+  AMH ist ein Dimer aus der Familie der transformierenden Wachstumsfaktoren beta. Bei der Frau wird es von den
+  Granulosazellen präantraler und kleiner antraler Follikel gebildet und mit zunehmender Follikelgröße wieder
+  eingestellt. Die Serumkonzentration spiegelt daher die Zahl dieser kleinen Follikel und korreliert stark positiv
+  mit der Rekrutierung nicht wachsender Follikel.
+
+  Funktionell beschreibt die Übersicht von Dewailly AMH als Türhüter der Follikelreifung: Es begrenzt die
+  Initiierung des Follikelwachstums und bremst die Estradiolproduktion kleiner antraler Follikel vor der Selektion
+  des dominanten Follikels. Der Verlauf über das Leben zerfällt in mehrere Phasen mit einem Maximum in den frühen
+  Zwanzigern und anschließendem Abfall bis zur Menopause, während der Anstieg in Kindheit und Jugend eher die
+  verschiedenen Stadien der Follikelentwicklung widerspiegelt. Die kurzfristige Streuung innerhalb eines Zyklus ist
+  gering, weshalb AMH zyklusunabhängig bestimmt werden kann.
+mechanism: >-
+  **Reserve ist nicht Prognose.** Die prospektive Zeit-bis-Schwangerschaft-Kohorte von Steiner schloss 750 Frauen
+  von 30 bis 44 Jahren ohne Infertilitätsvorgeschichte ein, die höchstens drei Monate versucht hatten, schwanger
+  zu werden. Frauen mit niedrigem AMH unter 0,7 ng/ml hatten nach Anpassung für Alter, Body-Mass-Index, Herkunft,
+  Rauchen und vorangegangene hormonelle Kontrazeption keine signifikant andere Wahrscheinlichkeit zu konzipieren
+  als Frauen mit normalen Werten, nach 6 Zyklen 65 gegenüber 62 Prozent und nach 12 Zyklen 84 gegenüber 75
+  Prozent. Dasselbe gilt für ein hohes FSH über 10 mIU/ml im Serum. Die Autoren schließen daraus ausdrücklich,
+  dass diese Marker nicht geeignet sind, die natürliche Fruchtbarkeit in dieser Gruppe zu beurteilen. Wer AMH als
+  Fertilitätsprognose verkauft, geht über die Datenlage hinaus.
+
+  **Wo AMH trägt.** Die Übersicht von Dewailly benennt die belegten Anwendungen: Es besteht ein linearer
+  Zusammenhang zwischen AMH und der Zahl gewonnener Eizellen nach ovarieller Stimulation, was für die Abschätzung
+  einer Überstimulation wertvoll ist. AMH kann Schäden an der Follikelreserve nach Chemotherapie oder Operation
+  anzeigen und bei der Entscheidung über fertilitätserhaltende Maßnahmen helfen. Es identifiziert außerdem Frauen
+  mit schwacher Stimulationsantwort, wobei die Autoren davor warnen, allein deshalb eine Behandlung zu versagen.
+  Zum Zusammenhang mit der natürlichen Fruchtbarkeit in verschiedenen Lebensphasen gibt es dagegen nur sehr
+  begrenzte Daten, und der Zusammenhang mit dem Menopausenalter ist zwar vorhanden, aber mit erheblicher
+  Streuung.
+
+  **PCOS.** Beim polyzystischen Ovarsyndrom ist AMH deutlich erhöht, weil mehr kleine antrale Follikel vorhanden
+  sind und weil die Granulosazellen selbst mehr AMH bilden. Die internationale Leitlinie von 2023 hat AMH als
+  Alternative zur Ultraschallzählung der antralen Follikel in den diagnostischen Algorithmus aufgenommen,
+  ausdrücklich nur bei Erwachsenen. Bei Jugendlichen ist der Wert dafür nicht geeignet, weil die Verteilung in
+  dieser Altersgruppe mit der physiologischen Follikelentwicklung überlappt.
+
+  **Standardisierung.** Die Assays entwickeln sich weiter, aber ein internationaler Standard fehlt. Dewailly
+  nennt das Fehlen eines solchen Standards als Kernproblem und fordert ihn gemeinsam mit einer verbesserten
+  Assayvalidierung, um das klinische Potenzial auszuschöpfen. Für die Praxis heißt das: Zahlenwerte sind nur
+  innerhalb desselben Verfahrens vergleichbar, und Grenzwerte aus einer Studie gelten nicht automatisch für das
+  Labor, das den eigenen Wert geliefert hat.
+halfLife: >-
+  Eine Halbwertszeit für zirkulierendes AMH ist mir nicht mit einer Primärquelle belegt. Praktisch relevanter ist
+  die geringe kurzfristige Streuung: AMH schwankt innerhalb eines Zyklus nur wenig, was die Bestimmung
+  zyklusunabhängig macht, verschiebt sich aber unter länger dauernder hormoneller Kontrazeption nach unten.
+highCauses:
+  - text: Polyzystisches Ovarsyndrom
+    mechanism: Mehr kleine antrale Follikel und gesteigerte AMH-Bildung je Granulosazelle, in der Leitlinie als Alternative zur Follikelzählung bei Erwachsenen anerkannt
+    frequency: häufig
+  - text: Junges Alter
+    mechanism: Große Zahl kleiner Follikel, Maximum in den frühen Zwanzigern
+    frequency: häufig
+  - text: Granulosazelltumor
+    mechanism: Autonome Bildung durch den Tumor selbst
+    frequency: selten
+lowCauses:
+  - text: Zunehmendes Alter
+    mechanism: Abnahme der Zahl kleiner Follikel, fortschreitend bis zur Menopause
+    frequency: häufig
+  - text: Verminderte ovarielle Reserve und primäre Ovarialinsuffizienz
+    mechanism: Erschöpfung des Follikelvorrats, bei Insuffizienz zusätzlich erhöhtes FSH
+    frequency: gelegentlich
+  - text: Nach Chemotherapie oder Ovarialoperation
+    mechanism: Verlust kleiner Follikel, AMH zeigt den Schaden an
+    frequency: gelegentlich
+  - text: Länger dauernde Anwendung hormoneller Kontrazeption
+    mechanism: Unterdrückte Follikelrekrutierung senkt den Wert, ohne dass die Reserve selbst kleiner ist
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik belegt. AMH kann zyklusunabhängig bestimmt werden, weil die kurzfristige Streuung gering ist
+  trainingPause: Keine Vorgabe belegt
+  interferences:
+    - Ein internationaler Standard für AMH fehlt, Zahlenwerte sind nur innerhalb desselben Verfahrens vergleichbar
+    - Grenzwerte aus Studien gelten nur für das dort verwendete Assaysystem
+    - Länger dauernde hormonelle Kontrazeption senkt den Wert und muss bei der Beurteilung angegeben werden
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+confounders:
+  - Alter
+  - Hormonelle Kontrazeption und deren Dauer
+  - Vorangegangene Chemotherapie oder Ovarialoperation
+  - Verwendetes Assaysystem
+  - Polyzystisches Ovarsyndrom
+pedTrtContext: >-
+  AMH wird im Umfeld von Longevity- und Selbstoptimierungsprofilen als Maß für biologisches Altern angeboten. Belegt
+  ist nur der Zusammenhang mit der Zahl kleiner Follikel. Die prospektive Kohorte zeigt, dass ein niedriger Wert
+  bei Frauen von 30 bis 44 Jahren ohne Infertilitätsvorgeschichte nicht mit einer geringeren
+  Schwangerschaftswahrscheinlichkeit verbunden war, und der Zusammenhang mit dem Menopausenalter hat eine
+  erhebliche Streuung. Ein Einzelwert begründet daher keine Entscheidung über den eigenen Zeitplan.
+
+  Bei Frauen mit hoher Trainingslast und Energiedefizit ist nicht AMH die aussagekräftige Größe, sondern die
+  Achse selbst: [LH](/guides/blutwerte/lh), [FSH](/guides/blutwerte/fsh) und
+  [Estradiol](/guides/blutwerte/estradiol) zeigen eine funktionelle Suppression, während AMH die Reserve
+  beschreibt, die davon unberührt bleibt. Unter länger dauernder hormoneller Kontrazeption fällt AMH, ohne dass
+  die Reserve kleiner wird, was ein häufiger Fehlschluss ist.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für AMH aus Kapillarblut gegen venöses Serum vor, die hier zitiert werden
+    könnte. Die Einstufung bleibt offen. Erschwerend kommt hinzu, dass bereits zwischen venösen Verfahren kein
+    internationaler Standard existiert, sodass ein Matrixvergleich ohne Festlegung des Assaysystems wenig
+    aussagt.
+clusterWith:
+  - fsh
+  - lh
+  - estradiol
+  - progesteron
+  - testosteron
+  - shbg
+  - prolaktin
+calculators: []
+figures:
+  - hpg-achse
+tags:
+  - frauen-hormone
+pitfalls:
+  - AMH beschreibt die ovarielle Reserve und nicht die Fruchtbarkeit, ein niedriger Wert sagt nichts über die Schwangerschaftswahrscheinlichkeit im nächsten Jahr
+  - Für AMH fehlt ein internationaler Standard, Werte und Grenzwerte sind zwischen Assaysystemen nicht übertragbar
+  - Länger dauernde hormonelle Kontrazeption senkt den Wert, ohne die Reserve zu verkleinern
+  - Bei Jugendlichen ist AMH für die PCOS-Diagnostik nicht geeignet, die Leitlinie beschränkt die Anwendung auf Erwachsene
+  - Ein hohes AMH ist ohne Klinik kein PCOS, die Diagnose folgt dem Algorithmus der Leitlinie
+  - Der Zusammenhang mit dem Menopausenalter besteht, streut aber so stark, dass eine individuelle Vorhersage nicht möglich ist
+  - ng/ml und pmol/l unterscheiden sich um den Faktor 7,14, der Faktor selbst ist nur aus der molaren Masse abgeleitet
+evidenceSummary: >-
+  **Grad A bis B** dafür, dass AMH die ovarielle Reserve abbildet. Der Zusammenhang mit der Zahl antraler Follikel
+  und mit der Eizellzahl nach Stimulation ist in einer systematischen Übersicht aus Arbeiten eines
+  Fachgesellschaftsworkshops zusammengefasst und mechanistisch erklärt.
+
+  **Grad B** dafür, dass AMH die natürliche Fruchtbarkeit nicht vorhersagt. Die Kohorte von Steiner ist
+  prospektiv, umfasst 750 Frauen mit Blut- und Urinprobe und hat Schwangerschaft als vorab festgelegten Endpunkt,
+  gilt aber nur für Frauen von 30 bis 44 Jahren ohne Infertilitätsvorgeschichte und war mit 84 Frauen in der
+  Gruppe mit niedrigem AMH nicht darauf ausgelegt, kleine Unterschiede auszuschließen.
+
+  **Grad A** für die Aufnahme von AMH als Alternative zur Ultraschallzählung in den PCOS-Algorithmus bei
+  Erwachsenen. Das ist eine Leitlinienempfehlung aus einem GRADE-basierten Prozess, allerdings auf insgesamt
+  niedriger bis moderater Evidenzqualität, was die Leitlinie selbst benennt.
+
+  **Grad C** für jede individuelle Vorhersage des Menopausenalters aus einem AMH-Wert. Der Zusammenhang besteht,
+  die Streuung ist nach eigener Einschätzung der Übersichtsautoren erheblich und bedarf weiterer Untersuchung.
+evidence: B
+faq:
+  - question: 'Sagt AMH, wie lange ich noch fruchtbar bin?'
+    answer: >-
+      Nein. In einer prospektiven Kohorte von 750 Frauen von 30 bis 44 Jahren ohne Infertilitätsvorgeschichte war
+      ein AMH unter 0,7 ng/ml nicht mit einer geringeren Schwangerschaftswahrscheinlichkeit verbunden, nach 12
+      Zyklen 84 gegenüber 75 Prozent bei normalen Werten. AMH beschreibt die Reserve, nicht die Prognose.
+  - question: 'Muss AMH an einem bestimmten Zyklustag gemessen werden?'
+    answer: >-
+      Nein. Die kurzfristige Streuung innerhalb eines Zyklus ist gering, deshalb ist die Bestimmung
+      zyklusunabhängig möglich. Angegeben werden sollte dagegen eine länger dauernde hormonelle Kontrazeption, die
+      den Wert senkt.
+  - question: 'Kann AMH ein PCOS beweisen?'
+    answer: >-
+      Allein nein. Die internationale Leitlinie von 2023 erlaubt AMH bei Erwachsenen als Alternative zur
+      Ultraschallzählung der antralen Follikel innerhalb des diagnostischen Algorithmus, nicht als eigenständigen
+      Beweis, und schließt Jugendliche davon aus.
+  - question: 'Warum weichen AMH-Werte zwischen Laboren ab?'
+    answer: >-
+      Weil ein internationaler Standard fehlt. Die Übersichtsarbeiten nennen das als Kernproblem. Zahlenwerte und
+      Grenzwerte sind nur innerhalb desselben Assaysystems vergleichbar.
+sources:
+  - dewailly-2014
+  - steiner-2017
+  - teede-2023
+  - harlow-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Altersspezifische Referenzintervalle für AMH aus einer großen Kohorte mit benanntem Assaysystem suchen, solange kein internationaler Standard existiert bleibt die Angabe methodengebunden
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von zirkulierendem AMH suchen
+  - field: highCauses
+    note: AMH-Bildung durch Granulosazelltumoren mit einer eigenen Primärquelle belegen
+  - field: lowCauses
+    note: Ausmaß und Dauer der AMH-Senkung unter hormoneller Kontrazeption quantitativ mit einer Primärquelle belegen
+  - field: conversion
+    note: Der Umrechnungsfaktor 7,14 pmol/l je ng/ml ist aus rund 140 kDa des AMH-Dimers abgeleitet und noch nicht mit einer Primärquelle belegt
+  - field: capillary
+    note: Validierungsstudie für AMH aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

@@ -1,0 +1,297 @@
+slug: estradiol
+name: Estradiol
+abbreviations:
+  - E2
+  - 17beta-E2
+synonyms:
+  - Östradiol
+  - 17-beta-Estradiol
+  - Oestradiol
+  - estradiol
+  - weibliches Sexualhormon
+englishName: Estradiol
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz. Bei Männern und postmenopausalen Frauen gehört die Angabe des Verfahrens zum Befund
+conversion: estradiol
+ranges:
+  - sex: m
+    low: 12
+    high: 136
+    unit: pmol/l
+    type: referenz
+    label: Referenzintervall für Männer, ermittelt an 64 Männern mit einem auf die CDC-Referenzmethode rückführbaren LC-MS/MS-Verfahren
+    evidence: B
+    sourceIds:
+      - verdonk-2019
+  - sex: f
+    cyclePhase: follikulaer
+    low: 31
+    high: 771
+    unit: pmol/l
+    type: referenz
+    label: Frühe Follikelphase, Tage 15 bis 6 vor der Ovulation, täglich gemessen bei 30 gesunden Frauen per LC-MS/MS
+    evidence: B
+    sourceIds:
+      - verdonk-2019
+  - sex: f
+    cyclePhase: ovulatorisch
+    low: 275
+    high: 2864
+    unit: pmol/l
+    type: referenz
+    label: Tag des LH-Gipfels, derselbe LC-MS/MS-Datensatz
+    evidence: B
+    sourceIds:
+      - verdonk-2019
+  - sex: f
+    cyclePhase: luteal
+    low: 151
+    high: 1941
+    unit: pmol/l
+    type: referenz
+    label: Mittlere Lutealphase, Tage 5 bis 9 nach der Ovulation, derselbe LC-MS/MS-Datensatz
+    evidence: B
+    sourceIds:
+      - verdonk-2019
+  - sex: f
+    cyclePhase: postmenopausal
+    high: 26
+    unit: pmol/l
+    type: referenz
+    label: Obergrenze für postmenopausale Frauen, ermittelt an 33 Frauen per LC-MS/MS
+    evidence: B
+    sourceIds:
+      - verdonk-2019
+summary: >-
+  Estradiol ist beim Mann kein Nebenprodukt, sondern über die Aromatisierung von Testosteron der Vermittler eines
+  Teils der Androgenwirkung, besonders für Körperfett und Libido. Genau in dem Bereich, in dem es beim Mann und
+  nach der Menopause gemessen wird, sind die gängigen Immunoassays jedoch unzuverlässig. Bei Frauen hängt der Wert
+  vollständig von der Zyklusphase ab, weshalb ein Einzelwert ohne Zyklustag nicht interpretierbar ist.
+metaDescription: Estradiol, Immunoassay gegen LC-MS/MS im niedrigen Bereich, Aromatisierung beim Mann, Zyklusphasen und postmenopausale Werte.
+physiology: >-
+  Bei der Frau im Zyklus stammt Estradiol überwiegend aus den Granulosazellen des wachsenden Follikels, gebildet
+  aus Androgenvorstufen der Theka durch die Aromatase. Die Konzentration steigt in der Follikelphase, erreicht
+  kurz vor der Ovulation ihr Maximum und löst dort über positive Rückkopplung den LH-Gipfel aus, fällt danach ab
+  und steigt im Corpus luteum erneut moderat. Nach der Menopause versiegt die ovarielle Produktion, und der
+  verbleibende Anteil entsteht peripher aus [Estron](/guides/blutwerte/estron) und Androgenvorstufen im
+  Fettgewebe.
+
+  Beim Mann entsteht Estradiol fast vollständig peripher durch Aromatisierung von
+  [Testosteron](/guides/blutwerte/testosteron), vor allem im Fettgewebe. Es wirkt über die Estrogenrezeptoren
+  unter anderem auf Knochen, Fettverteilung, Gefäße und Zentralnervensystem und hemmt gemeinsam mit Testosteron
+  die GnRH- und LH-Sekretion. Die randomisierte Untersuchung von Finkelstein trennt die beiden Wirkungen: Bei 400
+  gesunden Männern, deren eigene Produktion unterdrückt wurde und die abgestufte Testosterondosen mit oder ohne
+  Aromatasehemmung erhielten, gingen Verluste an Magermasse, Muskelquerschnitt und Kraft auf den Androgenmangel
+  zurück, die Zunahme des Körperfettanteils dagegen in erster Linie auf den Estrogenmangel, und zur Abnahme der
+  Sexualfunktion trugen beide bei. Estradiol beim Mann ist damit kein unerwünschter Begleitwert, sondern eine
+  eigene Wirkgröße.
+mechanism: >-
+  **Methodik im niedrigen Bereich.** Die Positionsbestimmung der Endocrine Society hält fest, dass moderne
+  Immunoassays und LC-MS/MS-Verfahren für die Fragestellungen der Reproduktionsmedizin ausreichen, dass aber
+  Imprecision und Unterschiede zwischen Methoden bestehen bleiben, und dass die sehr niedrigen Konzentrationen,
+  die in nicht reproduktiven Geweben entscheidend sind, nicht routinemäßig genau oder präzise messbar sind. Genau
+  dieser Bereich ist der des Mannes und der postmenopausalen Frau. Die Autoren fordern eine Weiterentwicklung der
+  Verfahren und der Standardisierung. Für die Praxis heißt das: Ein niedriger Estradiolwert beim Mann aus einem
+  Routineimmunoassay trägt eine große methodische Unsicherheit, und ein als "sensitiv" bezeichneter Assay ist nur
+  dann belastbar, wenn das Labor Verfahren und Rückführbarkeit angibt.
+
+  **Was LC-MS/MS leistet.** Das in der Referenzdatenarbeit von Verdonk verwendete Verfahren war auf die
+  CDC-Referenzmethode rückführbar. Die daraus abgeleiteten Intervalle sind nicht auf Immunoassays übertragbar.
+  Die Arbeit von Frederiksen zeigt, wie weit sich die Nachweisgrenze drücken lässt: 4 pmol/l für Estradiol und 3
+  pmol/l für Estron, womit erstmals auch Kinder und postmenopausale Frauen zuverlässig zu trennen waren. In dieser
+  Kohorte von 1838 gesunden Personen lag Estron unter dem Estradiol bei Mädchen und prämenopausalen Frauen und
+  darüber bei postmenopausalen Frauen, bei Männern änderte sich mit dem Alter wenig.
+
+  **Zyklusabhängigkeit.** Die Spannweite innerhalb desselben Zyklus übertrifft jeden Unterschied zwischen
+  Personen. In der täglich gemessenen Kohorte reichte das Intervall von 31 bis 771 pmol/l in der frühen
+  Follikelphase, 104 bis 1742 pmol/l in der späten Follikelphase, 275 bis 2864 pmol/l am Tag des LH-Gipfels und 39
+  bis 1769 pmol/l in der späten Lutealphase. Ein Einzelwert ohne Zyklustag ist deshalb keine Information. Für die
+  Beurteilung der Lutealfunktion ist nicht Estradiol, sondern [Progesteron](/guides/blutwerte/progesteron)
+  mitluteal die passende Größe.
+
+  **Aromatisierung unter Androgenzufuhr.** Steigt das Substrat, steigt das Produkt. Da die Aromatase vor allem im
+  Fettgewebe sitzt, bestimmt der Körperfettanteil mit, wie stark der Anstieg bei gleichem Testosteronangebot
+  ausfällt. Ein hohes Estradiol unter Androgenzufuhr ist deshalb zuerst eine Folge des Angebots und nicht eine
+  eigenständige Störung. Für die Beurteilung ist das Verhältnis zum gleichzeitig gemessenen Testosteron
+  aussagekräftiger als der Einzelwert, allerdings existiert dafür kein validierter Zielkorridor.
+halfLife: >-
+  Eine Halbwertszeit für zirkulierendes Estradiol ist mir nicht mit einer Primärquelle belegt. Für die
+  Interpretation wichtiger ist, dass die Konzentration bei der Frau im Zyklus innerhalb von Tagen um mehr als eine
+  Größenordnung schwankt und beim Mann an das Testosteronangebot gekoppelt ist, sodass unter Zufuhr von Estern
+  derselbe Peak-Trough-Verlauf entsteht.
+highCauses:
+  - text: Ovulatorische Phase des Zyklus
+    mechanism: Physiologisches Maximum vor der Ovulation, Intervall am Tag des LH-Gipfels 275 bis 2864 pmol/l
+    frequency: häufig
+  - text: Androgenzufuhr beim Mann
+    mechanism: Mehr Substrat für die Aromatase, der Anstieg skaliert mit dem Angebot und mit der Fettmasse
+    frequency: häufig
+  - text: Adipositas
+    mechanism: Aromataseaktivität im Fettgewebe steigert die periphere Bildung aus Androgenvorstufen
+    frequency: häufig
+  - text: Lebererkrankung
+    mechanism: Verminderte Elimination der Estrogene und verschobenes Hormonmilieu
+    frequency: gelegentlich
+  - text: Estrogenzufuhr
+    mechanism: Direkte Erhöhung, je nach Präparat mit unterschiedlichem Verhältnis zu Estron
+    frequency: gelegentlich
+  - text: Estrogenproduzierende Tumoren von Ovar, Nebenniere oder Hoden
+    mechanism: Autonome Sekretion ohne Rückkopplung
+    frequency: selten
+lowCauses:
+  - text: Postmenopause
+    mechanism: Versiegen der ovariellen Produktion, Obergrenze 26 pmol/l im LC-MS/MS-Verfahren
+    frequency: häufig
+  - text: Frühe Follikelphase
+    mechanism: Physiologisches Minimum des Zyklus, kein Befund ohne Zyklustag
+    frequency: häufig
+  - text: Funktionelle hypothalamische Amenorrhoe bei Energiedefizit oder hoher Trainingslast
+    mechanism: Verminderte GnRH-Pulsatilität mit Ausfall der Follikelreifung, LH und FSH niedrig oder niedrig normal
+    frequency: häufig
+  - text: Primäre Ovarialinsuffizienz
+    mechanism: Erschöpfte Follikelreserve, FSH und LH kompensatorisch erhöht
+    frequency: gelegentlich
+  - text: Hypogonadotroper Hypogonadismus
+    mechanism: Fehlende Gonadotropinstimulation der Aromatisierung im Follikel
+    frequency: gelegentlich
+  - text: Aromatasehemmung
+    mechanism: Blockade der Umwandlung von Androgenen in Estrogene
+    frequency: gelegentlich
+  - text: Methodisch bedingt zu niedriger Wert im Immunoassay
+    mechanism: Im niedrigen Bereich sind Routineimmunoassays unzuverlässig, die Konzentrationen sind nicht routinemäßig genau messbar
+    frequency: häufig
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Morgens, gemeinsam mit den übrigen Hormonen der Achse. Bei Frauen ist der Zyklustag die entscheidende Angabe,
+    nicht die Uhrzeit. Für die frühe Follikelphase ist der Zeitraum um Zyklustag 2 bis 5 üblich, für die
+    Lutealphase die Mitte der Phase
+  trainingPause: >-
+    Keine quantifizierte Vorgabe belegt. Hohe Trainingslast zusammen mit Energiedefizit kann die Achse auf
+    hypothalamischer Ebene unterdrücken, was ein niedriges Estradiol bei niedrigem bis normalem LH erzeugt
+  interferences:
+    - Im niedrigen Konzentrationsbereich sind Routineimmunoassays unzuverlässig, das betrifft Männer und postmenopausale Frauen
+    - Verfahren unterschiedlicher Hersteller sind nicht austauschbar, die Rückführbarkeit auf die Referenzmethode entscheidet
+    - Hochdosiertes Biotin kann biotinylierte Immunoassays verschieben
+    - Kreuzreaktivität mit Estronsulfat und anderen Steroidkonjugaten ist bei Immunoassays methodenabhängig möglich
+    - Heterophile Antikörper erzeugen methodenabhängige Verschiebungen
+confounders:
+  - Zyklustag bei Frauen vor der Menopause
+  - Verwendetes Verfahren, Immunoassay gegen LC-MS/MS
+  - Körperfettanteil über die Aromataseaktivität
+  - Androgen- oder Estrogenzufuhr
+  - Aromatasehemmer
+  - Leberfunktion
+  - Hormonelle Kontrazeption
+pedTrtContext: >-
+  Unter Zufuhr von Androgenen steigt Estradiol, weil mehr Substrat für die Aromatase vorliegt. Der Anstieg ist
+  damit Teil des erwarteten Bildes und nicht automatisch ein Befund. Für die Beurteilung gilt zweierlei. Erstens
+  hängt der gemessene Wert stark vom Verfahren ab: Beim Mann liegt die Konzentration in dem Bereich, für den die
+  Positionsbestimmung der Endocrine Society feststellt, dass er nicht routinemäßig genau messbar ist, weshalb ein
+  rückführbares LC-MS/MS-Verfahren oder ein ausgewiesen sensitiver Assay nötig ist. Zweitens ist Estradiol beim
+  Mann eine eigene Wirkgröße: In der randomisierten Untersuchung mit abgestuften Testosterondosen mit und ohne
+  Aromatasehemmung ging die Zunahme des Körperfettanteils in erster Linie auf den Estrogenmangel zurück, und zur
+  Abnahme der Sexualfunktion trugen Androgen- und Estrogenmangel gemeinsam bei. Eine aggressive Absenkung ist
+  damit keine neutrale Maßnahme.
+
+  Ein validierter Zielkorridor für Estradiol unter Androgenzufuhr existiert nicht. Verlaufswerte sind nur
+  vergleichbar, wenn Verfahren, Labor und der Zeitpunkt im Injektionsintervall gleich bleiben, denn Estradiol
+  folgt dem Testosteronverlauf zwischen Peak und Trough. Mitbeurteilt gehören
+  [SHBG](/guides/blutwerte/shbg), weil es die freien Anteile beider Hormone verschiebt, sowie
+  [LH](/guides/blutwerte/lh) und [FSH](/guides/blutwerte/fsh) für die Frage, ob die Achse supprimiert ist.
+capillary:
+  fingerprick: ungeeignet
+  tasso: unklar
+  note: >-
+    Für den niedrigen Bereich beim Mann und nach der Menopause ist bereits aus venösem Serum nur ein
+    rückführbares LC-MS/MS-Verfahren belastbar, und die Positionsbestimmung der Endocrine Society nennt diese
+    Konzentrationen nicht routinemäßig genau messbar. Ein Fingerpick mit kleinem Volumen verschärft das Problem,
+    weil Verdünnung und Hämolyse hinzukommen, deshalb die Einstufung als ungeeignet. Für die hohen Werte im
+    Zyklusverlauf fehlt mir eine Validierungsstudie, die Einstufung bleibt dort offen.
+clusterWith:
+  - testosteron
+  - shbg
+  - estron
+  - lh
+  - fsh
+  - progesteron
+  - prolaktin
+  - amh
+calculators: []
+figures:
+  - hpg-achse
+  - trough-peak
+tags:
+  - trt-ped
+  - frauen-hormone
+pitfalls:
+  - Ein Estradiolwert bei Frauen ohne Zyklustag ist nicht interpretierbar, die Spannweite innerhalb eines Zyklus übertrifft jede Abweichung zwischen Personen
+  - Routineimmunoassays sind genau in dem niedrigen Bereich unzuverlässig, in dem beim Mann und nach der Menopause gemessen wird
+  - Intervalle aus LC-MS/MS-Arbeiten gelten nicht für Immunoassays und umgekehrt
+  - Ein hohes Estradiol unter Androgenzufuhr ist zuerst Substratwirkung und nicht eine eigenständige Störung
+  - Estradiol beim Mann ist eine eigene Wirkgröße, eine starke Absenkung erhöht den Körperfettanteil und beeinträchtigt die Sexualfunktion
+  - Ein validierter Zielkorridor für Estradiol unter Androgenzufuhr existiert nicht
+  - Unter Estern folgt Estradiol dem Peak-Trough-Verlauf des Testosterons, der Messzeitpunkt muss festgehalten werden
+  - pg/ml und pmol/l unterscheiden sich um den Faktor 3,671
+evidenceSummary: >-
+  **Grad A** für die Methodenkritik im niedrigen Konzentrationsbereich. Die Positionsbestimmung der Endocrine
+  Society ist ein Konsensdokument mit Methodenvergleichen und benennt die Grenze ausdrücklich.
+
+  **Grad B** für die hier geführten Referenzintervalle. Sie stammen aus einem auf die CDC-Referenzmethode
+  rückführbaren LC-MS/MS-Verfahren mit täglicher Messung über den Zyklus, beruhen aber auf 30 prämenopausalen
+  Frauen, 64 Männern und 33 postmenopausalen Frauen, also auf kleinen Gruppen. Sie gelten nur für rückführbare
+  LC-MS/MS-Verfahren.
+
+  **Grad A** für die Trennung von Androgen- und Estrogenwirkung beim Mann. Die Untersuchung von Finkelstein ist
+  randomisiert, umfasst 400 Männer in zwei Armen mit abgestuften Dosen und Aromatasehemmung und hat Körperfett und
+  Magermasse als vorab festgelegte Endpunkte.
+
+  **Grad B** für die Aussagen zu Estron im Verhältnis zu Estradiol über die Lebensspanne, belegt an 1838 gesunden
+  Personen mit einem hochsensitiven Verfahren, aber als Querschnitt.
+
+  **Grad C** für jede Zielgröße von Estradiol unter Androgenzufuhr. Es existieren keine Endpunktstudien, die
+  Korridore gegeneinander geprüft haben.
+evidence: B
+faq:
+  - question: 'Wann im Zyklus soll Estradiol gemessen werden?'
+    answer: >-
+      Das hängt von der Frage ab. Für die Beurteilung der Follikelphase ist der Zeitraum um Zyklustag 2 bis 5
+      üblich, für die Lutealfunktion die Mitte der Lutealphase, wo allerdings Progesteron die passendere Größe
+      ist. Ohne Zyklustag ist der Wert nicht interpretierbar, denn die Intervalle reichen von 31 bis 771 pmol/l in
+      der frühen Follikelphase bis 275 bis 2864 pmol/l am Tag des LH-Gipfels.
+  - question: 'Warum soll ich beim Mann einen sensitiven Estradiol-Assay verwenden?'
+    answer: >-
+      Weil die Konzentration beim Mann in dem Bereich liegt, für den die Positionsbestimmung der Endocrine Society
+      feststellt, dass er nicht routinemäßig genau oder präzise messbar ist. Belastbar sind rückführbare
+      LC-MS/MS-Verfahren, und Werte aus unterschiedlichen Verfahren sind nicht austauschbar.
+  - question: 'Ist ein hohes Estradiol unter Testosteronzufuhr schädlich?'
+    answer: >-
+      Der Anstieg ist die erwartbare Folge von mehr Substrat für die Aromatase und skaliert mit der Fettmasse. Ein
+      validierter Zielkorridor existiert nicht. Belegt ist, dass eine starke Absenkung nicht neutral ist: In einer
+      randomisierten Untersuchung ging die Zunahme des Körperfettanteils vor allem auf den Estrogenmangel zurück.
+  - question: 'Wie hoch ist Estradiol nach der Menopause?'
+    answer: >-
+      In der LC-MS/MS-Referenzarbeit lag die Obergrenze bei 26 pmol/l. In diesem Bereich sind Routineimmunoassays
+      nicht zuverlässig, und Estron liegt bei postmenopausalen Frauen über dem Estradiol.
+sources:
+  - verdonk-2019
+  - rosner-2013
+  - finkelstein-2013
+  - frederiksen-2020
+  - bhasin-2018
+  - harlow-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von zirkulierendem Estradiol suchen
+  - field: ranges
+    note: Referenzintervalle aus einer größeren Kohorte ergänzen, die Gruppen bei Verdonk 2019 umfassen 30, 64 und 33 Personen
+  - field: preanalytics.interferences
+    note: Kreuzreaktivität von Immunoassays mit Estronsulfat und anderen Konjugaten mit einer eigenen Primärquelle belegen
+  - field: physiology
+    note: Den Anteil der peripheren Aromatisierung an der Estradiolbildung beim Mann quantitativ mit einer Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für Estradiol aus Kapillar- oder Tasso-Proben gegen venöses Serum mit LC-MS/MS suchen
+  - field: lowCauses
+    note: Funktionelle hypothalamische Amenorrhoe bei hoher Trainingslast mit einer eigenen Primärquelle belegen

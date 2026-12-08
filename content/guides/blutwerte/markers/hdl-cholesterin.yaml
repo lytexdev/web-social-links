@@ -1,0 +1,231 @@
+slug: hdl-cholesterin
+name: HDL-Cholesterin
+abbreviations:
+  - HDL-C
+  - HDL
+  - HDL-Chol
+synonyms:
+  - gutes Cholesterin
+  - High-Density-Lipoprotein-Cholesterin
+  - HDL-Paradox
+  - high-density lipoprotein cholesterol
+englishName: High-density lipoprotein cholesterol
+category: lipide
+matrix: Serum
+tube: Serum oder EDTA-Plasma, Nüchternheit nicht nötig
+conversion: cholesterol
+ranges:
+  - sex: all
+    high: 40
+    unit: mg/dl
+    type: klinische-schwelle
+    label: Auffällig niedrig nach EAS/EFLM-Konsens, Werte von 40 mg/dl und darunter werden markiert
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+  - sex: m
+    low: 116
+    unit: mg/dl
+    type: risiko
+    label: Extrem hoch, Gesamtmortalität mit Hazard Ratio 2,06 gegenüber dem günstigsten Bereich in zwei Kopenhagener Kohorten
+    evidence: C
+    sourceIds:
+      - madsen-2017
+  - sex: f
+    low: 135
+    unit: mg/dl
+    type: risiko
+    label: Extrem hoch, Gesamtmortalität mit Hazard Ratio 1,68 gegenüber dem günstigsten Bereich in zwei Kopenhagener Kohorten
+    evidence: C
+    sourceIds:
+      - madsen-2017
+summary: >-
+  HDL-C misst das Cholesterin in High-Density-Lipoproteinen, nicht deren Funktion. Niedriges HDL-C begleitet
+  Insulinresistenz und hohe Triglyceride und ist deshalb ein Risikomarker, doch genetische Studien und mehrere
+  große Interventionsstudien zeigen, dass ein Anheben von HDL-C das Risiko nicht senkt. Sehr hohe Werte sind mit
+  erhöhter Gesamtmortalität verbunden. Unter Androgenen mit hepatischem First-Pass fällt HDL-C über die Aktivierung
+  der hepatischen Lipase deutlich.
+metaDescription: HDL-C als Risikomarker ohne kausale Rolle, HDL-Paradox bei sehr hohen Werten und Abfall unter Androgenen über die hepatische Lipase.
+physiology: >-
+  HDL entsteht, wenn ApoA-I aus Leber und Darm über den Transporter ABCA1 Phospholipide und freies Cholesterin aus
+  Zellen aufnimmt. LCAT verestert das Cholesterin, das Partikel reift von diskoidal zu sphärisch. Das Cholesterin
+  verlässt HDL auf zwei Wegen: direkt über den Scavenger-Rezeptor SR-BI in die Leber oder über CETP im Austausch
+  gegen Triglyceride in ApoB-Partikel. Hepatische und endotheliale Lipase hydrolysieren Triglyceride und
+  Phospholipide im Partikel, verkleinern es und beschleunigen die renale Ausscheidung von ApoA-I.
+
+  Gemessen wird mit homogenen Direktassays, die andere Lipoproteine chemisch blockieren. Bei Gesunden liegt der
+  Gesamtfehler im Rahmen der Vorgaben, bei Personen mit Fettstoffwechselstörungen fand Miller über sieben
+  Hersteller Abweichungen von bis zu 36 Prozent gegenüber der Referenzmethode.
+mechanism: >-
+  **Das HDL-Paradox.** In Beobachtungsdaten ist HDL-C stark invers mit koronaren Ereignissen verbunden, in der
+  Emerging Risk Factors Collaboration mit 302 430 Personen mit einer Hazard Ratio von 0,78 je 15 mg/dl. Diesem
+  Zusammenhang fehlt die Kausalität. In der Mendelschen Randomisierung von Voight hatten Träger der Variante LIPG
+  Asn396Ser ein um 0,14 mmol/l höheres HDL-C, aber kein niedrigeres Infarktrisiko (Odds Ratio 0,99), und ein Score
+  aus 14 ausschließlich HDL-wirksamen Varianten zeigte ebenfalls keinen Effekt (Odds Ratio 0,93), während der
+  LDL-Score wie erwartet wirkte. Die Kopenhagener Analyse von Varbo fand für HDL-C eine kausale Odds Ratio von 0,7
+  mit einem Konfidenzintervall von 0,4 bis 1,4, also keinen Beleg.
+
+  Die Interventionsstudien passen dazu. Dalcetrapib hob HDL-C um 31 bis 40 Prozent ohne Effekt auf den primären
+  Endpunkt (Hazard Ratio 1,04), Niacin hob HDL-C in AIM-HIGH von 35 auf 42 mg/dl ohne Nutzen (Hazard Ratio 1,02),
+  und in HPS2-THRIVE blieb der Effekt ebenfalls aus, bei mehr schweren Nebenwirkungen. HDL-C ist damit ein Anzeiger
+  des metabolischen Zustands, vor allem des Triglyceridstoffwechsels, und kein Angriffspunkt.
+
+  **Sehr hohe Werte.** In der Auswertung von Madsen über 116 508 Personen war der Zusammenhang zwischen HDL-C und
+  Gesamtmortalität U-förmig. Die niedrigste Mortalität lag bei 73 mg/dl für Männer und 93 mg/dl für Frauen. Männer
+  mit 116 mg/dl und mehr hatten eine Hazard Ratio von 2,06, Frauen ab 135 mg/dl von 1,68. Die Autoren verlangen
+  selbst eine Bestätigung in anderen Kohorten.
+highCauses:
+  - text: Regelmäßiger Alkoholkonsum
+    mechanism: Gesteigerte Synthese von ApoA-I, ein darüber erhöhtes HDL-C ist kein Schutzzeichen
+    frequency: häufig
+  - text: Ausdauertraining und geringes viszerales Fett
+    mechanism: Höhere Aktivität der Lipoproteinlipase, weniger triglyceridreiche Partikel und damit weniger CETP-Austausch
+    frequency: häufig
+  - text: Orale Östrogene
+    mechanism: Hepatischer First-Pass steigert die ApoA-I-Synthese und drosselt die hepatische Lipase
+    frequency: gelegentlich
+  - text: Genetische Varianten in CETP, LIPG oder SCARB1
+    mechanism: Weniger Cholesterinester-Transfer oder verlangsamter HDL-Abbau, ohne entsprechende Risikosenkung
+    frequency: selten
+  - text: Cholestatische Lebererkrankungen
+    mechanism: Abnorme Lipoproteine, die im Direktassay teilweise als HDL erfasst werden
+    frequency: selten
+lowCauses:
+  - text: Insulinresistenz, hohe Triglyceride, viszerale Adipositas
+    mechanism: CETP tauscht Cholesterinester aus HDL gegen Triglyceride aus VLDL, die hepatische Lipase baut das triglyceridreiche HDL ab
+    frequency: häufig
+  - text: Androgene mit hepatischem First-Pass, besonders 17-alpha-alkylierte Substanzen
+    mechanism: Starke Induktion der hepatischen Lipase, in der Studie von Thompson fiel HDL-C unter Stanozolol um 33 Prozent und ApoA-I um 40 Prozent
+    frequency: häufig
+  - text: Selektive Androgenrezeptormodulatoren
+    mechanism: Oral wirksame Androgenrezeptoragonisten, LGD-4033 senkte HDL-C in einer randomisierten Studie dosisabhängig
+    frequency: gelegentlich
+  - text: Rauchen
+    mechanism: Verminderte LCAT-Aktivität und veränderte Partikelreifung
+    frequency: häufig
+  - text: Akute Entzündung, Sepsis, große Operationen
+    mechanism: Serumamyloid A verdrängt ApoA-I aus dem Partikel, der Abbau beschleunigt sich
+    frequency: gelegentlich
+  - text: Sehr fettarme, kohlenhydratreiche Ernährung
+    mechanism: Gesteigerte VLDL-Produktion und damit mehr CETP-Austausch
+    frequency: gelegentlich
+  - text: Defekte in APOA1, ABCA1 (Tangier-Krankheit) oder LCAT
+    mechanism: Fehlende Lipidierung oder Veresterung, HDL-C nahe null
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Nach üblichen Mahlzeiten fällt HDL-C im Mittel um höchstens 0,1 mmol/l (4 mg/dl), nach dem EAS/EFLM-Konsens klinisch unbedeutend
+  interferences:
+    - Direktassays verschiedener Hersteller weichen bei Dyslipidämie deutlich voneinander ab, in der Vergleichsstudie bis 36 Prozent
+    - Abnorme Lipoproteine bei Cholestase können als HDL erscheinen
+    - Eine Entzündung in den Wochen vor der Messung senkt HDL-C
+confounders:
+  - Alkoholkonsum in den Tagen vor der Abnahme
+  - Akuter Infekt oder Operation
+  - Laufende Anwendung von Androgenen und der Abstand zum Absetzen
+  - Orale Kontrazeptiva oder Hormonersatztherapie
+  - Starke Gewichtsveränderung in den Wochen davor
+pedTrtContext: >-
+  HDL-C ist der empfindlichste Lipidparameter für exogene Androgene, und die Stärke des Effekts hängt am
+  Applikationsweg. In der Crossover-Studie von Thompson an Gewichthebern senkte oral verabreichtes Stanozolol HDL-C
+  um 33 Prozent und steigerte die postheparinische hepatische Lipase um 123 Prozent, während intramuskuläres
+  Testosteronenanthat HDL-C nur um 9 Prozent senkte. Herbst zeigte an eugonadalen Männern, dass auch
+  supraphysiologisches Testosteron die hepatische Lipase innerhalb von drei Wochen um mehr als 60 Prozent
+  aktiviert, HDL2 und HDL3 senkt und LDL zu dichteren Partikeln verschiebt. Der gemeinsame Mechanismus ist die
+  hepatische Lipase.
+
+  SARMs verhalten sich wie orale Androgene: In der randomisierten Studie von Basaria senkte LGD-4033 HDL-C
+  dosisabhängig, parallel zu Testosteron und SHBG, mit Rückkehr zum Ausgangswert nach Therapieende. Bei Anwendern
+  mehrerer Substanzen fiel ApoA-I in der Arbeit von Hartgens von 1,41 auf 0,71 g/l und war sechs Wochen nach dem
+  Absetzen noch nicht zurück. Für das Monitoring heißt das: Ein tiefes HDL-C ist in diesem Kontext erwartbar und
+  nach dem HDL-Paradox selbst kein kausaler Risikofaktor. Aussagekräftig ist das Begleitbild, also gleichzeitig
+  steigendes ApoB und LDL-C, siehe [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b) und
+  [Apolipoprotein A1](/guides/blutwerte/apolipoprotein-a1). Ob der androgeninduzierte HDL-Abfall eigenständig
+  Ereignisse nach sich zieht, ist nicht untersucht.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    In der Validierung des Point-of-Care-Geräts CardioChek PA durch Robert Lourdes lag die Übereinstimmung zwischen
+    kapillärer und venöser Messung für HDL-C nur im moderaten Bereich (ICC 0,64 bis 0,67), deutlich schlechter als
+    für Triglyceride. Whitehead fand für das Cholestech LDX eine engere Übereinstimmung mit dem Labor als für das
+    CardioChek und zeigte, dass Ascorbinsäure negativ und beim CardioChek auch der Hämatokrit interferiert. Für
+    Screening brauchbar, für Verlaufsbeurteilung nicht. Für postalisch versandtes Kapillarblut liegen mir keine
+    Validierungsdaten vor.
+clusterWith:
+  - triglyceride
+  - ldl-cholesterin
+  - non-hdl-cholesterin
+  - apolipoprotein-a1
+  - apolipoprotein-b
+  - nuechtern-insulin
+  - testosteron
+  - shbg
+calculators:
+  - ldl
+  - non-hdl
+  - tg-hdl
+figures:
+  - lipoproteine
+tags:
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein hohes HDL-C ist kein Schutzsignal, das Anheben von HDL-C hat in mehreren großen Studien nichts gebracht
+  - Sehr hohe Werte über etwa 116 mg/dl bei Männern gehen mit erhöhter Gesamtmortalität einher
+  - Niedriges HDL-C bei hohen Triglyceriden ist vor allem ein Hinweis auf Insulinresistenz, der Hebel liegt dort
+  - Alkohol hebt HDL-C, ein dadurch guter Wert sagt nichts über das Risiko
+  - Verhältniswerte wie Gesamtcholesterin durch HDL-C hängen stark von einem Messwert mit methodischer Streuung ab
+  - Ein HDL-Abfall unter Androgenen zeigt die hepatische Lipase an, die Risikoinformation liegt in ApoB und LDL-C
+evidenceSummary: >-
+  **Grad A** dafür, dass HDL-C ein Risikomarker ist: große Kohorten und die Emerging Risk Factors Collaboration
+  zeigen einen konsistenten inversen Zusammenhang mit koronaren Ereignissen.
+
+  **Grad A** dafür, dass dieser Zusammenhang nicht kausal nutzbar ist: Die Mendelsche Randomisierung von Voight mit
+  rund 21 000 Infarkten plus die neutralen Ergebnisse von dal-OUTCOMES, AIM-HIGH und HPS2-THRIVE sprechen
+  konsistent gegen einen Nutzen des Anhebens. Einzelne CETP-Hemmer späterer Generation senken auch LDL-C, was die
+  Zuordnung eines Effekts zu HDL-C weiter erschwert.
+
+  **Grad C** für die U-Form und die Schwelle extrem hoher Werte. Die Daten stammen aus zwei Kohorten derselben
+  Arbeitsgruppe, die Bestätigung in anderen Populationen steht aus, und Restkonfundierung durch Alkohol oder
+  seltene Varianten ist nicht ausgeschlossen.
+
+  **Grad B** für den Abfall unter Androgenen mit hepatischem First-Pass. Die Mechanistik über die hepatische Lipase
+  ist in kontrollierten Studien gezeigt, die Studien sind aber klein und kurz, und Daten zu Ereignissen fehlen.
+evidence: B
+faq:
+  - question: Ist ein hohes HDL gut?
+    answer: Als Begleitzeichen eines günstigen Stoffwechsels oft ja, als Schutzfaktor nein. Genetische Varianten, die nur HDL-C heben, senken das Infarktrisiko nicht, und Medikamente, die HDL-C heben, haben in großen Studien keinen Nutzen gezeigt.
+  - question: Kann HDL zu hoch sein?
+    answer: In zwei Kopenhagener Kohorten war die Mortalität bei Männern ab 116 mg/dl und bei Frauen ab 135 mg/dl erhöht, mit dem Minimum bei 73 beziehungsweise 93 mg/dl. Die Beobachtung ist bisher nicht breit bestätigt.
+  - question: Warum fällt mein HDL unter Testosteron?
+    answer: Androgene aktivieren die hepatische Lipase, die HDL-Partikel abbaut. Der Effekt ist bei oral wirksamen 17-alpha-alkylierten Substanzen und SARMs deutlich stärker als bei injizierten Estern.
+  - question: Was tun bei niedrigem HDL?
+    answer: Den Auslöser ansehen statt den Wert. Niedriges HDL-C bei hohen Triglyceriden zeigt Insulinresistenz an, dort liegt der Hebel. Eine Therapie mit dem Ziel, HDL-C zu heben, ist nicht belegt.
+sources:
+  - nordestgaard-2016
+  - langsted-2008
+  - erfc-2009
+  - voight-2012
+  - varbo-2013
+  - madsen-2017
+  - schwartz-2012
+  - aim-high-2011
+  - hps2-thrive-2014
+  - miller-2010
+  - thompson-1989
+  - herbst-2003
+  - basaria-2013
+  - hartgens-2004
+  - robert-lourdes-2024
+  - whitehead-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Schwelle von 40 mg/dl stammt aus der Markierungsempfehlung des EAS/EFLM-Konsens, die geschlechtsgetrennten Grenzen anderer Leitlinien (etwa 40 mg/dl für Männer und 50 mg/dl für Frauen) nicht mit einer Primärquelle belegt. Volltext prüfen und bei Bedarf ergänzen
+  - field: physiology
+    note: Die Rollen von ABCA1, LCAT, CETP und SR-BI sind Lehrbuchwissen, hier ohne Primärquelle. Mechanistische Referenzen ergänzen
+  - field: lowCauses
+    note: Der Effekt von Rauchen auf LCAT und HDL-C ist nicht mit einer Primärquelle belegt
+  - field: evidenceSummary
+    note: Für Anacetrapib und Evacetrapib, die zusätzlich LDL-C senken, fehlt eine Quelle. Ergebnisse von REVEAL und ACCELERATE nachtragen

@@ -1,0 +1,193 @@
+slug: glukose
+name: Glukose
+abbreviations:
+  - GLU
+  - BZ
+  - PG
+  - OGTT
+synonyms:
+  - Blutzucker
+  - Plasmaglukose
+  - Blutglukose
+  - Gelegenheitsblutzucker
+  - Zuckerbelastungstest
+  - blood glucose
+englishName: Plasma glucose
+category: glukose
+matrix: Plasma
+tube: Venöses Plasma, bevorzugt Citratpuffer mit Natriumfluorid, sonst Fluoridröhrchen mit rascher Zentrifugation
+conversion: glucose
+ranges:
+  - sex: all
+    low: 140
+    high: 199
+    unit: mg/dl
+    condition: 2 Stunden nach 75 g Glukose im oralen Glukosetoleranztest
+    type: klinische-schwelle
+    label: Gestörte Glukosetoleranz nach den ADA-Standards
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 200
+    unit: mg/dl
+    condition: 2 Stunden nach 75 g Glukose im oralen Glukosetoleranztest
+    type: klinische-schwelle
+    label: Diabetes nach den ADA-Standards, mit Bestätigungsmessung
+    evidence: A
+    sourceIds:
+      - ada-2026
+  - sex: all
+    low: 200
+    unit: mg/dl
+    condition: Gelegenheitswert bei typischen Hyperglykämiesymptomen
+    type: klinische-schwelle
+    label: Diabetes nach den ADA-Standards
+    evidence: A
+    sourceIds:
+      - ada-2026
+summary: >-
+  Plasmaglukose ist ein Momentanwert aus Zufluss (Darm, Leber) und Verbrauch (Muskel, Fett, Gehirn). Ohne Angabe von
+  Zeitpunkt, Mahlzeit und Röhrchen ist ein Wert kaum interpretierbar, weil Blutzellen im Röhrchen weiter Glukose
+  abbauen. Diagnostisch zählen venöse Plasmawerte aus definierten Situationen. Den Nüchternwert behandelt die Seite
+  [Nüchtern-Glukose](/guides/blutwerte/nuechtern-glukose).
+metaDescription: Plasmaglukose, Glykolyse im Röhrchen, Citrat- gegen Fluoridröhrchen, kapillar gegen venös, OGTT-Schwellen der ADA und Belastung.
+lastReviewed: '2026-12-07'
+evidence: A
+sources:
+  - ada-2026
+  - bruns-2009
+  - gambino-2009
+  - chan-1989
+  - fobker-2014
+  - kuwa-2001
+  - dorazio-2005
+  - sacks-2023
+  - marliss-2002
+  - moller-2009
+  - cryer-2009
+physiology: >-
+  Nach einer Mahlzeit hemmt Insulin die hepatische Glukoseabgabe und steigert die Aufnahme in Muskel und Fettgewebe.
+  Im Fastenzustand liefert die Leber Glukose aus Glykogen und Glukoneogenese, gesteuert über das Verhältnis von
+  Glukagon zu Insulin. Adrenalin, Cortisol und Wachstumshormon wirken gegenregulatorisch.
+
+  Glukose verteilt sich im Wasseranteil von Plasma und Erythrozyten. Plasma enthält mehr Wasser, deshalb liegt die
+  Konzentration dort höher als im Vollblut. Die IFCC empfiehlt, stets Plasmaäquivalente zu berichten, und nutzt für
+  Vollblut den konstanten Faktor 1,11 (**D'Orazio 2005**).
+mechanism: >-
+  **Verlust im Röhrchen.** Nach Bruns und Knowler sinkt die Glukose ohne Hemmung um 5 bis 7 Prozent pro Stunde, bei
+  100 mg/dl um rund 12 mg/dl in zwei Stunden bei Raumtemperatur. Fluorid blockiert die Enolase, einen späten Schritt
+  der Glykolyse, und wirkt deshalb erst nach ein bis zwei Stunden. Chan sah in der ersten Stunde keinen Unterschied
+  zwischen Fluorid- und Heparinröhrchen.
+
+  Citratpuffer senkt den pH-Wert und hemmt die frühen Enzyme sofort. Gambino fand mit Citrat, Fluorid und EDTA 0,3
+  Prozent Verlust nach zwei Stunden und 1,2 Prozent nach 24 Stunden, mit Fluorid und Oxalat 4,6 und 7,0 Prozent.
+  Fobker maß für Citrat-Fluorid-Röhrchen unter 3,8 Prozent nach 24 Stunden, für reines EDTA 85 Prozent.
+
+  **Offener Widerspruch.** Die diagnostischen Schwellen stammen überwiegend aus Proben ohne sofortige Hemmung.
+  Bessere Stabilisierung liefert höhere Werte und damit mehr Diagnosen, solange die Schwellen gleich bleiben (**Bruns
+  2009**).
+
+  **Kapillar gegen venös.** Nach einer Glukosebelastung liegt Kapillarblut über venösem Blut, weil das Gewebe zwischen
+  Arteriole und Vene Glukose aufnimmt. Kuwa maß im Glukosetoleranztest Differenzen von 1,37 mmol/l nach 30, 1,40 nach
+  60 und 0,95 mmol/l nach 120 Minuten. Messgeräte zur Selbstkontrolle sind nicht für die Diagnose vorgesehen.
+halfLife: >-
+  Keine Halbwertszeit im pharmakokinetischen Sinn, der Spiegel ist ein Fließgleichgewicht. Praktisch relevant ist der
+  Verlust in der unbehandelten Probe von 5 bis 7 Prozent pro Stunde.
+highCauses:
+  - text: Mahlzeit in den Stunden vor der Entnahme
+    mechanism: Resorption aus dem Darm übersteigt kurzfristig die insulinvermittelte Aufnahme
+    frequency: häufig
+  - text: Prädiabetes und Diabetes
+    mechanism: Insulinresistenz und nachlassende Betazellfunktion
+    frequency: häufig
+  - text: Sehr intensive Belastung kurz vor der Entnahme
+    mechanism: Über 80 Prozent der VO2max steigern Katecholamine die hepatische Glukoseproduktion auf das Sieben- bis Achtfache, die Aufnahme nur auf das Drei- bis Vierfache
+    frequency: gelegentlich
+  - text: Akuter Stress, Infekt, Glukokortikoide
+    mechanism: Gesteigerte Glukoneogenese und verminderte periphere Aufnahme
+    frequency: häufig
+  - text: Wachstumshormon
+    mechanism: Gesteigerte Lipolyse, freie Fettsäuren antagonisieren Insulin an Leber und Muskel
+    frequency: gelegentlich
+lowCauses:
+  - text: Verzögerte Verarbeitung ohne sofortige Glykolysehemmung
+    mechanism: Blutzellen verbrauchen 5 bis 7 Prozent pro Stunde
+    frequency: häufig
+  - text: Lange Ausdauerbelastung ohne Kohlenhydratzufuhr
+    mechanism: Erschöpftes Leberglykogen bei hoher Muskelaufnahme
+    frequency: gelegentlich
+  - text: Insulin oder Sulfonylharnstoffe
+    mechanism: Hemmung der hepatischen Glukoseabgabe
+    frequency: gelegentlich
+  - text: Endogener Hyperinsulinismus
+    mechanism: Insulinsekretion ohne Rückkopplung durch fallende Glukose, Abklärung mit Insulin, C-Peptid und Proinsulin während der Hypoglykämie
+    frequency: selten
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Zeitpunkt und Abstand zur letzten Mahlzeit dokumentieren, für Nüchternwerte morgens
+  trainingPause: Am Entnahmetag keine intensive Belastung vor der Blutabnahme
+  interferences:
+    - Ohne Glykolysehemmung 5 bis 7 Prozent Verlust pro Stunde
+    - Fluorid allein wirkt erst nach ein bis zwei Stunden, Citratpuffer sofort
+    - Vollblut liegt unter Plasma, die IFCC rechnet mit dem Faktor 1,11 um
+    - Messgeräte zur Selbstkontrolle sind nicht diagnostisch
+confounders:
+  - Zeit seit der letzten Mahlzeit
+  - Röhrchentyp und Zeit bis zur Zentrifugation
+  - Kapillare oder venöse Entnahme
+  - Belastung am Entnahmetag
+  - Infekt, Stress, Glukokortikoide
+pedTrtContext: >-
+  Für das Monitoring zählt vor allem, welche Marker unter einer Substanz noch aussagekräftig sind. Wachstumshormon
+  erzeugt eine Insulinresistenz an Leber und Muskel (**Møller 2009**), was Glukosewerte anhebt. Androgene können über
+  die gesteigerte Erythropoese HbA1c senken, sodass Plasmaglukose und Insulin dann die verlässlicheren Marker sind,
+  siehe [HbA1c](/guides/blutwerte/hba1c) und [HOMA-Index](/guides/blutwerte/homa-index).
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Fingerbeerenwerte eignen sich für Verläufe, nicht für die Diagnose. Nach Mahlzeiten liegen sie deutlich über dem
+    venösen Wert (Kuwa), und Vollblutwerte müssen in Plasmaäquivalente umgerechnet werden. Für Tasso-Systeme liegt
+    keine Studie vor, zudem fehlt die sofortige Glykolysehemmung.
+clusterWith:
+  - nuechtern-glukose
+  - hba1c
+  - insulin
+  - nuechtern-insulin
+  - homa-index
+  - c-peptid
+  - laktat
+calculators:
+  - eag
+  - units
+figures:
+  - glukose-insulin
+  - zentrifuge
+  - testmodalitaeten
+tags:
+  - longevity
+pitfalls:
+  - Ein Gelegenheitswert ohne Zeitangabe zur Mahlzeit ist kaum interpretierbar
+  - Liegt das Röhrchen Stunden ohne Citratpuffer, ist der Wert zu niedrig
+  - Kapillarwerte nach dem Essen liegen bis über 1 mmol/l über venösen Werten
+  - Intensive Belastung direkt vor der Entnahme hebt die Glukose
+  - Messgerätewerte sind keine Diagnosegrundlage
+evidenceSummary: >-
+  **Grad A** für die OGTT- und Gelegenheitsschwellen der ADA-Standards 2026.
+
+  **Grad A** für den präanalytischen Verlust und die verzögerte Fluoridwirkung, gemessen in mehreren unabhängigen
+  Röhrchenvergleichen. Wie die Schwellen an sofort stabilisierte Proben angepasst werden sollten, ist offen.
+
+  **Grad B** für die Größe der Kapillar-venös-Differenz. Sie stammt aus einer Studie mit 75 Gesunden und hängt vom
+  Zeitpunkt nach der Belastung ab.
+faq:
+  - question: Welcher Blutzucker nach dem Zuckertest ist normal?
+    answer: Nach den ADA-Standards unter 140 mg/dl zwei Stunden nach 75 g Glukose. 140 bis 199 mg/dl gelten als gestörte Glukosetoleranz, ab 200 mg/dl als Diabetes.
+  - question: Warum unterscheiden sich mein Messgerät und der Laborwert?
+    answer: Das Gerät misst Kapillarblut, nach Mahlzeiten liegt es über venösem Blut. Dazu kommen Gerätetoleranz und im Labor der Glukoseverlust im Röhrchen.
+  - question: Welches Röhrchen ist für Glukose richtig?
+    answer: Am besten ein Röhrchen mit Citratpuffer und Fluorid, das die Glykolyse sofort stoppt. Reines Fluorid wirkt erst nach ein bis zwei Stunden.
+verify:
+  - field: lowCauses
+    note: Die Abklärung des endogenen Hyperinsulinismus mit Insulin, C-Peptid und Proinsulin stammt aus dem Abstract der Endocrine-Society-Leitlinie von Cryer 2009, konkrete Grenzwerte aus dem Volltext ergänzen

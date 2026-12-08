@@ -1,0 +1,216 @@
+slug: egfr
+name: eGFR
+abbreviations:
+  - eGFR
+  - GFR
+  - eGFRcr
+  - eGFRcys
+  - eGFRcr-cys
+  - CKD-EPI
+synonyms:
+  - geschätzte glomeruläre Filtrationsrate
+  - glomeruläre Filtrationsrate
+  - Nierenfunktion
+  - Filtrationsrate
+  - Nierenleistung
+  - estimated glomerular filtration rate
+englishName: Estimated glomerular filtration rate
+category: niere
+matrix: berechnet
+units:
+  - symbol: ml/min/1,73 m²
+    system: SI
+    factorToBase: 1
+    conversionNote: Auf 1,73 m² Körperoberfläche normiert, keine absolute Filtrationsleistung
+ranges:
+  - sex: all
+    low: 90
+    unit: ml/min/1,73 m²
+    type: klinische-schwelle
+    label: G1, normal oder hoch, als CKD nur zusammen mit einem Schädigungsmarker wie Albuminurie
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    low: 60
+    high: 89
+    unit: ml/min/1,73 m²
+    type: klinische-schwelle
+    label: G2, leicht vermindert, als CKD nur zusammen mit einem Schädigungsmarker
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    low: 45
+    high: 59
+    unit: ml/min/1,73 m²
+    type: klinische-schwelle
+    label: G3a, leicht bis mäßig vermindert, über drei Monate anhaltend definiert eine CKD
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    low: 30
+    high: 44
+    unit: ml/min/1,73 m²
+    type: klinische-schwelle
+    label: G3b, mäßig bis stark vermindert
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    low: 15
+    high: 29
+    unit: ml/min/1,73 m²
+    type: klinische-schwelle
+    label: G4, stark vermindert
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+  - sex: all
+    high: 15
+    unit: ml/min/1,73 m²
+    type: klinische-schwelle
+    label: G5, Nierenversagen
+    evidence: A
+    sourceIds:
+      - kdigo-2024
+summary: >-
+  Die eGFR ist keine Messung, sondern eine Schätzung der glomerulären Filtrationsrate aus Kreatinin, Cystatin C oder
+  beiden, dazu Alter und Geschlecht. Der aktuelle Standard ist CKD-EPI 2021 ohne Ethnie-Koeffizienten. Jede Gleichung
+  erbt die Störgrößen ihres Markers: Bei viel Muskelmasse, Fleisch oder Kreatin unterschätzt die kreatininbasierte
+  eGFR die Filtration. Die kombinierte Gleichung aus Kreatinin und Cystatin C ist die genaueste Schätzung.
+metaDescription: eGFR nach CKD-EPI 2021, KDIGO-Stadien G1 bis G5, warum Muskelmasse und Kreatin die Schätzung verfälschen und wann Cystatin C hilft.
+physiology: >-
+  Die glomeruläre Filtrationsrate ist das Plasmavolumen, das alle Glomeruli zusammen pro Minute filtrieren. Sie
+  wird auf 1,73 m² Körperoberfläche normiert, damit Menschen unterschiedlicher Größe vergleichbar sind. Direkt
+  messen lässt sie sich nur mit exogenen Filtrationsmarkern wie Iohexol, Iothalamat oder 51Cr-EDTA, was aufwändig
+  ist. Die eGFR ersetzt diese Messung durch eine Regressionsgleichung auf ein endogenes Molekül, dessen
+  Serumkonzentration umgekehrt mit der Filtration steigt.
+
+  Damit trägt die eGFR die Annahme mit, dass die Bildung des Markers bei allen Menschen gleichen Alters und
+  Geschlechts gleich ist. Für [Kreatinin](/guides/blutwerte/kreatinin) stimmt das nur bei durchschnittlicher
+  Muskelmasse und Ernährung. Für [Cystatin C](/guides/blutwerte/cystatin-c) stimmt es bei normaler
+  Schilddrüsenfunktion und ohne Glukokortikoide.
+mechanism: >-
+  **Gleichungen.** Die CKD-EPI-Gleichungen von 2021 (Inker) wurden ohne Koeffizienten für Ethnie neu geschätzt, weil
+  der frühere Faktor für Schwarze auf einer sozialen Kategorie beruhte und nicht auf Biologie. Es gibt sie für
+  Kreatinin allein (eGFRcr), Cystatin C allein (eGFRcys) und beide zusammen (eGFRcr-cys). Schon Inker 2012 zeigte,
+  dass die kombinierte Gleichung genauer ist als jede Einzelgleichung, und die Analyse von 2021 bestätigte das für
+  die Varianten ohne Ethnie. Der eGFR-Rechner auf dieser Seite bildet diese Gleichungen ab.
+
+  **Klassifikation.** KDIGO 2024 definiert chronische Nierenkrankheit als Struktur- oder Funktionsstörung über mehr
+  als drei Monate und stuft sie nach Ursache, GFR-Kategorie (G1 bis G5) und Albuminurie-Kategorie (A1 bis A3)
+  ein. Eine eGFR unter 60 reicht allein für die Diagnose, oberhalb von 60 braucht es einen Schädigungsmarker,
+  meist den [Albumin-Kreatinin-Quotienten](/guides/blutwerte/uacr). Das Risiko für Progression und
+  kardiovaskuläre Ereignisse steigt in beiden Achsen, weshalb KDIGO die Einstufung als Kombination liest.
+
+  **Fehlerquellen.** In der Studie von Preiss fiel die mediane kreatininbasierte eGFR nach einer Fleischmahlzeit
+  von 84 auf 59,5 ml/min/1,73 m². Bei hoher Muskelmasse, Kreatinzufuhr und hoher Proteinzufuhr gilt dieselbe
+  Richtung. Umgekehrt überschätzt die eGFR bei Sarkopenie, Amputation und Leberzirrhose. Akute Änderungen der
+  Filtration bildet keine Gleichung ab, weil sie ein Gleichgewicht voraussetzt.
+highCauses:
+  - text: Geringe Muskelmasse bei kreatininbasierter Schätzung
+    mechanism: Wenig Kreatininbildung täuscht hohe Filtration vor
+    frequency: häufig
+  - text: Glomeruläre Hyperfiltration bei frühem Diabetes, Adipositas oder Schwangerschaft
+    mechanism: Erhöhte Filtration pro Nephron
+    frequency: gelegentlich
+  - text: Hypothyreose bei cystatinbasierter Schätzung
+    mechanism: Verminderte Cystatin-C-Bildung
+    frequency: gelegentlich
+lowCauses:
+  - text: Chronische oder akute Nierenerkrankung
+    mechanism: Verlust filtrierender Nephrone oder verminderte Perfusion
+    frequency: häufig
+  - text: Hohe Muskelmasse bei kreatininbasierter Schätzung
+    mechanism: Mehr Kreatininbildung täuscht niedrigere Filtration vor
+    frequency: häufig
+  - text: Fleischmahlzeit oder Kreatin vor der Entnahme
+    mechanism: Höheres Kreatinin ohne Filtrationsverlust
+    frequency: häufig
+  - text: Glukokortikoide oder Hyperthyreose bei cystatinbasierter Schätzung
+    mechanism: Höhere Cystatin-C-Bildung ohne Filtrationsverlust
+    frequency: gelegentlich
+  - text: Volumenmangel, NSAR, Blockade des Renin-Angiotensin-Systems
+    mechanism: Hämodynamische Abnahme der glomerulären Filtration, oft reversibel
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens ohne Fleischmahlzeit am Entnahmetag, damit das Kreatinin den Ruhezustand abbildet
+  trainingPause: Keine intensive Belastung in den Tagen vor der Entnahme
+  interferences:
+    - Die Schätzung gilt nur für IDMS-rückführbares Kreatinin und auf IFCC kalibriertes Cystatin C
+    - Bei Kindern, Schwangeren und im akuten Nierenversagen sind die Erwachsenengleichungen nicht anwendbar
+confounders:
+  - Muskelmasse
+  - Kreatin-Supplementierung
+  - Fleisch- und Proteinzufuhr
+  - Glukokortikoide und Schilddrüsenstatus bei Cystatin C
+  - Akute Änderungen der Nierenfunktion
+pedTrtContext: >-
+  Bei Anabolika-Anwendern ist die kreatininbasierte eGFR die am häufigsten falsch gelesene Zahl im Befund. Sie
+  liegt durch die Muskelmasse oft im G2- oder G3a-Bereich, ohne dass die Filtration vermindert ist. Die
+  Gegenrichtung ist ebenso relevant: Herlitz beschreibt fokal-segmentale Glomerulosklerose bei Bodybuildern und
+  vermutet, dass sie wegen des erwarteten Kreatininanstiegs untererkannt wird. Die sinnvolle Kombination ist eGFR
+  aus Kreatinin und Cystatin C plus Albumin-Kreatinin-Quotient im Urin, gemessen in Ruhe, ohne Fleischmahlzeit und
+  mit Kenntnis von Glukokortikoid- und Schilddrüsenhormonzufuhr. Hypertonie und Hämatokritanstieg unter
+  Androgenen belasten die Niere zusätzlich und gehören in dieselbe Verlaufsbeobachtung.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Die eGFR ist ein Rechenwert. Ihre Eignung hängt an Kreatinin und Cystatin C aus der jeweiligen Probe, für
+    Kreatinin gibt es eine kleine Point-of-Care-Studie mit guter Übereinstimmung, für Cystatin C keine.
+clusterWith:
+  - kreatinin
+  - cystatin-c
+  - uacr
+  - harnstoff
+  - kalium
+calculators:
+  - egfr
+figures:
+  - nephron
+tags:
+  - kraftsport
+  - trt-ped
+  - longevity
+pitfalls:
+  - Eine einzelne eGFR unter 60 ist noch keine chronische Nierenkrankheit, das Kriterium verlangt mehr als drei Monate
+  - Kreatininbasierte eGFR bei Kraftsportlern ist systematisch zu niedrig
+  - Eine eGFR über 60 schließt eine Nierenschädigung nicht aus, dafür braucht es den Albumin-Kreatinin-Quotienten
+  - Ältere Laborberichte nutzen noch MDRD oder CKD-EPI 2009 mit Ethnie-Faktor, Werte sind nicht direkt vergleichbar
+  - Die Normierung auf 1,73 m² passt nicht für Medikamentendosierung bei sehr großen oder kleinen Menschen
+evidenceSummary: >-
+  **Grad A** für die KDIGO-Kategorien und die Definition der chronischen Nierenkrankheit (KDIGO 2024, Nomenklatur
+  nach Levey 2020).
+
+  **Grad A** für CKD-EPI 2021 und die Überlegenheit der kombinierten Kreatinin-Cystatin-C-Gleichung. Inker 2012 und
+  2021 beruhen auf großen Entwicklungs- und Validierungskohorten mit gemessener GFR.
+
+  **Grad B** für die Größe der Verzerrung durch Muskelmasse und Fleisch in Einzelfällen (Baxmann, Preiss).
+  Validierungsdaten der Gleichungen speziell an Kraftsportlern mit gemessener GFR fehlen weitgehend, die
+  Empfehlung zur Cystatin-C-Ergänzung folgt aus dem Mechanismus.
+evidence: A
+faq:
+  - question: Ist eine eGFR von 70 schlecht?
+    answer: Allein nicht. G2 zählt nur dann als chronische Nierenkrankheit, wenn ein Schädigungsmarker wie Albuminurie hinzukommt. Bei viel Muskelmasse ist eine kreatininbasierte eGFR um 70 häufig ein Bildungseffekt.
+  - question: Warum fehlt in der neuen eGFR der Faktor für Hautfarbe?
+    answer: CKD-EPI 2021 wurde ohne Ethnie-Koeffizienten neu geschätzt, weil der alte Faktor eine soziale Kategorie in eine Messgröße einbaute. Die Gleichungen von 2021 gelten für alle.
+  - question: Welche eGFR ist am genauesten?
+    answer: Die kombinierte Gleichung aus Kreatinin und Cystatin C. Sie gleicht die unabhängigen Störgrößen beider Marker teilweise aus.
+sources:
+  - kdigo-2024
+  - inker-2021
+  - inker-2012
+  - levey-2020
+  - preiss-2007
+  - baxmann-2008
+  - herlitz-2010
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Begründung für den Wegfall des Ethnie-Koeffizienten und die Genauigkeitsangaben der Gleichungen im Volltext von Inker 2021 prüfen, die Abstracts lagen nicht vor
+  - field: ranges
+    note: Exakte Grenzen der Kategorien und Formulierung der CKD-Definition im Volltext von KDIGO 2024 gegenprüfen

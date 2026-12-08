@@ -1,0 +1,250 @@
+slug: ft4
+name: fT4
+abbreviations:
+  - fT4
+  - FT4
+  - T4
+  - TT4
+synonyms:
+  - freies Thyroxin
+  - Thyroxin
+  - Tetrajodthyronin
+  - free thyroxine
+  - Schilddrüsenhormon T4
+englishName: Free thyroxine
+category: schilddruese
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, je nach Assay
+conversion: ft4
+ranges:
+  - sex: all
+    low: 11
+    high: 20.4
+    unit: pmol/l
+    type: referenz
+    label: Referenzintervall einer Bevölkerungsstichprobe aus Westchina, ermittelt an 717 Personen ohne Schilddrüsenbefund
+    evidence: B
+    sourceIds:
+      - cai-2016
+summary: >-
+  fT4 ist der Anteil des Thyroxins, der nicht an Transportproteine gebunden ist, und damit die Größe, die den
+  Rückkopplungsarm der Achse bedient. Interpretierbar ist er nur gemeinsam mit [TSH](/guides/blutwerte/tsh): Erst
+  beide Werte trennen primäre von zentraler Störung und subklinische von manifester. Die gängigen Immunoassays
+  messen nicht den freien Anteil selbst, sondern schätzen ihn in einem Gleichgewicht, das Bindungsproteine und
+  Biotin verschieben. Unter Levothyroxin hängt der Wert zusätzlich vom Abstand zur letzten Einnahme ab.
+metaDescription: fT4, Kopplung an TSH, Immunoassay gegen LC-MS/MS, Bindungsproteinstörungen, Biotin und Einnahmeabstand bei Levothyroxin.
+physiology: >-
+  Die Schilddrüse sezerniert überwiegend T4 und nur einen kleinen Teil T3. T4 ist damit ein Prohormon mit langer
+  Verweildauer, aus dem in der Peripherie über die Deiodinasen 1 und 2 das rezeptoraktive T3 entsteht, über die
+  Deiodinase 3 dagegen das inaktive [rT3](/guides/blutwerte/rt3). Die Rezeptorbindung im Zellkern erfolgt praktisch
+  nur über T3, T4 selbst hat am Thyreoidhormonrezeptor eine deutlich geringere Affinität.
+
+  Im Blut ist T4 zu einem sehr großen Teil an Transportproteine gebunden, vor allem an thyroxinbindendes Globulin,
+  dazu an Transthyretin und Albumin. Nur der ungebundene Anteil tritt in die Zelle ein und bedient die Rückkopplung
+  an Hypothalamus und Hypophyse, wo die lokale Deiodinase 2 aus fT4 das Signal erzeugt, das die TSH-Sekretion
+  hemmt. Daraus folgt die Reihenfolge der Interpretation: TSH zeigt, wie die Hypophyse die Hormonlage bewertet,
+  fT4 zeigt, was tatsächlich angeboten wird. Die Beziehung der beiden ist nicht linear, sondern annähernd
+  log-linear und in großen Messreihen besser durch zwei überlappende sigmoide Kurven beschreibbar.
+mechanism: >-
+  **Messprinzip und seine Grenzen.** Der freie Anteil liegt im Bereich von Promille der Gesamtkonzentration. Die
+  Referenzverfahren trennen ihn deshalb physikalisch ab, per Ultrafiltration oder Gleichgewichtsdialyse, und
+  quantifizieren ihn anschließend per LC-MS/MS. Routineassays arbeiten stattdessen als Ein-Schritt- oder
+  Zwei-Schritt-Immunoassay in der unverdünnten Probe und schätzen den freien Anteil aus dem Bindungsgleichgewicht.
+  Die Übersicht von Welsh und Soldin hält fest, dass diese Assays durch Veränderungen der Bindungsproteine
+  beeinflusst werden, wie sie in vielen physiologischen und krankhaften Zuständen auftreten, und dass mehrere
+  Untersuchungen falsch normale Immunoassaywerte für fT4, fT3 und T3 zeigen, die mit Ultrafiltration und LC-MS/MS
+  unterhalb des Referenzbereichs lagen.
+
+  **Bindungsproteinstörungen.** Praktisch relevant sind Schwangerschaft und Estrogenzufuhr, die das
+  thyroxinbindende Globulin erhöhen, sowie nephrotisches Syndrom, Lebererkrankung, schwere Krankheit und
+  Androgenzufuhr, die es senken. Hinzu kommen angeborene Varianten der Bindungsproteine und die familiäre
+  dysalbuminämische Hyperthyroxinämie, bei der ein veränderter Albuminligand T4 stärker bindet. Das
+  Gesamtthyroxin folgt dem Bindungsprotein, der freie Anteil bleibt im Idealfall konstant, und die Methodik
+  entscheidet darüber, ob der gemessene freie Wert diesem Ideal folgt oder der Bindungsänderung.
+
+  **Biotin.** Hochdosiertes Biotin blockiert die Streptavidin-Biotin-Kopplung vieler Immunoassays. In der
+  Untersuchung von Li waren nach 10 mg täglich über sieben Tage 9 von 23 biotinylierten Assays betroffen, wobei
+  kompetitive Formate eher falsch hohe und Sandwich-Formate eher falsch niedrige Ergebnisse lieferten. Für fT4,
+  das in kompetitiven Formaten gemessen wird, bedeutet das eine Verschiebung nach oben, während TSH im
+  Sandwich-Format nach unten verschoben wird. Genau diese Kombination imitiert eine Hyperthyreose. Die Übersicht
+  von Favresse ordnet Biotin in eine Reihe von sechs Interferenzmustern ein und berichtet, dass in über 150
+  publizierten Fällen mindestens die Hälfte der dokumentierten Interferenzen zu Fehldiagnose oder falscher
+  Behandlung führte.
+
+  **Einnahmeabstand unter Levothyroxin.** Die Untersuchung von Ain verglich zufällige Entnahmen mit Entnahmen mehr
+  als 22 Stunden nach der Einnahme: Das freie T4 lag in den zufälligen Proben 12,7 Prozent (Substitution)
+  beziehungsweise 14,5 Prozent (Suppression) höher als im Trough, das Gesamtthyroxin rund 8 Prozent, und TSH lag
+  18,9 Prozent niedriger. Die Erhöhung des freien T4 war bis 9 Stunden nach der Dosis nachweisbar. Ein hoher
+  fT4-Wert bei normalem TSH bedeutet unter Substitution deshalb zuerst, dass die Probe zu kurz nach der Einnahme
+  entnommen wurde.
+
+  **Krankheit und Energiedefizit.** Bei akuter und kritischer Krankheit entsteht das
+  Non-Thyroidal-Illness-Syndrom. In Gewebeproben verstorbener Intensivpatienten war die Deiodinase 1 in der Leber
+  herunterreguliert und die Deiodinase 3 in Leber und Skelettmuskel induziert, begleitet von niedrigem T3, hohem
+  rT3 und niedrigem T4 und TSH. Bei langfristiger Kalorienrestriktion ohne Krankheit fällt dagegen vor allem T3,
+  während Gesamt- und freies T4, rT3 und TSH in der Kohorte von Fontana zwischen Restriktions-, Western- und
+  Trainingsgruppe vergleichbar blieben. fT4 ist also der stabilere der beiden Werte.
+halfLife: >-
+  Die Halbwertszeit von T4 wird in der Literatur mit etwa sechs bis sieben Tagen angegeben, was hier nicht mit
+  einer Primärquelle belegt ist. Aus dieser Trägheit folgt unmittelbar, dass eine Dosis- oder Zustandsänderung
+  erst nach mehreren Wochen ein neues Gleichgewicht erreicht und frühere Kontrollen den Effekt unterschätzen.
+highCauses:
+  - text: Hyperthyreose jeder Ursache
+    mechanism: Autonome oder antikörpervermittelte Überproduktion, TSH ist supprimiert
+    frequency: häufig
+  - text: Entnahme wenige Stunden nach einer Levothyroxindosis
+    mechanism: Resorptionsgipfel, das freie T4 liegt bis 9 Stunden nach der Dosis über dem Trough-Wert, bis zu 14,5 Prozent
+    frequency: häufig
+  - text: Überdosierte Substitution
+    mechanism: Angebot über dem Bedarf, TSH fällt mit
+    frequency: häufig
+  - text: Hochdosiertes Biotin als Interferenz
+    mechanism: Blockade der Streptavidin-Biotin-Kopplung, im kompetitiven Format falsch hoch
+    frequency: gelegentlich
+  - text: Erhöhtes thyroxinbindendes Globulin bei Schwangerschaft oder Estrogenzufuhr
+    mechanism: Gesamtthyroxin steigt, methodenabhängig folgt der gemessene freie Anteil teilweise mit
+    frequency: häufig
+  - text: Familiäre dysalbuminämische Hyperthyroxinämie und andere Bindungsvarianten
+    mechanism: Veränderter Albuminligand bindet T4 stärker, Assays überschätzen den freien Anteil
+    frequency: selten
+  - text: Thyreoiditis in der hyperthyreoten Anfangsphase
+    mechanism: Freisetzung gespeicherten Hormons aus zerfallenden Follikeln
+    frequency: gelegentlich
+  - text: Schilddrüsenhormonresistenz
+    mechanism: Rezeptordefekt, hohes fT4 bei nicht supprimiertem TSH
+    frequency: selten
+lowCauses:
+  - text: Primäre Hypothyreose, meist Autoimmunthyreoiditis
+    mechanism: Verminderte Synthese, TSH steigt überproportional
+    frequency: häufig
+  - text: Zentrale Hypothyreose bei Hypophysen- oder Hypothalamusstörung
+    mechanism: Fehlende TSH-Stimulation, TSH niedrig oder niedrig normal bei niedrigem fT4
+    frequency: selten
+  - text: Akute und kritische Krankheit
+    mechanism: Non-Thyroidal-Illness-Syndrom mit zentraler Suppression und veränderter Deiodinierung, keine Hypothyreose
+    frequency: häufig
+  - text: Jodmangel
+    mechanism: Substratmangel für die Hormonsynthese
+    frequency: gelegentlich
+  - text: Unzureichende Resorption der Substitution
+    mechanism: Gleichzeitige Einnahme bindender Substanzen oder Magen-Darm-Erkrankung senkt die Aufnahme
+    frequency: häufig
+  - text: Niedriges thyroxinbindendes Globulin bei nephrotischem Syndrom oder Androgenzufuhr
+    mechanism: Gesamtthyroxin fällt, der freie Anteil bleibt im Idealfall normal, methodenabhängig fällt der gemessene Wert mit
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: >-
+    Morgens und konsistent. Unter Levothyroxin gehört der Abstand zur letzten Einnahme in die Dokumentation und
+    sollte zwischen zwei Messungen gleich bleiben, sonst wird der Resorptionsgipfel mit einer Änderung der
+    Hormonlage verwechselt
+  trainingPause: Es ist keine quantifizierte Vorgabe zur Trainingspause für fT4 belegt. Akute erschöpfende Belastung und Krankheit verschieben die Achse, deshalb ist eine Statusbestimmung in Ruhe sinnvoll
+  interferences:
+    - Immunoassays schätzen den freien Anteil nur, Veränderungen der Bindungsproteine verschieben das Ergebnis methodenabhängig
+    - Hochdosiertes Biotin verschiebt kompetitive Formate nach oben und Sandwich-Formate nach unten, was zusammen mit TSH eine Hyperthyreose vortäuscht
+    - Heterophile Antikörper, Antistreptavidin- und Antiruthenium-Antikörper verschieben in beide Richtungen
+    - Autoantikörper gegen Schilddrüsenhormone selbst können den gemessenen freien Anteil verfälschen
+    - Assays verschiedener Hersteller sind nicht harmonisiert, Verläufe gehören ins gleiche Labor
+confounders:
+  - Abstand zur letzten Einnahme eines Schilddrüsenhormonpräparats
+  - Schwangerschaft und Estrogenzufuhr über das thyroxinbindende Globulin
+  - Androgenzufuhr und nephrotisches Syndrom über dasselbe Bindungsprotein
+  - Akute Krankheit und Intensivbehandlung
+  - Biotinhaltige Supplemente
+  - Amiodaron, Lithium, Glukokortikoide
+  - Verwendetes Assayformat
+pedTrtContext: >-
+  Exogene Androgene senken die Konzentration des thyroxinbindenden Globulins. Das Gesamtthyroxin fällt dadurch,
+  ohne dass die Schilddrüsenfunktion sich ändert, und der gemessene freie Anteil kann methodenabhängig mitfallen.
+  Zusammen mit dem gleichgerichteten Effekt auf [SHBG](/guides/blutwerte/shbg) entsteht ein Bild, das wie eine
+  Störung mehrerer Achsen aussieht und in Wirklichkeit eine Veränderung der Transportproteine ist.
+
+  In Diätphasen mit starkem Energiedefizit ist der typische Befund ein niedriges
+  [fT3](/guides/blutwerte/ft3) bei weitgehend normalem fT4, in der Kalorienrestriktionskohorte von Fontana lag T3
+  bei 73,6 gegenüber 91,0 und 94,3 ng/dl, während T4, rT3 und TSH vergleichbar waren. Ein normales fT4 bei
+  niedrigem fT3 ist in diesem Kontext die erwartbare Anpassung. Biotin aus Haar- und Hautsupplementen ist die
+  häufigste vermeidbare Ursache für scheinbar hyperthyreote Konstellationen.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für fT4 aus Kapillarblut gegen venöses Serum vor, die hier zitiert werden
+    könnte, deshalb bleibt die Einstufung offen. Gegen eine unkritische Übernahme spricht das Messprinzip: Der
+    freie Anteil wird aus einem Bindungsgleichgewicht geschätzt, und Hämolyse, Verdünnung oder veränderter
+    Proteingehalt der Probe greifen genau dort an.
+clusterWith:
+  - tsh
+  - ft3
+  - rt3
+  - shbg
+calculators: []
+figures:
+  - hpt-achse
+  - trough-peak
+tags: []
+pitfalls:
+  - fT4 ohne TSH ist nicht interpretierbar, erst beide Werte trennen primäre von zentraler Störung
+  - Unter Levothyroxin ist ein hoher fT4-Wert bei normalem TSH meist ein Resorptionsgipfel und keine Überdosierung
+  - Immunoassays für freie Hormone messen den freien Anteil nicht, sie schätzen ihn in einem Bindungsgleichgewicht
+  - Biotin verschiebt fT4 nach oben und TSH nach unten, das Muster sieht wie eine Hyperthyreose aus
+  - Bei Schwangerschaft, Estrogen- oder Androgenzufuhr sagt das Gesamtthyroxin mehr über das Bindungsprotein als über die Funktion
+  - Ein niedriges fT4 bei akuter Krankheit ist Teil des Non-Thyroidal-Illness-Syndroms und keine Hypothyreose
+  - Referenzbereiche verschiedener Hersteller unterscheiden sich, Verlaufswerte gehören ins gleiche Labor
+  - pmol/l und ng/dl unterscheiden sich um den Faktor 12,87, eine Verwechslung ergibt scheinbar extreme Werte
+evidenceSummary: >-
+  **Grad A** für die Reihenfolge der Interpretation. Die Rückkopplung über fT4 und die nichtlineare Kopplung an
+  TSH sind an sehr großen Messreihen beschrieben, und die Leitlinien zur Hypothyreose machen daraus die Vorgabe,
+  TSH als primäre Größe und fT4 als Ergänzung zu lesen.
+
+  **Grad A bis B** für die Methodenkritik. Dass Immunoassays für freie Hormone durch Bindungsproteine beeinflusst
+  werden und dass Ultrafiltration mit LC-MS/MS die Referenz ist, ist in einer systematischen Übersicht
+  dargestellt und mit Methodenvergleichen belegt. Der dort genannte Anteil von etwa 20 Prozent der Patienten, die
+  von einer zusätzlichen T3-Gabe profitieren könnten, ist dagegen eine Schlussfolgerung der Autoren und nicht
+  durch Endpunktstudien gesichert.
+
+  **Grad B** für die Quantifizierung des Einnahmeeffekts. Die Arbeit von Ain ist eine Einzelkohorte aus 51
+  Patienten mit serieller Messung bei vier Personen, methodisch sauber, aber klein und von 1993.
+
+  **Grad B** für das angegebene Referenzintervall von 11,0 bis 20,4 pmol/l. Es stammt aus einer
+  Bevölkerungsstichprobe mit 717 Referenzpersonen aus einer Region mit mehr als ausreichender Jodversorgung, und
+  die Autoren betonen selbst, dass ihre Intervalle von den Herstellerangaben abweichen. Laborbereiche sind hier
+  methodenabhängig, der eigene Befund hat Vorrang.
+
+  **Grad A** für die analytischen Interferenzen als Phänomen, **Grad B** für die Häufigkeitsangaben, die auf
+  Fallserien und einzelnen Assayvergleichen beruhen.
+evidence: A
+faq:
+  - question: Reicht TSH oder brauche ich fT4?
+    answer: 'Für die Frage, ob eine Störung vorliegt, ist TSH die empfindlichere Größe. Für die Einordnung braucht es fT4: hohes TSH mit normalem fT4 ist subklinisch, hohes TSH mit niedrigem fT4 manifest, und niedriges fT4 bei niedrigem TSH spricht für eine zentrale Ursache.'
+  - question: Soll ich mein Levothyroxin vor der Blutentnahme nehmen?
+    answer: Entscheidend ist, dass der Abstand dokumentiert und zwischen den Messungen gleich bleibt. Nach einer Dosis liegt das freie T4 bis 9 Stunden lang über dem Trough-Wert, um bis zu 14,5 Prozent, und TSH liegt niedriger. Ein Wechsel des Abstands erzeugt Scheinverläufe.
+  - question: Warum weichen fT4-Werte zwischen Laboren ab?
+    answer: Weil die Routineassays den freien Anteil nicht abtrennen, sondern in einem Bindungsgleichgewicht schätzen, und weil die Verfahren nicht harmonisiert sind. Referenzintervalle gelten nur für das jeweilige Verfahren, Verläufe gehören ins gleiche Labor.
+  - question: Kann Biotin meinen fT4-Wert verfälschen?
+    answer: Ja. Hochdosiertes Biotin blockiert die Streptavidin-Biotin-Kopplung. fT4 wird meist kompetitiv gemessen und fällt dadurch falsch hoch aus, TSH im Sandwich-Format falsch niedrig. Das Muster sieht wie eine Hyperthyreose aus.
+sources:
+  - cai-2016
+  - welsh-2016
+  - ain-1993
+  - peeters-2003
+  - fontana-2006
+  - jonklaas-2014
+  - garber-2012
+  - favresse-2018
+  - li-2017
+  - hadlow-2013
+  - fliers-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von T4 von etwa sechs bis sieben Tagen und für die Zeit bis zum neuen Gleichgewicht nach einer Dosisänderung suchen
+  - field: physiology
+    note: Den gebundenen Anteil von T4 und die Verteilung auf thyroxinbindendes Globulin, Transthyretin und Albumin quantitativ mit einer Primärquelle belegen
+  - field: mechanism
+    note: Familiäre dysalbuminämische Hyperthyroxinämie und die angeborenen Bindungsproteinvarianten mit einer eigenen Primärquelle belegen, hier nur allgemein beschrieben
+  - field: ranges
+    note: Ein deutsches oder europäisches Referenzintervall für fT4 aus einer Bevölkerungsstichprobe ergänzen, Cai 2016 stammt aus einer chinesischen Kohorte mit hoher Jodzufuhr
+  - field: capillary
+    note: Validierungsstudie für fT4 aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen
+  - field: lowCauses
+    note: Resorptionsstörungen der Substitution durch gleichzeitige Einnahme bindender Substanzen mit einer Primärquelle belegen

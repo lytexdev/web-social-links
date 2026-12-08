@@ -1,0 +1,262 @@
+slug: eosinophile
+name: Eosinophile Granulozyten
+abbreviations:
+  - EOS
+  - EO
+synonyms:
+  - Eosinophile
+  - eosinophile Zellen
+  - absolute Eosinophilenzahl
+  - eosinophils
+  - absolute eosinophil count
+englishName: Eosinophils
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: cellsGiga
+ranges:
+  - sex: all
+    low: 0.05
+    high: 0.5
+    unit: 10^9/l
+    type: referenz
+    label: Normaler Bereich nach der Konsensusdefinition der Arbeitskonferenz zu Eosinophilenerkrankungen
+    evidence: A
+    sourceIds:
+      - valent-2012
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 0.02
+    high: 0.5
+    unit: 10^9/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, die untere Grenze liegt niedriger als in der Konsensusdefinition
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: all
+    low: 0.5
+    high: 1.5
+    unit: 10^9/l
+    type: klinische-schwelle
+    label: Milde Eosinophilie nach der Konsensuseinteilung
+    evidence: A
+    sourceIds:
+      - valent-2012
+  - sex: all
+    low: 1.5
+    unit: 10^9/l
+    condition: an mindestens zwei Untersuchungen mit mindestens vier Wochen Abstand
+    type: klinische-schwelle
+    label: Hypereosinophilie, markante Eosinophilie nach der Konsensusdefinition
+    evidence: A
+    sourceIds:
+      - valent-2012
+  - sex: all
+    low: 5
+    unit: 10^9/l
+    type: klinische-schwelle
+    label: Massive Eosinophilie nach der Konsensuseinteilung
+    evidence: A
+    sourceIds:
+      - valent-2012
+summary: >-
+  Die Eosinophilenzahl hat klar definierte Schwellen: über 0,5 x 10^9/l gilt als Eosinophilie,
+  über 1,5 x 10^9/l an zwei Messungen mit mindestens vier Wochen Abstand als Hypereosinophilie,
+  über 5 x 10^9/l als massiv. Die häufigsten Ursachen sind Allergie, Parasiten und Medikamente,
+  und Glukokortikoide senken den Wert innerhalb von Stunden. Entscheidend ist nicht die Höhe
+  allein, sondern ob eine Organschädigung vorliegt.
+metaDescription: Eosinophile Granulozyten, Schwellen für Eosinophilie und Hypereosinophilie, Ursachen, Einfluss von Glukokortikoiden.
+physiology: >-
+  Eosinophile entstehen aus CD34-positiven hämatopoetischen Vorläufern. Die wirksamsten
+  Wachstumsfaktoren sind Interleukin-5, GM-CSF und Interleukin-3, die überwiegend von aktivierten
+  T-Lymphozyten, Mastzellen und Stromazellen gebildet werden und nicht nur das Wachstum, sondern
+  auch die Aktivierung der Zellen steuern. Reaktive Eosinophilien werden in erster Linie über
+  diese Zytokine ausgelöst, und bei vielen Patienten ist eine erhöhte Interleukin-5-Produktion
+  nachweisbar (**Valent 2012**).
+
+  Im Gewebe sind Eosinophile physiologisch nur in Thymus, Milz, Lymphknoten, Uterus und im
+  Magen-Darm-Trakt vom Magen bis zum Dickdarm zu finden, in anderen Organen nicht. Im normalen
+  Knochenmark liegt ihr Anteil bei 1 bis 6 Prozent (**Valent 2012**).
+
+  Ihre Granula enthalten eosinophile Peroxidase, eosinophiles kationisches Protein, Major Basic
+  Protein und Zytokine einschließlich TGF-beta. Bei anhaltender Aktivierung führt die Freisetzung
+  dieser Mediatoren zu Fibrose und Thrombose, weshalb die gefährlichsten Komplikationen einer
+  dauerhaften Hypereosinophilie die Endomyokardfibrose und thromboembolische Ereignisse sind.
+mechanism: >-
+  **Definitionen vor Ursachen.** Die Konsensuskonferenz von 2011 trennt klar: Eosinophilie
+  bedeutet mehr als 0,5 x 10^9/l, die traditionelle Abstufung unterscheidet mild zwischen 0,5 und
+  1,5, markant über 1,5 und massiv über 5 x 10^9/l. Der Begriff Hypereosinophilie setzt eine
+  anhaltende markante Eosinophilie voraus, definiert als Nachweis an mindestens zwei Messungen mit
+  mindestens vier Wochen Abstand, außer bei bedrohlicher Organschädigung. Die Autoren halten
+  ausdrücklich fest, dass der Trennwert von 1,5 x 10^9/l und das Zeitintervall von vier Wochen in
+  weiteren Studien validiert werden müssen (**Valent 2012**).
+
+  **Hypereosinophiles Syndrom.** Es liegt vor, wenn drei Bedingungen zusammenkommen, nämlich
+  Hypereosinophilie im Blut, eine der Gewebeeosinophilie zuzuordnende Organschädigung und das
+  Fehlen einer anderen Erklärung für diese Schädigung. Als Organschädigung zählen Fibrose,
+  Thrombose mit oder ohne Embolie, Hautveränderungen und chronische oder wiederkehrende
+  neurologische Defizite (**Valent 2012**). Für Fälle ohne erkennbare Ursache und ohne
+  Organschädigung wurde der Begriff Hypereosinophilie unbestimmter Signifikanz eingeführt, deren
+  Verlauf unsicher ist und die beobachtet werden muss.
+
+  **Reaktiv gegen klonal.** Die Konsensusarbeit unterscheidet primäre, klonale Formen bei
+  myeloischen Neoplasien von sekundären, zytokingetriebenen Formen. Beide sind ausdrücklich keine
+  Enddiagnosen, sondern Entscheidungspunkte für die weitere Abklärung. Bei Verdacht auf eine
+  klonale Form werden molekulare und zytogenetische Untersuchungen auf Fusionsgene mit PDGFRA,
+  PDGFRB und FGFR1, auf JAK2 und BCR-ABL1 sowie eine KIT-Mutationsanalyse und eine
+  Tryptasebestimmung empfohlen. Die praktische Bedeutung ist hoch, weil Formen mit
+  PDGFRA-Fusionsgen auf Imatinib ansprechen (**Valent 2012**).
+
+  **Glukokortikoide** senken die Eosinophilenzahl rasch und stark. Ein unter Steroidtherapie
+  gemessener Normalwert schließt eine Eosinophilie nicht aus, und das gilt auch für kurz zuvor
+  begonnene Therapien. Die Kinetik ist in dieser Datei nicht mit einer Primärquelle belegt.
+
+  **Rauchen** erhöht die Eosinophilenzahl dosisabhängig, in der niederländischen EPIC-Teilkohorte
+  war der Effekt bei Männern unter den Leukozytenpopulationen nachweisbar (**Van Tiel 2002**).
+halfLife: >-
+  Eosinophile zirkulieren kurz und halten sich überwiegend im Gewebe auf, eine belastbare Angabe
+  zur Verweildauer im Blut liegt mir nicht vor. Praktisch relevant sind zwei Zeitskalen: Unter
+  Glukokortikoiden fällt die Zahl innerhalb von Stunden, und für die Definition einer
+  Hypereosinophilie verlangt die Konsensusdefinition zwei Messungen mit mindestens vier Wochen
+  Abstand, weil eine Eosinophilie vorübergehend, episodisch oder anhaltend sein kann.
+highCauses:
+  - text: Allergische Erkrankungen, Asthma, atopische Dermatitis
+    mechanism: Interleukin-5-getriebene Eosinophilopoese im Rahmen einer Typ-2-Immunantwort
+    frequency: häufig
+  - text: Parasitosen, besonders Helmintheninfektionen
+    mechanism: Typ-2-Immunantwort mit Interleukin-5-Ausschüttung
+    frequency: gelegentlich
+  - text: Medikamente
+    mechanism: Arzneimittelüberempfindlichkeit, bei schwerem Verlauf als DRESS-Syndrom mit Organbeteiligung
+    frequency: häufig
+  - text: Eosinophile Granulomatose mit Polyangiitis und andere Vaskulitiden
+    mechanism: Autoimmune Typ-2-Entzündung
+    frequency: selten
+  - text: Nebennierenrindeninsuffizienz
+    mechanism: Fehlender endogener Glukokortikoideffekt, der die Zahl normalerweise niedrig hält
+    frequency: selten
+  - text: Rauchen
+    mechanism: Dosisabhängiger Anstieg, Mechanismus nicht geklärt
+    frequency: häufig
+  - text: Myeloische Neoplasien mit klonaler Eosinophilie
+    mechanism: Fusionsgene mit PDGFRA, PDGFRB oder FGFR1, bei PDGFRA-Fusion spricht die Erkrankung auf Imatinib an
+    frequency: selten
+  - text: Lymphome, besonders Hodgkin-Lymphom und T-Zell-Lymphome
+    mechanism: Tumorassoziierte Interleukin-5-Produktion, die Eosinophilen bleiben reaktiv und nicht klonal
+    frequency: selten
+lowCauses:
+  - text: Glukokortikoide
+    mechanism: Rascher und starker Abfall, deshalb ist ein Normalwert unter Steroidtherapie nicht aussagekräftig
+    frequency: häufig
+  - text: Akute bakterielle Infektion und Sepsis
+    mechanism: Endogene Kortisolausschüttung und Margination
+    frequency: häufig
+  - text: Akuter Stress, Operation, Trauma
+    mechanism: Derselbe endogene Glukokortikoideffekt
+    frequency: häufig
+  - text: Knochenmarksuppression
+    mechanism: Verminderte Produktion, in der Regel mit Neutropenie kombiniert
+    frequency: gelegentlich
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Eine Tagesrhythmik mit gegenläufigem Verlauf zum Kortisol ist beschrieben, hier aber nicht primär belegt. Für Verläufe gleiche Tageszeit wählen
+  trainingPause: Keine spezifischen Daten. Da Belastung endogenes Kortisol erhöht, ist ein vorübergehender Abfall plausibel, aber nicht belegt
+  interferences:
+    - Lange Standzeit der Probe verschlechtert die automatisierte Differenzierung
+    - Eosinophile Granula können bei einigen Analysatoren mit Neutrophilen verwechselt werden
+    - Prozentangaben ohne Gesamtleukozytenzahl sind nicht interpretierbar
+    - Eine Glukokortikoidgabe in den Stunden vor der Entnahme macht den Wert unbrauchbar
+confounders:
+  - Glukokortikoide in jeder Form, auch inhalativ oder lokal
+  - Akuter Infekt oder Stress
+  - Allergische Grunderkrankung und Pollensaison
+  - Neue Medikamente in den letzten Wochen
+  - Rauchen
+  - Tageszeit der Entnahme
+pedTrtContext: >-
+  Für Androgene ist kein eigener Effekt auf Eosinophile belegt, die Frage nach klinisch relevanten
+  Wirkungen auf weiße Blutzellen gilt als offen (**Warren 2022**). Praktisch bedeutsam ist der
+  umgekehrte Weg: Mitgeführte Glukokortikoide senken die Eosinophilenzahl stark, sodass ein
+  Normalwert unter Steroiden eine Eosinophilie verdecken kann. Ebenso können neue Substanzen
+  jeder Art eine Arzneimittelreaktion mit Eosinophilie auslösen, und das ist der klinisch
+  relevanteste Grund, diesen Parameter im Monitoring überhaupt zu beachten.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Eosinophile wurden in der Untersuchung aufeinanderfolgender Tropfen eines Fingerstichs nicht
+    eigenständig berichtet, dort wurde nur ein dreiteiliges Differentialblutbild ausgewertet
+    (**Bond 2015**). Erschwerend kommt hinzu, dass die diagnostisch wichtigen Schwellen bei 0,5
+    und 1,5 x 10^9/l liegen, also in einem Bereich, in dem kleine absolute Zählfehler groß
+    wirken. Ohne eigene Validierung bleibt die Eignung offen.
+clusterWith:
+  - leukozyten
+  - neutrophile
+  - lymphozyten
+  - monozyten
+  - basophile
+  - crp
+  - hs-crp
+  - gpt
+  - kreatinin
+figures:
+  - akute-phase
+tags: []
+pitfalls:
+  - Ein Normalwert unter Glukokortikoiden schließt eine Eosinophilie nicht aus
+  - Nicht die Höhe allein entscheidet, sondern ob eine Organschädigung vorliegt
+  - Hypereosinophilie verlangt zwei Messungen mit mindestens vier Wochen Abstand, ein Einzelwert genügt nicht
+  - Prozentangaben ohne Gesamtleukozytenzahl führen zu Fehldeutungen
+  - Bei neu aufgetretener Eosinophilie gehört die Medikamentenanamnese an den Anfang
+  - Eine Eosinophilie bei Lymphomen ist reaktiv und nicht klonal, die Unterscheidung ändert die Abklärung
+evidenceSummary: >-
+  **Grad A** für die Schwellen und Definitionen. Sie stammen aus einer multidisziplinären
+  Konsensuskonferenz mit Vertretern aus Immunologie, Allergologie, Hämatologie und Pathologie, die
+  bestehende Klassifikationen zusammengeführt hat. Die Autoren selbst halten fest, dass der
+  Trennwert von 1,5 x 10^9/l und das Intervall von vier Wochen noch validiert werden müssen, weil
+  keine Daten aus klinischen Studien dazu vorliegen. Die Definitionen sind damit normativ
+  verbindlich, aber nicht empirisch geprüft.
+
+  **Grad A** für die Diagnosekriterien des hypereosinophilen Syndroms aus den drei Bedingungen
+  Hypereosinophilie, zuzuordnende Organschädigung und Ausschluss anderer Ursachen.
+
+  **Grad B** für das Referenzintervall aus der Multicenterstudie, dessen untere Grenze mit 0,02
+  x 10^9/l deutlich unter der Konsensusangabe von 0,05 liegt. Das ist kein Widerspruch im
+  Mechanismus, sondern eine Folge unterschiedlicher Methodik, nämlich statistische Perzentile
+  gegen Expertenangabe.
+
+  **Grad B** für die Normalwerte im Knochenmark und die Gewebeverteilung, die die
+  Konsensusarbeit aus Lehrbüchern und wenigen Primärarbeiten ableitet und ausdrücklich als
+  schlecht quantifiziert bezeichnet.
+
+  **Grad C** für die Kinetik unter Glukokortikoiden und für die Tagesrhythmik, die hier nicht
+  primär belegt sind.
+evidence: A
+faq:
+  - question: Ab wann ist die Eosinophilenzahl zu hoch?
+    answer: Über 0,5 x 10^9/l spricht man von Eosinophilie, über 1,5 x 10^9/l an zwei Messungen mit mindestens vier Wochen Abstand von Hypereosinophilie und über 5 x 10^9/l von massiver Eosinophilie.
+  - question: Was sind die häufigsten Ursachen?
+    answer: Allergische Erkrankungen, Medikamentenreaktionen und Parasiteninfektionen. Erst wenn diese ausgeschlossen sind und die Erhöhung anhält, folgt die Abklärung auf eine klonale Ursache.
+  - question: Mein Wert ist unter Kortison normal, ist das verlässlich?
+    answer: Nein. Glukokortikoide senken die Eosinophilenzahl schnell und stark. Eine Beurteilung braucht eine Messung ohne laufende Steroidtherapie.
+  - question: Sind hohe Eosinophile gefährlich?
+    answer: Entscheidend ist nicht die Höhe, sondern eine Organschädigung. Bei anhaltender Hypereosinophilie sind Endomyokardfibrose und Thrombosen die relevanten Komplikationen, während ein Teil der Betroffenen über Jahre ohne Organschaden bleibt.
+sources:
+  - valent-2012
+  - ozarda-2017
+  - wu-2015
+  - vantiel-2002
+  - warren-2022
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: mechanism
+    note: Kinetik des Eosinophilenabfalls unter Glukokortikoiden mit einer Primärquelle quantifizieren
+  - field: halfLife
+    note: Verweildauer der Eosinophilen im Blut und im Gewebe mit einer Primärquelle belegen
+  - field: preanalytics.timeOfDay
+    note: Tagesrhythmik der Eosinophilenzahl und ihre Kopplung an das Kortisolprofil mit einer Primärquelle belegen oder die Aussage streichen
+  - field: highCauses
+    note: Häufigkeit und typische Höhe der Eosinophilie bei Arzneimittelreaktionen einschließlich DRESS-Syndrom mit einer Primärquelle belegen

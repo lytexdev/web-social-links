@@ -1,0 +1,267 @@
+slug: ldl-cholesterin
+name: LDL-Cholesterin
+abbreviations:
+  - LDL-C
+  - LDL
+  - LDL-Chol
+synonyms:
+  - schlechtes Cholesterin
+  - Low-Density-Lipoprotein-Cholesterin
+  - LDL berechnet
+  - LDL direkt
+  - Friedewald-LDL
+  - low-density lipoprotein cholesterol
+englishName: Low-density lipoprotein cholesterol
+category: lipide
+matrix: Serum
+tube: Serum oder EDTA-Plasma, für die Berechnung aus dem Standardprofil keine Nüchternheit nötig
+conversion: cholesterol
+ranges:
+  - sex: all
+    high: 55
+    unit: mg/dl
+    condition: sehr hohes kardiovaskuläres Risiko, zusätzlich Senkung um mindestens 50 Prozent
+    type: klinische-schwelle
+    label: Therapieziel der ESC/EAS-Leitlinie bei sehr hohem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 70
+    unit: mg/dl
+    condition: hohes kardiovaskuläres Risiko, zusätzlich Senkung um mindestens 50 Prozent
+    type: klinische-schwelle
+    label: Therapieziel der ESC/EAS-Leitlinie bei hohem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 100
+    unit: mg/dl
+    condition: moderates kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Therapieziel der ESC/EAS-Leitlinie bei moderatem Risiko
+    evidence: A
+    sourceIds:
+      - mach-2020
+  - sex: all
+    high: 116
+    unit: mg/dl
+    condition: niedriges kardiovaskuläres Risiko
+    type: klinische-schwelle
+    label: Therapieziel der ESC/EAS-Leitlinie bei niedrigem Risiko
+    evidence: B
+    sourceIds:
+      - mach-2020
+  - sex: all
+    low: 190
+    unit: mg/dl
+    type: klinische-schwelle
+    label: Verdacht auf heterozygote familiäre Hypercholesterinämie, gesonderte Abklärung nach EAS/EFLM
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+  - sex: all
+    low: 500
+    unit: mg/dl
+    type: klinische-schwelle
+    label: Verdacht auf homozygote familiäre Hypercholesterinämie
+    evidence: A
+    sourceIds:
+      - nordestgaard-2016
+summary: >-
+  LDL-C ist die Cholesterinmenge in LDL-Partikeln und das primäre Therapieziel aller Lipidleitlinien, weil der
+  Nutzen jeder Senkung in Studien mit über 170 000 Teilnehmern proportional zur absoluten Senkung ist. Im
+  Routinelabor wird LDL-C meist nicht gemessen, sondern aus Gesamtcholesterin, HDL-C und Triglyceriden berechnet,
+  und diese Rechnung wird bei hohen Triglyceriden und sehr niedrigem LDL-C ungenau. Bei Insulinresistenz
+  unterschätzt LDL-C die Zahl der atherogenen Partikel, dann ist ApoB der bessere Marker.
+metaDescription: LDL-C berechnet nach Friedewald, Martin oder Sampson oder direkt gemessen, ESC/EAS-Zielwerte und die Diskordanz zu ApoB.
+physiology: >-
+  LDL entsteht im Plasma aus VLDL über IDL, während die Lipoproteinlipase und die hepatische Lipase Triglyceride
+  abbauen. Übrig bleibt ein cholesterinesterreiches Partikel mit genau einem ApoB-100. Die Leber nimmt LDL über
+  den LDL-Rezeptor auf, PCSK9 schleust den Rezeptor in den lysosomalen Abbau, Statine erhöhen die
+  Rezeptordichte über die Hemmung der HMG-CoA-Reduktase und SREBP-2.
+
+  **Berechnet oder gemessen.** Die Friedewald-Formel (LDL-C = Gesamtcholesterin minus HDL-C minus Triglyceride/5
+  in mg/dl) nimmt ein festes Verhältnis von Triglyceriden zu VLDL-Cholesterin von 5 an. Martin zeigte an 1,35
+  Millionen Profilen, dass dieses Verhältnis stark schwankt (Median 5,2, Interquartilsabstand 4,5 bis 6,0) und
+  ersetzte den festen Faktor durch eine Tabelle mit 180 Zellen. Bei Triglyceriden von 200 bis 399 mg/dl lag das
+  gemessene LDL-C nur in 40 Prozent der Fälle tatsächlich unter 70 mg/dl, wenn Friedewald einen Wert unter 70
+  mg/dl ergab, mit der Martin-Methode in 84 Prozent. Die Sampson-Formel des NIH rechnet bei Triglyceriden bis 800
+  mg/dl so genau wie Friedewald unter 400 mg/dl. Direkte homogene Assays umgehen die Rechnung, haben aber eigene
+  Schwächen: Miller fand bei sieben Herstellern Gesamtfehler von bis zu 32 Prozent bei Patienten mit
+  Fettstoffwechselstörungen, weil die Assays abnormale Lipoproteine unspezifisch erfassen. Der
+  [LDL-Rechner](/guides/blutwerte/rechner) stellt Friedewald und Sampson nebeneinander.
+
+  **Lp(a) steckt im LDL-C.** Das Cholesterin in Lp(a)-Partikeln lässt sich nicht von LDL trennen und wird in
+  jedem LDL-C, ob berechnet oder direkt, mitgezählt. Der EAS-Konsens rät von einer routinemäßigen Korrektur ab,
+  weil der Cholesterinanteil von Lp(a) zwischen 6 und 60 Prozent schwankt.
+mechanism: >-
+  Die Kausalität ist so gut belegt wie für kaum einen anderen Laborwert. Der EAS-Konsens von Ference fasst über
+  200 Kohorten, Mendelsche Randomisierungen und Interventionsstudien mit mehr als 2 Millionen Teilnehmern
+  zusammen: Das Risiko steigt log-linear mit der absoluten LDL-C-Exposition und ihrer Dauer. Die CTT-Meta-Analyse
+  von 26 Statinstudien zeigt je 1 mmol/l (39 mg/dl) Senkung eine Reduktion schwerer Gefäßereignisse um etwa ein
+  Fünftel (Rate Ratio 0,78) ohne erkennbare Untergrenze, auch bei Ausgangswerten unter 2 mmol/l.
+
+  Die wichtigste Einschränkung steht im selben Konsens: Der Nutzen folgt LDL-C nur, solange die LDL-C-Senkung der
+  Senkung der Partikelzahl entspricht. LDL-C misst Cholesterin, das Risiko folgt aber der Zahl der
+  ApoB-Partikel. Bei Insulinresistenz, Typ-2-Diabetes und hohen Triglyceriden tragen die Partikel weniger
+  Cholesterin, LDL-C unterschätzt dann die Partikelzahl. In der Kopenhagener Kohorte von Johannesen war
+  diskordant hohes ApoB bei niedrigem LDL-C unter Statinen mit höherer Mortalität und Infarktrate verbunden, der
+  umgekehrte Fall nicht. Mehr dazu unter [Apolipoprotein B](/guides/blutwerte/apolipoprotein-b) und
+  [Non-HDL-Cholesterin](/guides/blutwerte/non-hdl-cholesterin).
+halfLife: >-
+  Die Verweildauer eines LDL-Partikels im Plasma beträgt Tage und hängt von der LDL-Rezeptoraktivität ab. Für die
+  Praxis entscheidend: Nach Beginn oder Änderung einer Statintherapie stellt sich ein neues Gleichgewicht nach
+  einigen Wochen ein, Kontrollen davor unterschätzen den vollen Effekt.
+highCauses:
+  - text: Polygene Veranlagung und hohe Zufuhr gesättigter Fettsäuren
+    mechanism: Gesättigte Fettsäuren senken die LDL-Rezeptoraktivität, die Partikel bleiben länger im Plasma
+    frequency: häufig
+  - text: Familiäre Hypercholesterinämie
+    mechanism: Varianten in LDLR, APOB oder PCSK9 vermindern die Rezeptorbindung oder steigern den Rezeptorabbau. Werte über 190 mg/dl sind ein Hinweis
+    frequency: gelegentlich
+  - text: Hypothyreose
+    mechanism: Schilddrüsenhormon steigert die Expression des LDL-Rezeptors, bei Mangel sinkt die Clearance
+    frequency: gelegentlich
+  - text: Nephrotisches Syndrom und Cholestase
+    mechanism: Gesteigerte hepatische Lipoproteinsynthese oder Rückstau von Lipiden
+    frequency: gelegentlich
+  - text: Orale 17-alpha-alkylierte Androgene
+    mechanism: In der Crossover-Studie von Thompson stieg LDL-C unter Stanozolol um 29 Prozent, getragen von starker Induktion der hepatischen Lipase
+    frequency: gelegentlich
+  - text: Sehr fettreiche, kohlenhydratarme Ernährung bei einem Teil der Anwender
+    mechanism: Starke individuelle Unterschiede, mechanistisch über gesteigerte VLDL-Produktion und geringere Rezeptoraktivität diskutiert
+    frequency: gelegentlich
+  - text: Anorexie und starke Gewichtsabnahme
+    mechanism: Paradox erhöhtes LDL-C, Mechanismus nicht abschließend geklärt
+    frequency: selten
+lowCauses:
+  - text: Statine, Ezetimib, PCSK9-Hemmung, Bempedoinsäure
+    mechanism: Höhere LDL-Rezeptordichte oder geringere Cholesterinresorption
+    frequency: häufig
+  - text: Rechenartefakt bei hohen Triglyceriden
+    mechanism: Friedewald zieht Triglyceride/5 ab, bei hohen Triglyceriden wird zu viel abgezogen und LDL-C rechnerisch zu niedrig
+    frequency: häufig
+  - text: Akute Erkrankung, Infekt, Myokardinfarkt
+    mechanism: Akute-Phase-Reaktion senkt Lipide vorübergehend
+    frequency: gelegentlich
+  - text: Hyperthyreose
+    mechanism: Gesteigerte LDL-Rezeptorexpression
+    frequency: gelegentlich
+  - text: Schwere Lebererkrankung und Malabsorption
+    mechanism: Verminderte Synthese oder fehlendes Substrat
+    frequency: gelegentlich
+  - text: Familiäre Hypobetalipoproteinämie
+    mechanism: Verkürztes ApoB oder Funktionsverlust von PCSK9
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Nach üblichen Mahlzeiten liegt LDL-C im Mittel bis zu 0,2 mmol/l (8 mg/dl) niedriger als nüchtern, was der
+    EAS/EFLM-Konsens als klinisch unbedeutend einstuft. Bei nicht nüchternen Triglyceriden über 440 mg/dl ist eine
+    Nüchternwiederholung sinnvoll, weil die Rechnung dann versagt
+  interferences:
+    - Berechnete Werte hängen von der Formel ab, Friedewald, Martin und Sampson liefern bei hohen Triglyceriden unterschiedliche Ergebnisse
+    - Direkte LDL-Assays verschiedener Hersteller weichen bei Fettstoffwechselstörungen deutlich voneinander ab
+    - Hohes Lp(a) erhöht jedes gemessene oder berechnete LDL-C
+    - Verlaufskontrollen gehören ins gleiche Labor mit der gleichen Methode, wie es der EAS/EFLM-Konsens fordert
+confounders:
+  - Hohe Triglyceride, vor allem über 400 mg/dl
+  - Sehr niedriges LDL-C unter Therapie, wo die Friedewald-Rechnung zunehmend unterschätzt
+  - Hohes Lp(a)
+  - Akuter Infekt oder Krankenhausaufenthalt in den Wochen vor der Messung
+  - Neu begonnene oder geänderte Lipidtherapie in den letzten vier bis sechs Wochen
+  - Schwangerschaft
+pedTrtContext: >-
+  Androgene verschieben LDL-C abhängig vom Applikationsweg. In der Crossover-Studie von Thompson an
+  Gewichthebern stieg LDL-C unter oralem Stanozolol um 29 Prozent, unter intramuskulärem Testosteronenanthat fiel
+  es um 16 Prozent. Supraphysiologisches Testosteron erhöhte bei Herbst die Aktivität der hepatischen Lipase
+  innerhalb von drei Wochen um mehr als 60 Prozent und verschob LDL zu kleineren, dichteren Partikeln. Das
+  bedeutet: Ein unverändertes LDL-C kann unter Androgenen eine steigende Partikelzahl verdecken, weil jedes
+  Partikel weniger Cholesterin trägt. ApoB erfasst diese Verschiebung direkt.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Point-of-Care-Geräte berechnen LDL-C aus kapillär gemessenem Gesamtcholesterin, HDL-C und Triglyceriden. In der
+    Validierung des CardioChek PA durch Robert Lourdes lag die Übereinstimmung für LDL-C mit einem ICC von 0,75 im
+    guten Bereich, für Gesamt- und HDL-Cholesterin nur bei 0,64 bis 0,67. Whitehead fand für das Cholestech LDX
+    eine engere Übereinstimmung mit dem Labor als für das CardioChek. Für Zielwertentscheidungen ist das zu
+    ungenau, für Screening brauchbar. Für postalisch versandtes Kapillarblut liegen mir keine Daten vor.
+clusterWith:
+  - apolipoprotein-b
+  - non-hdl-cholesterin
+  - hdl-cholesterin
+  - triglyceride
+  - lipoprotein-a
+  - tsh
+  - creatinkinase
+calculators:
+  - ldl
+  - non-hdl
+figures:
+  - lipoproteine
+tags:
+  - trt-ped
+  - longevity
+pitfalls:
+  - Ein berechnetes LDL-C ist bei Triglyceriden über 400 mg/dl nach Friedewald ungültig, auch wenn das Labor eine Zahl ausgibt
+  - Friedewald unterschätzt LDL-C bei sehr niedrigen Werten unter Therapie, ein Ziel unter 55 oder 70 mg/dl wird scheinbar erreicht
+  - Formel und Methode nicht wechseln, wenn man Verläufe vergleicht
+  - Normales LDL-C schließt bei Insulinresistenz eine hohe Partikelzahl nicht aus
+  - Die Zielwerte sind risikoabhängige Therapieziele, kein Referenzbereich für Gesunde
+  - Lp(a)-Cholesterin ist im LDL-C enthalten, ein auffällig schlechtes Ansprechen auf Statine kann ein Hinweis auf hohes Lp(a) sein
+evidenceSummary: >-
+  **Grad A** für die kausale Rolle von LDL und den proportionalen Nutzen der Senkung: EAS-Konsens von Ference,
+  CTT-Meta-Analyse über 26 randomisierte Studien, Mendelsche Randomisierung. Die ESC/EAS-Leitlinie von 2019 setzt
+  daraus Ziele von unter 55, 70, 100 und 116 mg/dl je nach Risiko.
+
+  **Grad A** für die Grenzen der Berechnung: Martin und Sampson zeigen an großen Datensätzen gegen
+  Ultrazentrifugation, dass Friedewald bei hohen Triglyceriden und niedrigem LDL-C fehlklassifiziert, und Miller
+  zeigt, dass direkte Assays bei Dyslipidämie keine Lösung sind. Welche Formel im Einzelfall am besten ist, hängt
+  von der Population ab, die Studien sind nicht deckungsgleich.
+
+  **Grad B** für die Überlegenheit von ApoB und Non-HDL-C bei Diskordanz. Die Meta-Analyse von Boekholdt über acht
+  Statinstudien sieht für Non-HDL-C unter Therapie eine etwas stärkere Assoziation als für LDL-C (Hazard Ratio je
+  Standardabweichung 1,16 gegenüber 1,13), zwischen ApoB und LDL-C aber keinen signifikanten Unterschied. Die
+  Kopenhagener Diskordanzdaten sprechen deutlicher für ApoB. Eine randomisierte Prüfung einer ApoB-gesteuerten
+  gegen eine LDL-C-gesteuerte Therapie fehlt.
+evidence: A
+faq:
+  - question: Ist mein LDL berechnet oder gemessen?
+    answer: Das steht meist im Befund als Methode oder Fußnote. Berechnete Werte nach Friedewald werden bei Triglyceriden über 400 mg/dl ungültig, die Sampson-Formel bleibt bis 800 mg/dl brauchbar. Direkte Assays sind bei Dyslipidämie herstellerabhängig ungenau.
+  - question: Welcher LDL-Wert ist das Ziel?
+    answer: Nach der ESC/EAS-Leitlinie unter 55 mg/dl bei sehr hohem, unter 70 mg/dl bei hohem, unter 100 mg/dl bei moderatem und unter 116 mg/dl bei niedrigem Risiko. Das sind Therapieziele je Risikokategorie.
+  - question: Warum ist ApoB manchmal aussagekräftiger als LDL?
+    answer: Weil das Risiko der Zahl der Partikel folgt und LDL-C nur deren Cholesterin misst. Bei Insulinresistenz tragen die Partikel wenig Cholesterin, LDL-C wirkt dann besser als die Lage ist.
+  - question: Muss ich für LDL nüchtern sein?
+    answer: Nein. Nicht nüchtern liegt LDL-C im Mittel höchstens 8 mg/dl niedriger, was klinisch unbedeutend ist. Nur bei sehr hohen Triglyceriden lohnt eine Nüchternwiederholung.
+sources:
+  - mach-2020
+  - mach-2025
+  - nordestgaard-2016
+  - friedewald-1972
+  - martin-2013
+  - sampson-2020
+  - miller-2010
+  - langlois-2020
+  - kronenberg-2022
+  - ference-2017
+  - ctt-2010
+  - johannesen-2021
+  - boekholdt-2012
+  - thompson-1989
+  - herbst-2003
+  - robert-lourdes-2024
+  - whitehead-2014
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Die Zielwerte 55, 70, 100 und 116 mg/dl stammen aus der ESC/EAS-Leitlinie 2019, deren Volltext nicht abgerufen wurde. Mit dem Volltext und dem Focused Update 2025 abgleichen
+  - field: halfLife
+    note: Primärquelle für die Plasmaverweildauer von LDL (Kinetikstudien) und für den Zeitraum bis zum neuen Gleichgewicht nach Statinbeginn ergänzen
+  - field: highCauses
+    note: Paradox erhöhtes LDL-C bei Anorexie und bei sehr fettreicher, kohlenhydratarmer Ernährung mit Primärquellen belegen
+  - field: physiology
+    note: Die Friedewald-Formel und die Grenze von 400 mg/dl sind über Martin und Sampson belegt, der Volltext von Friedewald 1972 wurde nicht gelesen

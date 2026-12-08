@@ -1,0 +1,181 @@
+slug: magnesium
+name: Magnesium
+abbreviations:
+  - Mg
+  - Mg2+
+  - SMC
+synonyms:
+  - Serummagnesium
+  - Magnesiumwert
+  - Magnesiummangel
+  - Hypomagnesiämie
+  - magnesium
+  - serum magnesium
+englishName: Magnesium
+category: elektrolyte
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma, kein EDTA und kein Citrat
+conversion: magnesium
+ranges:
+  - sex: all
+    low: 0.75
+    high: 0.95
+    unit: mmol/l
+    type: referenz
+    label: Verbreitetes Referenzintervall aus der Verteilung in NHANES I von 1974, nicht aus Outcome-Daten
+    evidence: B
+    sourceIds:
+      - costello-2016
+  - sex: all
+    low: 0.85
+    unit: mmol/l
+    type: optimal
+    label: Vorgeschlagene Untergrenze nach Elin, strittig
+    basis: Expertenvorschlag auf Basis von Assoziationsstudien zu chronischen Erkrankungen und der Annahme, dass die NHANES-Referenzpopulation bereits latent unterversorgt war
+    evidence: C
+    sourceIds:
+      - elin-2010
+      - costello-2016
+summary: >-
+  Nur etwa 1 Prozent des Körpermagnesiums befindet sich im Blut, der Großteil liegt in Knochen und Zellen. Das
+  Serummagnesium wird über Austausch mit dem Knochen lange stabil gehalten und kann im Referenzbereich liegen,
+  obwohl die Bilanz seit Langem negativ ist. Ein normales Serummagnesium schließt einen Mangel deshalb nicht aus.
+  Ob die Untergrenze von 0,75 auf 0,85 mmol/l angehoben werden sollte, ist umstritten.
+metaDescription: Magnesium im Serum spiegelt den Körperbestand schlecht. Referenzbereich, strittige Untergrenze 0,85 mmol/l, PPI, Diuretika und Sport.
+physiology: >-
+  Magnesium ist Kofaktor ATP-abhängiger Enzyme, stabilisiert Nukleinsäuren und Membranen und reguliert Ionenkanäle,
+  darunter den NMDA-Rezeptor und Kalziumkanäle. Der Körper enthält rund 25 g, mehr als die Hälfte davon im
+  Knochen, der Rest überwiegend intrazellulär in Muskel und Weichgewebe.
+
+  Die Bilanz bestimmen Aufnahme im Darm, unter anderem über die Kanäle TRPM6 und TRPM7, und Ausscheidung in der
+  Niere, wo der größte Teil in der dicken aufsteigenden Henle-Schleife parazellulär und im distalen Tubulus über
+  TRPM6 resorbiert wird. Sinkt das Serummagnesium, wird Magnesium aus dem Knochen mobilisiert und die renale
+  Ausscheidung gedrosselt. Elin beschreibt genau diesen Puffer als Grund, weshalb ein chronisch latenter Mangel im
+  Serum lange unsichtbar bleibt.
+mechanism: >-
+  **Aussagekraft des Serumwerts.** Elin argumentiert, dass die Referenzpopulation, aus der das gängige Intervall
+  stammt, bereits viele Menschen mit chronisch negativer Bilanz enthielt, weil die Magnesiumzufuhr über das
+  vergangene Jahrhundert gesunken sei, und schlägt 0,85 mmol/l als Untergrenze vor. Costello und Koautoren
+  stützen das mit Assoziationsdaten zu Hypertonie, Diabetes, Herz-Kreislauf-Erkrankungen und Osteoporose. Die
+  Gegenposition: Diese Daten sind Beobachtungsdaten, und eine Supplementierung bis über 0,85 mmol/l ist nicht in
+  Outcome-Studien geprüft. Der Vorschlag ist eine Expertenmeinung, keine Leitlinie.
+
+  **Andere Messgrößen.** Erythrozytenmagnesium, ionisiertes Magnesium und der Magnesium-Belastungstest mit
+  Messung der Urinausscheidung werden als genauer diskutiert. Keines davon ist standardisiert oder an Outcomes
+  validiert, und Erythrozytenmagnesium ist trotz der Vermarktung als Vollblutwert nicht besser belegt als das
+  Serum.
+
+  **Protonenpumpenhemmer** hemmen die aktive intestinale Aufnahme über TRPM6 und TRPM7. In der Metaanalyse von
+  Srinutta mit 16 Beobachtungsstudien hatten PPI-Anwender eine adjustierte Odds Ratio von 1,71 für
+  Hypomagnesiämie, bei hoher Dosis 2,13 gegenüber niedriger Dosis. Cheungpasitporn fand ein relatives Risiko von
+  1,43.
+
+  **Diuretika** steigern den renalen Verlust, Schleifendiuretika stärker als Thiazide.
+
+  **Wechselwirkung mit Kalium und Kalzium.** Magnesiummangel steigert den renalen Kaliumverlust und hemmt die
+  PTH-Sekretion, wodurch refraktäre [Hypokaliämie](/guides/blutwerte/kalium) und
+  [Hypokalzämie](/guides/blutwerte/kalzium) entstehen können.
+highCauses:
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Verminderte renale Ausscheidung
+    frequency: gelegentlich
+  - text: Hohe Zufuhr magnesiumhaltiger Abführ- oder Säurebindemittel
+    mechanism: Zufuhr übersteigt die Ausscheidungskapazität, besonders bei reduzierter GFR
+    frequency: selten
+  - text: Hämolyse in der Probe
+    mechanism: Erythrozyten enthalten mehr Magnesium als Plasma
+    frequency: gelegentlich
+lowCauses:
+  - text: Protonenpumpenhemmer, besonders hoch dosiert und langfristig
+    mechanism: Gehemmte aktive Aufnahme über TRPM6 und TRPM7 im Darm
+    frequency: häufig
+  - text: Schleifen- und Thiaziddiuretika
+    mechanism: Gesteigerte renale Ausscheidung
+    frequency: häufig
+  - text: Alkohol
+    mechanism: Renaler Verlust und schlechte Zufuhr
+    frequency: häufig
+  - text: Durchfall und Malabsorption
+    mechanism: Gastrointestinaler Verlust
+    frequency: gelegentlich
+  - text: Schlecht eingestellter Diabetes
+    mechanism: Osmotische Diurese steigert die Ausscheidung
+    frequency: gelegentlich
+  - text: Geringe Zufuhr über Jahre
+    mechanism: Knochenspeicher puffert zunächst, Serum fällt spät
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Morgens, ohne Supplementeinnahme am Entnahmetag
+  trainingPause: Keine intensive Belastung in den 24 Stunden vorher
+  interferences:
+    - Hämolyse erhöht das Serummagnesium
+    - EDTA- und Citratröhrchen binden Magnesium und sind ungeeignet
+confounders:
+  - Supplementeinnahme in den Stunden vor der Probe
+  - PPI und Diuretika
+  - Alkohol
+  - Albumin, weil rund ein Drittel des Serummagnesiums proteingebunden ist
+pedTrtContext: >-
+  Im Kraftsport sind die relevanten Einflussgrößen hohe Schweißverluste, Diuretika in Diätphasen und eine
+  verbreitete Dauertherapie mit Protonenpumpenhemmern gegen Magenbeschwerden. Ein niedriges Magnesium kann eine
+  diuretikabedingte Hypokaliämie unterhalten. Ein normaler Serumwert schließt eine negative Bilanz nicht aus. Zu
+  direkten Effekten von Androgenen auf den Magnesiumhaushalt liegt mir keine belastbare Humanstudie vor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Hämolyse bei der Kapillarentnahme setzt erythrozytäres Magnesium frei und erhöht den Wert. Eine
+    Vergleichsstudie gegen venöses Serum liegt mir nicht vor.
+clusterWith:
+  - kalium
+  - kalzium
+  - natrium
+  - albumin
+  - kreatinin
+figures: []
+tags:
+  - kraftsport
+  - longevity
+pitfalls:
+  - Ein normales Serummagnesium schließt einen Gewebemangel nicht aus
+  - Hämolyse erhöht den Wert, auch bei kapillarer Entnahme
+  - Erythrozytenmagnesium ist nicht besser validiert als das Serum
+  - Ein Supplement am Morgen der Entnahme verschiebt den Wert
+  - Refraktäre Hypokaliämie kann ein Magnesiummangel sein
+evidenceSummary: >-
+  **Grad A** für die Verteilung des Magnesiums und die Pufferung des Serums durch den Knochen. Das ist
+  physiologischer Konsens.
+
+  **Grad B** für das gebräuchliche Referenzintervall von 0,75 bis 0,95 mmol/l. Es beruht auf der Verteilung in einer
+  Bevölkerung, nicht auf Outcomes, was Costello ausdrücklich kritisiert.
+
+  **Grad C** für die Untergrenze 0,85 mmol/l. Elin und Costello begründen sie mit Beobachtungsdaten und Plausibilität,
+  Interventionsdaten mit klinischen Endpunkten fehlen. Die Gegenposition, am bisherigen Intervall festzuhalten,
+  beruht auf genau diesem Fehlen.
+
+  **Grad B** für PPI als Ursache. Zwei Metaanalysen von Beobachtungsstudien zeigen eine konsistente Assoziation mit
+  Dosis-Wirkungs-Beziehung, randomisierte Daten fehlen.
+evidence: B
+faq:
+  - question: Ist ein Magnesium von 0,8 mmol/l zu niedrig?
+    answer: Nach dem gängigen Intervall von 0,75 bis 0,95 mmol/l nicht. Elin und Costello schlagen 0,85 mmol/l als Untergrenze vor, weil das Serum einen Mangel lange verdeckt. Das ist eine strittige Expertenposition ohne Outcome-Studien.
+  - question: Ist Vollblut- oder Erythrozytenmagnesium besser als Serum?
+    answer: Es wird oft so beworben, ist aber nicht standardisiert und nicht an Outcomes validiert. Keine der Alternativen hat sich als Goldstandard durchgesetzt.
+  - question: Können Magensäureblocker Magnesiummangel verursachen?
+    answer: Ja. Protonenpumpenhemmer hemmen die aktive Aufnahme im Darm. In Metaanalysen war das Risiko für Hypomagnesiämie um 40 bis 70 Prozent erhöht, mit höherer Dosis stärker.
+sources:
+  - costello-2016
+  - elin-2010
+  - srinutta-2019
+  - cheungpasitporn-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Gesamtkörpermagnesium von rund 25 g, Knochenanteil, Resorptionsorte im Nephron und Rolle von TRPM6 und TRPM7 mit einer Primärquelle belegen
+  - field: mechanism
+    note: Mechanismus der PPI-Wirkung über TRPM6 und TRPM7, die Verstärkung des Kaliumverlusts und die PTH-Hemmung bei Magnesiummangel mit Primärquellen belegen
+  - field: mechanism
+    note: Aussage zur fehlenden Validierung von Erythrozytenmagnesium und ionisiertem Magnesium im Volltext von Costello 2016 prüfen
+  - field: confounders
+    note: Proteingebundener Anteil von rund einem Drittel mit einer Primärquelle belegen

@@ -1,0 +1,226 @@
+slug: monozyten
+name: Monozyten
+abbreviations:
+  - MONO
+  - MO
+synonyms:
+  - absolute Monozytenzahl
+  - Monozytenzahl
+  - monocytes
+  - absolute monocyte count
+englishName: Monocytes
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: cellsGiga
+ranges:
+  - sex: all
+    ageMin: 18
+    ageMax: 65
+    low: 0.26
+    high: 0.94
+    unit: 10^9/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, keine Geschlechtstrennung erforderlich
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+summary: >-
+  Monozyten sind eine heterogene Population aus drei Subtypen mit unterschiedlicher Funktion, die
+  das Blutbild zu einer Zahl zusammenfasst. Sie steigen bei chronischer Entzündung, chronischem
+  Stress und beim Rauchen, und ihre Rückbildung nach dem Rauchstopp dauert Jahre. Eine isolierte
+  Monozytose ohne Kontext ist meist unspezifisch, eine anhaltende Monozytose über Monate braucht
+  eine hämatologische Erklärung.
+metaDescription: Monozyten im Blutbild, Referenzbereich, Subtypen, Monozytose bei chronischem Stress, Entzündung und Rauchen.
+physiology: >-
+  Humane Monozyten teilen sich nach ihrer Oberflächenexpression in drei Populationen: klassische
+  Monozyten mit CD14 ohne CD16, nicht klassische mit niedrigem CD14 und CD16 sowie intermediäre
+  mit beiden Markern. Jede Population unterscheidet sich in Funktion und Verhalten bei
+  Homöostase und Erkrankung, und neue Einzelzellverfahren haben die Abgrenzung in den letzten
+  Jahren verfeinert (**Kapellos 2019**).
+
+  Monozyten entstehen aus myeloischen Vorläufern im Knochenmark, zirkulieren kurz im Blut und
+  wandern dann ins Gewebe, wo sie zu Makrophagen oder dendritischen Zellen differenzieren. Das
+  Blut ist damit ein Transitkompartiment, und die gemessene Zahl beschreibt den Durchsatz, nicht
+  den Gewebebestand. Ein Teil der Gewebemakrophagen stammt zudem aus embryonalen Vorläufern und
+  erneuert sich lokal, unabhängig vom Blutmonozytenpool.
+
+  Funktionell liefern Monozyten und ihre Abkömmlinge die Verbindung zwischen angeborener und
+  erworbener Immunität. In der Übersicht von Kapellos sind sie an Adipositas, Atherosklerose,
+  chronisch obstruktiver Lungenerkrankung, Lungenfibrose, Lungenkarzinom und
+  Alzheimer-Erkrankung beteiligt, was die Unspezifität einer erhöhten Blutzahl erklärt.
+mechanism: >-
+  **Chronischer Stress.** Die Arbeit von Heidt zeigt, dass chronisch variabler Stress beim
+  Menschen Monozytose und Neutrophilie erzeugt. Im Mausmodell war der Weg aufklärbar:
+  Überschüssiges Noradrenalin aus sympathischen Nervenfasern senkte über Beta-3-Adrenozeptoren die
+  CXCL12-Produktion der Knochenmarknischenzellen, hämatopoetische Stammzellen proliferierten
+  stärker, und die Ausschüttung von Neutrophilen und inflammatorischen Monozyten stieg. Bei
+  atherosklerosegefährdeten Mäusen beschleunigte das die Plaqueentwicklung zu einem
+  instabileren Phänotyp (**Heidt 2014**). Für die Interpretation einer leichten Monozytose ohne
+  Infekt ist das der mechanistisch interessanteste Befund, die menschlichen Daten der Arbeit sind
+  jedoch rein beobachtend.
+
+  **Rauchen.** In der niederländischen EPIC-Teilkohorte lagen die Monozyten bei Rauchern
+  dosisabhängig 3 bis 9 Prozent höher. Zusammen mit den Lymphozyten sind sie die Parameter, die
+  nach dem Rauchstopp am längsten brauchen, nämlich zwei bis fünf Jahre, während die übrigen
+  Blutbildwerte innerhalb von zwei Jahren normal waren (**Van Tiel 2002**).
+
+  **Chronische Entzündung und Infektion.** Eine Monozytose begleitet Autoimmunerkrankungen,
+  chronisch entzündliche Darmerkrankungen, Tuberkulose und die Erholungsphase nach
+  Knochenmarksuppression. Die Zahl allein trennt diese Situationen nicht.
+
+  **Abgeleitete Indizes.** Aus Monozyten und Lymphozyten wird das Monozyten-Lymphozyten-Verhältnis
+  gebildet. In einer NHANES-Auswertung zu Sarkopenie war unter mehreren aus dem Blutbild
+  abgeleiteten Entzündungsindizes dieses Verhältnis der stärkste Prädiktor für Gesamt- und
+  kardiovaskuläre Mortalität, mit einer Hazard Ratio von 1,619 für das höchste gegenüber dem
+  niedrigsten Quartil (**Guo 2024**). Solche Indizes sind rechnerisch einfach und haben dieselbe
+  Schwäche wie die
+  [Neutrophilen-Lymphozyten-Ratio](/guides/blutwerte/nlr): Jede Verschiebung einer der beiden
+  Zellzahlen durch Stress, Steroide oder Training verändert den Quotienten.
+
+  **Körperlage.** Anders als Leukozyten, Neutrophile, Lymphozyten und Basophile gehörten die
+  Monozyten in der kontrollierten Lagewechselserie nicht zu den Parametern mit klinisch
+  relevantem Anstieg vom Liegen zum Stehen (**Lima-Oliveira 2017**).
+halfLife: >-
+  Monozyten verbringen nur kurze Zeit im Blut, bevor sie ins Gewebe auswandern. Eine belastbare
+  Angabe zur Verweildauer je Subpopulation liegt mir nicht vor, deshalb bleibt hier offen, über
+  welchen Zeitraum sich eine veränderte Produktion im Blutbild abbildet. Praktisch relevant ist,
+  dass eine Monozytose in der Erholungsphase nach Knochenmarksuppression als erster
+  Rekonstitutionsmarker auftritt, also innerhalb von Tagen.
+highCauses:
+  - text: Chronische bakterielle Infektionen, Tuberkulose, Endokarditis
+    mechanism: Anhaltende Monozytopoese bei granulomatöser oder persistierender Entzündung
+    frequency: gelegentlich
+  - text: Autoimmunerkrankungen und chronisch entzündliche Darmerkrankungen
+    mechanism: Dauerhafte Zytokinstimulation der Monozytopoese
+    frequency: häufig
+  - text: Chronischer psychosozialer Stress
+    mechanism: Sympathische Aktivierung der Knochenmarknische mit gesteigerter Stammzellproliferation
+    frequency: gelegentlich
+  - text: Rauchen
+    mechanism: Dosisabhängige Erhöhung um 3 bis 9 Prozent, Rückbildung erst nach zwei bis fünf Jahren
+    frequency: häufig
+  - text: Erholungsphase nach Chemotherapie oder Infekt
+    mechanism: Monozyten erscheinen als erste Population bei der hämatopoetischen Rekonstitution
+    frequency: häufig
+  - text: Adipositas und metabolisches Syndrom
+    mechanism: Niedriggradige chronische Entzündung des Fettgewebes mit vermehrter Monozytenrekrutierung
+    frequency: häufig
+  - text: Chronische myelomonozytäre Leukämie und andere myeloische Neoplasien
+    mechanism: Klonale Monozytopoese, Verdachtskriterium ist eine anhaltende Monozytose über Monate mit Dysplasiezeichen
+    frequency: selten
+lowCauses:
+  - text: Glukokortikoide in hoher Dosis
+    mechanism: Vorübergehender Abfall nach initialem Anstieg, Mechanismus hier nicht belegt
+    frequency: gelegentlich
+  - text: Akute schwere Infektion und Sepsis
+    mechanism: Rasche Auswanderung ins Gewebe übersteigt die Nachproduktion
+    frequency: gelegentlich
+  - text: Knochenmarksuppression durch Zytostatika oder Bestrahlung
+    mechanism: Verminderte Produktion, meist mit Neutropenie kombiniert
+    frequency: gelegentlich
+  - text: Aplastische Anämie und Haarzellleukämie
+    mechanism: Verdrängung oder Reifungsstörung, eine isolierte Monozytopenie ist selten und dann abklärungswürdig
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine belastbaren Daten zu einer Tagesrhythmik. Praktisch entscheidend sind der Abstand zum letzten Infekt und die Standzeit der Probe
+  trainingPause: Belastung verschiebt die Leukozytenverteilung über Stunden. Für eine Statusbestimmung ist ein Tag ohne erschöpfende Belastung sinnvoll, spezifische Daten zu Monozyten liegen mir nicht vor
+  interferences:
+    - Lange Standzeit der Probe verschlechtert die automatisierte Differenzierung erheblich
+    - Atypische Lymphozyten und Blasten werden von Analysatoren häufig dem Monozytenkanal zugeordnet, der Ausstrich entscheidet
+    - Prozentangaben ohne Gesamtleukozytenzahl sind nicht interpretierbar
+    - Thrombozytenaggregate können in den Monozytenkanal einstreuen
+confounders:
+  - Rauchen
+  - Infekt in den letzten Wochen
+  - Chronische Entzündung und Adipositas
+  - Glukokortikoide
+  - Chronischer Stress
+  - Standzeit der Probe
+pedTrtContext: >-
+  Ein eigener Androgeneffekt auf Monozyten ist nicht belegt, die Frage nach klinisch relevanten
+  Wirkungen auf weiße Blutzellen gilt in der aktuellen Übersichtsarbeit als offen
+  (**Warren 2022**). Relevant ist die Umgebung: Schlafmangel, hohe Trainingsumfänge, Diätphasen und
+  mitgeführte Glukokortikoide verschieben die Leukozytenverteilung und damit auch jeden aus
+  Monozyten und Lymphozyten gebildeten Quotienten. Wer eine leichte Monozytose in diesem Kontext
+  bewertet, sollte sie zusammen mit [hs-CRP](/guides/blutwerte/hs-crp) und dem Verlauf über
+  mehrere Monate lesen und nicht als Einzelwert.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Monozyten wurden in der Untersuchung aufeinanderfolgender Tropfen eines Fingerstichs nicht
+    eigenständig berichtet, dort wurde ein dreiteiliges Differentialblutbild mit Lymphozyten und
+    Granulozyten ausgewertet (**Bond 2015**). Da die Monozytenzuordnung schon venös
+    gerätesensibel ist und atypische Zellen regelmäßig in diesen Kanal fallen, ist eine
+    Kapillarmessung ohne eigene Validierung nicht beurteilbar. Die Eignung bleibt offen.
+clusterWith:
+  - leukozyten
+  - neutrophile
+  - lymphozyten
+  - eosinophile
+  - basophile
+  - nlr
+  - crp
+  - hs-crp
+  - interleukin-6
+figures:
+  - akute-phase
+tags:
+  - longevity
+pitfalls:
+  - Die Blutzahl misst den Durchsatz einer Transitpopulation und nicht den Gewebebestand an Makrophagen
+  - Eine leichte Monozytose ist meist unspezifisch, erst eine anhaltende Monozytose über Monate braucht eine hämatologische Abklärung
+  - Atypische Lymphozyten und Blasten werden von Analysatoren häufig als Monozyten gezählt
+  - Prozentangaben ohne Gesamtleukozytenzahl führen zu Fehldeutungen
+  - Rauchen erhöht die Zahl, und die Normalisierung dauert nach dem Rauchstopp Jahre
+  - Abgeleitete Indizes aus Monozyten und Lymphozyten erben alle Störfaktoren beider Zahlen
+evidenceSummary: >-
+  **Grad B** für das Referenzintervall aus einer CLSI-konformen Multicenterstudie ohne
+  erforderliche Geschlechtstrennung.
+
+  **Grad B** für den Raucheffekt und die lange Rückbildungszeit von zwei bis fünf Jahren, belegt
+  in einer Querschnittskohorte mit über 16 000 Personen.
+
+  **Grad B** für die Einteilung in klassische, intermediäre und nicht klassische Monozyten und für
+  ihre Beteiligung an chronisch entzündlichen Erkrankungen, zusammengefasst in einer aktuellen
+  Übersichtsarbeit.
+
+  **Grad C** für den Zusammenhang zwischen chronischem Stress und Monozytose. Die menschlichen
+  Daten sind beobachtend, die mechanistische Kette über Noradrenalin, Beta-3-Adrenozeptoren und
+  CXCL12 stammt aus dem Mausmodell.
+
+  **Grad C** für abgeleitete Indizes wie das Monozyten-Lymphozyten-Verhältnis. Die Assoziation mit
+  Mortalität stammt aus einer retrospektiven Auswertung in einer spezifischen Subgruppe, ein
+  validierter Trennwert für die Allgemeinbevölkerung existiert nicht.
+
+  **Grad C** für die Verweildauer der Monozyten im Blut, die hier nicht belegt ist.
+evidence: B
+faq:
+  - question: Was bedeutet eine erhöhte Monozytenzahl?
+    answer: Meist eine unspezifische Begleitreaktion, etwa bei chronischer Entzündung, in der Erholungsphase nach einem Infekt, bei Rauchen oder Adipositas. Bleibt die Monozytose über Monate ohne Erklärung bestehen, gehört eine hämatologische Abklärung dazu.
+  - question: Sind Monozyten ein Entzündungsmarker?
+    answer: Nur schwach. Sie reagieren langsamer und unspezifischer als CRP und werden durch Rauchen, Stress und Steroide verschoben. Für die Frage nach Entzündung ist hs-CRP der direktere Parameter.
+  - question: Was ist das Monozyten-Lymphozyten-Verhältnis?
+    answer: Ein aus dem Blutbild berechneter Quotient, der in einzelnen Kohorten mit Sterblichkeit assoziiert ist. Er erbt alle Störfaktoren beider Zahlen, und ein validierter Trennwert für Gesunde existiert nicht.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - kapellos-2019
+  - guo-2024
+  - heidt-2014
+  - vantiel-2002
+  - lima-oliveira-2017
+  - warren-2022
+  - bond-2015
+lastReviewed: '2026-12-07'
+verify:
+  - field: halfLife
+    note: Verweildauer der Monozyten im Blut je Subpopulation mit einer Primärquelle belegen
+  - field: physiology
+    note: Anteil der aus embryonalen Vorläufern stammenden und sich lokal erneuernden Gewebemakrophagen mit einer Primärquelle belegen
+  - field: lowCauses
+    note: Mechanismus und Zeitverlauf der Monozytopenie unter hochdosierten Glukokortikoiden mit einer Primärquelle belegen
+  - field: preanalytics.trainingPause
+    note: Spezifische Daten zum Effekt körperlicher Belastung auf die Monozytenzahl suchen

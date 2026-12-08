@@ -1,0 +1,316 @@
+slug: haemoglobin
+name: Hämoglobin
+abbreviations:
+  - Hb
+  - HGB
+  - HB
+synonyms:
+  - roter Blutfarbstoff
+  - Blutfarbstoff
+  - Hämoglobinkonzentration
+  - haemoglobin
+  - hemoglobin
+englishName: Haemoglobin
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: hemoglobin
+ranges:
+  - sex: m
+    ageMin: 18
+    ageMax: 65
+    low: 131
+    high: 175
+    unit: g/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Männer 18 bis 65 Jahre
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: f
+    ageMin: 18
+    ageMax: 65
+    low: 110
+    high: 152
+    unit: g/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Frauen 18 bis 65 Jahre, die untere Grenze liegt unter der Anämieschwelle der WHO
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: m
+    ageMin: 18
+    ageMax: 65
+    high: 134.9
+    unit: g/l
+    type: klinische-schwelle
+    label: Anämieschwelle für Männer, 5. Perzentile aus gepoolten internationalen Referenzkollektiven, Grundlage der WHO-Leitlinie 2024
+    evidence: A
+    sourceIds:
+      - braat-2024
+      - pasricha-2024
+  - sex: f
+    ageMin: 18
+    ageMax: 65
+    high: 119.7
+    unit: g/l
+    type: klinische-schwelle
+    label: Anämieschwelle für nicht schwangere Frauen, 5. Perzentile aus gepoolten internationalen Referenzkollektiven
+    evidence: A
+    sourceIds:
+      - braat-2024
+      - pasricha-2024
+  - sex: f
+    high: 110.3
+    unit: g/l
+    cyclePhase: schwangerschaft
+    condition: erstes Trimester
+    type: klinische-schwelle
+    label: Anämieschwelle im ersten Trimester, im zweiten Trimester liegt die 5. Perzentile bei 105,9 g/l
+    evidence: B
+    sourceIds:
+      - braat-2024
+summary: >-
+  Hämoglobin ist die Messgröße, über die Anämie definiert wird, und gleichzeitig eine
+  Konzentration, die vom Plasmavolumen abhängt. Die WHO-Schwellen von 2024 beruhen auf gepoolten
+  5. Perzentilen gesunder Kollektive und liegen bei 134,9 g/l für Männer und 119,7 g/l für nicht
+  schwangere Frauen. Höhe, Rauchen, Körperlage, Hydratation und Androgene verschieben den Wert
+  ohne Änderung der Hämoglobinmasse oder über eine echte Mehrproduktion.
+metaDescription: Hämoglobin, WHO-Anämieschwellen 2024, Einfluss von Plasmavolumen, Höhe, Rauchen und Androgenen, Erythrozytose unter TRT.
+physiology: >-
+  Hämoglobin A ist ein Tetramer aus zwei Alpha- und zwei Betaketten, jede mit einer Häm-Gruppe und
+  einem zweiwertigen Eisenatom, das reversibel Sauerstoff bindet. Die Kooperativität der vier
+  Untereinheiten erzeugt die sigmoidale Sauerstoffbindungskurve, 2,3-Bisphosphoglycerat,
+  Protonen, Kohlendioxid und Temperatur verschieben sie nach rechts und erhöhen die
+  Sauerstoffabgabe im Gewebe.
+
+  Die Konzentration im Blut ist das Produkt aus Erythrozytenzahl und mittlerem Hämoglobingehalt je
+  Zelle, bezogen auf das Blutvolumen. Reguliert wird nicht die Konzentration, sondern über
+  Erythropoetin die Produktionsrate. Der Sauerstoffsensor sitzt in den peritubulären
+  Fibroblasten der Niere und arbeitet über HIF-Prolylhydroxylasen.
+
+  Die Einheit mmol/l bezieht sich in der SI-Darstellung auf das Hämoglobin-Monomer mit einer
+  Häm-Gruppe, nicht auf das Tetramer. Daher der Faktor von rund 16,1 zwischen g/l und mmol/l.
+mechanism: >-
+  **Schwellenfrage statt Normalbereich.** Die alten WHO-Schwellen beruhten auf vor über 50 Jahren
+  gesetzten 5. Perzentilen. Die Neuanalyse von 18 Datensätzen aus acht Quellen mit
+  Ausschluss aller Personen mit anämierelevanten Befunden ergab gepoolte 5. Perzentilen von
+  119,7 g/l (90-Prozent-Konfidenzintervall 119,1 bis 120,3) für nicht schwangere Frauen und
+  134,9 g/l (134,2 bis 135,6) für Männer zwischen 18 und 65 Jahren. Für Personen über 65 Jahre
+  reichten die Daten nicht aus. Bemerkenswert ist der zweite Befund: Die Autoren fanden keine
+  Belege dafür, dass Schwellen nach Abstammung unterschieden werden sollten (**Braat 2024**). Die
+  WHO hat diese Werte 2024 in ihre Leitlinie übernommen (**Pasricha 2024**).
+
+  **Die Grenze ist eine Perzentile, kein Krankheitsschwellenwert.** Beutler und Waalen haben das
+  Grundproblem früh benannt: Ohne Vorwerte entscheidet die Verteilung der Bevölkerung darüber, ob
+  ein Wert als anämisch gilt. Eine Perzentile sagt nichts darüber, ob dem Einzelnen Sauerstoff
+  fehlt (**Beutler 2006**).
+
+  **Konzentration gegen Masse.** Vom Liegen zum Stehen fällt das Plasmavolumen um rund 14 Prozent,
+  Hämoglobin und Hämatokrit steigen entsprechend (**Lippi 2015**, **Lima-Oliveira 2017**). Bei
+  Ausdauertrainierten läuft der Effekt umgekehrt und erzeugt die dilutionale Pseudoanämie, die
+  nach drei bis fünf Tagen Trainingspause verschwindet (**Shaskey 2000**).
+
+  **Höhe.** Die Meta-Analyse von Gassmann fand einen Anstieg von rund 1 g/dl je 1000 Höhenmeter
+  bei Andenbewohnern und rund 0,6 g/dl je 1000 m in allen anderen untersuchten Regionen. Die
+  Folgearbeit aus 32 Ländern bestätigt regionale Unterschiede und findet bei Kindern durchweg
+  geringere Anstiege als bei Erwachsenen, in einer Region sogar einen negativen Gradienten. Ein
+  einziger regionsunabhängiger Korrekturfaktor, wie die WHO ihn verwendet hat, ist damit nicht
+  belegt (**Gassmann 2019**, **Mairbäurl 2023**).
+
+  **Rauchen.** In der niederländischen EPIC-Teilkohorte mit 16 254 Personen lagen Hämoglobin und
+  Hämatokrit bei Rauchern dosisabhängig 0,3 bis 4 Prozent höher, MCV 0,4 bis 2 Prozent und MCH
+  0,8 bis 2 Prozent. Nach dem Rauchstopp waren die meisten Werte innerhalb von zwei Jahren normal
+  (**Van Tiel 2002**).
+halfLife: >-
+  Es gibt keine Halbwertszeit im pharmakokinetischen Sinn. Die Zeitkonstante ist die
+  Erythrozytenlebensdauer von rund 120 Tagen, der Pool erneuert sich mit etwa einem Prozent pro
+  Tag. Eine Eisen- oder Vitamintherapie zeigt sich im Hämoglobin nach Wochen, Änderungen
+  innerhalb von Stunden sind Volumeneffekte.
+highCauses:
+  - text: Hämokonzentration bei Dehydratation, Diuretika oder Entnahme im Stehen
+    mechanism: Plasmavolumen fällt, die Hämoglobinmasse bleibt gleich
+    frequency: häufig
+  - text: Exogene Androgene, auch in Substitutionsdosis
+    mechanism: Erythropoetinanstieg und Hepcidinsuppression, dadurch höhere Eisenverwertung. Hämoglobin und Hämatokrit stiegen in einem randomisierten Versuch um 7 bis 10 Prozent
+    frequency: häufig
+  - text: Erythropoese-stimulierende Substanzen
+    mechanism: Direkte Rezeptorstimulation der erythroiden Vorläufer
+    frequency: selten
+  - text: Leben oder Trainieren in Höhe
+    mechanism: Hypoxische Steigerung der Erythropoetinbildung, Größenordnung 0,6 bis 1 g/dl je 1000 Höhenmeter
+    frequency: gelegentlich
+  - text: Rauchen
+    mechanism: Carboxyhämoglobin verringert die Sauerstofftransportkapazität, die funktionelle Hypoxie treibt die Erythropoese
+    frequency: häufig
+  - text: Schlafapnoe, chronische Lungenerkrankung, Herzvitien mit Rechts-links-Shunt
+    mechanism: Chronische Hypoxämie
+    frequency: gelegentlich
+  - text: Polycythaemia vera
+    mechanism: Klonale Erythropoese mit erniedrigtem Erythropoetin, in der Regel JAK2-mutiert
+    frequency: selten
+lowCauses:
+  - text: Eisenmangel
+    mechanism: Limitierte Hämsynthese, MCV und MCH fallen vor dem Hämoglobin, RDW steigt früh
+    frequency: häufig
+  - text: Blutverlust über Menstruation, Darm oder Blutspende
+    mechanism: Verlust von Erythrozyten und Eisen zugleich
+    frequency: häufig
+  - text: Plasmavolumenexpansion bei Ausdauertraining
+    mechanism: Dilutionale Pseudoanämie bei normaler Hämoglobinmasse
+    frequency: häufig
+  - text: Entzündung und chronische Erkrankung
+    mechanism: Interleukin-6 steigert Hepcidin, blockiert Ferroportin und damit die Eisenverfügbarkeit, zusätzlich Zytokinhemmung der Erythropoese
+    frequency: häufig
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Gestörte DNA-Synthese, makrozytäre und ineffektive Erythropoese
+    frequency: gelegentlich
+  - text: Chronische Nierenerkrankung
+    mechanism: Erythropoetinmangel
+    frequency: gelegentlich
+  - text: Thalassämie und Hämoglobinopathien
+    mechanism: Gestörte Globinkettensynthese mit mikrozytären Zellen bei hoher Zellzahl
+    frequency: gelegentlich
+  - text: Hämolyse jeder Ursache
+    mechanism: Verkürzte Erythrozytenlebensdauer mit Retikulozytose, LDH-Anstieg und Haptoglobinabfall
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Physiologische Hämodilution, deshalb eigene Trimesterschwellen
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante Tagesrhythmik, maßgeblich sind Körperlage und Hydratation. Für Verläufe immer gleiche Bedingungen wählen
+  trainingPause: Nach langen oder intensiven Ausdauereinheiten ist das Plasmavolumen über Tage verändert. Für eine Statusbestimmung sind zwei bis drei Tage ohne erschöpfende Belastung sinnvoll, eine standardisierte Vorgabe existiert nicht
+  interferences:
+    - Lange Venenstauung erhöht den Wert durch lokale Hämokonzentration
+    - Stark lipämische oder ikterische Proben können die photometrische Messung verfälschen
+    - Leukozytose über etwa 100 x 10^9/l kann den Hämoglobinwert durch Trübung erhöhen
+    - Point-of-care-Hämoglobinometer weichen von Laboranalysatoren ab, in einer Vergleichsstudie an gepaarten venösen Proben lag die Sensitivität für Anämie bei 74,8 Prozent
+confounders:
+  - Körperlage und Dauer des Stehens vor der Entnahme
+  - Hydratationszustand
+  - Höhe des Wohnorts und Höhenaufenthalte der letzten Wochen
+  - Rauchen
+  - Ausdauertrainingsumfang
+  - Schwangerschaft und Zyklusblutung
+  - Androgen- oder Erythropoetinzufuhr
+  - Blutspenden der letzten acht Wochen
+pedTrtContext: >-
+  Die Erythrozytose ist die häufigste laborchemische Nebenwirkung einer Testosterontherapie. Die
+  Meta-Analyse von Fernández-Balsells über 51 Studien fand einen gewichteten mittleren Anstieg von
+  0,80 g/dl für Hämoglobin (95-Prozent-Konfidenzintervall 0,45 bis 1,14) und 3,18 Prozentpunkten
+  für den Hämatokrit (1,35 bis 5,01). Eine Übersichtsarbeit beziffert das relative Risiko einer
+  Erythrozytose unter Testosteron gegenüber Placebo mit 8,14 (1,87 bis 35,40) (**Warren 2022**).
+
+  Die Applikationsform entscheidet über das Ausmaß. In einer Netzwerk-Meta-Analyse von 29
+  placebokontrollierten Studien mit 3393 Männern stieg der Hämatokrit unter intramuskulärem
+  Enanthat oder Cypionat um 4,0 Prozentpunkte, unter oralem Undecanoat um 4,3, unter Gel um 3,0,
+  unter intramuskulärem Undecanoat um 1,6 und unter Pflaster um 1,4 (**Nackeeran 2022**). Die
+  klinische Bedeutung dieses Anstiegs ist in den Primärstudien nicht mit Endpunkten belegt.
+
+  Mechanistisch laufen Erythropoetinanstieg, Hepcidinsuppression und erhöhte Eisenverwertung
+  parallel (**Bachman 2014**). Daraus folgt die typische Konstellation steigendes Hämoglobin bei
+  fallendem [Ferritin](/guides/blutwerte/ferritin). Für die Überwachung gibt die
+  Endocrine-Society-Leitlinie Hämatokritschwellen vor, nicht Hämoglobinschwellen, siehe
+  [Hämatokrit](/guides/blutwerte/haematokrit). Unter Androgendeprivation und unter
+  feminisierender Hormontherapie läuft der Effekt in die andere Richtung, Hämoglobin fällt
+  (**Warren 2022**).
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Aufeinanderfolgende Tropfen aus einem Fingerstich streuen für Hämoglobin bis zu 3,4-fach
+    stärker als venöse Kontrollen, mit einem Hämoglobinometer gemessen bis zu 5-fach. Erst ab 60
+    bis 100 µl liegen die Schwankungen innerhalb der Gerätevariabilität (**Bond 2015**). Zur
+    Gerätefrage kommt die Methodenfrage: In einer Studie an 896 gepaarten venösen Proben lag die
+    mit einem tragbaren Hämoglobinometer geschätzte Anämieprävalenz bei 36,3 gegenüber 41,6
+    Prozent mit dem Laboranalysator, die Sensitivität betrug 74,8 Prozent und war bei Übergewicht
+    und erhöhtem CRP deutlich schlechter (**Fothergill 2023**). Für eine Screeningaussage kann das
+    genügen, für Verlaufsbeurteilung an der Anämiegrenze nicht.
+clusterWith:
+  - erythrozyten
+  - haematokrit
+  - mcv
+  - mch
+  - mchc
+  - rdw
+  - ferritin
+  - eisen
+  - transferrinsaettigung
+  - vitamin-b12
+  - folat
+  - testosteron
+  - hba1c
+calculators:
+  - eag
+figures:
+  - erythrozyten-lebenszyklus
+  - eisenstoffwechsel
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Die Anämieschwelle und die untere Referenzgrenze des Labors sind nicht dasselbe, Laborbereiche liegen teils deutlich tiefer
+  - Ein Wert im Stehen entnommen liegt systematisch höher als ein Wert im Liegen
+  - Bei Ausdauersportlern ist ein niedriger Wert meist Verdünnung und kein Eisenmangel, die Unterscheidung läuft über Ferritin und Transferrinsättigung
+  - Höhenbewohner brauchen eigene Schwellen, ein globaler Korrekturfaktor ist durch die Daten nicht gedeckt
+  - Ein normales Hämoglobin schließt Eisenmangel nicht aus, Ferritin kann längst leer sein
+  - Die Einheit mmol/l bezieht sich auf das Hämoglobin-Monomer, der Faktor zu g/l ist rund 16,1
+  - Tragbare Hämoglobinometer unterschätzen die Anämieprävalenz
+evidenceSummary: >-
+  **Grad A** für die Anämieschwellen. Die gepoolten 5. Perzentilen stammen aus 18 Datensätzen mit
+  strengem Ausschluss anämierelevanter Begleitbefunde und sind in die WHO-Leitlinie von 2024
+  eingegangen. Die Grenzen sind damit gut begründet, bleiben aber statistische Perzentilen und
+  keine Outcome-Schwellen. Für Personen über 65 Jahre fehlten die Daten.
+
+  **Grad A** für den Anstieg unter Androgenen. Zwei Meta-Analysen randomisierter Studien zeigen
+  konsistent Hämoglobin- und Hämatokritanstiege und quantifizieren sie nach Applikationsform. Was
+  fehlt, sind Endpunktdaten zur Frage, ab welchem Wert daraus ein Schaden entsteht.
+
+  **Grad B** für Höhe, Rauchen und Körperlage. Die Höhenanstiege beruhen auf Meta-Analyse und
+  großen Erhebungsdaten, widersprechen aber dem einheitlichen WHO-Korrekturfaktor. Der
+  Raucheffekt stammt aus einer großen Querschnittskohorte, die Lageeffekte aus kleinen
+  kontrollierten Serien.
+
+  **Grad C** für einen individuellen Zielwert. Der Grenznutzen zusätzlicher Konzentration ist
+  nicht geprüft, und über die Sauerstoffversorgung entscheidet die Hämoglobinmasse, nicht die
+  Konzentration.
+evidence: A
+faq:
+  - question: Ab welchem Hämoglobinwert liegt eine Anämie vor?
+    answer: Nach der WHO-Leitlinie von 2024 unter 134,9 g/l bei Männern und unter 119,7 g/l bei nicht schwangeren Frauen zwischen 18 und 65 Jahren, im ersten Trimester einer Schwangerschaft unter 110,3 g/l. Diese Werte sind 5. Perzentilen gesunder Kollektive.
+  - question: Warum ist mein Hämoglobin im Labor normal, obwohl ich Eisenmangel habe?
+    answer: Weil der Speicher zuerst leer wird. Ferritin fällt, dann steigen RDW, danach fallen MCV und MCH, und erst zuletzt sinkt das Hämoglobin.
+  - question: Verfälscht ein Höhenaufenthalt den Wert?
+    answer: Ja. Je 1000 Höhenmeter steigt die Konzentration um etwa 0,6 g/dl, in den Anden um etwa 1 g/dl. Die Höhe des Wohnorts gehört deshalb zur Bewertung.
+  - question: Wie viel steigt Hämoglobin unter Testosteron?
+    answer: Im Mittel um 0,80 g/dl, der Hämatokrit um rund 3 Prozentpunkte. Intramuskuläre Ester und orales Undecanoat erhöhen stärker als Pflaster oder langwirksames Undecanoat.
+sources:
+  - braat-2024
+  - pasricha-2024
+  - beutler-2006
+  - ozarda-2017
+  - wu-2015
+  - gassmann-2019
+  - mairbaurl-2023
+  - vantiel-2002
+  - lippi-2015
+  - lima-oliveira-2017
+  - shaskey-2000
+  - prommer-2010
+  - bachman-2014
+  - fernandez-balsells-2010
+  - nackeeran-2022
+  - warren-2022
+  - bond-2015
+  - fothergill-2023
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Anämieschwellen für Personen über 65 Jahre sind in Braat 2024 wegen fehlender Daten nicht bestimmt, Ersatzquelle suchen oder die Lücke im Text benennen
+  - field: physiology
+    note: Primärquelle für den Umrechnungsbezug auf das Hämoglobin-Monomer und den Faktor 16,1 ergänzen, bisher nur über die Umrechnungstabelle des Guides belegt
+  - field: preanalytics.interferences
+    note: Schwelle, ab der Leukozytose oder Lipämie die photometrische Hämoglobinmessung verfälscht, mit einer Primärquelle belegen
+  - field: pedTrtContext
+    note: Endpunktdaten zur Frage, ob der androgeninduzierte Hämoglobinanstieg thromboembolische Ereignisse erhöht, gezielt suchen und die Evidenzlage benennen

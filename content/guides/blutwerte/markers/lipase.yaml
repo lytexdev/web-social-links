@@ -1,0 +1,117 @@
+slug: lipase
+name: Lipase
+abbreviations:
+  - LIP
+  - LPS
+synonyms:
+  - Pankreaslipase
+  - Triacylglycerollipase
+  - Bauchspeicheldrüsenwert
+  - Pankreaswert
+  - serum lipase
+englishName: Pancreatic lipase
+category: glukose
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: enzyme
+ranges: []
+summary: >-
+  Pankreaslipase spaltet Nahrungsfette im Darm und gelangt bei Schädigung der Azinuszellen ins Blut. Sie ist für die
+  akute Pankreatitis spezifischer als Amylase und bleibt länger erhöht. Diagnostisch zählt das Vielfache der
+  Laborgrenze zusammen mit Schmerz und Bildgebung, nicht ein absoluter Wert. Leichte Erhöhungen ohne Beschwerden sind
+  häufig und meist harmlos, etwa unter GLP-1-Rezeptoragonisten.
+metaDescription: Lipase bei Pankreatitis, Dreifaches der Normgrenze, Vorrang vor Amylase, Anstieg unter GLP-1-Agonisten ohne Vorhersagewert.
+physiology: >-
+  Lipase wird in den Azinuszellen des Pankreas gebildet und mit dem Pankreassaft in das Duodenum abgegeben. Ein kleiner
+  Teil gelangt physiologisch ins Blut. Bei Entzündung oder Gangobstruktion tritt mehr Enzym ins Interstitium und in die
+  Zirkulation über. Lipase wird ebenfalls renal eliminiert.
+mechanism: >-
+  Nach der ACG-Leitlinie von 2024 ist Lipase spezifischer als Amylase und bleibt nach Symptombeginn länger erhöht, sie
+  wird deshalb bevorzugt. Die Diagnose der akuten Pankreatitis verlangt zwei von drei Kriterien: typischer Schmerz,
+  Amylase oder Lipase über dem Dreifachen der oberen Normgrenze, typische Bildgebung. Ismail und Bhayana kommen in
+  ihrer Übersicht zum Schluss, dass die zusätzliche Bestimmung der Amylase die Diagnose kaum verbessert.
+
+  Lipase ist auch bei nichtpankreatischen Erkrankungen erhöht, und ohne passende Schmerzen sagen erhöhte Werte keine
+  Pankreatitis voraus. Höhe und Verlauf haben keinen Bezug zu Schwere oder Prognose.
+
+  **GLP-1-Rezeptoragonisten.** In den SCALE-Studien stieg Lipase unter Liraglutid 3,0 mg im Mittel um 31 Prozent. 43,5
+  Prozent der Behandelten hatten mindestens einmal Werte über der Normgrenze gegenüber 15,1 Prozent unter Placebo, über
+  dem Dreifachen 2,9 gegenüber 1,5 Prozent. Der positive Vorhersagewert solcher Erhöhungen für eine Pankreatitis lag
+  unter 1 Prozent, nach Absetzen normalisierten sich die Werte (**Steinberg 2017**).
+halfLife: >-
+  Eine Plasmahalbwertszeit ist hier nicht mit einer Primärquelle belegt. Nach der ACG-Leitlinie bleibt Lipase nach
+  einer Pankreatitis länger erhöht als Amylase und erlaubt damit auch eine spätere Diagnose.
+highCauses:
+  - text: Akute Pankreatitis
+    mechanism: Freisetzung aus geschädigten Azinuszellen, diagnostisch ab dem Dreifachen der Normgrenze mit passendem Schmerz
+    frequency: gelegentlich
+  - text: GLP-1-Rezeptoragonisten
+    mechanism: Reversibler Anstieg im Mittel um 31 Prozent unter Liraglutid, ohne Vorhersagewert für eine Pankreatitis
+    frequency: häufig
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Verminderte renale Elimination
+    frequency: gelegentlich
+  - text: Nichtpankreatische Baucherkrankungen
+    mechanism: Entzündung oder Ischämie benachbarter Organe
+    frequency: gelegentlich
+lowCauses:
+  - text: Fortgeschrittene exokrine Pankreasinsuffizienz
+    mechanism: Verlust von Azinuszellen
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  interferences:
+    - Normgrenzen unterscheiden sich zwischen Methoden, maßgeblich ist das Vielfache der Laborgrenze
+confounders:
+  - GLP-1-Rezeptoragonisten
+  - Nierenfunktion
+  - Gallensteine
+pedTrtContext: >-
+  Unter GLP-1-Rezeptoragonisten, die auch zur Gewichtsreduktion eingesetzt werden, sind Lipaseerhöhungen häufig und
+  ohne Bauchschmerzen nicht aussagekräftig. Die SCALE-Daten liefern keine Grundlage für Routinekontrollen der
+  Pankreasenzyme, wohl aber für eine Messung bei Verdacht auf Pankreatitis. In der Hälfte der Pankreatitisfälle unter
+  Liraglutid lagen Gallensteine vor, schneller Gewichtsverlust ist dafür ein bekannter Risikofaktor.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: Für Lipase aus Kapillarblut wurde keine Validierungsstudie ausgewertet.
+clusterWith:
+  - amylase
+  - triglyceride
+  - crp
+  - gpt
+  - ggt
+  - bilirubin
+  - kreatinin
+figures: []
+tags: []
+pitfalls:
+  - Erhöhte Lipase ohne Bauchschmerz ist keine Pankreatitis
+  - Unter GLP-1-Agonisten hat fast die Hälfte der Behandelten zeitweise Werte über der Normgrenze
+  - Höhe und Verlauf sagen nichts über die Schwere
+  - Normgrenzen sind methodenabhängig, entscheidend ist das Vielfache der eigenen Laborgrenze
+evidenceSummary: >-
+  **Grad A** für Lipase als bevorzugten Laborparameter der akuten Pankreatitis und die Schwelle des Dreifachen der
+  Normgrenze im Rahmen der Zwei-von-drei-Regel, Leitlinienkonsens der ACG 2024.
+
+  **Grad B** für die Enzymerhöhungen unter GLP-1-Rezeptoragonisten, gepoolte Sekundäranalyse randomisierter Studien.
+  Die Daten stammen aus Liraglutid, für andere Substanzen der Klasse ist die Übertragbarkeit nicht direkt belegt.
+evidence: A
+faq:
+  - question: Ab welchem Lipasewert liegt eine Pankreatitis vor?
+    answer: Ab dem Dreifachen der oberen Normgrenze des Labors, und nur zusammen mit typischen Schmerzen oder passender Bildgebung.
+  - question: Meine Lipase ist unter Semaglutid oder Liraglutid erhöht, ist das gefährlich?
+    answer: Leichte Erhöhungen sind unter GLP-1-Agonisten häufig und sagen ohne Beschwerden keine Pankreatitis voraus. Die Daten stammen aus Liraglutid.
+sources:
+  - tenner-2024
+  - banks-2013
+  - ismail-2017
+  - steinberg-2017
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Renale Elimination der Lipase und Effekt der Niereninsuffizienz mit einer Primärquelle belegen
+  - field: pedTrtContext
+    note: Schneller Gewichtsverlust als Risikofaktor für Gallensteine mit einer Quelle belegen
+  - field: halfLife
+    note: Plasmahalbwertszeit der Lipase mit einer Primärquelle belegen

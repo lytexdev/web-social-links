@@ -1,0 +1,150 @@
+- id: jonklaas-2014
+  type: Leitlinie
+  citation: Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism. Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement. Thyroid 2014;24(12):1670-1751
+  doi: 10.1089/thy.2014.0028
+  pmid: '25266247'
+- id: welsh-2016
+  type: Review
+  citation: Welsh KJ, Soldin SJ. How reliable are free thyroid and total T3 hormone assays? Eur J Endocrinol 2016;175(6):R255-R263
+  doi: 10.1530/EJE-16-0193
+  pmid: '27737898'
+- id: fontana-2006
+  type: Kohorte
+  citation: Fontana L, Klein S, Holloszy JO, Premachandra BN. Effect of long-term calorie restriction with adequate protein and micronutrients on thyroid hormones. J Clin Endocrinol Metab 2006;91(8):3232-3235
+  doi: 10.1210/jc.2006-0328
+  pmid: '16720655'
+- id: ain-1993
+  type: Kohorte
+  citation: Ain KB, Pucino F, Shiver TM, Banks SM. Thyroid hormone levels affected by time of blood sampling in thyroxine-treated patients. Thyroid 1993;3(2):81-85
+  doi: 10.1089/thy.1993.3.81
+  pmid: '8369656'
+- id: peeters-2003
+  type: Mechanistisch
+  citation: Peeters RP, Wouters PJ, Kaptein E, et al. Reduced activation and increased inactivation of thyroid hormone in tissues of critically ill patients. J Clin Endocrinol Metab 2003;88(7):3202-3211
+  doi: 10.1210/jc.2002-022013
+  pmid: '12843166'
+- id: gomes-lima-2018
+  type: Review
+  citation: Gomes-Lima C, Burman KD. Reverse T3 or perverse T3? Still puzzling after 40 years. Cleve Clin J Med 2018;85(6):450-455
+  doi: 10.3949/ccjm.85a.17079
+  pmid: '29883303'
+- id: wiersinga-2012
+  type: Leitlinie
+  citation: Wiersinga WM, Duntas L, Fadeyev V, Nygaard B, Vanderpump MPJ. 2012 ETA Guidelines. The use of L-T4 + L-T3 in the treatment of hypothyroidism. Eur Thyroid J 2012;1(2):55-71
+  doi: 10.1159/000339444
+  pmid: '24782999'
+- id: dumitrescu-2022
+  type: RCT
+  citation: Dumitrescu AM, Hanlon EC, Arosemena M, et al. Extended absorption of liothyronine from poly-zinc-liothyronine. Results from a phase 1, double-blind, randomized, and controlled study in humans. Thyroid 2022;32(2):196-205
+  doi: 10.1089/thy.2021.0304
+  pmid: '34641706'
+- id: schmidt-2018
+  type: Review
+  citation: Schmidt RL, LoPresti JS, McDermott MT, Zick SM, Straseski JA. Does reverse triiodothyronine testing have clinical utility? An analysis of practice variation based on order data from a national reference laboratory. Thyroid 2018;28(7):842-848
+  doi: 10.1089/thy.2017.0645
+  pmid: '29756541'
+- id: cai-2016
+  type: Referenzdaten
+  citation: Cai J, Fang Y, Jing D, et al. Reference intervals of thyroid hormones in a previously iodine-deficient but presently more than adequate area of Western China. A population-based survey. Endocr J 2016;63(4):381-388
+  doi: 10.1507/endocrj.EJ15-0574
+  pmid: '26842591'
+- id: ding-2009
+  type: Kohorte
+  citation: Ding EL, Song Y, Manson JE, et al. Sex hormone-binding globulin and risk of type 2 diabetes in women and men. N Engl J Med 2009;361(12):1152-1163
+  doi: 10.1056/NEJMoa0804381
+  pmid: '19657112'
+- id: pugeat-2010
+  type: Review
+  citation: Pugeat M, Nader N, Hogeveen K, et al. Sex hormone-binding globulin gene expression in the liver. Drugs and the metabolic syndrome. Mol Cell Endocrinol 2010;316(1):53-59
+  doi: 10.1016/j.mce.2009.09.020
+  pmid: '19786070'
+- id: rosner-2013
+  type: Leitlinie
+  citation: Rosner W, Hankinson SE, Sluss PM, Vesper HW, Wierman ME. Challenges to the measurement of estradiol. An Endocrine Society position statement. J Clin Endocrinol Metab 2013;98(4):1376-1387
+  doi: 10.1210/jc.2012-3780
+  pmid: '23463657'
+- id: finkelstein-2013
+  type: RCT
+  citation: Finkelstein JS, Lee H, Burnett-Bowie SA, et al. Gonadal steroids and body composition, strength, and sexual function in men. N Engl J Med 2013;369(11):1011-1022
+  doi: 10.1056/NEJMoa1206168
+  pmid: '24024838'
+- id: melmed-2011
+  type: Leitlinie
+  citation: Melmed S, Casanueva FF, Hoffman AR, et al. Diagnosis and treatment of hyperprolactinemia. An Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96(2):273-288
+  doi: 10.1210/jc.2010-1692
+  pmid: '21296991'
+- id: harlow-2012
+  type: Leitlinie
+  citation: Harlow SD, Gass M, Hall JE, et al. Executive summary of the Stages of Reproductive Aging Workshop + 10. Addressing the unfinished agenda of staging reproductive aging. J Clin Endocrinol Metab 2012;97(4):1159-1168
+  doi: 10.1210/jc.2011-3362
+  pmid: '22344196'
+- id: steiner-2017
+  type: Kohorte
+  citation: Steiner AZ, Pritchard D, Stanczyk FZ, et al. Association between biomarkers of ovarian reserve and infertility among older women of reproductive age. JAMA 2017;318(14):1367-1376
+  doi: 10.1001/jama.2017.14588
+  pmid: '29049585'
+- id: liu-2006
+  type: Meta-Analyse
+  citation: Liu PY, Swerdloff RS, Christenson PD, Handelsman DJ, Wang C. Rate, extent, and modifiers of spermatogenic recovery after hormonal male contraception. An integrated analysis. Lancet 2006;367(9520):1412-1420
+  doi: 10.1016/S0140-6736(06)68614-5
+  pmid: '16650651'
+- id: bidlingmaier-2014
+  type: Referenzdaten
+  citation: Bidlingmaier M, Friedrich N, Emeny RT, et al. Reference intervals for insulin-like growth factor-1 (IGF-I) from birth to senescence. Results from a multicenter study using a new automated chemiluminescence IGF-I immunoassay conforming to recent international recommendations. J Clin Endocrinol Metab 2014;99(5):1712-1721
+  doi: 10.1210/jc.2013-3059
+  pmid: '24606072'
+- id: katznelson-2014
+  type: Leitlinie
+  citation: Katznelson L, Laws ER, Melmed S, et al. Acromegaly. An Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2014;99(11):3933-3951
+  doi: 10.1210/jc.2014-2700
+  pmid: '25356808'
+- id: molitch-2011
+  type: Leitlinie
+  citation: Molitch ME, Clemmons DR, Malozowski S, Merriam GR, Vance ML. Evaluation and treatment of adult growth hormone deficiency. An Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96(6):1587-1609
+  doi: 10.1210/jc.2011-0179
+  pmid: '21602453'
+- id: dewailly-2014
+  type: Review
+  citation: Dewailly D, Andersen CY, Balen A, et al. The physiology and clinical utility of anti-Mullerian hormone in women. Hum Reprod Update 2014;20(3):370-385
+  doi: 10.1093/humupd/dmt062
+  pmid: '24430863'
+- id: teede-2023
+  type: Leitlinie
+  citation: Teede HJ, Tay CT, Laven JJE, et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. J Clin Endocrinol Metab 2023;108(10):2447-2469
+  doi: 10.1210/clinem/dgad463
+  pmid: '37580314'
+- id: leiva-2015
+  type: Kohorte
+  citation: Leiva R, Bouchard T, Boehringer H, Abulla S, Ecochard R. Random serum progesterone threshold to confirm ovulation. Steroids 2015;101:125-129
+  doi: 10.1016/j.steroids.2015.06.013
+  pmid: '26111590'
+- id: fahie-wilson-2005
+  type: Review
+  citation: Fahie-Wilson MN, John R, Ellis AR. Macroprolactin. High molecular mass forms of circulating prolactin. Ann Clin Biochem 2005;42(Pt 3):175-192
+  doi: 10.1258/0004563053857969
+  pmid: '15949152'
+- id: kasum-2014
+  type: Review
+  citation: Kasum M, Pavičić-Baldani D, Stanić P, et al. Importance of macroprolactinemia in hyperprolactinemia. Eur J Obstet Gynecol Reprod Biol 2014;183:28-32
+  doi: 10.1016/j.ejogrb.2014.10.013
+  pmid: '25461348'
+- id: verdonk-2019
+  type: Referenzdaten
+  citation: Verdonk SJE, Vesper HW, Martens F, et al. Estradiol reference intervals in women during the menstrual cycle, postmenopausal women and men using an LC-MS/MS method. Clin Chim Acta 2019;495:198-204
+  doi: 10.1016/j.cca.2019.04.062
+  pmid: '30981845'
+- id: frederiksen-2020
+  type: Referenzdaten
+  citation: Frederiksen H, Johannsen TH, Andersen SE, et al. Sex-specific estrogen levels and reference intervals from infancy to late adulthood determined by LC-MS/MS. J Clin Endocrinol Metab 2020;105(3):754-768
+  doi: 10.1210/clinem/dgz196
+  pmid: '31720688'
+- id: christin-maitre-2022
+  type: Review
+  citation: Christin-Maitre S, Young J. Androgens and spermatogenesis. Ann Endocrinol (Paris) 2022;83(3):155-158
+  doi: 10.1016/j.ando.2022.04.010
+  pmid: '35489414'
+- id: godfrey-2003
+  type: Review
+  citation: Godfrey RJ, Madgwick Z, Whyte GP. The exercise-induced growth hormone response in athletes. Sports Med 2003;33(8):599-613
+  doi: 10.2165/00007256-200333080-00005
+  pmid: '12797841'

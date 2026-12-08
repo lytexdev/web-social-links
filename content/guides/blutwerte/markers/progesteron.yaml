@@ -1,0 +1,221 @@
+slug: progesteron
+name: Progesteron
+abbreviations:
+  - P
+  - P4
+synonyms:
+  - Gestagen
+  - progesterone
+  - Gelbkörperhormon
+englishName: Progesterone
+category: hormone
+matrix: Serum
+tube: Serum ohne Zusatz. Der Zyklustag gehört zum Befund, ohne ihn ist der Wert nicht interpretierbar
+conversion: progesterone
+ranges:
+  - sex: f
+    cyclePhase: luteal
+    low: 5
+    unit: ng/ml
+    type: klinische-schwelle
+    label: >-
+      Einzelner Serumwert ab 5 ng/ml bestätigt eine stattgefundene Ovulation, Spezifität 98,4 Prozent und
+      Sensitivität 89,6 Prozent gegen Ultraschall und Zyklusmonitoring
+    evidence: B
+    sourceIds:
+      - leiva-2015
+summary: >-
+  Progesteron entsteht nach der Ovulation im Corpus luteum und ist damit der Nachweis, dass eine Ovulation
+  stattgefunden hat. Ein Wert ab 5 ng/ml in der zweiten Zyklushälfte bestätigt sie mit hoher Spezifität. Vor der
+  Ovulation ist die Konzentration niedrig, weshalb ein Wert ohne Zyklustag keine Aussage erlaubt. Die pulsatile
+  Sekretion des Corpus luteum macht Einzelwerte innerhalb der Lutealphase unscharf.
+metaDescription: Progesteron, Ovulationsnachweis ab 5 ng/ml mitluteal, Abhängigkeit vom Zyklustag, pulsatile Sekretion und Grenzen der Lutealdiagnostik.
+physiology: >-
+  Progesteron wird aus Pregnenolon gebildet und ist Vorstufe der Mineralo- und Glukokortikoide sowie der
+  Androgene. Vor der Ovulation ist die Serumkonzentration niedrig und stammt überwiegend aus der Nebennierenrinde.
+  Nach der Ovulation wandeln sich die zurückbleibenden Granulosa- und Thekazellen unter dem Einfluss von
+  [LH](/guides/blutwerte/lh) in das Corpus luteum um, das große Mengen Progesteron bildet. Diese Luteinisierung
+  ist der Grund, warum der Anstieg als Ovulationsnachweis dient.
+
+  Am Endometrium bewirkt Progesteron den Übergang von der Proliferations- in die Sekretionsphase und schafft damit
+  die Voraussetzung für eine Implantation. Gleichzeitig hemmt es gemeinsam mit [Estradiol](/guides/blutwerte/estradiol)
+  die Gonadotropinsekretion. Bleibt die Implantation aus, geht das Corpus luteum zugrunde, Progesteron fällt, und
+  die Menstruation setzt ein. Bei Männern und postmenopausalen Frauen stammt das messbare Progesteron aus der
+  Nebennierenrinde und liegt niedrig, ohne dass ihm eine eigenständige diagnostische Bedeutung zukommt.
+mechanism: >-
+  **Ovulationsnachweis.** In einer Sekundäranalyse einer europäischen Beobachtungsstudie wurden 107 Frauen über
+  326 Zyklen täglich mit Morgenurin, Zervixschleimbeobachtung, Serumprogesteron und Ultraschall begleitet, um den
+  Ovulationstag zu bestimmen. Für 102 Frauen lagen über 260 Zyklen ein oder zwei Progesteronwerte vor. Ein
+  einzelner Wert ab 5 ng/ml bestätigte eine stattgefundene Ovulation mit einer Spezifität von 98,4 Prozent und
+  einer Sensitivität von 89,6 Prozent. Die Asymmetrie der Gütemaße ist die entscheidende Information: Ein hoher
+  Wert beweist die Ovulation nahezu, ein niedriger Wert schließt sie nicht aus, weil der Zeitpunkt der Entnahme
+  oder die Pulsatilität den Wert gedrückt haben kann.
+
+  **Zeitpunkt.** Sinnvoll ist die Messung in der Mitte der Lutealphase, also etwa eine Woche nach der erwarteten
+  Ovulation oder eine Woche vor der erwarteten Blutung. Bei unregelmäßigem Zyklus verschiebt sich dieses Fenster,
+  und ein nach Kalender berechneter Tag kann weit neben der tatsächlichen Lutealphase liegen. Eine Messung in der
+  Follikelphase erzeugt systematisch niedrige Werte, die regelmäßig als Lutealinsuffizienz fehlgedeutet werden.
+
+  **Pulsatilität innerhalb der Lutealphase.** Die Progesteronsekretion des Corpus luteum folgt der LH-Pulsatilität,
+  sodass die Konzentration innerhalb von Stunden erheblich schwankt. Ein einzelner Wert in der Lutealphase sagt
+  deshalb zuverlässig, dass eine Ovulation stattgefunden hat, aber nur begrenzt etwas über die Qualität der
+  Lutealfunktion. Diagnostische Konstrukte, die aus einem einzelnen mittleren Lutealwert eine Lutealinsuffizienz
+  ableiten, überschreiten die Messgenauigkeit.
+
+  **Methodik.** Immunoassays für Progesteron haben im hohen Lutealbereich eine ausreichende Leistung, im
+  niedrigen Bereich und bei Männern dagegen eine große relative Unsicherheit, und Kreuzreaktivität mit
+  Steroidvorstufen ist methodenabhängig möglich. Für die Stadieneinteilung der reproduktiven Alterung gehört
+  Progesteron nicht zu den Konsensusmarkern, dort sind Blutungsmuster, FSH, AMH, Inhibin B und die Zahl antraler
+  Follikel maßgeblich.
+halfLife: >-
+  Eine Halbwertszeit für zirkulierendes Progesteron ist mir nicht mit einer Primärquelle belegt. Für die
+  Interpretation entscheidend ist die kurzfristige Schwankung durch die pulsatile Sekretion des Corpus luteum, die
+  innerhalb eines Tages Unterschiede erzeugt, die größer sein können als der Unterschied zwischen zwei Zyklen.
+highCauses:
+  - text: Lutealphase nach erfolgter Ovulation
+    mechanism: Progesteronbildung im Corpus luteum unter LH-Erhalt, physiologisch und der eigentliche Zweck der Messung
+    frequency: häufig
+  - text: Schwangerschaft
+    mechanism: Erhalt des Corpus luteum durch humanes Choriongonadotropin, später Übernahme durch die Plazenta
+    frequency: häufig
+  - text: Zufuhr von Progesteron oder Gestagenen
+    mechanism: Direkte Erhöhung, bei manchen synthetischen Gestagenen jedoch ohne Anstieg des gemessenen Progesterons
+    frequency: gelegentlich
+  - text: Kongenitale adrenale Hyperplasie
+    mechanism: Enzymdefekt staut Vorstufen oberhalb des Blocks an
+    frequency: selten
+  - text: Lutealzyste oder Corpus-luteum-Persistenz
+    mechanism: Verlängerte Progesteronbildung über den erwarteten Zeitpunkt hinaus
+    frequency: selten
+lowCauses:
+  - text: Messung in der Follikelphase
+    mechanism: Physiologisch niedrige Konzentration vor der Ovulation, der häufigste Grund für einen scheinbar pathologischen Wert
+    frequency: häufig
+  - text: Anovulatorischer Zyklus
+    mechanism: Ohne Ovulation entsteht kein Corpus luteum, ein Wert unter 5 ng/ml mitluteal ist hier der erwartete Befund
+    frequency: häufig
+  - text: Funktionelle hypothalamische Anovulation bei Energiedefizit oder hoher Trainingslast
+    mechanism: Verminderte GnRH-Pulsatilität ohne Follikelreifung und ohne Ovulation
+    frequency: häufig
+  - text: Polyzystisches Ovarsyndrom
+    mechanism: Gestörte Follikelselektion mit häufiger Anovulation
+    frequency: häufig
+  - text: Entnahme im Tief der pulsatilen Sekretion
+    mechanism: Die Progesteronabgabe folgt der LH-Pulsatilität, einzelne Werte können deutlich unter dem Tagesmittel liegen
+    frequency: gelegentlich
+  - text: Postmenopause
+    mechanism: Keine Corpus-luteum-Bildung, verbleibt nur der adrenale Anteil
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: >-
+    Keine ausgeprägte Tagesrhythmik, aber eine erhebliche Schwankung durch die pulsatile Sekretion. Entscheidend
+    ist der Zyklustag: Die Messung gehört in die Mitte der Lutealphase, etwa eine Woche nach der erwarteten
+    Ovulation
+  trainingPause: Keine quantifizierte Vorgabe belegt. Hohe Trainingslast mit Energiedefizit kann die Ovulation unterdrücken, was ein niedriges Progesteron als Folge und nicht als Messfehler erzeugt
+  interferences:
+    - Immunoassays können mit Steroidvorstufen kreuzreagieren, methodenabhängig
+    - Im niedrigen Bereich und bei Männern ist die relative Messunsicherheit groß
+    - Synthetische Gestagene erhöhen den gemessenen Progesteronwert nicht zwangsläufig
+    - Assays verschiedener Hersteller sind nicht vollständig harmonisiert
+confounders:
+  - Zyklustag und Länge der Follikelphase
+  - Zyklusregelmäßigkeit, weil ein nach Kalender berechneter Tag neben der Lutealphase liegen kann
+  - Pulsatilität zum Zeitpunkt der Entnahme
+  - Zufuhr von Progesteron oder Gestagenen
+  - Schwangerschaft
+  - Energiebilanz und Trainingslast
+pedTrtContext: >-
+  Bei Frauen mit hoher Trainingslast und Energiedefizit ist der häufigste Befund kein niedriges Progesteron an
+  sich, sondern ein anovulatorischer Zyklus: Ohne Ovulation entsteht kein Corpus luteum, und der mitluteale Wert
+  bleibt unter der Nachweisschwelle für eine Ovulation. Progesteron ist damit die objektive Größe, an der sich
+  eine funktionelle Zyklusstörung belegen lässt, während [LH](/guides/blutwerte/lh),
+  [FSH](/guides/blutwerte/fsh) und [Estradiol](/guides/blutwerte/estradiol) die Ebene der Störung zeigen. Ein
+  regelmäßiges Blutungsmuster schließt eine Anovulation nicht aus.
+
+  Für die Beurteilung gilt die Reihenfolge: zuerst der Zyklustag, dann der Wert. Ein Wert unter 5 ng/ml in der
+  Follikelphase ist kein Befund. Ein Wert unter 5 ng/ml in der Mitte der Lutealphase spricht gegen eine Ovulation,
+  und wegen der Sensitivität von 89,6 Prozent ist eine Wiederholung in einem zweiten Zyklus sinnvoll, bevor daraus
+  eine Einordnung folgt.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Mir liegt keine Validierungsstudie für Progesteron aus Kapillarblut gegen venöses Serum vor. Für die Frage
+    nach einer stattgefundenen Ovulation liegen die relevanten Konzentrationen im gut messbaren Bereich, was eine
+    Eignung plausibel macht, belegt ist sie nicht. Entscheidender als die Matrix bleibt der richtige Zyklustag.
+clusterWith:
+  - estradiol
+  - lh
+  - fsh
+  - prolaktin
+  - amh
+  - testosteron
+  - shbg
+calculators: []
+figures:
+  - hpg-achse
+tags:
+  - frauen-hormone
+pitfalls:
+  - Ein Progesteronwert ohne Zyklustag ist nicht interpretierbar, in der Follikelphase ist er physiologisch niedrig
+  - Ein Wert ab 5 ng/ml beweist die Ovulation nahezu, ein niedriger Wert schließt sie nicht aus
+  - Die pulsatile Sekretion des Corpus luteum macht einen Einzelwert für die Beurteilung der Lutealqualität untauglich
+  - Bei unregelmäßigem Zyklus liegt ein nach Kalender berechneter Tag häufig neben der tatsächlichen Lutealphase
+  - Ein regelmäßiges Blutungsmuster schließt eine Anovulation nicht aus
+  - Synthetische Gestagene erhöhen den gemessenen Progesteronwert nicht zwangsläufig
+  - Bei Männern und nach der Menopause hat der Wert keine eigenständige diagnostische Bedeutung
+  - ng/ml und nmol/l unterscheiden sich um den Faktor 3,18
+evidenceSummary: >-
+  **Grad B** für die Schwelle von 5 ng/ml als Ovulationsnachweis. Die Analyse stützt sich auf 107 Frauen über 326
+  Zyklen mit täglichem Monitoring aus Urin, Zervixschleim, Serum und Ultraschall, ist also methodisch dicht, aber
+  eine Sekundäranalyse einer Beobachtungsstudie mit nur ein bis zwei Serumwerten je Zyklus.
+
+  **Grad A** für die Physiologie der Luteinisierung und für die Zyklusabhängigkeit der Konzentration. Das ist
+  etabliertes Lehrbuchwissen und Grundlage jeder Zyklusdiagnostik.
+
+  **Grad C** für jede Beurteilung der Lutealqualität aus einem einzelnen mittleren Lutealwert. Die pulsatile
+  Sekretion erzeugt eine Streuung, die dafür zu groß ist, und validierte Grenzwerte für eine Lutealinsuffizienz
+  sind mir nicht belegt.
+
+  **Keine Angabe möglich** zu Referenzintervallen je Zyklusphase. Mir liegen dafür keine Werte aus einer
+  rückführbaren Methode mit ausreichender Fallzahl vor, deshalb wird hier nur die Entscheidungsschwelle geführt.
+evidence: B
+faq:
+  - question: 'Wann soll Progesteron gemessen werden?'
+    answer: >-
+      In der Mitte der Lutealphase, also etwa eine Woche nach der erwarteten Ovulation oder eine Woche vor der
+      erwarteten Blutung. In der Follikelphase ist der Wert physiologisch niedrig, und bei unregelmäßigem Zyklus
+      liegt ein nach Kalender berechneter Tag oft neben der Lutealphase.
+  - question: 'Beweist ein Progesteronwert, dass ich eine Ovulation hatte?'
+    answer: >-
+      Ein Wert ab 5 ng/ml praktisch ja, mit einer Spezifität von 98,4 Prozent. Umgekehrt gilt das nicht: Die
+      Sensitivität liegt bei 89,6 Prozent, ein niedriger Wert kann also auch durch den Entnahmezeitpunkt oder die
+      pulsatile Sekretion entstehen.
+  - question: 'Kann ich aus einem Lutealwert auf eine Gelbkörperschwäche schließen?'
+    answer: >-
+      Nur sehr begrenzt. Die Sekretion folgt der LH-Pulsatilität und schwankt innerhalb von Stunden erheblich.
+      Ein einzelner Wert belegt die Ovulation, nicht die Qualität der Lutealfunktion.
+  - question: 'Hat Progesteron bei Männern eine Bedeutung?'
+    answer: >-
+      Keine eigenständige. Das messbare Progesteron stammt dort aus der Nebennierenrinde und liegt niedrig, und
+      die relative Messunsicherheit der Immunoassays ist in diesem Bereich groß.
+sources:
+  - leiva-2015
+  - harlow-2012
+  - teede-2023
+  - verdonk-2019
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzintervalle für Progesteron je Zyklusphase aus einer rückführbaren Methode mit ausreichender Fallzahl suchen, bislang wird nur die Entscheidungsschwelle geführt
+  - field: halfLife
+    note: Primärquelle für die Halbwertszeit von Progesteron suchen
+  - field: mechanism
+    note: Ausmaß der pulsatilen Progesteronschwankung innerhalb der Lutealphase quantitativ mit einer Primärquelle belegen
+  - field: highCauses
+    note: Progesteronverlauf in der Frühschwangerschaft und den Übergang von Corpus luteum auf Plazenta mit einer eigenen Primärquelle belegen
+  - field: preanalytics.interferences
+    note: Kreuzreaktivität von Progesteron-Immunoassays mit Steroidvorstufen mit einer Primärquelle belegen
+  - field: capillary
+    note: Validierungsstudie für Progesteron aus Kapillar- oder Tasso-Proben gegen venöses Serum suchen

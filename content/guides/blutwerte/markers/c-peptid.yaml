@@ -1,0 +1,176 @@
+slug: c-peptid
+name: C-Peptid
+abbreviations:
+  - CP
+  - C-Pep
+synonyms:
+  - Connecting Peptide
+  - Verbindungspeptid
+  - C-Peptide
+  - Insulin-Eigenproduktion
+  - connecting peptide
+englishName: C-peptide
+category: glukose
+matrix: Serum
+tube: EDTA-Plasma ist bei Raumtemperatur mindestens 24 Stunden stabil, Serum nur etwa 6 Stunden. Hämolyse vermeiden
+conversion: cPeptide
+ranges:
+  - sex: all
+    high: 0.2
+    unit: nmol/l
+    condition: stimuliert, also nicht nüchtern bei Glukose über 8 mmol/l, nach Glukagon oder Mischmahlzeit
+    type: klinische-schwelle
+    label: Absoluter Insulinmangel bei insulinbehandeltem Diabetes, nüchtern entspricht das etwa unter 0,08 nmol/l
+    evidence: B
+    sourceIds:
+      - jones-2013
+  - sex: all
+    high: 0.6
+    unit: nmol/l
+    condition: stimuliert, bei insulinbehandeltem Diabetes
+    type: klinische-schwelle
+    label: Ausgeprägter Insulinmangel, Typ-1-Diabetes wahrscheinlich, nüchtern entspricht das etwa unter 0,25 nmol/l
+    evidence: B
+    sourceIds:
+      - jones-2013
+summary: >-
+  C-Peptid entsteht in der Betazelle im Verhältnis eins zu eins mit Insulin, wird aber kaum von der Leber aufgenommen
+  und hat eine längere Halbwertszeit. Es misst deshalb die eigene Insulinsekretion genauer als Insulin selbst und wird
+  durch injiziertes Insulin nicht erfasst. Die Ausscheidung läuft zu etwa der Hälfte über die Niere, bei
+  eingeschränkter Nierenfunktion ist der Wert erhöht.
+metaDescription: C-Peptid als Marker der eigenen Insulinsekretion, Schwellen 0,2 und 0,6 nmol/l, Abgrenzung exogenes Insulin, Niere und Präanalytik.
+physiology: >-
+  Proinsulin wird in den Sekretgranula der Betazelle in Insulin und C-Peptid gespalten, beide werden äquimolar
+  freigesetzt. Insulin wird beim ersten Leberdurchgang zu etwa der Hälfte aufgenommen, C-Peptid praktisch nicht. Die
+  Halbwertszeit beträgt 20 bis 30 Minuten gegenüber 3 bis 5 Minuten für Insulin, die periphere Konzentration liegt
+  dadurch etwa fünfmal höher (**Jones 2013**). Polonsky und Rubenstein beschreiben C-Peptid deshalb als
+  semiquantitativen Marker der Betazellsekretion und warnen zugleich, dass die exakte Berechnung von Sekretionsraten
+  aus peripheren Werten nicht validiert ist.
+
+  Etwa die Hälfte des C-Peptids wird über die Niere eliminiert, überwiegend durch peritubulären Abbau, rund 5 Prozent
+  erscheinen unverändert im Urin.
+mechanism: >-
+  **Klassifikation des Diabetes.** Jones und Hattersley schlagen für insulinbehandelte Patienten Schwellen vor:
+  stimuliertes C-Peptid unter 0,2 nmol/l (nüchtern unter 0,08) bedeutet absoluten Insulinmangel, unter 0,6 nmol/l
+  (nüchtern unter 0,25) einen ausgeprägten Mangel und wahrscheinlichen Typ-1-Diabetes. Persistiert C-Peptid über diesen
+  Werten länger als drei bis fünf Jahre nach Diagnose, spricht das eher für Typ-2- oder monogenen Diabetes. Die Autoren
+  betonen, dass Werte nahe an den Schwellen mit Vorsicht zu lesen sind, weil Assays nicht standardisiert sind. Eine
+  gleichzeitig gemessene Glukose über 8 mmol/l gilt als stimulierter Zustand, Hypoglykämie unterdrückt dagegen Insulin
+  und C-Peptid.
+
+  **Exogenes gegen endogenes Insulin.** Weil injiziertes Insulin kein C-Peptid enthält, trennt das Verhältnis beider
+  Werte die Quelle. Hohes Insulin bei niedrigem C-Peptid zeigt exogene Zufuhr, hohes Insulin bei hohem C-Peptid
+  endogene Mehrsekretion. Die Endocrine-Society-Leitlinie von Cryer empfiehlt bei Verdacht auf endogenen
+  Hyperinsulinismus Glukose, Insulin, C-Peptid, Proinsulin, Beta-Hydroxybutyrat und Sulfonylharnstoffe während einer
+  Hypoglykämie zu bestimmen.
+
+  **Einheiten.** 1 nmol/l entspricht 1000 pmol/l und rund 3 ng/ml.
+halfLife: >-
+  20 bis 30 Minuten (**Jones 2013**), deutlich länger als Insulin. Bei Niereninsuffizienz verlängert sich die
+  Verweildauer und der Wert steigt.
+highCauses:
+  - text: Insulinresistenz mit kompensatorischer Mehrsekretion
+    mechanism: Die Betazelle sezerniert mehr Insulin und damit mehr C-Peptid
+    frequency: häufig
+  - text: Eingeschränkte Nierenfunktion
+    mechanism: Die Hälfte der Elimination fällt weg, der Wert ist falsch hoch bezogen auf die Sekretion
+    frequency: gelegentlich
+  - text: Insulinom und andere Formen des endogenen Hyperinsulinismus
+    mechanism: Autonome Sekretion von Insulin und C-Peptid auch bei Hypoglykämie
+    frequency: selten
+  - text: Sulfonylharnstoffe und Glinide
+    mechanism: Pharmakologisch gesteigerte Sekretion
+    frequency: gelegentlich
+  - text: Nicht nüchterne Entnahme
+    mechanism: Mahlzeitenstimulierte Sekretion
+    frequency: häufig
+lowCauses:
+  - text: Typ-1-Diabetes und Betazellverlust
+    mechanism: Fehlende Eigenproduktion
+    frequency: gelegentlich
+  - text: Exogenes Insulin
+    mechanism: Rückkopplung über Glukose und Insulin unterdrückt die eigene Sekretion, injiziertes Insulin enthält kein C-Peptid
+    frequency: gelegentlich
+  - text: Hypoglykämie während der Entnahme
+    mechanism: Physiologische Hemmung der Sekretion
+    frequency: gelegentlich
+  - text: Hämolysierte Probe
+    mechanism: Abbau in der Probe, zunehmend mit Grad und Standzeit
+    frequency: gelegentlich
+  - text: Serumprobe, die länger als 6 Stunden ungekühlt lag
+    mechanism: Degradation im Serum, in EDTA dagegen stabil
+    frequency: gelegentlich
+preanalytics:
+  fasting: empfohlen
+  timeOfDay: Für Nüchternwerte morgens, alternativ stimuliert mit gleichzeitiger Glukose über 8 mmol/l
+  trainingPause: Am Entnahmetag keine Belastung vor der Blutabnahme
+  interferences:
+    - Hämolyse senkt den Messwert
+    - Serum ist nur etwa 6 Stunden stabil, EDTA-Plasma mindestens 24 Stunden
+    - Assays sind nicht standardisiert, Werte nahe an Schwellen sind unsicher
+    - Proinsulin kreuzreagiert bei modernen Assays meist unter 10 Prozent
+confounders:
+  - Nierenfunktion
+  - Gleichzeitige Glukose
+  - Nüchtern oder stimuliert
+  - Röhrchentyp und Standzeit
+  - Insulintherapie und Sekretagoga
+pedTrtContext: >-
+  C-Peptid ist der Marker, der die eigene Betazellsekretion von zugeführtem Insulin trennt. Unter exogenem Insulin
+  bleibt C-Peptid niedrig, während der Insulinassay hohe Werte zeigt. Für die Einschätzung von Insulinresistenz unter
+  Wachstumshormon ist es dagegen weniger etabliert als Nüchtern-Insulin und HOMA, nach Jones und Hattersley ist die
+  Evidenz für C-Peptid in diesem Kontext begrenzt. Bei eingeschränkter Nierenfunktion liegt der Wert höher, ohne dass
+  mehr sezerniert wird, siehe [eGFR](/guides/blutwerte/egfr).
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für kapillare Entnahmen wurde keine Validierung ausgewertet. Für die Verlaufsbeurteilung gibt es mit dem
+    C-Peptid-Kreatinin-Quotienten im Spontanurin eine etablierte nichtinvasive Alternative (Jones und Hattersley).
+clusterWith:
+  - insulin
+  - nuechtern-insulin
+  - glukose
+  - nuechtern-glukose
+  - homa-index
+  - hba1c
+  - kreatinin
+  - egfr
+figures:
+  - glukose-insulin
+tags:
+  - trt-ped
+pitfalls:
+  - Bei eingeschränkter Nierenfunktion ist C-Peptid erhöht, ohne dass mehr Insulin sezerniert wird
+  - Eine Messung während Hypoglykämie unterdrückt den Wert, die gleichzeitige Glukose gehört dazu
+  - Serumproben degradieren nach etwa 6 Stunden, EDTA ist stabiler
+  - Werte nahe an 0,2 oder 0,6 nmol/l sind wegen fehlender Standardisierung unsicher
+  - 1 nmol/l entspricht rund 3 ng/ml, Einheitenverwechslungen sind häufig
+evidenceSummary: >-
+  **Grad A** für das Prinzip: äquimolare Freisetzung, vernachlässigbare hepatische Extraktion und längere
+  Halbwertszeit machen C-Peptid zum besseren Sekretionsmarker als Insulin.
+
+  **Grad B** für die Schwellen 0,2 und 0,6 nmol/l. Sie stammen aus mehreren Kohorten, überwiegend mit europäischer
+  Abstammung, und wurden mit unterschiedlichen Assays und Stimulationstests gewonnen.
+
+  **Grad B** für die Präanalytik. Die Stabilität in EDTA und die Hämolyseinterferenz sind in Einzelstudien gezeigt.
+evidence: B
+faq:
+  - question: Was sagt ein niedriger C-Peptid-Wert aus?
+    answer: Er zeigt, dass die Betazelle wenig Insulin produziert. Stimuliert unter 0,2 nmol/l spricht für absoluten Insulinmangel, sofern zur Entnahme keine Hypoglykämie bestand.
+  - question: Warum C-Peptid statt Insulin messen?
+    answer: C-Peptid wird kaum von der Leber aufgenommen, lebt länger und erfasst kein injiziertes Insulin. Es zeigt die eigene Sekretion genauer.
+  - question: Beeinflusst die Niere C-Peptid?
+    answer: Ja. Etwa die Hälfte wird über die Niere abgebaut, bei Niereninsuffizienz ist der Wert erhöht.
+sources:
+  - jones-2013
+  - leighton-2017
+  - polonsky-1984
+  - cryer-2009
+  - wu-2016
+lastReviewed: '2026-12-07'
+verify:
+  - field: lowCauses
+    note: Unterdrückung der endogenen Sekretion durch exogenes Insulin mit einer Primärquelle quantifizieren
+  - field: mechanism
+    note: Konkrete Grenzwerte für Insulin, C-Peptid und Proinsulin bei endogenem Hyperinsulinismus aus dem Volltext von Cryer 2009 ergänzen

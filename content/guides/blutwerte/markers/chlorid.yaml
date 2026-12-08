@@ -1,0 +1,130 @@
+slug: chlorid
+name: Chlorid
+abbreviations:
+  - Cl
+  - Cl-
+synonyms:
+  - Serumchlorid
+  - Chloridwert
+  - Hyperchlorämie
+  - Hypochlorämie
+  - Anionenlücke
+  - chloride
+englishName: Chloride
+category: elektrolyte
+matrix: Serum
+tube: Serum oder Lithium-Heparin-Plasma
+conversion: monovalentIon
+ranges: []
+summary: >-
+  Chlorid ist nach Natrium das häufigste Elektrolyt im Serum und das wichtigste extrazelluläre Anion. Allein
+  betrachtet sagt es wenig, aussagekräftig wird es im Verhältnis zu Natrium und Bicarbonat. Ein abweichendes Chlorid
+  zeigt meist eine Säure-Basen-Störung an: Hyperchlorämie begleitet eine Azidose mit normaler Anionenlücke,
+  Hypochlorämie eine metabolische Alkalose, etwa nach Erbrechen oder unter Diuretika.
+metaDescription: Chlorid im Säure-Basen-Haushalt. Hyperchlorämie, Hypochlorämie, Anionenlücke und Einfluss von Erbrechen, Diuretika und Kochsalzinfusion.
+physiology: >-
+  Chlorid folgt Natrium passiv oder über gekoppelte Transporter wie den Na-K-2Cl-Cotransporter der Henle-Schleife
+  und den Na-Cl-Cotransporter des distalen Tubulus. Es trägt zur Osmolalität bei, wahrt die Elektroneutralität und
+  ist eng mit dem Bicarbonat gekoppelt: Wird Bicarbonat verloren, hält die Niere Chlorid zurück, und umgekehrt.
+  Die Magenschleimhaut sezerniert Salzsäure, Erbrechen bedeutet deshalb Chlorid- und Säureverlust.
+
+  Berend beschreibt Chlorid als zentralen Bestandteil der Säure-Basen-Diagnostik und betont, dass ein abnormes
+  Chlorid allein meist auf eine zugrunde liegende metabolische Azidose oder Alkalose hinweist.
+mechanism: >-
+  **Anionenlücke.** Die Differenz aus Natrium und der Summe von Chlorid und Bicarbonat schätzt die nicht gemessenen
+  Anionen. Bei metabolischer Azidose trennt sie zwei Gruppen: Eine erhöhte Anionenlücke spricht für zusätzliche
+  Säuren wie Laktat, Ketonkörper oder Toxine, eine normale Anionenlücke mit erhöhtem Chlorid für Bicarbonatverlust,
+  etwa durch Durchfall oder renale tubuläre Azidose, oder für Chloridzufuhr.
+
+  **Hyperchlorämie** entsteht außerdem durch Infusion großer Mengen isotoner Kochsalzlösung, deren Chloridgehalt
+  über dem des Plasmas liegt, und durch Wasserverlust mit gleichzeitigem Natriumanstieg.
+
+  **Hypochlorämie** entsteht durch Erbrechen oder Magensonde, unter Schleifen- und Thiaziddiuretika sowie bei
+  Überwässerung parallel zur Hyponatriämie. Ein Chloridmangel unterhält eine metabolische Alkalose, weil die Niere
+  Bicarbonat ohne ausreichend Chlorid nicht ausscheiden kann.
+
+  **Schweiß** enthält Chlorid, bei Mukoviszidose stark erhöht, was der Schweißtest nutzt. Bei Gesunden bewegt
+  Schwitzen das Serumchlorid wenig, weil Wasser mitverloren geht.
+highCauses:
+  - text: Azidose mit normaler Anionenlücke durch Durchfall
+    mechanism: Bicarbonatverlust, renale Chloridretention
+    frequency: gelegentlich
+  - text: Renale tubuläre Azidose
+    mechanism: Gestörte Säureausscheidung oder Bicarbonatresorption
+    frequency: selten
+  - text: Große Mengen isotoner Kochsalzlösung
+    mechanism: Chloridzufuhr über dem Plasmaniveau
+    frequency: gelegentlich
+  - text: Wasserverlust mit Hypernatriämie
+    mechanism: Konzentration aller Elektrolyte
+    frequency: gelegentlich
+lowCauses:
+  - text: Erbrechen
+    mechanism: Verlust von Salzsäure, metabolische Alkalose
+    frequency: gelegentlich
+  - text: Schleifen- und Thiaziddiuretika
+    mechanism: Gesteigerte renale Natrium- und Chloridausscheidung
+    frequency: häufig
+  - text: Überwässerung und Hyponatriämie
+    mechanism: Verdünnung
+    frequency: gelegentlich
+  - text: Chronische respiratorische Azidose
+    mechanism: Renale Kompensation hält Bicarbonat zurück und scheidet Chlorid aus
+    frequency: selten
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Beliebig
+  interferences:
+    - Bromid aus Medikamenten oder Nahrungsergänzung kann je nach Methode falsch hohes Chlorid ergeben
+    - Indirekte ionenselektive Messung ist bei stark erhöhten Lipiden oder Proteinen falsch niedrig, wie bei Natrium
+confounders:
+  - Diuretika
+  - Erbrechen oder Durchfall in den Tagen vorher
+  - Infusionen
+  - Säure-Basen-Status
+pedTrtContext: >-
+  Im Kraftsport ist Chlorid vor allem bei Diuretikagebrauch und bei Erbrechen relevant, etwa bei restriktiven
+  Diätphasen. Beides senkt Chlorid und erzeugt eine metabolische Alkalose, die mit Hypokaliämie einhergeht.
+  Direkte Effekte von Androgenen auf das Chlorid sind mir nicht belegt bekannt. Sinnvoll ist Chlorid nur zusammen
+  mit [Natrium](/guides/blutwerte/natrium), [Kalium](/guides/blutwerte/kalium) und Bicarbonat zu lesen.
+capillary:
+  fingerprick: unklar
+  tasso: unklar
+  note: >-
+    Für Chlorid aus Fingerprick oder Tasso gegen venöses Serum liegt mir keine Vergleichsstudie vor.
+clusterWith:
+  - natrium
+  - kalium
+  - laktat
+  - kreatinin
+figures: []
+tags: []
+pitfalls:
+  - Chlorid allein ist selten aussagekräftig, erst mit Natrium und Bicarbonat
+  - Hohes Chlorid bei normaler Anionenlücke spricht für Bicarbonatverlust oder Chloridzufuhr
+  - Niedriges Chlorid begleitet die metabolische Alkalose nach Erbrechen oder unter Diuretika
+  - Bromidhaltige Präparate können ein falsch hohes Chlorid vortäuschen
+evidenceSummary: >-
+  **Grad A** für die Rolle des Chlorids im Säure-Basen-Haushalt und die Anionenlücke als diagnostisches Werkzeug.
+  Das ist physiologischer Lehrbuchkonsens, zusammengefasst in der Übersicht von Berend.
+
+  **Grad C** für die quantitative Bedeutung einzelner Ursachen in Nicht-Klinik-Populationen. Die verfügbaren Daten
+  stammen überwiegend aus Intensivmedizin und Klinik.
+
+  Ein Referenzbereich mit geprüfter Primärquelle liegt hier nicht vor.
+evidence: B
+faq:
+  - question: Was bedeutet ein erhöhtes Chlorid?
+    answer: Meist eine Azidose mit normaler Anionenlücke, etwa nach Durchfall, oder Chloridzufuhr durch Kochsalzinfusion. Erst zusammen mit Natrium und Bicarbonat lässt es sich deuten.
+  - question: Was ist die Anionenlücke?
+    answer: Natrium minus Chlorid minus Bicarbonat. Sie schätzt die nicht gemessenen Anionen und hilft, bei einer Azidose zwischen zusätzlichen Säuren und Bicarbonatverlust zu unterscheiden.
+sources:
+  - berend-2012
+lastReviewed: '2026-12-07'
+verify:
+  - field: ranges
+    note: Referenzbereich für Chlorid bei Erwachsenen mit Primärquelle ergänzen
+  - field: mechanism
+    note: Anionenlücke, Hyperchlorämie nach Kochsalzinfusion und chloridabhängige Alkalose mit Primärquellen belegen, Berend 2012 lag nur als Abstract vor
+  - field: preanalytics
+    note: Bromid-Interferenz bei ionenselektiver Chloridmessung mit einer Primärquelle belegen

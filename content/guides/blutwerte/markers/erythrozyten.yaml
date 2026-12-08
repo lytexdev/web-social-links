@@ -1,0 +1,252 @@
+slug: erythrozyten
+name: Erythrozyten
+abbreviations:
+  - RBC
+  - Ery
+  - Erys
+  - E
+synonyms:
+  - rote Blutkörperchen
+  - Erythrozytenzahl
+  - rote Blutzellen
+  - red blood cell count
+  - red cell count
+englishName: Red blood cell count
+category: blutbild
+matrix: Vollblut
+tube: EDTA-Vollblut, Messung möglichst innerhalb von vier Stunden nach der Entnahme
+conversion: cellsTera
+ranges:
+  - sex: m
+    ageMin: 18
+    ageMax: 65
+    low: 4.43
+    high: 6.07
+    unit: 10^12/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Männer 18 bis 65 Jahre
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+  - sex: f
+    ageMin: 18
+    ageMax: 65
+    low: 3.96
+    high: 5.31
+    unit: 10^12/l
+    type: referenz
+    label: Referenzintervall aus einer nationalen Multicenterstudie, Frauen 18 bis 65 Jahre
+    evidence: B
+    sourceIds:
+      - ozarda-2017
+summary: >-
+  Die Erythrozytenzahl ist eine Konzentrationsangabe und damit immer auch eine Aussage über das
+  Plasmavolumen. Sie steigt bei Dehydratation und im Stehen, sie fällt bei Plasmavolumenexpansion,
+  etwa unter Ausdauertraining. Für die Anämiediagnostik ist sie allein wenig wert, erst mit
+  [Hämoglobin](/guides/blutwerte/haemoglobin), [Hämatokrit](/guides/blutwerte/haematokrit) und den
+  Indizes [MCV](/guides/blutwerte/mcv) und [MCH](/guides/blutwerte/mch) wird sie interpretierbar.
+metaDescription: Erythrozytenzahl als Konzentrationsmaß, Referenzbereiche nach Geschlecht, Einfluss von Plasmavolumen, Körperlage, Höhe und Androgenen.
+physiology: >-
+  Erythrozyten entstehen im Knochenmark aus der erythroiden Reihe unter Steuerung von
+  Erythropoetin, das die Niere sauerstoffabhängig über den HIF-Signalweg bildet. Die Zelle verliert
+  im letzten Reifungsschritt Zellkern und Mitochondrien, gewinnt ihre Energie ausschließlich aus
+  der anaeroben Glykolyse und trägt rund ein Drittel ihres Volumens als Hämoglobin.
+
+  Die mittlere Lebensdauer wird mit etwa 120 Tagen angegeben, abgeleitet aus der endogenen
+  Kohlenmonoxidproduktion beim Hämabbau (**Krishnan 2009**). Dieselbe Arbeit zeigt, warum die Zahl
+  unsicher ist: Sie beruht auf der Annahme, dass 70 Prozent des endogenen CO aus dem
+  Erythrozytenumsatz stammen. Bei gesteigertem Umsatz, etwa bei Hämolyse, überschätzt die Formel
+  die Lebensdauer deutlich.
+mechanism: >-
+  **Die Zahl ist ein Quotient.** Gemessen wird die Zellkonzentration, nicht die Erythrozytenmasse.
+  Jede Änderung des Plasmavolumens verschiebt den Wert, ohne dass eine Zelle entstanden oder
+  abgebaut worden wäre. In einer kontrollierten Untersuchung an 19 Probanden fiel das
+  Plasmavolumen um 3,4 Prozent beim Wechsel vom Liegen zum Sitzen und um 14,1 Prozent vom Liegen
+  zum Stehen (**Lippi 2015**). Entsprechend stiegen Erythrozytenzahl, Hämoglobin und Hämatokrit in
+  derselben Probandengruppe klinisch relevant an, sobald die Entnahme im Stehen statt im Liegen
+  erfolgte (**Lima-Oliveira 2017**).
+
+  **Masse gegen Konzentration.** Bei Ausdauertrainierten expandiert das Plasmavolumen stärker als
+  die Erythrozytenmasse, die Konzentration sinkt und erzeugt das Bild einer Anämie, obwohl die
+  Gesamthämoglobinmasse normal oder erhöht ist. Diese dilutionale Pseudoanämie normalisiert sich
+  nach drei bis fünf Tagen ohne Training (**Shaskey 2000**). Dass die Masse die eigentliche
+  Zielgröße ist, zeigt der Vergleich von Eliteläufern: Kenianische und deutsche Läufer hatten mit
+  14,2 und 14,0 g je kg Körpergewicht praktisch dieselbe relative Hämoglobinmasse, und bei den
+  Kenianern fiel die absolute Masse während sechs Wochen auf Meereshöhe von 813 auf 767 g
+  (**Prommer 2010**).
+
+  **Erythropoetin als Stellgröße.** Hypoxie durch Höhe, Rauchen oder Lungenerkrankung erhöht die
+  Erythropoetinproduktion und damit die Zellzahl. Androgene greifen am gleichen System an, siehe
+  den Abschnitt zu PED und TRT.
+halfLife: >-
+  Einzelne Erythrozyten leben etwa 120 Tage, der Pool erneuert sich also mit rund einem Prozent
+  pro Tag. Eine Therapie oder ein Mangel verändert die Zellzahl deshalb über Wochen, nicht über
+  Tage. Konzentrationsänderungen innerhalb von Stunden sind fast immer Volumeneffekte.
+highCauses:
+  - text: Dehydratation, Diuretika, Entnahme im Stehen
+    mechanism: Plasmavolumen fällt, die Zellkonzentration steigt ohne Änderung der Erythrozytenmasse
+    frequency: häufig
+  - text: Exogene Androgene und Erythropoese-stimulierende Substanzen
+    mechanism: Erythropoetinanstieg plus Hepcidinsuppression, dadurch höhere Eisenverfügbarkeit für die Erythropoese
+    frequency: gelegentlich
+  - text: Aufenthalt oder Wohnsitz in Höhe
+    mechanism: Niedrigerer Sauerstoffpartialdruck steigert die Erythropoetinbildung, der Anstieg beträgt je 1000 Höhenmeter rund 0,6 g/dl Hämoglobin, in den Anden rund 1 g/dl
+    frequency: gelegentlich
+  - text: Rauchen
+    mechanism: Kohlenmonoxid besetzt Bindungsstellen am Hämoglobin, die funktionelle Hypoxie treibt die Erythropoese
+    frequency: häufig
+  - text: Schlafapnoe und chronische Lungenerkrankung
+    mechanism: Intermittierende oder dauerhafte Hypoxämie mit erhöhtem Erythropoetin
+    frequency: gelegentlich
+  - text: Polycythaemia vera
+    mechanism: Klonale Erythropoese, meist mit JAK2-Mutation, Erythropoetin niedrig statt hoch
+    frequency: selten
+  - text: Thalassämie-Merkmal
+    mechanism: Viele kleine Zellen bei normalem oder niedrigem Hämoglobin, die Zellzahl ist hoch, MCV und MCH sind niedrig
+    frequency: gelegentlich
+lowCauses:
+  - text: Eisenmangel
+    mechanism: Begrenzte Hämsynthese, zuerst fallen MCV und MCH, die Zellzahl folgt
+    frequency: häufig
+  - text: Plasmavolumenexpansion durch Ausdauertraining
+    mechanism: Dilutionale Pseudoanämie, die Hämoglobinmasse ist normal, die Konzentration nicht
+    frequency: häufig
+  - text: Blutverlust, auch über Menstruation und Darm
+    mechanism: Verlust von Zellen und Eisen gleichzeitig
+    frequency: häufig
+  - text: Vitamin-B12- oder Folatmangel
+    mechanism: Gestörte DNA-Synthese führt zu ineffektiver Erythropoese mit wenigen, großen Zellen
+    frequency: gelegentlich
+  - text: Chronische Nierenerkrankung
+    mechanism: Verminderte Erythropoetinproduktion im peritubulären Interstitium
+    frequency: gelegentlich
+  - text: Entzündung und chronische Erkrankung
+    mechanism: Interleukin-6 erhöht Hepcidin, die Eisenfreisetzung aus Makrophagen wird blockiert, zusätzlich hemmen Zytokine die erythroide Vorläuferproliferation
+    frequency: häufig
+  - text: Hämolyse
+    mechanism: Verkürzte Lebensdauer, Retikulozyten und LDH steigen, Haptoglobin fällt
+    frequency: gelegentlich
+  - text: Schwangerschaft
+    mechanism: Physiologische Plasmavolumenexpansion, deshalb gelten eigene Schwellen je Trimester
+    frequency: häufig
+preanalytics:
+  fasting: irrelevant
+  timeOfDay: Keine relevante zirkadiane Rhythmik. Entscheidend ist die Körperlage, denn nach 20 Minuten Stehen liegen Zellzahl, Hämoglobin und Hämatokrit höher als nach 25 Minuten Liegen
+  trainingPause: Nach harten Ausdauereinheiten kann der Wert über Tage durch Plasmavolumenverschiebungen schwanken. Für eine Statusbestimmung sind zwei bis drei Tage ohne erschöpfende Belastung und ein normaler Hydratationszustand sinnvoll
+  interferences:
+    - Lange Stauung und Faustpumpen verschieben Plasma ins Interstitium und erhöhen die Zellkonzentration
+    - Kälteagglutinine lassen Erythrozyten verklumpen, die Zählung fällt dann falsch niedrig aus
+    - Starke Leukozytose kann in manchen Analysatoren in den Erythrozytenkanal einstreuen
+    - Verzögerte Messung und Lagerung verändern das Zellvolumen und damit abgeleitete Indizes
+confounders:
+  - Hydratationszustand und Flüssigkeitsaufnahme vor der Entnahme
+  - Körperlage während der Entnahme
+  - Höhenaufenthalt in den Wochen davor
+  - Rauchen
+  - Ausdauertrainingsumfang
+  - Schwangerschaft
+  - Androgenzufuhr
+pedTrtContext: >-
+  Androgene stimulieren die Erythropoese auf zwei Wegen. In einem randomisierten Versuch an
+  älteren Männern stiegen Hämoglobin und Hämatokrit um 7 bis 10 Prozent, begleitet von höherem
+  Erythropoetin und niedrigerem Hepcidin und Ferritin nach einem und drei Monaten. Nach sechs
+  Monaten lagen Erythropoetin und Hepcidin wieder nahe dem Ausgangswert, Erythropoetin war aber
+  bei bereits erhöhtem Hämoglobin nicht supprimiert. Die Autoren deuten das als neuen Sollwert der
+  Erythropoetin-Hämoglobin-Beziehung, zusätzlich stieg der lösliche Transferrinrezeptor als
+  Zeichen erhöhter Eisenverwertung (**Bachman 2014**).
+
+  Die Erythrozytenzahl ist dabei nur das Begleitsignal. Monitoringgröße ist der
+  [Hämatokrit](/guides/blutwerte/haematokrit), für den die Endocrine-Society-Leitlinie konkrete
+  Schwellen nennt. Erwartbar ist außerdem ein fallendes [Ferritin](/guides/blutwerte/ferritin) bei
+  steigender Zellzahl, weil Speichereisen in die Erythropoese wandert.
+capillary:
+  fingerprick: eingeschränkt
+  tasso: unklar
+  note: >-
+    Für aufeinanderfolgende Tropfen aus einem einzigen Fingerstich war der Variationskoeffizient
+    gegenüber venösen Kontrollen für Hämoglobin bis zu 3,4-fach erhöht, für Leukozyten bis zu
+    5,7-fach und für Thrombozyten bis zu 4-fach. Ab einem Volumen von 60 bis 100 µl lagen die
+    Schwankungen innerhalb der Gerätevariabilität (**Bond 2015**). Für die Erythrozytenzahl
+    folgt daraus, dass eine Einzelmessung aus einem kleinen Tropfen ist für Verläufe zu unpräzise ist. Eine
+    ausreichend große Kapillarprobe in ein EDTA-Gefäß ist methodisch plausibel, aber nicht
+    eigenständig gegen venöses Vollblut validiert.
+clusterWith:
+  - haemoglobin
+  - haematokrit
+  - mcv
+  - mch
+  - mchc
+  - rdw
+  - ferritin
+  - eisen
+  - transferrinsaettigung
+  - vitamin-b12
+  - folat
+  - kreatinin
+  - testosteron
+figures:
+  - erythrozyten-lebenszyklus
+  - zentrifuge
+tags:
+  - kraftsport
+  - trt-ped
+pitfalls:
+  - Die Zellzahl misst eine Konzentration und nicht die Erythrozytenmasse, Volumeneffekte sehen wie Krankheit aus
+  - Eine Entnahme im Stehen liefert systematisch höhere Werte als eine im Liegen
+  - Bei Thalassämie-Merkmal ist die Zellzahl hoch und das Hämoglobin niedrig, die Konstellation wird als Eisenmangel fehlgedeutet
+  - Ohne MCV und MCH trennt die Zellzahl keine Anämieform
+  - Eine isolierte Erhöhung ohne Symptome ist meist Hämokonzentration, Rauchen oder Höhe und nicht Polycythaemia vera
+  - Die Einheiten 10^12/l, Mio/µl und /pl bezeichnen denselben Zahlenwert
+evidenceSummary: >-
+  **Grad A** für die Physiologie: Erythropoetinsteuerung, kernlose Zelle und Hämoglobinbeladung
+  sind gesichertes Lehrbuchwissen und werden hier nur insoweit zitiert, wie sie für die
+  Interpretation gebraucht werden.
+
+  **Grad B** für die angegebenen Referenzintervalle. Sie stammen aus einer nach CLSI-Vorgaben
+  durchgeführten Multicenterstudie mit rund 2400 ausgewerteten Personen, in der
+  Geschlechtstrennung für Erythrozyten, Hämoglobin und Hämatokrit statistisch erforderlich war.
+  Dieselbe Arbeit fand regionale Unterschiede, die sich zu einem Teil über die Höhenlage des
+  Wohnorts erklären, und einen altersabhängigen Abfall bei Männern. Laborspezifische Bereiche
+  bleiben deshalb vorrangig.
+
+  **Grad B** für den Volumeneffekt der Körperlage. Die Grundlage sind zwei kontrollierte
+  Untersuchungen derselben Arbeitsgruppe an jeweils 19 Probanden, die Richtung ist konsistent, die
+  Fallzahl klein.
+
+  **Grad B** für die dilutionale Pseudoanämie. Der Mechanismus ist über
+  Hämoglobinmassemessungen gut belegt, die Rückbildung innerhalb von drei bis fünf Tagen stammt
+  aus einer Übersichtsarbeit und nicht aus einer eigenen Interventionsstudie.
+
+  **Grad C** für jeden Zielwert innerhalb des Referenzbereichs. Es gibt keine Studie, die eine
+  Erythrozytenzahl gegen eine andere geprüft hat.
+evidence: B
+faq:
+  - question: Was bedeutet eine erhöhte Erythrozytenzahl?
+    answer: Meist nichts Krankhaftes. Häufige Gründe sind Flüssigkeitsmangel, Entnahme im Stehen, Rauchen, Höhenaufenthalt und Androgenzufuhr. Erst wenn Hämatokrit und Hämoglobin dauerhaft erhöht bleiben und der Hydratationszustand normal ist, wird eine Abklärung sinnvoll.
+  - question: Warum habe ich als Ausdauersportler niedrige Werte?
+    answer: Weil Training das Plasmavolumen stärker erhöht als die Erythrozytenmasse. Die Konzentration sinkt, die Gesamthämoglobinmasse bleibt normal. Nach drei bis fünf Tagen Trainingspause gleicht sich der Wert an.
+  - question: Reicht die Erythrozytenzahl, um eine Anämie zu erkennen?
+    answer: Nein. Die Anämiedefinition läuft über die Hämoglobinkonzentration, die Ursachenzuordnung über MCV, MCH, RDW und den Eisenstatus.
+sources:
+  - ozarda-2017
+  - wu-2015
+  - lippi-2015
+  - lima-oliveira-2017
+  - shaskey-2000
+  - prommer-2010
+  - krishnan-2009
+  - bachman-2014
+  - gassmann-2019
+  - vantiel-2002
+  - bond-2015
+  - braat-2024
+lastReviewed: '2026-12-07'
+verify:
+  - field: physiology
+    note: Primärquelle für die Erythrozytenlebensdauer von rund 120 Tagen aus einer Markierungsstudie ergänzen, Krishnan 2009 diskutiert nur die CO-basierte Schätzung
+  - field: highCauses
+    note: Höhe der Erythrozytose bei Schlafapnoe und bei Rauchern jeweils mit einer eigenen Primärquelle quantifizieren
+  - field: capillary
+    note: Validierungsstudie für die Erythrozytenzahl aus Kapillar- oder Tasso-Proben gegen venöses EDTA-Vollblut suchen
+  - field: preanalytics.interferences
+    note: Ausmaß des Zählfehlers durch Kälteagglutinine und durch starke Leukozytose mit einer Primärquelle belegen
