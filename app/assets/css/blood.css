@@ -125,6 +125,7 @@
   gap: 0.125rem;
   margin: 1rem 0 0;
   padding-left: 1.75rem;
+  list-style: decimal outside;
   color: var(--wsl-muted);
   font-size: 0.8125rem;
   line-height: 1.55;
@@ -1500,6 +1501,7 @@
 .b-tldr h2 {
   margin: 0;
   font-size: 1rem;
+  font-weight: 700;
 }
 
 .b-tldr ul {
@@ -1508,6 +1510,11 @@
   margin: 0.5rem 0 0;
   padding-left: 1.125rem;
   line-height: 1.55;
+  list-style: disc outside;
+}
+
+.b-tldr li::marker {
+  color: var(--wsl-accent);
 }
 
 .b-view {
