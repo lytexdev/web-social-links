@@ -411,6 +411,15 @@ export const enCms: typeof deCms = {
     bloodEnabled: 'Publish the blood value guide',
     bloodTitle: 'Title of the blood value guide',
     bloodText: 'Introduction of the blood value guide',
+    bloodImages: 'Images for the sampling methods',
+    bloodImagesIntro:
+      'Shown in the chapter on finger prick, Tasso and venous sampling next to the matching section. The alt text comes from the media library.',
+    bloodImageSlots: {
+      venoes: 'Venous sampling',
+      fingerprick: 'Finger prick',
+      tasso: 'Upper arm device such as Tasso',
+      trockenblut: 'Dried blood spot',
+    },
     guidesIntro:
       'An overview of all guides, the tools and calculators among them, lives at /guides. It appears as soon as at least one guide is visible.',
     guidesTitle: 'Title of the guides overview',

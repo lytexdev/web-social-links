@@ -29,6 +29,7 @@ tldr:
 metaDescription: Fingerprick, Tasso und Trockenblut gegen venöse Entnahme, Hämatokrit-Effekt, Hämolyse, Gewebeflüssigkeit und was Validierungsstudien zeigen.
 sections:
   - id: modalitaeten
+    image: venoes
     title: Vier Wege, Blut zu gewinnen
     body: >-
       | Modalität | Probe | Volumen | Hauptproblem |
@@ -48,6 +49,7 @@ sections:
       Flüssigkeit und bei Quetschen Zellbestandteile. Venöses Serum ist dagegen die Matrix, für die fast alle
       Referenzbereiche und Leitlinienschwellen erhoben wurden.
   - id: fingerprick
+    image: fingerprick
     title: Fingerprick als flüssige Probe
     body: >-
       Zwei Effekte bestimmen die Qualität. Erstens verdünnt **Gewebeflüssigkeit** die Probe, wenn die Fingerkuppe
@@ -68,6 +70,7 @@ sections:
       Volumens verworfen (**Jankowski 2021**). Kalium ist das Musterbeispiel, weil es in Erythrozyten und
       Thrombozyten hoch konzentriert ist und jede Zellschädigung den Wert anhebt.
   - id: oberarmgeraete
+    image: tasso
     title: Oberarmgeräte wie Tasso
     body: >-
       Geräte am Oberarm saugen Blut über mehrere Mikrolanzetten mit Unterdruck an. Der Vorteil gegenüber dem
@@ -90,6 +93,7 @@ sections:
       inhaltsleer. Für die Routinemarker dieses Guides, etwa Ferritin, Testosteron oder TSH, liegen mir keine
       publizierten Vergleiche mit venösem Serum vor, die hier zitiert werden könnten.
   - id: trockenblut
+    image: trockenblut
     title: Dried Blood Spot und der Hämatokrit-Effekt
     body: >-
       Beim **Dried Blood Spot** trocknet ein Bluttropfen auf Filterpapier. Das stabilisiert viele Analyte ohne

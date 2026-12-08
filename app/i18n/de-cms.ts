@@ -433,6 +433,15 @@ export const deCms = {
     bloodEnabled: 'Blutwerte-Guide veröffentlichen',
     bloodTitle: 'Titel des Blutwerte-Guides',
     bloodText: 'Einleitung des Blutwerte-Guides',
+    bloodImages: 'Bilder zu den Entnahmemethoden',
+    bloodImagesIntro:
+      'Erscheinen im Kapitel „Fingerprick, Tasso und venöse Entnahme“ beim jeweiligen Abschnitt. Der Alternativtext kommt aus der Mediathek.',
+    bloodImageSlots: {
+      venoes: 'Venöse Entnahme',
+      fingerprick: 'Fingerprick',
+      tasso: 'Oberarmgerät wie Tasso',
+      trockenblut: 'Trockenblut (Dried Blood Spot)',
+    },
     guidesIntro:
       'Unter /guides liegt eine Übersicht aller Guides, darunter die Tools & Rechner. Sie erscheint, sobald mindestens ein Guide sichtbar ist.',
     guidesTitle: 'Titel der Guides-Übersicht',

@@ -98,6 +98,7 @@ function collectMedia(blocks: BlockNode[], settings: Settings, icons: Set<string
   }
   if (settings.profile.avatar) ids.add(settings.profile.avatar)
   if (settings.site.ogImage) ids.add(settings.site.ogImage)
+  for (const id of Object.values(settings.guides.blood.images)) if (id) ids.add(id)
   for (const ref of icons) if (ref.startsWith('media:')) ids.add(ref.slice(6))
   return ids
 }

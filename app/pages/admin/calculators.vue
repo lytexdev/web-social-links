@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { IconExternalLink } from '@tabler/icons-vue'
+import { BLOOD_IMAGE_SLOTS } from '#shared/schemas/blood-guide'
 import { CALCULATOR_KEYS, type CalculatorKey } from '#shared/schemas/settings'
 
 definePageMeta({ layout: 'admin', middleware: 'admin' })
@@ -102,6 +103,17 @@ const anyEnabled = computed(() => keys.some((key) => settings.value?.calculators
           @input="store.queue('guides')"
         />
       </AdminField>
+      <h3 class="a-label">{{ t.calculators.bloodImages }}</h3>
+      <p class="max-w-[44rem] text-sm text-muted">{{ t.calculators.bloodImagesIntro }}</p>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <MediaField
+          v-for="slot in BLOOD_IMAGE_SLOTS"
+          :key="slot"
+          v-model="settings.guides.blood.images[slot]"
+          :label="t.calculators.bloodImageSlots[slot]"
+          @update:model-value="store.queue('guides', 0)"
+        />
+      </div>
     </section>
 
     <section class="a-section grid gap-4" aria-labelledby="calc-base">

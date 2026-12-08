@@ -45,6 +45,9 @@ defineProps<{ page: BloodChapterView }>()
           class="b-section"
         >
           <h2>{{ section.title }}</h2>
+          <figure v-if="section.image" class="b-photo">
+            <PublicPicture :image="section.image" />
+          </figure>
           <div class="p-prose" v-html="section.html" />
         </section>
         <section

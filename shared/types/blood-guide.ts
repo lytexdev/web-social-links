@@ -1,5 +1,5 @@
 import type { BloodGuide, EvidenceGrade, FigureId, Range, Unit } from '../schemas/blood-guide'
-import type { ChromeModel } from './public'
+import type { ChromeModel, ImageView } from './public'
 
 export interface SearchField {
   kind: string
@@ -164,7 +164,7 @@ export interface BloodChapterView {
   tldr: string[]
   category: BloodLink
   summary: string
-  sections: Array<{ id: string; title: string; html: string }>
+  sections: Array<{ id: string; title: string; html: string; image: ImageView | null }>
   markers: Array<BloodLink & { evidence: EvidenceGrade }>
   figures: FigureId[]
   sources: BloodSourceView[]

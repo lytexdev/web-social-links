@@ -41,12 +41,14 @@ import {
   MATRICES,
   TAGS,
   type BloodGuide,
+  type BloodImageSlot,
   type EvidenceGrade,
   type Marker,
   type Range,
   type Unit,
 } from '../../shared/schemas/blood-guide'
 import { guidesSchema } from '../../shared/schemas/settings'
+import type { ImageView } from '../../shared/types/public'
 import type {
   BloodChapterView,
   BloodIndexView,
@@ -78,7 +80,7 @@ import {
   type GlossaryLinker,
 } from './blood-guide-data'
 import type { Snapshot } from './publish'
-import { chrome } from './render'
+import { chrome, imageView } from './render'
 
 type Query = Record<string, string>
 type UnitSystem = 'konventionell' | 'SI'
@@ -356,10 +358,13 @@ function markerView(
   }
 }
 
+type ImageResolver = (slot: BloodImageSlot | undefined) => ImageView | null
+
 function chapterView(
   guide: BloodGuide,
   slug: string,
   linker: GlossaryLinker,
+  image: ImageResolver = () => null,
 ): BloodChapterView | null {
   const chapter = guide.chapters.find((entry) => entry.slug === slug)
   if (!chapter) return null
@@ -370,6 +375,7 @@ function chapterView(
     id: section.id,
     title: section.title,
     html: renderProse(section.body, linker),
+    image: image(section.image),
   }))
   const markers = chapter.markers.flatMap((markerSlug) => {
     const marker = guide.markers.find((entry) => entry.slug === markerSlug)
@@ -1099,6 +1105,7 @@ function resolvePage(
   segments: string[],
   query: Query,
   settings: { title: string; intro: string },
+  image: ImageResolver,
   system: UnitSystem,
 ): Resolved | null {
   const { guide } = assets.compiled
@@ -1214,7 +1221,7 @@ function resolvePage(
       description: marker.metaDescription,
     }
   }
-  const chapter = chapterView(guide, first, linker)
+  const chapter = chapterView(guide, first, linker, image)
   if (chapter) {
     const source = guide.chapters.find((entry) => entry.slug === first)
     return {
@@ -1236,7 +1243,13 @@ export function buildBloodModel(
   const settings = bloodSettings(snapshot)
   if (!settings.enabled) return null
   const system = unitSystemOf(options.query)
-  const resolved = resolvePage(assets, options.segments, options.query, settings, system)
+  const image: ImageResolver = (slot) => {
+    const id = slot ? settings.images[slot] : null
+    return id
+      ? imageView(snapshot.media[id], id, '', '(min-width: 48rem) 40rem, calc(100vw - 2.5rem)', 640)
+      : null
+  }
+  const resolved = resolvePage(assets, options.segments, options.query, settings, image, system)
   if (!resolved) return null
   const base = chrome(snapshot, options.origin, options.path)
   const guidesTitle = guidesSchema.parse(snapshot.settings.guides ?? {}).title || 'Guides'

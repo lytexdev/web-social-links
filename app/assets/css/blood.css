@@ -1709,3 +1709,16 @@
 :root[data-b-locked] {
   overflow: hidden;
 }
+
+.b-photo {
+  max-width: 40rem;
+  margin: 1rem 0 0;
+}
+
+.b-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--wsl-line);
+  border-radius: var(--wsl-radius);
+}

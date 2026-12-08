@@ -1,5 +1,12 @@
 export const BLOOD_PATH = 'blutwerte'
 
+export const BLOOD_IMAGE_LABELS = {
+  venoes: 'Venöse Entnahme',
+  fingerprick: 'Fingerprick',
+  tasso: 'Oberarmgerät wie Tasso',
+  trockenblut: 'Trockenblut (DBS)',
+} as const
+
 export const EVIDENCE_LEGEND = {
   A: 'Konsistente RCT- oder Kohorten-Evidenz, Leitlinienkonsens',
   B: 'Solide Einzelstudien oder Kohorten, Leitlinienempfehlung mit Einschränkung',

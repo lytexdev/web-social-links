@@ -1,6 +1,7 @@
 import { z } from 'zod'
 import { RESERVED_SLUGS, SLUG_PATTERN } from '../constants/routing'
 import { checkLinkUrl } from '../utils/url-policy'
+import { BLOOD_IMAGE_SLOTS, type BloodImageSlot } from './blood-guide'
 import { iconField, idField, mediaIdField } from './content'
 import { themeSchema } from './theme'
 
@@ -166,8 +167,20 @@ export const guidesSchema = z.object({
       enabled: z.boolean().default(true),
       title: text(70).default('Blutwerte-Guide'),
       intro: text(600).default(''),
+      images: z
+        .object(
+          Object.fromEntries(
+            BLOOD_IMAGE_SLOTS.map((slot) => [slot, mediaIdField.nullable().default(null)]),
+          ) as Record<BloodImageSlot, z.ZodDefault<z.ZodNullable<typeof mediaIdField>>>,
+        )
+        .default({ venoes: null, fingerprick: null, tasso: null, trockenblut: null }),
     })
-    .default({ enabled: true, title: 'Blutwerte-Guide', intro: '' }),
+    .default({
+      enabled: true,
+      title: 'Blutwerte-Guide',
+      intro: '',
+      images: { venoes: null, fingerprick: null, tasso: null, trockenblut: null },
+    }),
 })
 
 export const settingsSchemas = {

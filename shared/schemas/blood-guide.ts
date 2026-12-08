@@ -1,6 +1,8 @@
 import { z } from 'zod'
 
 export const EVIDENCE_GRADES = ['A', 'B', 'C', 'D'] as const
+export const BLOOD_IMAGE_SLOTS = ['venoes', 'fingerprick', 'tasso', 'trockenblut'] as const
+export type BloodImageSlot = (typeof BLOOD_IMAGE_SLOTS)[number]
 export const CATEGORY_IDS = [
   'methodik',
   'blutbild',
@@ -283,6 +285,7 @@ export const chapterSectionSchema = z
     id: slug,
     title: prose,
     body: prose,
+    image: z.enum(BLOOD_IMAGE_SLOTS).optional(),
   })
   .strict()
 

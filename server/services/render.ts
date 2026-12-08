@@ -41,7 +41,7 @@ export function nextBoundary(snapshot: Snapshot, now: number): number {
   return next
 }
 
-function imageView(
+export function imageView(
   media: SnapshotMedia | undefined,
   id: string,
   alt: string,

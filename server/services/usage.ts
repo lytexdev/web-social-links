@@ -1,3 +1,4 @@
+import { BLOOD_IMAGE_LABELS } from '../../shared/constants/blood-guide-text'
 import type { BlockNode } from '../../shared/schemas/content'
 import { listBlocks } from './blocks'
 import { listPages } from './pages'
@@ -5,7 +6,7 @@ import { latestSnapshot } from './publish'
 import { getAllSettings } from './settings'
 
 export interface Usage {
-  kind: 'block' | 'avatar' | 'og' | 'social' | 'markdown' | 'published'
+  kind: 'block' | 'avatar' | 'og' | 'social' | 'markdown' | 'guide' | 'published'
   id: string
   label: string
 }
@@ -38,6 +39,10 @@ export function mediaUsages(): Map<string, Usage[]> {
     add(settings.profile.avatar, { kind: 'avatar', id: 'profile', label: 'Avatar' })
   if (settings.site.ogImage)
     add(settings.site.ogImage, { kind: 'og', id: 'site', label: 'Open Graph' })
+  for (const [slot, mediaId] of Object.entries(settings.guides.blood.images)) {
+    const name = BLOOD_IMAGE_LABELS[slot as keyof typeof BLOOD_IMAGE_LABELS]
+    if (mediaId) add(mediaId, { kind: 'guide', id: slot, label: `Blutwerte-Guide: ${name}` })
+  }
   for (const social of settings.profile.social) {
     if (social.icon.startsWith('media:'))
       add(social.icon.slice(6), { kind: 'social', id: social.id, label: social.label })
