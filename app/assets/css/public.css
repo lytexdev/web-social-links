@@ -1312,33 +1312,37 @@ a.p-ticket-media:hover {
 
 .r-source {
   display: grid;
-  grid-template-columns: 2.25rem 1fr;
-  gap: 0.75rem;
-  padding: 0.75rem 0.5rem;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.5rem;
+  padding: 0.5rem 0.375rem;
   border-radius: var(--wsl-radius);
-  font-size: 0.9375rem;
-  line-height: 1.6;
+  color: var(--wsl-muted);
+  font-size: 0.8125rem;
+  line-height: 1.55;
   overflow-wrap: anywhere;
   scroll-margin-top: 1.5rem;
   transition: background-color 600ms ease-out;
 }
 
+.r-source p {
+  margin: 0;
+}
+
 .r-source:target {
-  background: color-mix(in srgb, var(--wsl-accent) 14%, transparent);
-  outline: 1px solid var(--wsl-accent);
+  background: color-mix(in srgb, var(--wsl-accent) 10%, transparent);
 }
 
 .r-source-n {
-  display: inline-flex;
-  height: 1.75rem;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid var(--wsl-line);
-  border-radius: 0.25rem;
-  color: var(--wsl-accent);
-  font-size: 0.8125rem;
-  font-weight: 700;
+  color: var(--wsl-muted);
+  font-size: 0.75rem;
   font-variant-numeric: tabular-nums;
+  line-height: 1.65rem;
+  text-align: end;
+}
+
+.r-source a {
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--wsl-accent) 60%, transparent);
 }
 
 .r-note {
