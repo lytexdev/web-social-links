@@ -41,6 +41,7 @@ function readHash() {
 
 function writeHash(params) {
   const text = params.toString()
+  if (!text && !location.hash.startsWith(HASH_PREFIX)) return
   const url = `${location.pathname}${location.search}${text ? HASH_PREFIX + text : ''}`
   history.replaceState(null, '', url)
 }
