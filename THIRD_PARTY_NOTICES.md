@@ -7,7 +7,7 @@ web-social-links is MIT licensed. It ships or uses the following works under the
 | Work                                                                  | License                   | Notes                                                                                                                                                   |
 | --------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Tabler Icons](https://tabler.io/icons)                               | MIT                       | Outline and filled icons, bundled into the server icon index                                                                                            |
-| [Montserrat](https://github.com/JulietaUla/Montserrat) via Fontsource | SIL Open Font License 1.1 | Latin and Latin Extended subsets, self hosted                                                                                                           |
+| [Montserrat](https://github.com/JulietaUla/Montserrat) via Fontsource | SIL Open Font License 1.1 | Latin and Latin Extended subsets, self hosted. The static Medium and Bold Latin files are drawn into the guide preview images at build time             |
 | [Simple Icons](https://simpleicons.org)                               | CC0 1.0                   | Brand icons. The brands and logos remain trademarks of their owners; using an icon does not imply endorsement. Check each brand's guidelines before use |
 
 ## Test fixtures
