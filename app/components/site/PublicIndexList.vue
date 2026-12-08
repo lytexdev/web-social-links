@@ -6,6 +6,7 @@ defineProps<{ model: IndexListModel }>()
 
 <template>
   <div class="p-document r-page">
+    <PublicBrand :brand="model.brand" :label="model.text.home" tag="header" />
     <a :href="model.back.href" class="p-back"
       ><span aria-hidden="true" v-html="model.icons.back" />{{ model.back.label }}</a
     >
@@ -26,7 +27,7 @@ defineProps<{ model: IndexListModel }>()
         </li>
       </ol>
     </main>
-    <PublicFooter :footer="model.footer" :text="model.text" />
+    <PublicFooter :footer="model.footer" :text="model.text" :brand="model.brand" />
     <PublicThemeToggle :chrome="model" />
     <PublicToTop :label="model.text.toTop" :icon="model.icons.top" />
   </div>

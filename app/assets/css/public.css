@@ -2678,3 +2678,52 @@ a.p-ticket-media:hover {
   padding: 0 0.1875rem;
   font-size: 0.5rem;
 }
+
+.p-brand {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.p-footer .p-brand {
+  margin: 0;
+}
+
+.p-brand-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--wsl-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: color var(--wsl-duration-hover) ease-out;
+}
+
+.p-brand-link:hover {
+  color: var(--wsl-text);
+}
+
+.p-brand-logo {
+  display: inline-flex;
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  overflow: hidden;
+  border: 1px solid var(--wsl-line);
+  border-radius: 0.5rem;
+  background: var(--wsl-surface);
+}
+
+.p-brand-logo img,
+.p-brand-logo .p-ai {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.p-brand .p-ai-badge {
+  display: none;
+}

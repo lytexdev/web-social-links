@@ -49,6 +49,7 @@ import {
 } from '../../shared/schemas/blood-guide'
 import { guidesSchema } from '../../shared/schemas/settings'
 import type { ImageView } from '../../shared/types/public'
+import { escapeJson } from '../utils/json-ld'
 import type {
   BloodChapterView,
   BloodIndexView,
@@ -1013,13 +1014,6 @@ function infoView(): InfoView {
       html: renderProse(section.body),
     })),
   }
-}
-
-function escapeJson(value: unknown): string {
-  return JSON.stringify(value)
-    .replaceAll('<', '\\u003c')
-    .replaceAll('>', '\\u003e')
-    .replaceAll('&', '\\u0026')
 }
 
 function jsonLd(

@@ -6,6 +6,7 @@ defineProps<{ model: CalculatorPageModel }>()
 
 <template>
   <div class="p-document r-page c-wide">
+    <PublicBrand :brand="model.brand" :label="model.text.home" tag="header" />
     <a :href="model.indexHref ?? '/'" class="p-back">
       <span aria-hidden="true" v-html="model.icons.back" />
       {{ model.indexHref ? model.labels.common.all : model.labels.common.home }}
@@ -90,7 +91,7 @@ defineProps<{ model: CalculatorPageModel }>()
         <p>{{ model.disclaimer }}</p>
       </aside>
     </main>
-    <PublicFooter :footer="model.footer" :text="model.text" />
+    <PublicFooter :footer="model.footer" :text="model.text" :brand="model.brand" />
     <PublicThemeToggle :chrome="model" />
     <PublicToTop :label="model.text.toTop" :icon="model.icons.top" />
   </div>

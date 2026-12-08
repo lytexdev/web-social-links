@@ -78,7 +78,7 @@ Einige Links sind Affiliate-Links und als Anzeige gekennzeichnet. Folgst du eine
 
 Im Blutwerte-Guide kannst du eigene Laborwerte in Rechner und Werte-Einordner eingeben. Laborwerte sind Gesundheitsdaten im Sinne von Art. 9 DSGVO. Mit aktiviertem JavaScript werden sie ausschließlich in deinem Browser verarbeitet und nur im Teil der Adresse hinter dem Rautezeichen abgelegt, der nicht an den Server übertragen wird. Ohne JavaScript sendet das Formular die Werte einmalig an den Server, der das Ergebnis berechnet und die Werte weder speichert noch protokolliert; diese Antworten werden mit dem Hinweis ausgeliefert, sie nicht zwischenzuspeichern. Die Reichweitenmessung erfasst Aufrufe des Guides nicht.
 
-Auf deinen Wunsch speichert der Guide im lokalen Speicher deines Browsers gemerkte Marker, Häkchen der Checkliste und die gewählte Einheitendarstellung. Diese Daten verlassen dein Gerät nicht und lassen sich im Guide oder über die Browsereinstellungen löschen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, weil die Speicherung für die von dir angeforderte Funktion erforderlich ist.`)
+Auf deinen Wunsch speichert der Guide im lokalen Speicher deines Browsers gemerkte Marker, Häkchen der Checkliste, die gewählte Einheitendarstellung und die gewählte Ansicht (einfach oder ausführlich). Diese Daten verlassen dein Gerät nicht und lassen sich im Guide oder über die Browsereinstellungen löschen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, weil die Speicherung für die von dir angeforderte Funktion erforderlich ist.`)
   }
 
   sections.push(`## ${number++}. Cookies und Einbettungen

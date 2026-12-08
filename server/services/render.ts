@@ -1,3 +1,4 @@
+import { escapeJson } from '../utils/json-ld'
 import { DIRECT_SOURCE } from '../../shared/constants/platforms'
 import { PUBLIC_TEXT } from '../../shared/constants/public-text'
 import type { BlockNode } from '../../shared/schemas/content'
@@ -114,6 +115,13 @@ export function chrome(snapshot: Snapshot, origin: string, path: string): Chrome
         : null,
     themeCss: snapshot.themeCss,
     favicon,
+    brand: {
+      name: settings.profile.displayName || settings.site.title,
+      logo:
+        avatar && settings.profile.avatar
+          ? imageView(avatar, settings.profile.avatar, '', '28px', 28)
+          : null,
+    },
     background: settings.theme.background,
     themeToggle: settings.theme.toggle,
     themeScheme: settings.theme.scheme,
@@ -327,9 +335,43 @@ export function buildPageModel(
   const { blocks, affiliate } = blockViews(snapshot, snapshot.blocks, options)
 
   const avatarId = settings.profile.avatar
+  const avatarMedia = avatarId ? snapshot.media[avatarId] : undefined
+  const person = {
+    '@type': 'Person',
+    name: settings.profile.displayName || base.title,
+    ...(settings.profile.handle ? { alternateName: settings.profile.handle } : {}),
+    ...(settings.profile.bio ? { description: settings.profile.bio } : {}),
+    ...(avatarId && avatarMedia
+      ? {
+          image: `${options.origin}/media/${mediaFileName(avatarId, avatarMedia.hash, avatarMedia.widths.at(-1) ?? 96, 'webp')}`,
+        }
+      : {}),
+    sameAs: settings.profile.social
+      .map((item) => item.url)
+      .filter((url) => url.startsWith('https://')),
+  }
+  const jsonLd = escapeJson({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        url: `${options.origin}/`,
+        name: base.title,
+        inLanguage: base.lang,
+      },
+      {
+        '@type': 'ProfilePage',
+        url: `${options.origin}/`,
+        name: base.title,
+        ...(base.description ? { description: base.description } : {}),
+        mainEntity: person,
+      },
+    ],
+  })
   return {
     ...base,
     kind: 'page',
+    jsonLd,
     preview: options.preview,
     nav,
     footer: { ...base.footer, affiliateNote: affiliate ? settings.legal.affiliateNote : null },

@@ -6,6 +6,7 @@ defineProps<{ model: DocumentModel }>()
 
 <template>
   <div class="p-document">
+    <PublicBrand :brand="model.brand" :label="model.text.home" tag="header" />
     <a href="/" class="p-back"
       ><span aria-hidden="true" v-html="model.icons.back" />{{ model.text.back }}</a
     >
@@ -18,7 +19,7 @@ defineProps<{ model: DocumentModel }>()
         </template>
       </div>
     </main>
-    <PublicFooter :footer="model.footer" :text="model.text" />
+    <PublicFooter :footer="model.footer" :text="model.text" :brand="model.brand" />
     <PublicThemeToggle :chrome="model" />
     <PublicToTop :label="model.text.toTop" :icon="model.icons.top" />
   </div>

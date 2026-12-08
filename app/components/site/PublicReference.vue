@@ -22,6 +22,7 @@ const numbers = {
 
 <template>
   <div class="p-document r-page">
+    <PublicBrand :brand="model.brand" :label="model.text.home" tag="header" />
     <a :href="model.basePath" class="p-back"
       ><span aria-hidden="true" v-html="model.icons.back" />{{ labels.all }}</a
     >
@@ -159,7 +160,7 @@ const numbers = {
         <p v-for="(note, position) in doc.notes" :key="position" v-html="note" />
       </aside>
     </main>
-    <PublicFooter :footer="model.footer" :text="model.text" />
+    <PublicFooter :footer="model.footer" :text="model.text" :brand="model.brand" />
     <PublicThemeToggle :chrome="model" />
     <PublicToTop :label="model.text.toTop" :icon="model.icons.top" />
   </div>

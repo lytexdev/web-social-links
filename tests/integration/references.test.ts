@@ -153,6 +153,10 @@ describe('references pages', () => {
 
     const none = await page('/quellen?q=gibtesnicht')
     expect(none.text).toContain('Keine Einträge gefunden')
+
+    const sitemap = await page('/sitemap.xml')
+    expect(sitemap.text).toContain('/quellen</loc>')
+    expect(sitemap.text).toContain('/quellen/schlaf-grundlagen</loc>')
   })
 
   it('render an entry with claims, numbered sources and escaped content', async () => {

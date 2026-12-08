@@ -95,7 +95,11 @@ test.describe('public pages', () => {
       )
       const scripts = await page
         .locator('script')
-        .evaluateAll((elements) => elements.map((element) => element.getAttribute('src')))
+        .evaluateAll((elements) =>
+          elements
+            .filter((element) => element.getAttribute('type') !== 'application/ld+json')
+            .map((element) => element.getAttribute('src')),
+        )
       expect(scripts.filter((src) => src !== '/js/enhance.js')).toEqual([])
       expect(await page.evaluate(() => 'useNuxtApp' in window || '__NUXT__' in window)).toBe(false)
       await expectAccessible(page)

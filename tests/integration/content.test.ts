@@ -169,7 +169,10 @@ describe('publishing', () => {
     expect(html).toContain(`/go/t/${textBlock.id}/0`)
     expect(html).toContain('Rev. 1 · ')
     const scripts = [...html.matchAll(/<script[^>]*>/g)].map((match) => match[0])
-    expect(scripts).toEqual(['<script src="/js/enhance.js" defer>'])
+    expect(scripts.filter((tag) => tag !== '<script type="application/ld+json">')).toEqual([
+      '<script src="/js/enhance.js" defer>',
+    ])
+    expect(scripts).toContain('<script type="application/ld+json">')
     expect(html).not.toContain('__NUXT__')
     const csp = String(page.headers['content-security-policy'])
     expect(csp).not.toMatch(/unsafe-(inline|eval)/)

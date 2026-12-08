@@ -56,7 +56,7 @@ defineProps<{ model: PageModel }>()
     <main id="main" class="p-main p-enter">
       <PublicBlock v-for="block in model.blocks" :key="block.id" :block="block" :chrome="model" />
     </main>
-    <PublicFooter :footer="model.footer" :text="model.text" />
+    <PublicFooter :footer="model.footer" :text="model.text" :brand="model.brand" />
     <PublicThemeToggle :chrome="model" />
     <PublicToTop :label="model.text.toTop" :icon="model.icons.top" />
   </div>

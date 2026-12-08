@@ -6,6 +6,7 @@ defineProps<{ model: BloodPageModel }>()
 
 <template>
   <div class="p-document b-page" :data-unit-system="model.unitSystem" data-blood>
+    <PublicBrand :brand="model.brand" :label="model.text.home" tag="header" />
     <nav class="b-crumbs" aria-label="Brotkrumen">
       <ol>
         <li v-for="(crumb, index) in model.crumbs" :key="crumb.href">
@@ -133,7 +134,7 @@ defineProps<{ model: BloodPageModel }>()
         <a :href="`${model.basePath}/hinweise`">Mehr zu Zweck und Datenschutz</a>
       </p>
     </aside>
-    <PublicFooter :footer="model.footer" :text="model.text" />
+    <PublicFooter :footer="model.footer" :text="model.text" :brand="model.brand" />
     <PublicThemeToggle :chrome="model" />
     <PublicToTop :label="model.text.toTop" :icon="model.icons.top" />
   </div>

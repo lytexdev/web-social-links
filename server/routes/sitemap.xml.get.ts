@@ -1,3 +1,5 @@
+import { referenceDocsList } from '../services/references'
+import { referenceSettings } from '../services/references-render'
 import { BLOOD_CALCULATOR_TEXT, BLOOD_TOOLS } from '../../shared/constants/blood-guide-text'
 import { loadBloodAssets } from '../services/blood-guide-data'
 import { BLOOD_BASE, bloodSettings } from '../services/blood-guide-render'
@@ -41,6 +43,19 @@ export default defineEventHandler(async (event) => {
     }
     for (const id of [...Object.keys(BLOOD_CALCULATOR_TEXT), 'einheiten']) {
       entries.push({ path: `${BLOOD_BASE}/rechner/${id}`, lastmod: published })
+    }
+  }
+  const references = referenceSettings(snapshot)
+  if (references.enabled) {
+    const docs = referenceDocsList()
+    if (docs.length > 0) {
+      entries.push({ path: `/${references.path}`, lastmod: published })
+      for (const doc of docs) {
+        entries.push({
+          path: `/${references.path}/${doc.slug}`,
+          lastmod: doc.published ?? published,
+        })
+      }
     }
   }
   const body = [

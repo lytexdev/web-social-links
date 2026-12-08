@@ -83,3 +83,44 @@ describe('buttons to subpages', () => {
     expect(response.status).toBe(422)
   })
 })
+
+describe('brand and structured data', () => {
+  it('describes the profile page for search engines', async () => {
+    await admin.send('/api/admin/settings/profile', {
+      method: 'PUT',
+      body: {
+        displayName: 'Beispielmarke',
+        handle: '@beispiel',
+        bio: 'Notizen',
+        avatar: null,
+        social: [
+          {
+            id: 'socialAAAAAA',
+            label: 'Instagram',
+            url: 'https://instagram.com/beispiel',
+            icon: 'tabler:brand-instagram',
+          },
+        ],
+      },
+    })
+    expect((await admin.send('/api/admin/publish', { body: { note: '' } })).status).toBe(200)
+    const home = await rawRequest(server, '/', { headers: { accept: 'text/html' } })
+    const match = home.text.match(/<script type="application\/ld\+json">(.+?)<\/script>/)
+    expect(match).not.toBeNull()
+    const data = JSON.parse(match?.[1] ?? '{}') as { '@graph': Array<Record<string, unknown>> }
+    const profile = data['@graph'].find((entry) => entry['@type'] === 'ProfilePage')
+    expect(profile?.mainEntity).toMatchObject({
+      '@type': 'Person',
+      name: 'Beispielmarke',
+      sameAs: ['https://instagram.com/beispiel'],
+    })
+  })
+
+  it('shows the brand on subpages and in every footer', async () => {
+    const imprint = await rawRequest(server, '/impressum', { headers: { accept: 'text/html' } })
+    expect(imprint.text).toMatch(/<header class="p-brand"><a href="\/" class="p-brand-link"/)
+    expect(imprint.text).toContain('aria-label="Beispielmarke, Zur Startseite"')
+    const home = await rawRequest(server, '/', { headers: { accept: 'text/html' } })
+    expect(home.text).toMatch(/<footer class="p-footer"><div class="p-brand">/)
+  })
+})

@@ -17,6 +17,9 @@ export default defineNitroPlugin((nitroApp) => {
       html.head.push(`<script type="application/ld+json">${model.jsonLd}</script>`)
       html.bodyAppend.push('<script src="/js/blood-guide.js" type="module"></script>')
     }
+    if (model?.kind === 'page' && !model.preview) {
+      html.head.push(`<script type="application/ld+json">${model.jsonLd}</script>`)
+    }
     if (event.context.publicModel?.kind === 'calculator') {
       html.bodyAppend.push('<script src="/js/calculators.js" type="module"></script>')
     }

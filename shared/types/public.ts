@@ -124,6 +124,7 @@ export interface ChromeModel {
   ogImage: string | null
   themeCss: string
   favicon: string | null
+  brand: { name: string; logo: ImageView | null }
   background: 'plain' | 'dots'
   themeToggle: boolean
   themeScheme: 'dark' | 'light' | 'auto'
@@ -158,6 +159,7 @@ export interface NavView {
 export interface PageModel extends ChromeModel {
   nav: NavView[]
   kind: 'page'
+  jsonLd: string
   preview: boolean
   profile: {
     displayName: string
