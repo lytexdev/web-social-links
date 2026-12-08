@@ -66,6 +66,10 @@ summary: >-
   vom Erythrozytenumsatz ab wie vom Blutzucker. Eisenmangel verschiebt ihn nach oben, Hämolyse, Blutverlust,
   Erythropoetin und fortgeschrittene Nierenerkrankung nach unten. Bei gestörtem Umsatz oder Hämoglobinvarianten
   ist er als Diagnosekriterium ungeeignet.
+tldr:
+  - 'Der HbA1c zeigt den durchschnittlichen Blutzucker der letzten zwei bis drei Monate.'
+  - 'Ab 6,5 Prozent spricht man von Diabetes, zwischen 5,7 und 6,4 Prozent von Vorstufe.'
+  - 'Eisenmangel kann ihn erhöhen, Blutverlust oder Blutspende senken. Dann ist der Wert weniger verlässlich.'
 metaDescription: HbA1c hängt von Glukose und Erythrozytenumsatz ab. Schwellen 5,7 und 6,5 Prozent, Störfaktoren, eAG-Umrechnung und Alternativen.
 physiology: >-
   Glukose bildet mit dem N-terminalen Valin der Beta-Kette des Hämoglobins zunächst ein labiles Aldimin, das sich

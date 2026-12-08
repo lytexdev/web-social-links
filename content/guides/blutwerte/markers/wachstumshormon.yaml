@@ -21,6 +21,10 @@ summary: >-
   Ein einzelner Basalwert ist deshalb nicht interpretierbar: Ein niedriger Wert ist der Normalfall zwischen den
   Pulsen, ein hoher Wert kann ein physiologischer Gipfel nach Schlaf oder Belastung sein. Beurteilbar ist die
   Achse nur über [IGF-1](/guides/blutwerte/igf-1) oder über definierte Stimulations- und Suppressionstests.
+tldr:
+  - 'Das Wachstumshormon wird in Schüben ausgeschüttet, vor allem im Schlaf und nach Belastung.'
+  - 'Ein einzelner Wert sagt deshalb nichts aus, er kann zufällig hoch oder niedrig sein.'
+  - 'Aussagekräftiger ist der IGF-1-Wert oder ein spezieller Belastungstest beim Arzt.'
 metaDescription: Wachstumshormon, pulsatile Sekretion, warum ein Einzelwert nichts aussagt, Stimulations- und Suppressionstests, Standardisierung der Assays.
 physiology: >-
   Wachstumshormon wird in den somatotropen Zellen der Adenohypophyse gebildet und unter der gegenläufigen

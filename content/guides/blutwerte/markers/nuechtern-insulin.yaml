@@ -28,6 +28,10 @@ summary: >-
   beginnender Insulinresistenz steigt es oft Jahre bevor die Nüchtern-Glukose auffällig wird. Der Wert ist aber stark
   assayabhängig, und es gibt keinen allgemein gültigen Grenzwert. Sinnvoll ist er vor allem zusammen mit der
   Nüchtern-Glukose als [HOMA-Index](/guides/blutwerte/homa-index) und im Verlauf im gleichen Labor.
+tldr:
+  - 'Das Nüchterninsulin zeigt, wie viel Insulin der Körper morgens braucht, um den Blutzucker stabil zu halten.'
+  - 'Es steigt oft schon Jahre bevor der Blutzucker auffällig wird und kann so eine beginnende Insulinresistenz zeigen.'
+  - 'Labore messen unterschiedlich. Am besten liest man es zusammen mit dem Blutzucker als HOMA-Index.'
 metaDescription: Nüchtern-Insulin als früher Marker der Insulinresistenz, fehlende universelle Grenzwerte, Assayunterschiede, HOMA und Präanalytik.
 physiology: >-
   Im Fastenzustand reguliert ein niedriger, pulsatiler Insulinspiegel die hepatische Glukoseproduktion und die Lipolyse.

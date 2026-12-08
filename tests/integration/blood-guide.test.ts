@@ -50,6 +50,9 @@ describe('blood value guide', () => {
     expect(response.text).toContain('MedicalTest')
     expect(response.text).toContain('https://doi.org/')
     expect(response.text).toContain('id="einordner"')
+    expect(response.text).toContain('id="kurz-h">Kurz gesagt</h2>')
+    expect(response.text).toMatch(/id="ansicht-einfach"[^>]*checked/)
+    expect(response.text).toMatch(/id="physiologie"[^>]*data-expert/)
     expect(response.headers['x-robots-tag']).toContain('index')
   })
 

@@ -32,6 +32,10 @@ summary: >-
   beide Werte trennen primäre von zentraler Störung und subklinische von manifester. Die gängigen Immunoassays
   messen nicht den freien Anteil selbst, sondern schätzen ihn in einem Gleichgewicht, das Bindungsproteine und
   Biotin verschieben. Unter Levothyroxin hängt der Wert zusätzlich vom Abstand zur letzten Einnahme ab.
+tldr:
+  - 'fT4 ist das freie Schilddrüsenhormon T4 im Blut.'
+  - 'Es lässt sich nur zusammen mit dem TSH richtig einordnen.'
+  - 'Wer Schilddrüsentabletten nimmt, sollte sie erst nach der Blutabnahme einnehmen, weil der Wert sonst zu hoch ausfällt.'
 metaDescription: fT4, Kopplung an TSH, Immunoassay gegen LC-MS/MS, Bindungsproteinstörungen, Biotin und Einnahmeabstand bei Levothyroxin.
 physiology: >-
   Die Schilddrüse sezerniert überwiegend T4 und nur einen kleinen Teil T3. T4 ist damit ein Prohormon mit langer

@@ -31,6 +31,10 @@ summary: >-
   Stellung der peripheren Konversion. Energiedefizit, akute Krankheit und Intensivbehandlung senken fT3, ohne dass
   eine Schilddrüsenerkrankung vorliegt. Immunoassays für fT3 sind von allen Schilddrüsenparametern am
   störanfälligsten.
+tldr:
+  - 'fT3 ist die aktive Form des Schilddrüsenhormons. Es entsteht vor allem im Gewebe aus T4.'
+  - 'Bei Kaloriendefizit oder schwerer Krankheit sinkt fT3, ohne dass die Schilddrüse krank ist.'
+  - 'Der Wert zeigt eher die Umwandlung im Körper als die Leistung der Schilddrüse.'
 metaDescription: fT3, periphere Deiodinierung, Low-T3 bei Kaloriendefizit und Krankheit, Immunoassay gegen LC-MS/MS, Einnahmezeitpunkt unter T3-Therapie.
 physiology: >-
   Die Schilddrüse sezerniert vor allem T4. Das rezeptoraktive T3 entsteht überwiegend peripher, indem die

@@ -43,6 +43,10 @@ summary: >-
   Kohorten ist eine hohe NLR unabhängig mit Sterblichkeit assoziiert. Als Einzelwert ist sie
   anfällig, weil Stress, Glukokortikoide und die Stunden nach dem Training beide Zahlen
   gegenläufig verschieben.
+tldr:
+  - 'Die NLR teilt die Zahl der Neutrophilen durch die der Lymphozyten.'
+  - 'Ein hoher Wert zeigt eine Entzündung oder Stressreaktion an und geht langfristig mit höherer Sterblichkeit einher.'
+  - 'Stress, Kortison und frisches Training verfälschen den Einzelwert stark.'
 metaDescription: Neutrophilen-Lymphozyten-Ratio, Normalbereiche aus zwei Kohorten, Assoziation mit Sterblichkeit, Störfaktoren Stress und Steroide.
 physiology: >-
   Die NLR ist kein Messwert, sondern ein Quotient aus zwei Absolutzahlen desselben

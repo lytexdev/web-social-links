@@ -57,6 +57,10 @@ summary: >-
   diesem Bereich spiegelt es niedriggradige, chronische Entzündung, die mit Gefäßereignissen und Sterblichkeit
   assoziiert ist. Die Assoziation ist robust, aber zu einem großen Teil durch klassische Risikofaktoren erklärt, und
   ein einzelner Wert schwankt so stark, dass er für eine Risikoeinstufung wiederholt werden sollte.
+tldr:
+  - 'Das hs-CRP ist ein sehr genau gemessener Entzündungswert für den niedrigen Bereich.'
+  - 'Leicht erhöhte Werte zeigen eine stille, dauerhafte Entzündung, die mit Herz-Kreislauf-Risiko verbunden ist.'
+  - 'Ein einzelner Wert schwankt stark. Für eine Einschätzung sollte man ihn wiederholen, nicht während eines Infekts.'
 metaDescription: hs-CRP und Gefäßrisiko, Klassen unter 1, 1 bis 3 und über 3 mg/l nach AHA/CDC, JUPITER, CANTOS, Training und Schwankung.
 physiology: >-
   Biologisch gilt alles, was auf der Seite [CRP](/guides/blutwerte/crp) steht: hepatische Synthese unter

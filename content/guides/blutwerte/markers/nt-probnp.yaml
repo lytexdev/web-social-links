@@ -79,6 +79,10 @@ summary: >-
   steigt, wenn die Wand des Herzens unter Druck oder Volumen gedehnt wird, und ist der Standardmarker, um eine
   Herzinsuffizienz auszuschließen. Der Wert hängt stark von Alter, Nierenfunktion, Körpergewicht und
   Sexualhormonen ab: Adipositas und Androgene senken ihn, Alter und eingeschränkte Niere heben ihn.
+tldr:
+  - 'NT-proBNP wird vom Herzen freigesetzt, wenn die Herzwand unter Druck gedehnt wird.'
+  - 'Ein niedriger Wert macht eine Herzschwäche sehr unwahrscheinlich.'
+  - 'Alter und eine schwache Niere erhöhen den Wert, Übergewicht und Testosteron senken ihn.'
 metaDescription: NT-proBNP als Marker der Herzwandspannung, Ausschluss unter 125 bzw. 300 pg/ml, Altersschwellen und Einfluss von Niere, Gewicht und Androgenen.
 physiology: >-
   Kardiomyozyten bilden bei Dehnung proBNP, das bei der Sekretion in das aktive Hormon BNP (32 Aminosäuren) und

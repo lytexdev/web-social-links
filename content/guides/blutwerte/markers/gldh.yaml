@@ -21,6 +21,10 @@ summary: >-
   Leberspezifität: Bei Menschen mit Muskelerkrankungen war GLDH normal, während GPT zwanzigfach erhöht war.
   Damit trennt es Muskelherkunft von Leberschaden besser als jeder andere Routinewert. In Deutschland ist es
   verfügbar, international wird es noch als Biomarker qualifiziert.
+tldr:
+  - 'Die GLDH ist ein Enzym, das nur in den Leberzellen sitzt.'
+  - 'Sie steigt erst bei einem stärkeren Leberzellschaden.'
+  - 'Weil sie nicht aus dem Muskel kommt, hilft sie, nach Training einen echten Leberschaden von Muskelwerten zu unterscheiden.'
 metaDescription: GLDH als mitochondrialer, leberspezifischer Marker, Abgrenzung von Muskel gegen Leber, zentrolobuläre Schädigung.
 physiology: >-
   Die Glutamatdehydrogenase sitzt in der mitochondrialen Matrix und katalysiert die reversible oxidative

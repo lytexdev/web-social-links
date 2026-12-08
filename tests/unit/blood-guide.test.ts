@@ -108,9 +108,18 @@ describe('blood guide content', () => {
     expect(result.guide.categories).toHaveLength(15)
   })
 
+  it('passes the strict build with a plain summary on every page', () => {
+    const result = loadBloodGuide(CONTENT, { today: '2099-01-01', partial: false })
+    expect(messages(result)).toBe('')
+    for (const page of [...result.guide.markers, ...result.guide.chapters]) {
+      expect(page.tldr?.length, page.slug).toBeGreaterThanOrEqual(2)
+    }
+  })
+
   it('requires every content file in the index and every index entry as a file', () => {
     const strict = messages(guideWith([marker()], [], false))
     expect(strict).toMatch(/kleines-blutbild has no content file/)
+    expect(strict).toMatch(/tldr is missing/)
     const unlisted = messages(guideWith([marker({ slug: 'fremd', fileName: 'fremd' })]))
     expect(unlisted).toMatch(/fremd is not listed/)
     const moved = messages(guideWith([marker({ category: 'lipide' })]))

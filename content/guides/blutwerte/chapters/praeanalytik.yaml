@@ -23,6 +23,10 @@ summary: >-
   Analysegerät passiert: Nüchternheit, Uhrzeit, Training, Körperhaltung, Stauung, Transport und Supplemente. Hier
   entstehen die meisten Laborfehler, und viele davon sehen aus wie echte Befunde. Wer Verläufe vergleichen will,
   muss vor allem diese Bedingungen konstant halten.
+tldr:
+  - 'Präanalytik ist alles, was vor der eigentlichen Messung passiert: Essen, Uhrzeit, Training, Körperhaltung und Transport.'
+  - 'Hier entstehen die meisten Laborfehler, und viele sehen aus wie echte Befunde.'
+  - 'Wer Werte vergleichen will, sollte immer unter gleichen Bedingungen messen: gleiche Uhrzeit, gleiche Trainingspause, gleiches Labor.'
 metaDescription: Präanalytik für Blutwerte, nüchtern oder nicht, Tageszeit, Training, Haltung, Stauzeit, Probenlagerung, Biotin und Supplemente.
 sections:
   - id: nuechternheit

@@ -284,13 +284,14 @@ function markerView(
     evidenceSummary: renderProse(marker.evidenceSummary, linker),
   }
   const toc = [
+    ...(marker.tldr ? [{ id: 'kurz', label: 'Kurz gesagt' }] : []),
     { id: 'kurzfassung', label: SECTION_LABELS.summary },
     ...(marker.ranges.length > 0 ? [{ id: 'einordner', label: SECTION_LABELS.gauge }] : []),
     { id: 'bereiche', label: SECTION_LABELS.ranges },
-    { id: 'physiologie', label: SECTION_LABELS.physiology },
+    { id: 'physiologie', label: SECTION_LABELS.physiology, expert: true },
     ...(causes.length > 0 ? [{ id: 'ursachen', label: SECTION_LABELS.causes }] : []),
     { id: 'praeanalytik', label: SECTION_LABELS.preanalytics },
-    ...(html.pedTrt ? [{ id: 'ped-trt', label: SECTION_LABELS.pedTrt }] : []),
+    ...(html.pedTrt ? [{ id: 'ped-trt', label: SECTION_LABELS.pedTrt, expert: true }] : []),
     { id: 'kapillar', label: SECTION_LABELS.capillary },
     ...(marker.pitfalls.length > 0 ? [{ id: 'fallstricke', label: SECTION_LABELS.pitfalls }] : []),
     ...(marker.figures.length > 0 ? [{ id: 'grafiken', label: SECTION_LABELS.figures }] : []),
@@ -298,13 +299,14 @@ function markerView(
       ? [{ id: 'cluster', label: SECTION_LABELS.cluster }]
       : []),
     ...(marker.faq.length > 0 ? [{ id: 'faq', label: SECTION_LABELS.faq }] : []),
-    { id: 'evidenz', label: SECTION_LABELS.evidence },
+    { id: 'evidenz', label: SECTION_LABELS.evidence, expert: true },
     { id: 'quellen', label: SECTION_LABELS.sources },
   ]
   return {
     view: 'marker',
     slug: marker.slug,
     name: marker.name,
+    tldr: marker.tldr ?? [],
     abbreviations: marker.abbreviations,
     synonyms: marker.synonyms,
     englishName: marker.englishName,
@@ -379,6 +381,7 @@ function chapterView(
     view: 'chapter',
     slug: chapter.slug,
     title: chapter.title,
+    tldr: chapter.tldr ?? [],
     category: {
       href: href(BLOOD_BASE, { kategorie: chapter.category }),
       label: category?.title ?? chapter.category,
@@ -389,6 +392,7 @@ function chapterView(
     figures: chapter.figures,
     sources: sources.views(),
     toc: [
+      ...(chapter.tldr ? [{ id: 'kurz', label: 'Kurz gesagt' }] : []),
       ...sections.map((section) => ({ id: section.id, label: section.title })),
       ...(chapter.figures.length > 0 ? [{ id: 'grafiken', label: SECTION_LABELS.figures }] : []),
       ...(markers.length > 0 ? [{ id: 'marker', label: 'Marker' }] : []),
@@ -940,12 +944,18 @@ function networkView(compiled: CompiledGuide): NetworkView {
     view: 'network',
     width: network.width,
     height: network.height,
-    nodes: network.nodes.map((node) => ({
-      ...node,
-      name: guide.markers.find((marker) => marker.slug === node.slug)?.name ?? node.title,
-      href: `${BLOOD_BASE}/${node.slug}`,
-      neighbors: neighbors.get(node.slug) ?? [],
-    })),
+    nodes: network.nodes.map((node) => {
+      const marker = guide.markers.find((entry) => entry.slug === node.slug)
+      return {
+        ...node,
+        name: marker?.name ?? node.title,
+        href: `${BLOOD_BASE}/${node.slug}`,
+        neighbors: neighbors.get(node.slug) ?? [],
+        tldr: marker?.tldr?.[0] ?? marker?.metaDescription ?? '',
+        categoryTitle:
+          guide.categories.find((category) => category.id === node.category)?.title ?? '',
+      }
+    }),
     edges: network.edges.flatMap(([from, to]) => {
       const a = position.get(from)
       const b = position.get(to)

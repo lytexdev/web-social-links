@@ -57,6 +57,10 @@ summary: >-
   niedrigem LDL-C unter Therapie weichen Partikelzahl und LDL-C voneinander ab, und die Partikelzahl sagt das
   Risiko besser vorher. Mendelsche Randomisierung zeigt, dass der Nutzen einer Lipidsenkung proportional zur
   absoluten Änderung von ApoB ist. Die Bestimmung braucht keine Nüchternheit.
+tldr:
+  - 'ApoB zählt die Teilchen im Blut, die Cholesterin in die Gefäßwand bringen können. Jedes Teilchen trägt genau ein ApoB.'
+  - 'Je mehr dieser Teilchen, desto höher das Risiko für Gefäßverkalkung. ApoB zeigt das oft genauer als das LDL-Cholesterin.'
+  - 'Man muss für diesen Wert nicht nüchtern sein.'
 metaDescription: ApoB misst die Zahl atherogener Partikel, ist LDL-C bei Diskordanz überlegen und braucht keine Nüchternheit. Ziele nach Risiko.
 physiology: >-
   ApoB existiert in zwei Formen. ApoB-48 entsteht im Darm durch RNA-Editing des gleichen Gens und sitzt auf

@@ -49,6 +49,10 @@ summary: >-
   Die Transferrinsättigung gibt an, welcher Anteil der Eisenbindungsplätze des Transferrins besetzt ist. Sie ist der
   wichtigste Marker, wenn Ferritin durch Entzündung verfälscht ist, und das erste Signal einer Eisenüberladung. Weil sie
   aus Serumeisen berechnet wird, erbt sie dessen Tagesgang und die Empfindlichkeit für Mahlzeiten und Eisentabletten.
+tldr:
+  - 'Die Transferrinsättigung zeigt, wie viele der Eisen-Transportplätze im Blut belegt sind.'
+  - 'Ein niedriger Wert spricht für Eisenmangel, ein hoher kann ein frühes Zeichen für zu viel Eisen sein.'
+  - 'Sie schwankt über den Tag und nach Eisentabletten. Am besten morgens nüchtern und ohne Tablette davor messen.'
 metaDescription: Transferrinsättigung aus Eisen und Transferrin, Formel mit 25,1, Schwellen für Überladung und Mangel, Ferritin-CRP-TSAT-Matrix, Präanalytik.
 physiology: >-
   Jedes Transferrinmolekül trägt bis zu zwei Eisenatome. Die Sättigung beschreibt das Verhältnis aus transportiertem

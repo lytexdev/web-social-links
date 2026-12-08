@@ -75,6 +75,10 @@ summary: >-
   Routinelabor wird LDL-C meist nicht gemessen, sondern aus Gesamtcholesterin, HDL-C und Triglyceriden berechnet,
   und diese Rechnung wird bei hohen Triglyceriden und sehr niedrigem LDL-C ungenau. Bei Insulinresistenz
   unterschätzt LDL-C die Zahl der atherogenen Partikel, dann ist ApoB der bessere Marker.
+tldr:
+  - 'LDL ist das Cholesterin, das sich in der Gefäßwand ablagern kann.'
+  - 'Je niedriger das LDL über die Jahre, desto geringer das Risiko für Herzinfarkt und Schlaganfall. Der Zielwert hängt vom eigenen Risiko ab.'
+  - 'Meist wird LDL nur berechnet. Bei hohen Triglyceriden ist ApoB der genauere Wert.'
 metaDescription: LDL-C berechnet nach Friedewald, Martin oder Sampson oder direkt gemessen, ESC/EAS-Zielwerte und die Diskordanz zu ApoB.
 physiology: >-
   LDL entsteht im Plasma aus VLDL über IDL, während die Lipoproteinlipase und die hepatische Lipase Triglyceride

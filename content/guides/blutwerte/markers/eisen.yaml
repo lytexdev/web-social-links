@@ -21,6 +21,10 @@ summary: >-
   schwankt über den Tag deutlich, steigt nach Eisentabletten und fällt bei Entzündung innerhalb von Stunden, auch bei
   vollen Speichern. Allein ist er für die Beurteilung des Eisenstatus ungeeignet; nützlich ist er als Rechengröße für
   die Transferrinsättigung und im Verbund mit Ferritin und CRP.
+tldr:
+  - 'Serumeisen ist das Eisen, das gerade im Blut transportiert wird, nicht der Eisenspeicher.'
+  - 'Der Wert schwankt stark über den Tag, steigt nach Eisentabletten und fällt bei Entzündung, auch wenn die Speicher voll sind.'
+  - 'Allein taugt er nicht zur Beurteilung. Aussagekräftig ist er zusammen mit Ferritin, Transferrinsättigung und CRP.'
 metaDescription: Serumeisen als schwankender Transportpool, Tagesrhythmik, Anstieg nach Eisentabletten, Abfall bei Entzündung, Auswertung nur mit TSAT und Ferritin.
 physiology: >-
   Eisen zirkuliert im Plasma fast vollständig an **Transferrin** gebunden. Dieser Pool wird aus zwei Quellen gespeist:

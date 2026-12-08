@@ -48,6 +48,10 @@ summary: >-
   allem ein Marker der hepatischen Insulinwirkung, während die Werte nach Belastung eher die Muskelaufnahme abbilden.
   Die Schwellen 100 und 126 mg/dl stammen aus den ADA-Standards. Weil Glukose im Röhrchen weiter verbraucht wird, sind
   Röhrchentyp und Verarbeitungszeit Teil des Ergebnisses.
+tldr:
+  - 'Die Nüchternglukose ist der Blutzucker nach mindestens acht Stunden ohne Essen.'
+  - 'Unter 100 mg/dl ist normal, 100 bis 125 gilt als Vorstufe, ab 126 bei Bestätigung als Diabetes.'
+  - 'Steht die Probe zu lange, sinkt der Wert im Röhrchen. Schnelle Verarbeitung ist wichtig.'
 metaDescription: Nüchtern-Glukose, ADA-Schwellen 100 und 126 mg/dl, Glykolyse im Röhrchen, Dawn-Phänomen, HOMA-Index und typische Fehlerquellen.
 physiology: >-
   Nach einer nächtlichen Fastenperiode stammt praktisch die gesamte Plasmaglukose aus der Leber, zunächst aus

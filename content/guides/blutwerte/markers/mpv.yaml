@@ -44,6 +44,10 @@ summary: >-
   und vom Analysatortyp ab, und die Spannweite der publizierten Referenzbereiche ist größer als
   die meisten berichteten Krankheitseffekte. Interpretierbar ist es nur unter streng
   standardisierten Bedingungen.
+tldr:
+  - 'Das MPV ist die durchschnittliche Größe der Blutplättchen.'
+  - 'Der Wert hängt stark davon ab, wie lange die Probe stand und welches Gerät misst.'
+  - 'Deshalb hat ein einzelner Wert nur wenig Aussagekraft.'
 metaDescription: MPV als mittleres Thrombozytenvolumen, starke Abhängigkeit von EDTA, Messzeitpunkt und Analysator, begrenzte klinische Aussagekraft.
 physiology: >-
   Das MPV ist der Mittelwert der Thrombozytenvolumina. Junge, gerade aus dem Megakaryozyten

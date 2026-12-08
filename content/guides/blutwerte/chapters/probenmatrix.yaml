@@ -21,6 +21,10 @@ summary: >-
   Serum entsteht durch Gerinnung, Plasma durch Hemmung der Gerinnung, Vollblut enthält die Zellen. Jedes
   Antikoagulans hat einen Mechanismus, der bestimmte Analyte schützt und andere verfälscht. Die Röhrchenwahl ist
   deshalb Teil der Messung und keine Formsache.
+tldr:
+  - 'Blut kann als Serum, Plasma oder Vollblut gemessen werden. Das beeinflusst das Ergebnis.'
+  - 'Serum entsteht, wenn das Blut gerinnt, Plasma, wenn die Gerinnung verhindert wird. Vollblut enthält auch die Zellen.'
+  - 'Das richtige Röhrchen ist deshalb Teil einer korrekten Messung.'
 metaDescription: Serum gegen Plasma gegen Vollblut, EDTA, Heparin, Citrat und Fluorid, Gerinnung, Zentrifugation und typische Röhrchenfehler.
 sections:
   - id: drei-matrizes

@@ -22,6 +22,10 @@ summary: >-
   Probe als venöses Serum. Gewebeflüssigkeit, Hämolyse, kleine Volumina und beim Trockenblut der
   Hämatokrit-Effekt verschieben Werte in eine Richtung, die vom Analyten abhängt. Ob ein Heimtest taugt,
   entscheidet die Validierung des konkreten Analyten auf dem konkreten System, nicht das Gerät allgemein.
+tldr:
+  - 'Blut kann aus der Vene, aus der Fingerkuppe oder mit Geräten am Oberarm wie Tasso entnommen werden.'
+  - 'Kapillarblut ist eine andere Probe als Venenblut. Manche Werte fallen dabei höher oder niedriger aus.'
+  - 'Ob ein Heimtest taugt, hängt vom einzelnen Wert und dem jeweiligen Testsystem ab.'
 metaDescription: Fingerprick, Tasso und Trockenblut gegen venöse Entnahme, Hämatokrit-Effekt, Hämolyse, Gewebeflüssigkeit und was Validierungsstudien zeigen.
 sections:
   - id: modalitaeten

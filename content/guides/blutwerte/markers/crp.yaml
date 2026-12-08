@@ -36,6 +36,10 @@ summary: >-
   Infektion oder Gewebeschaden auf ein Vielfaches steigen, und weil die Abbaurate konstant ist, spiegelt der Wert
   allein die aktuelle Syntheserate. Das macht CRP zu einem schnellen, aber unspezifischen Marker: Infekt, Trauma,
   Operation, Autoimmunerkrankung und ein langer Wettkampf erzeugen das gleiche Signal.
+tldr:
+  - 'CRP ist ein Entzündungswert, den die Leber bei Entzündung im Körper schnell bildet.'
+  - 'Er steigt bei Infekten, Verletzungen, Operationen oder nach einem langen Wettkampf, verrät aber nicht die Ursache.'
+  - 'Ein deutlich erhöhter Wert sollte ärztlich eingeordnet werden.'
 metaDescription: CRP als Akute-Phase-Protein, Kinetik mit 19 Stunden Halbwertszeit, Training, Infekt und Interpretation erhöhter Werte.
 physiology: >-
   CRP ist ein Pentraxin aus fünf identischen Untereinheiten, das phosphocholinhaltige Strukturen auf Bakterien und

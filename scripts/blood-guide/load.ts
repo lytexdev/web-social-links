@@ -305,6 +305,9 @@ export function loadBloodGuide(
         problems.push({ file: 'index.yaml', message: `${entry.slug} has no content file` })
       }
     }
+    for (const { value, file } of [...markerEntries, ...chapterEntries]) {
+      if (!value.tldr) problems.push({ file, message: 'tldr is missing' })
+    }
   }
 
   checkConversions(registry, problems, checks)

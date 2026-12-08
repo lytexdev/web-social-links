@@ -17,6 +17,10 @@ summary: >-
   Konzentrationen und hängen damit vom Plasmavolumen ab, und die Indizes sind Rechenwerte, die die
   Fehler ihrer Eingangsgrößen erben. Wer das Blutbild liest, liest deshalb zuerst Volumen und
   Methodik und erst dann Biologie.
+tldr:
+  - 'Das kleine Blutbild umfasst rote Blutkörperchen, Hämoglobin, Hämatokrit, die Zellgrößen, weiße Blutkörperchen und Blutplättchen.'
+  - 'Fast alle Werte hängen davon ab, wie viel Flüssigkeit im Blut ist. Wenig trinken lässt sie steigen.'
+  - 'Bei Blutarmut zeigt die Größe der roten Blutkörperchen, wo man nach der Ursache suchen sollte.'
 metaDescription: Kleines Blutbild verstehen, Konzentration gegen Masse, Erythrozytenindizes als Rechenwerte, Anämieabklärung und typische Fehlerquellen.
 sections:
   - id: was-gemessen-wird

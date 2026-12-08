@@ -11,7 +11,7 @@ const action = `${props.base}/${props.page.slug}`
       <aside class="b-toc" aria-labelledby="b-toc-h">
         <h2 id="b-toc-h" class="p-label">Inhalt</h2>
         <ol>
-          <li v-for="entry in page.toc" :key="entry.id">
+          <li v-for="entry in page.toc" :key="entry.id" :data-expert="entry.expert || undefined">
             <a :href="`#${entry.id}`" data-b-toc>{{ entry.label }}</a>
           </li>
         </ol>
@@ -31,8 +31,10 @@ const action = `${props.base}/${props.page.slug}`
               <span class="b-fact-label">Evidenz</span>
               <PublicBloodGrade :grade="page.evidence" :text="page.evidenceText" />
             </li>
-            <li><span class="b-fact-label">Matrix</span> {{ page.matrix }}</li>
-            <li v-if="page.tube"><span class="b-fact-label">Röhrchen</span> {{ page.tube }}</li>
+            <li data-expert><span class="b-fact-label">Matrix</span> {{ page.matrix }}</li>
+            <li v-if="page.tube" data-expert>
+              <span class="b-fact-label">Röhrchen</span> {{ page.tube }}
+            </li>
             <li><span class="b-fact-label">Nüchtern</span> {{ page.preanalytics.fasting }}</li>
             <li>
               <span class="b-fact-label">Geprüft</span>
@@ -54,6 +56,15 @@ const action = `${props.base}/${props.page.slug}`
             Merken
           </button>
         </header>
+
+        <section v-if="page.tldr.length > 0" id="kurz" class="b-tldr" aria-labelledby="kurz-h">
+          <h2 id="kurz-h">Kurz gesagt</h2>
+          <ul>
+            <li v-for="(line, index) in page.tldr" :key="index">{{ line }}</li>
+          </ul>
+        </section>
+
+        <PublicBloodViewSwitch />
 
         <section id="kurzfassung" class="b-section b-summary" aria-labelledby="kurzfassung-h">
           <h2 id="kurzfassung-h" class="b-visually-hidden">Kurzfassung</h2>
@@ -91,7 +102,7 @@ const action = `${props.base}/${props.page.slug}`
                   <td>{{ range.who }}</td>
                   <td>
                     {{ range.display }}
-                    <span v-if="range.basis" class="b-range-basis"
+                    <span v-if="range.basis" class="b-range-basis" data-expert
                       >Grundlage: {{ range.basis }}</span
                     >
                   </td>
@@ -108,7 +119,7 @@ const action = `${props.base}/${props.page.slug}`
               </tbody>
             </table>
           </div>
-          <details v-if="page.units.length > 1" class="b-details">
+          <details v-if="page.units.length > 1" class="b-details" data-expert>
             <summary>Einheiten und Umrechnung</summary>
             <ul>
               <li v-for="unit in page.units" :key="unit.symbol">
@@ -122,7 +133,7 @@ const action = `${props.base}/${props.page.slug}`
           </details>
         </section>
 
-        <section id="physiologie" class="b-section" aria-labelledby="physiologie-h">
+        <section id="physiologie" class="b-section" aria-labelledby="physiologie-h" data-expert>
           <h2 id="physiologie-h">Physiologie und Mechanismus</h2>
           <div class="p-prose" v-html="page.html.physiology" />
           <div class="p-prose" v-html="page.html.mechanism" />
@@ -153,6 +164,7 @@ const action = `${props.base}/${props.page.slug}`
                   <span v-if="item.frequency" class="p-tag">{{ item.frequency }}</span>
                   <div
                     v-if="item.mechanism"
+                    data-expert
                     class="p-prose b-cause-mechanism"
                     v-html="item.mechanism"
                   />
@@ -176,14 +188,14 @@ const action = `${props.base}/${props.page.slug}`
               <dd class="p-prose" v-html="page.preanalytics.trainingPause" />
             </template>
           </dl>
-          <template v-if="page.preanalytics.interferences.length > 0">
+          <div v-if="page.preanalytics.interferences.length > 0" data-expert>
             <h3>Interferenzen</h3>
             <ul class="b-list">
               <li v-for="(item, index) in page.preanalytics.interferences" :key="index">
                 {{ item }}
               </li>
             </ul>
-          </template>
+          </div>
           <template v-if="page.confounders.length > 0">
             <h3>Störfaktoren</h3>
             <ul class="b-list">
@@ -192,7 +204,13 @@ const action = `${props.base}/${props.page.slug}`
           </template>
         </section>
 
-        <section v-if="page.html.pedTrt" id="ped-trt" class="b-section" aria-labelledby="ped-trt-h">
+        <section
+          v-if="page.html.pedTrt"
+          id="ped-trt"
+          class="b-section"
+          aria-labelledby="ped-trt-h"
+          data-expert
+        >
           <h2 id="ped-trt-h">PED- und TRT-Kontext</h2>
           <p class="b-muted">Monitoring-Wissen, keine Anwendungs- oder Dosierungsempfehlung.</p>
           <div class="p-prose" v-html="page.html.pedTrt" />
@@ -276,7 +294,12 @@ const action = `${props.base}/${props.page.slug}`
           </details>
         </section>
 
-        <section id="evidenz" class="b-section" aria-labelledby="evidenz-h">
+        <p class="b-simple-note" data-simple-only>
+          Fachliche Abschnitte wie Physiologie, Mechanismus und Evidenz sind in der einfachen
+          Ansicht ausgeblendet. Die ausführliche Ansicht zeigt alles.
+        </p>
+
+        <section id="evidenz" class="b-section" aria-labelledby="evidenz-h" data-expert>
           <h2 id="evidenz-h">Evidenz</h2>
           <p><PublicBloodGrade :grade="page.evidence" /> {{ page.evidenceText }}</p>
           <div class="p-prose" v-html="page.html.evidenceSummary" />

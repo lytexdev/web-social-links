@@ -23,6 +23,10 @@ summary: >-
   Grenze zwischen gesund und krank und kein Ziel. Klinische Entscheidungsgrenzen stammen aus Outcome-Studien,
   Optimalbereiche brauchen eine eigene Begründung. Dieser Guide trennt die drei Typen konsequent, bewertet jede
   Angabe mit einem Evidenzgrad und liest Marker im Verbund statt einzeln.
+tldr:
+  - 'Ein Referenzbereich zeigt, wo 95 Prozent gesunder Menschen liegen. Er ist keine Grenze zwischen gesund und krank.'
+  - 'Grenzen für Behandlungsentscheidungen stammen aus Studien zu Erkrankungen. Optimalbereiche brauchen eine eigene, gute Begründung.'
+  - 'Dieser Guide trennt diese Bereiche, bewertet jede Angabe mit einem Evidenzgrad und liest Werte im Zusammenhang.'
 metaDescription: Wie Referenzbereiche nach CLSI entstehen, warum sie kein Gesundheitsziel sind, wann Optimalbereiche begründbar sind und was die Evidenzgrade A bis D bedeuten.
 sections:
   - id: entstehung

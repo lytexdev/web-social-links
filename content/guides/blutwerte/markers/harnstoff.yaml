@@ -22,6 +22,10 @@ summary: >-
   Serumkonzentration hängt deshalb mindestens so stark von Proteinzufuhr, Proteinabbau und Hydratation ab wie von
   der Nierenfunktion. Als Filtrationsmarker ist Harnstoff schlechter als Kreatinin, aussagekräftig wird er im
   Verhältnis zum Kreatinin. Hohe Proteinzufuhr im Kraftsport hebt ihn regelmäßig, ohne Nierenbefund.
+tldr:
+  - 'Harnstoff entsteht in der Leber beim Abbau von Eiweiß und wird über die Niere ausgeschieden.'
+  - 'Viel Eiweiß in der Ernährung oder wenig Trinken erhöhen den Wert, ohne dass die Niere krank ist.'
+  - 'Für die Nierenfunktion sind Kreatinin, eGFR und Cystatin C besser geeignet.'
 metaDescription: Harnstoff und BUN zwischen Proteinzufuhr, Katabolie, Hydratation und Nierenfunktion. Mit Harnstoff-Kreatinin-Quotient und Umrechnung.
 physiology: >-
   Beim Abbau von Aminosäuren entsteht Ammoniak, das die Leber im Harnstoffzyklus mit Bicarbonat zu Harnstoff

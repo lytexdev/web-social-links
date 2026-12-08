@@ -95,6 +95,10 @@ ranges:
       - ko-2020
       - ellervik-2014
 summary: Ferritin ist der verbreitetste Marker für Speichereisen und gleichzeitig ein Akute-Phase-Protein. Es steigt unter Interleukin-6, Leberschaden und metabolischem Syndrom unabhängig vom Eisenstatus, deshalb gibt es keinen Cutoff, der in allen Situationen gilt. Interpretierbar wird der Wert erst zusammen mit CRP und Transferrinsättigung. Für einen engen Optimalbereich existieren keine Outcome-Daten.
+tldr:
+  - 'Ferritin zeigt, wie viel Eisen der Körper gespeichert hat.'
+  - 'Ein niedriger Wert spricht für Eisenmangel. Bei Entzündung, Fettleber oder Leberschaden steigt Ferritin aber auch ohne viel Eisen.'
+  - 'Deshalb gehören CRP und Transferrinsättigung zur Einordnung dazu.'
 metaDescription: Ferritin als Eisenspeicher und Akute-Phase-Protein, Schwellen von 12 bis 45 µg/l, Matrix mit CRP und TSAT, Evidenz zur Mortalität.
 physiology: >-
   Ferritin ist ein 24-mer aus H- und L-Ketten, das bis zu 4500 Eisenatome als Ferrihydrit im Hohlraum bindet und

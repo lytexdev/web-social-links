@@ -49,6 +49,10 @@ summary: >-
   auf Gruppenebene gut mit dem Clamp, übernimmt aber alle Assayprobleme des Insulins. Grenzwerte sind
   populationsabhängig und reichen in der Literatur von unter 2 bis über 3,5. Am aussagekräftigsten ist der Verlauf mit
   derselben Labormethode.
+tldr:
+  - 'Der HOMA-Index schätzt aus Nüchternzucker und Nüchterninsulin, wie gut die Zellen auf Insulin reagieren.'
+  - 'Höhere Werte sprechen für eine Insulinresistenz. Feste Grenzwerte gibt es nicht.'
+  - 'Man muss wirklich nüchtern sein. Am aussagekräftigsten ist der Verlauf im selben Labor.'
 metaDescription: HOMA-IR aus Nüchtern-Glukose und Insulin, Formel, Validierung gegen den Clamp, warum es keine universellen Grenzwerte gibt.
 physiology: >-
   Im Nüchternzustand stehen hepatische Glukoseabgabe und insulinabhängige Aufnahme im Gleichgewicht. Das Modell von

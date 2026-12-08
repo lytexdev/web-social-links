@@ -29,6 +29,10 @@ summary: >-
   diagnostischer Wert liegt fast vollständig in der Kombination mit dem Zielhormon: Erst LH entscheidet, ob ein
   niedriges Testosteron primär oder zentral bedingt ist und ob ein hohes Testosteron aus eigener Produktion oder
   aus exogener Zufuhr stammt. Die pulsatile Sekretion macht Einzelwerte unscharf.
+tldr:
+  - 'LH ist ein Hormon der Hirnanhangdrüse. Es regt beim Mann die Testosteronbildung an und löst bei der Frau den Eisprung aus.'
+  - 'Zusammen mit Testosteron zeigt LH, ob ein Problem in den Hoden oder im Gehirn liegt.'
+  - 'Zugeführtes Testosteron senkt LH stark, weil der Körper dann die eigene Bildung drosselt.'
 metaDescription: LH, Interpretation nur gemeinsam mit dem Zielhormon, pulsatile Sekretion, Suppression unter exogenen Androgenen und Erholung der Achse.
 physiology: >-
   LH ist ein Glykoproteinhormon der Adenohypophyse mit einer gemeinsamen Alpha- und einer spezifischen

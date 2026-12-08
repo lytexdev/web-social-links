@@ -38,6 +38,10 @@ summary: >-
   und hat eine längere Halbwertszeit. Es misst deshalb die eigene Insulinsekretion genauer als Insulin selbst und wird
   durch injiziertes Insulin nicht erfasst. Die Ausscheidung läuft zu etwa der Hälfte über die Niere, bei
   eingeschränkter Nierenfunktion ist der Wert erhöht.
+tldr:
+  - 'C-Peptid entsteht zusammen mit dem körpereigenen Insulin in gleicher Menge.'
+  - 'Es zeigt, wie viel Insulin der Körper selbst bildet, und wird von gespritztem Insulin nicht beeinflusst.'
+  - 'Bei schwacher Niere ist der Wert höher, weil er langsamer ausgeschieden wird.'
 metaDescription: C-Peptid als Marker der eigenen Insulinsekretion, Schwellen 0,2 und 0,6 nmol/l, Abgrenzung exogenes Insulin, Niere und Präanalytik.
 physiology: >-
   Proinsulin wird in den Sekretgranula der Betazelle in Insulin und C-Peptid gespalten, beide werden äquimolar

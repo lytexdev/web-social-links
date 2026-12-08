@@ -83,6 +83,10 @@ summary: >-
   Glukokortikoide, Biotin und Makro-TSH verschieben den Wert, ohne dass sich die Schilddrüsenfunktion ändert. Die
   Debatte um die Obergrenze von 4,0 gegenüber 2,5 mU/l ist nicht entschieden, altersadaptierte Perzentilen
   verschieben sie zusätzlich nach oben.
+tldr:
+  - 'TSH ist das Steuerhormon der Hirnanhangdrüse für die Schilddrüse.'
+  - 'Ein hoher Wert spricht für eine Unterfunktion, ein niedriger für eine Überfunktion. Bestätigt wird mit fT4.'
+  - 'Tageszeit, Fasten, Krankheit und Biotin-Präparate können den Wert verschieben.'
 metaDescription: TSH, log-lineare Kopplung an fT4, Zirkadianik, Biotin und Makro-TSH, Grenzwertdebatte 4,0 gegen 2,5 und altersadaptierte Bereiche.
 physiology: >-
   TSH ist ein Glykoproteinhormon aus der Adenohypophyse, das die Jodaufnahme, die Thyreoglobulinsynthese und die

@@ -644,11 +644,39 @@ function initToc() {
   }
 }
 
+function initView() {
+  const inputs = [...document.querySelectorAll('[data-b-view]')]
+  if (inputs.length === 0) return
+  const pick = (value) => {
+    for (const input of inputs) input.checked = input.value === value
+  }
+  const saved = store.read('blood-view', null)
+  if (saved === 'einfach' || saved === 'ausfuehrlich') pick(saved)
+  for (const input of inputs) {
+    input.addEventListener('change', () => store.write('blood-view', input.value))
+  }
+  const reveal = () => {
+    if (!location.hash || location.hash.startsWith(HASH_PREFIX)) return
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)))
+    if (target?.closest('[data-expert]')) {
+      pick('ausfuehrlich')
+      target.scrollIntoView()
+    }
+  }
+  reveal()
+  window.addEventListener('hashchange', reveal)
+}
+
 function initNetwork() {
   const network = document.querySelector('[data-b-network]')
   if (!network) return
+  const svg = network.querySelector('.b-network-svg')
+  const stage = network.querySelector('[data-b-stage]')
+  const card = network.querySelector('[data-b-network-card]')
+  if (!svg || !stage || !card) return
   const nodes = [...network.querySelectorAll('.b-node')]
   const edges = [...network.querySelectorAll('.b-network-edges line')]
+  let shown = null
   const focus = (slug) => {
     if (!slug) {
       network.removeAttribute('data-focus')
@@ -664,12 +692,199 @@ function initNetwork() {
       edge.toggleAttribute('data-near', edge.dataset.from === slug || edge.dataset.to === slug)
     }
   }
-  for (const node of nodes) {
-    node.addEventListener('mouseenter', () => focus(node.dataset.slug))
-    node.addEventListener('focus', () => focus(node.dataset.slug))
-    node.addEventListener('mouseleave', () => focus(null))
-    node.addEventListener('blur', () => focus(null))
+  const showCard = (node) => {
+    shown = node
+    focus(node.dataset.slug)
+    card.querySelector('[data-b-card-cat]').textContent = node.dataset.category || ''
+    card.querySelector('[data-b-card-name]').textContent =
+      node.querySelector('title')?.textContent || ''
+    card.querySelector('[data-b-card-text]').textContent = node.dataset.tldr || ''
+    card.querySelector('[data-b-card-link]').href = node.getAttribute('href')
+    card.hidden = false
+    const box = stage.getBoundingClientRect()
+    const dot = node.querySelector('circle').getBoundingClientRect()
+    const left = Math.min(
+      Math.max(dot.left + dot.width / 2 - box.left - card.offsetWidth / 2, 8),
+      box.width - card.offsetWidth - 8,
+    )
+    const below = dot.bottom - box.top + 8
+    const top =
+      below + card.offsetHeight > box.height
+        ? Math.max(dot.top - box.top - card.offsetHeight - 8, 8)
+        : below
+    card.style.left = `${left}px`
+    card.style.top = `${top}px`
+    node.setAttribute('aria-describedby', 'b-network-card')
   }
+  const hideCard = () => {
+    if (!shown) return
+    shown.removeAttribute('aria-describedby')
+    shown = null
+    card.hidden = true
+    focus(null)
+  }
+  let lastPointer = 'mouse'
+  let moved = false
+  for (const node of nodes) {
+    node.addEventListener('mouseenter', () => lastPointer === 'mouse' && showCard(node))
+    node.addEventListener('focus', () => node.matches(':focus-visible') && showCard(node))
+    node.addEventListener('mouseleave', () => {
+      if (lastPointer === 'mouse' && !card.matches(':hover')) hideCard()
+    })
+    node.addEventListener('click', (event) => {
+      if (moved) {
+        event.preventDefault()
+        return
+      }
+      if (lastPointer !== 'mouse' && shown !== node) {
+        event.preventDefault()
+        showCard(node)
+      }
+    })
+  }
+  card.addEventListener('mouseleave', () => lastPointer === 'mouse' && hideCard())
+  network.addEventListener('focusout', (event) => {
+    if (!network.contains(event.relatedTarget)) hideCard()
+  })
+
+  const base = svg.viewBox.baseVal
+  const full = { x: base.x, y: base.y, w: base.width, h: base.height }
+  let view = { ...full }
+  const expanded = () =>
+    document.fullscreenElement === stage || stage.hasAttribute('data-expanded')
+  const apply = () => {
+    view.x = Math.min(Math.max(view.x, full.x), full.x + full.w - view.w)
+    view.y = Math.min(Math.max(view.y, full.y), full.y + full.h - view.h)
+    svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`)
+    network.toggleAttribute('data-zoomed', view.w < full.w - 0.5)
+    if (shown) showCard(shown)
+  }
+  const zoomAt = (factor, cx, cy) => {
+    const w = Math.min(Math.max(view.w * factor, full.w / 6), full.w)
+    const k = w / view.w
+    view = { x: cx - (cx - view.x) * k, y: cy - (cy - view.y) * k, w, h: view.h * k }
+    apply()
+  }
+  const toSvg = (clientX, clientY) => {
+    const box = svg.getBoundingClientRect()
+    const scale = Math.max(view.w / box.width, view.h / box.height)
+    return {
+      x: view.x + view.w / 2 + (clientX - box.left - box.width / 2) * scale,
+      y: view.y + view.h / 2 + (clientY - box.top - box.height / 2) * scale,
+    }
+  }
+  const center = () => ({ x: view.x + view.w / 2, y: view.y + view.h / 2 })
+
+  const tools = network.querySelector('.b-network-tools')
+  tools.hidden = false
+  network.querySelector('.b-network-hint').hidden = false
+  for (const button of network.querySelectorAll('[data-b-zoom]')) {
+    button.addEventListener('click', () => {
+      const mode = button.dataset.bZoom
+      if (mode === 'reset') {
+        view = { ...full }
+        apply()
+        return
+      }
+      const { x, y } = center()
+      zoomAt(mode === 'in' ? 0.7 : 1 / 0.7, x, y)
+    })
+  }
+  const fullscreen = network.querySelector('[data-b-fullscreen]')
+  const syncExpanded = () => {
+    const on = expanded()
+    fullscreen.setAttribute('aria-pressed', String(on))
+    fullscreen.textContent = on ? 'Vollbild beenden' : 'Vollbild'
+    document.documentElement.toggleAttribute('data-b-locked', stage.hasAttribute('data-expanded'))
+  }
+  fullscreen.addEventListener('click', async () => {
+    if (expanded()) {
+      if (document.fullscreenElement) await document.exitFullscreen()
+      stage.removeAttribute('data-expanded')
+    } else if (stage.requestFullscreen) {
+      try {
+        await stage.requestFullscreen()
+      } catch {
+        stage.setAttribute('data-expanded', '')
+      }
+    } else {
+      stage.setAttribute('data-expanded', '')
+    }
+    syncExpanded()
+  })
+  document.addEventListener('fullscreenchange', syncExpanded)
+  stage.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && stage.hasAttribute('data-expanded')) {
+      stage.removeAttribute('data-expanded')
+      syncExpanded()
+      fullscreen.focus()
+      return
+    }
+    if (event.target.closest('button')) return
+    const { x, y } = center()
+    if (event.key === '+' || event.key === '=') zoomAt(0.7, x, y)
+    else if (event.key === '-') zoomAt(1 / 0.7, x, y)
+    else if (event.key === '0') {
+      view = { ...full }
+      apply()
+    } else return
+    event.preventDefault()
+  })
+
+  svg.addEventListener(
+    'wheel',
+    (event) => {
+      if (!event.ctrlKey && !expanded()) return
+      event.preventDefault()
+      const point = toSvg(event.clientX, event.clientY)
+      zoomAt(Math.exp(event.deltaY * 0.002), point.x, point.y)
+    },
+    { passive: false },
+  )
+  const pointers = new Map()
+  let start = null
+  svg.addEventListener('pointerdown', (event) => {
+    lastPointer = event.pointerType
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY })
+    moved = false
+    start = { x: event.clientX, y: event.clientY }
+  })
+  svg.addEventListener('pointermove', (event) => {
+    const previous = pointers.get(event.pointerId)
+    if (!previous) return
+    const box = svg.getBoundingClientRect()
+    const scale = Math.max(view.w / box.width, view.h / box.height)
+    if (pointers.size === 2) {
+      const [a, b] = [...pointers.values()]
+      const before = Math.hypot(a.x - b.x, a.y - b.y)
+      pointers.set(event.pointerId, { x: event.clientX, y: event.clientY })
+      const [c, d] = [...pointers.values()]
+      const after = Math.hypot(c.x - d.x, c.y - d.y)
+      if (before > 0 && after > 0) {
+        const mid = toSvg((c.x + d.x) / 2, (c.y + d.y) / 2)
+        zoomAt(before / after, mid.x, mid.y)
+      }
+      moved = true
+      return
+    }
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY })
+    if (Math.hypot(event.clientX - start.x, event.clientY - start.y) > 6) moved = true
+    if (!moved || !network.hasAttribute('data-zoomed')) return
+    view.x -= (event.clientX - previous.x) * scale
+    view.y -= (event.clientY - previous.y) * scale
+    apply()
+  })
+  const release = (event) => {
+    pointers.delete(event.pointerId)
+    if (pointers.size === 0) setTimeout(() => (moved = false), 0)
+  }
+  svg.addEventListener('pointerup', release)
+  svg.addEventListener('pointercancel', release)
+  svg.addEventListener('pointerleave', release)
+  document.addEventListener('pointerdown', (event) => {
+    lastPointer = event.pointerType
+    if (shown && !network.contains(event.target)) hideCard()
+  })
 }
 
 initUnits()
@@ -683,4 +898,5 @@ initPatterns()
 initChecklist()
 initPrint()
 initToc()
+initView()
 initNetwork()

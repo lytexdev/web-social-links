@@ -31,6 +31,10 @@ summary: >-
   wird. Bei intensiver Belastung ist das normal und kurzfristig, in Ruhe weist ein erhöhter Wert auf
   Sauerstoffmangel im Gewebe, Sepsis oder Störungen der Leberclearance hin. Die Messung ist empfindlich für
   Präanalytik: Ohne Fluorid bilden die Blutzellen im Röhrchen weiter Laktat.
+tldr:
+  - 'Laktat entsteht, wenn Muskeln schnell Energie ohne genug Sauerstoff gewinnen.'
+  - 'Bei harter Belastung ist ein Anstieg normal und kurz. In Ruhe kann ein hoher Wert auf Sauerstoffmangel oder eine schwere Erkrankung hinweisen.'
+  - 'Die Probe muss richtig behandelt werden, sonst steigt der Wert im Röhrchen weiter.'
 metaDescription: Laktat als Produkt der Glykolyse, Werte bei Belastung, Sepsis-3-Schwelle 2 mmol/l und warum Fluorid-Röhrchen und schnelle Analyse wichtig sind.
 physiology: >-
   In der Glykolyse entsteht aus Glukose Pyruvat und NADH. Pyruvat wird entweder in den Mitochondrien oxidiert

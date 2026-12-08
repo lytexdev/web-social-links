@@ -32,6 +32,12 @@ defineProps<{ page: BloodChapterView }>()
           </ul>
           <div class="p-prose b-summary" v-html="page.summary" />
         </header>
+        <section v-if="page.tldr.length > 0" id="kurz" class="b-tldr" aria-labelledby="kurz-h">
+          <h2 id="kurz-h">Kurz gesagt</h2>
+          <ul>
+            <li v-for="(line, index) in page.tldr" :key="index">{{ line }}</li>
+          </ul>
+        </section>
         <section
           v-for="section in page.sections"
           :id="section.id"

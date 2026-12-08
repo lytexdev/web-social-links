@@ -80,6 +80,10 @@ summary: >-
   beiden, dazu Alter und Geschlecht. Der aktuelle Standard ist CKD-EPI 2021 ohne Ethnie-Koeffizienten. Jede Gleichung
   erbt die Störgrößen ihres Markers: Bei viel Muskelmasse, Fleisch oder Kreatin unterschätzt die kreatininbasierte
   eGFR die Filtration. Die kombinierte Gleichung aus Kreatinin und Cystatin C ist die genaueste Schätzung.
+tldr:
+  - 'Die eGFR ist keine Messung, sondern eine Schätzung, wie gut die Nieren das Blut filtern.'
+  - 'Sie wird aus Kreatinin oder Cystatin C plus Alter und Geschlecht berechnet. Je höher, desto besser die Filterleistung.'
+  - 'Viel Muskelmasse, Fleisch oder Kreatin lassen die kreatininbasierte eGFR schlechter aussehen, als die Niere ist.'
 metaDescription: eGFR nach CKD-EPI 2021, KDIGO-Stadien G1 bis G5, warum Muskelmasse und Kreatin die Schätzung verfälschen und wann Cystatin C hilft.
 physiology: >-
   Die glomeruläre Filtrationsrate ist das Plasmavolumen, das alle Glomeruli zusammen pro Minute filtrieren. Sie

@@ -111,3 +111,62 @@ test('tool pages pass accessibility checks in light mode and with reduced motion
   )
   expect(animated).toBe(0)
 })
+
+test('the simple view hides the expert sections and a deep link opens them', async ({ page }) => {
+  await page.goto('/guides/blutwerte/ferritin')
+  await expect(page.getByRole('heading', { name: 'Kurz gesagt' })).toBeVisible()
+  const physiology = page.getByRole('heading', { name: 'Physiologie und Mechanismus' })
+  await expect(physiology).toBeHidden()
+  await page.getByText('Ausführlich', { exact: true }).click()
+  await expect(physiology).toBeVisible()
+  await page.reload()
+  await expect(physiology).toBeVisible()
+  await page.getByText('Einfach', { exact: true }).click()
+  await page.goto('/guides/blutwerte/tsh#evidenz')
+  await expect(page.getByRole('heading', { name: 'Evidenz', exact: true })).toBeVisible()
+  await expectAccessible(page)
+})
+
+test('the cluster network zooms, explains a marker and goes full screen', async ({ page }) => {
+  await page.goto('/guides/blutwerte/netzwerk')
+  const svg = page.locator('.b-network-svg')
+  const before = await svg.getAttribute('viewBox')
+  await page.getByRole('button', { name: 'Vergrößern' }).click()
+  await expect(svg).not.toHaveAttribute('viewBox', before ?? '')
+  await page.getByRole('button', { name: 'Zurücksetzen' }).click()
+  await expect(svg).toHaveAttribute('viewBox', before ?? '')
+  const ferritin = page.locator('.b-node[data-slug="ferritin"]')
+  await ferritin.hover()
+  const card = page.locator('[data-b-network-card]')
+  await expect(card).toBeVisible()
+  await expect(card).toContainText('Ferritin')
+  await expect(card.getByRole('link', { name: 'Marker öffnen' })).toHaveAttribute(
+    'href',
+    '/guides/blutwerte/ferritin',
+  )
+  await ferritin.focus()
+  await expect(ferritin).toHaveAttribute('aria-describedby', 'b-network-card')
+  await page.getByRole('button', { name: 'Vollbild' }).click()
+  await expect(page.getByRole('button', { name: 'Vollbild beenden' })).toBeVisible()
+  await page.getByRole('button', { name: 'Vollbild beenden' }).click()
+  await expect(page.getByRole('button', { name: 'Vollbild', exact: true })).toBeVisible()
+  await expectAccessible(page)
+})
+
+test('a tap on a network node shows the summary before it opens the marker', async ({
+  browser,
+}) => {
+  const context = await browser.newContext({
+    hasTouch: true,
+    viewport: { width: 390, height: 800 },
+  })
+  const page = await context.newPage()
+  await page.goto('/guides/blutwerte/netzwerk')
+  const node = page.locator('.b-node[data-slug="ferritin"] circle')
+  await node.tap()
+  await expect(page.locator('[data-b-network-card]')).toBeVisible()
+  await expect(page).toHaveURL(/\/netzwerk$/)
+  await node.tap()
+  await expect(page).toHaveURL(/\/guides\/blutwerte\/ferritin$/)
+  await context.close()
+})

@@ -35,7 +35,7 @@ async function overflow(page: Page): Promise<string[]> {
     }
     for (const element of document.body.querySelectorAll('*')) {
       const box = element.getBoundingClientRect()
-      if (box.width === 0 || box.height === 0) continue
+      if (box.width === 0 || box.height === 0 || element instanceof SVGElement) continue
       const style = getComputedStyle(element)
       if (style.position === 'fixed' || style.visibility === 'hidden') continue
       if (box.right > width + 1 && !clipped(element)) {

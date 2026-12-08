@@ -20,6 +20,10 @@ summary: >-
   Leberdurchgang übrig bleibt, und das in Assays, die sich um den Faktor zwei unterscheiden können. Ein Insulinwert ist
   deshalb immer an Zeitpunkt, Glukose und Labormethode gebunden. Für die Frage nach Insulinresistenz siehe
   [Nüchtern-Insulin](/guides/blutwerte/nuechtern-insulin), für die Eigenproduktion [C-Peptid](/guides/blutwerte/c-peptid).
+tldr:
+  - 'Insulin ist das Hormon, das Zucker aus dem Blut in die Zellen bringt.'
+  - 'Der Wert hängt stark davon ab, wann man gegessen hat, und Labore messen unterschiedlich.'
+  - 'Für die Frage nach Insulinresistenz eignet sich das Nüchterninsulin, für die eigene Insulinbildung das C-Peptid.'
 metaDescription: Insulin im Blut, First-Pass der Leber, Assayunterschiede, Umrechnung µU/ml in pmol/l, Hämolyse, Biotin und Abgrenzung zu C-Peptid.
 physiology: >-
   Die Betazelle spaltet Proinsulin in Insulin und C-Peptid im Verhältnis eins zu eins. Insulin gelangt zuerst über die

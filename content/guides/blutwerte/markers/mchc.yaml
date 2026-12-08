@@ -36,6 +36,10 @@ summary: >-
   Hämoglobin lösen kann. Diagnostisch ist es vor allem ein Plausibilitäts- und Artefaktdetektor:
   Ein hohes MCHC entsteht fast immer durch Messstörungen oder eine Sphärozytose, nicht durch eine
   echte Überladung.
+tldr:
+  - 'Das MCHC zeigt, wie dicht der rote Blutfarbstoff in den roten Blutkörperchen gepackt ist.'
+  - 'Der Wert schwankt nur wenig. Auffällige Werte kommen oft von Messstörungen.'
+  - 'Ein niedriger Wert kann bei schwerem Eisenmangel auftreten.'
 metaDescription: MCHC als Hämoglobinkonzentration in der Erythrozyte, enger Referenzbereich, Artefakte und Sphärozytose, Abgrenzung zu MCV und MCH.
 physiology: >-
   Das MCHC ergibt sich als Quotient aus Hämoglobinkonzentration des Vollbluts und Hämatokrit und

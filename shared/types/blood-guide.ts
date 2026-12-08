@@ -99,12 +99,14 @@ export interface GaugeView {
 export interface TocEntry {
   id: string
   label: string
+  expert?: boolean
 }
 
 export interface BloodMarkerView {
   view: 'marker'
   slug: string
   name: string
+  tldr: string[]
   abbreviations: string[]
   synonyms: string[]
   englishName: string
@@ -159,6 +161,7 @@ export interface BloodChapterView {
   view: 'chapter'
   slug: string
   title: string
+  tldr: string[]
   category: BloodLink
   summary: string
   sections: Array<{ id: string; title: string; html: string }>
@@ -357,6 +360,8 @@ export interface NetworkView {
     y: number
     href: string
     neighbors: string[]
+    tldr: string
+    categoryTitle: string
   }>
   edges: Array<{ from: string; to: string; x1: number; y1: number; x2: number; y2: number }>
   categories: Array<{ id: string; title: string; index: number }>

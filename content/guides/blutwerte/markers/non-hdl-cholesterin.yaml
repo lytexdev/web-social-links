@@ -47,6 +47,10 @@ summary: >-
   atherogenen Partikel: LDL, VLDL, IDL, Remnants und Lp(a). Der Wert kostet nichts extra, braucht keine
   Nüchternheit und hängt nicht von einer Schätzformel ab. In Statinstudien war Non-HDL-C unter Therapie etwas
   enger mit Ereignissen verbunden als LDL-C, und die ESC/EAS-Leitlinie führt es als sekundäres Therapieziel.
+tldr:
+  - 'Non-HDL-Cholesterin ist das Gesamtcholesterin minus HDL. Es umfasst alle Teilchen, die Gefäße schädigen können.'
+  - 'Es kostet nichts extra, braucht keine Nüchternheit und beschreibt das Risiko oft etwas besser als LDL allein.'
+  - 'Wie beim LDL gilt: dauerhaft niedriger ist für die Gefäße besser.'
 metaDescription: Non-HDL-C ist Gesamtcholesterin minus HDL-C, erfasst alle atherogenen Partikel, braucht keine Nüchternheit. ESC-Ziele 85, 100, 130 mg/dl.
 physiology: >-
   Das Cholesterin im Plasma verteilt sich auf zwei Familien: HDL mit ApoA1 und die ApoB-haltigen Lipoproteine.

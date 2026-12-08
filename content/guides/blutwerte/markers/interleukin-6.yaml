@@ -27,6 +27,10 @@ summary: >-
   und Hepcidin steuert. Es ist gleichzeitig ein Myokin: Arbeitende Muskulatur setzt es in großer Menge frei, ohne dass
   eine Entzündung vorliegt. Der Wert reagiert innerhalb von Stunden, schwankt über den Tag und ist zwischen Assays
   schlecht vergleichbar. Einen etablierten Referenzbereich gibt es nicht.
+tldr:
+  - 'Interleukin-6 ist ein Botenstoff, der Entzündungsreaktionen im Körper anstößt.'
+  - 'Auch arbeitende Muskeln setzen viel davon frei, ohne dass eine Entzündung vorliegt.'
+  - 'Der Wert schwankt schnell und es gibt keinen festen Normalbereich. Für Routinefragen eignet sich CRP besser.'
 metaDescription: Interleukin-6 als Steuerzytokin der Akute-Phase-Reaktion und als Myokin, Training, Tagesrhythmik, Assayprobleme und Bezug zu CRP.
 physiology: >-
   Interleukin-6 wird von Makrophagen, Endothelzellen, Fibroblasten, Adipozyten und Muskelfasern gebildet und
