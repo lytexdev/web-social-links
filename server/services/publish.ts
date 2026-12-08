@@ -1,3 +1,4 @@
+import { PUBLIC_TEXT } from '../../shared/constants/public-text'
 import { desc, eq, max } from 'drizzle-orm'
 import type { BlockNode, BlockType } from '../../shared/schemas/content'
 import { strictBlockData } from '../../shared/schemas/content'
@@ -20,6 +21,7 @@ import { iconExists, iconSvgs } from './icons'
 import { kvSet } from './kv'
 import {
   hasPlaceholders,
+  markAiImages,
   renderDocumentParts,
   renderTextMarkdown,
   type DocumentPart,
@@ -44,6 +46,7 @@ export interface SnapshotMedia extends MediaVariants {
   height: number
   alt: string
   decorative: boolean
+  ai?: boolean
 }
 
 export interface SnapshotPage {
@@ -66,6 +69,7 @@ export interface Snapshot {
   textLinks: Record<string, string[]>
   icons: Record<string, string>
   media: Record<string, SnapshotMedia>
+  aiMedia?: string[]
   themeCss: string
 }
 
@@ -194,13 +198,18 @@ export async function buildSnapshot(
     }
   }
 
+  const aiMedia = [...mediaRows.values()].filter((row) => row.aiGenerated).map((row) => row.id)
+  const aiSet = new Set(aiMedia)
+  const aiLabel = PUBLIC_TEXT[settings.site.lang].ai
   const pages: SnapshotPage[] = listPages().map((row) => ({
     id: row.id,
     slug: row.slug,
     title: row.title,
     kind: row.kind,
     markdown: row.markdown,
-    parts: renderDocumentParts(row.markdown),
+    parts: renderDocumentParts(row.markdown).map((part) =>
+      part.kind === 'html' ? { ...part, html: markAiImages(part.html, aiSet, aiLabel) } : part,
+    ),
   }))
 
   const liveBlocks = new Set(blocks.flatMap((node) => [node.id, ...node.children.map((c) => c.id)]))
@@ -293,6 +302,7 @@ export async function buildSnapshot(
       height: row.height,
       alt: row.alt,
       decorative: row.decorative,
+      ai: row.aiGenerated,
     }
   }
 
@@ -307,6 +317,7 @@ export async function buildSnapshot(
     textLinks,
     icons: await iconSvgs(iconRefs),
     media,
+    aiMedia,
     themeCss: themeCss(settings.theme),
   }
   return { snapshot, issues }

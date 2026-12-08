@@ -1,0 +1,1 @@
+ALTER TABLE `media` ADD `ai_generated` integer DEFAULT false NOT NULL;

@@ -7,6 +7,7 @@ interface MediaItem {
   height: number
   alt: string
   decorative: boolean
+  aiGenerated: boolean
   preview: string
   url: string
   usages: Array<{ kind: string; label: string }>
@@ -44,7 +45,7 @@ function saveText(item: MediaItem): void {
     setTimeout(async () => {
       await request(`/api/admin/media/${item.id}`, {
         method: 'PATCH',
-        body: { alt: item.alt, decorative: item.decorative },
+        body: { alt: item.alt, decorative: item.decorative, aiGenerated: item.aiGenerated },
       })
     }, 500),
   )
@@ -140,6 +141,19 @@ async function remove(): Promise<void> {
               @change="saveText(item)"
             />
             {{ t.media.decorative }}
+          </label>
+          <label class="flex items-start gap-3 text-sm">
+            <input
+              v-model="item.aiGenerated"
+              type="checkbox"
+              class="a-check mt-0.5"
+              :aria-describedby="`ai-hint-${item.id}`"
+              @change="saveText(item)"
+            />
+            <span>
+              {{ t.media.aiGenerated }}
+              <span :id="`ai-hint-${item.id}`" class="block text-muted">{{ t.media.aiHint }}</span>
+            </span>
           </label>
           <p class="text-sm text-muted">
             {{

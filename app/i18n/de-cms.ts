@@ -206,6 +206,9 @@ export const deCms = {
     alt: 'Alternativtext',
     altMissing: 'Alternativtext fehlt',
     decorative: 'Dekorativ',
+    aiGenerated: 'Mit KI erstellt oder wesentlich bearbeitet',
+    aiHint:
+      'Auf der Seite erscheint dann ein kleines AI-Zeichen auf dem Bild. Das dient der Transparenzpflicht nach Art. 50 KI-Verordnung.',
     usage: 'Verwendet in {count} Stellen',
     unused: 'Nicht verwendet',
     published: 'Auf der veröffentlichten Seite',

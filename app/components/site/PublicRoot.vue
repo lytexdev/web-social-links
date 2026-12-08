@@ -5,6 +5,7 @@ import { INDEX_META } from '#shared/constants/routing'
 const event = useRequestEvent()
 const model = event?.context.publicModel as PublicModel | undefined
 if (!model) throw createError({ statusCode: 404, statusMessage: 'Not Found', fatal: true })
+provide('aiLabel', model.text.ai)
 
 const meta = [
   { name: 'description', content: model.description },

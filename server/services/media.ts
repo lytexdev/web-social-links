@@ -260,6 +260,7 @@ export async function storeUpload(
     decorative: false,
     dominantColor: processed.dominantColor,
     animated: processed.animated,
+    aiGenerated: false,
     createdAt: Date.now(),
   }
   db.insert(media).values(row).run()
@@ -309,7 +310,7 @@ export function listMedia(): MediaRow[] {
 
 export function updateMediaText(
   id: string,
-  patch: { alt?: string; decorative?: boolean },
+  patch: { alt?: string; decorative?: boolean; aiGenerated?: boolean },
   userId: string,
 ): MediaRow {
   getMedia(id)

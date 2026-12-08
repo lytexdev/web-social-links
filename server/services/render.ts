@@ -60,6 +60,7 @@ export function imageView(
     width: media.width,
     height: media.height,
     alt: media.decorative ? '' : alt || media.alt,
+    ai: media.ai === true,
     avif: media.formats.includes('avif') ? set('avif') : '',
     webp: set('webp'),
     src: `/media/${mediaFileName(id, media.hash, fallbackWidth, 'webp')}`,

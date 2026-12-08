@@ -10,7 +10,11 @@ export default defineEventHandler(async (event) => {
   const { id } = parseParams(event, z.object({ id: mediaIdField }))
   const body = await parseBody(
     event,
-    z.object({ alt: z.string().trim().max(200).optional(), decorative: z.boolean().optional() }),
+    z.object({
+      alt: z.string().trim().max(200).optional(),
+      decorative: z.boolean().optional(),
+      aiGenerated: z.boolean().optional(),
+    }),
   )
   return presentMedia(updateMediaText(id, body, user.id), mediaUsages().get(id))
 })

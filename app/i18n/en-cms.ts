@@ -198,6 +198,9 @@ export const enCms: typeof deCms = {
     alt: 'Alternative text',
     altMissing: 'Alternative text missing',
     decorative: 'Decorative',
+    aiGenerated: 'Made or substantially edited with AI',
+    aiHint:
+      'The page then shows a small AI mark on the image, as transparency under Art. 50 of the EU AI Act requires.',
     usage: 'Used in {count} places',
     unused: 'Not used',
     published: 'On the published page',

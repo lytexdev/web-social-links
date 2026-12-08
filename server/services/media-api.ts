@@ -19,6 +19,7 @@ export function presentMedia(row: MediaRow, usages: Usage[] = []) {
     bytes: row.bytes,
     alt: row.alt,
     decorative: row.decorative,
+    aiGenerated: row.aiGenerated,
     animated: row.animated,
     dominantColor: row.dominantColor,
     createdAt: row.createdAt,

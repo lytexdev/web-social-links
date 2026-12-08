@@ -14,6 +14,7 @@ export interface ImageView {
   width: number
   height: number
   alt: string
+  ai: boolean
   avif: string
   webp: string
   src: string
@@ -111,6 +112,7 @@ export interface PublicText {
   themeDark: string
   home: string
   guides: string
+  ai: string
 }
 
 export interface ChromeModel {

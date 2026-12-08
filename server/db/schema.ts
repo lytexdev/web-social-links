@@ -172,6 +172,7 @@ export const media = sqliteTable(
     decorative: integer('decorative', { mode: 'boolean' }).notNull().default(false),
     dominantColor: text('dominant_color'),
     animated: integer('animated', { mode: 'boolean' }).notNull().default(false),
+    aiGenerated: integer('ai_generated', { mode: 'boolean' }).notNull().default(false),
     createdAt: integer('created_at').notNull(),
   },
   (table) => [uniqueIndex('media_sha256_unique').on(table.sha256)],

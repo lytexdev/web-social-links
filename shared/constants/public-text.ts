@@ -19,6 +19,7 @@ export const PUBLIC_TEXT: Record<'de' | 'en', Omit<PublicText, 'affiliate'>> = {
     themeDark: 'Auf dunkles Design umschalten',
     home: 'Zur Startseite',
     guides: 'Alle Guides',
+    ai: 'Mit KI erstellt',
   },
   en: {
     newTab: 'opens in a new tab',
@@ -38,5 +39,6 @@ export const PUBLIC_TEXT: Record<'de' | 'en', Omit<PublicText, 'affiliate'>> = {
     themeDark: 'Switch to the dark theme',
     home: 'Back to the start page',
     guides: 'All guides',
+    ai: 'Made with AI',
   },
 }

@@ -198,3 +198,15 @@ export function renderPagePreview(source: string, label: (id: string) => string 
 export function hasPlaceholders(source: string): boolean {
   return /\{\{[^}]{1,80}\}\}/.test(source)
 }
+
+export function markAiImages(html: string, ai: ReadonlySet<string>, label: string): string {
+  if (ai.size === 0) return html
+  return html.replace(
+    /<img\b[^>]*\bsrc="\/media\/([A-Za-z0-9_-]{12})-[^"]*"[^>]*>/g,
+    (tag: string, id: string) => {
+      if (!ai.has(id)) return tag
+      const silent = /\balt=""/.test(tag) ? ' aria-hidden="true"' : ''
+      return `<span class="p-ai">${tag}<span class="p-ai-badge" title="${escapeHtml(label)}"${silent}><span aria-hidden="true">AI</span><span class="sr-only">${escapeHtml(label)}</span></span></span>`
+    },
+  )
+}
