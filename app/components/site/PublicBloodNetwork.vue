@@ -11,7 +11,7 @@ defineProps<{ page: NetworkView }>()
       <svg
         class="b-network-svg"
         :viewBox="`0 0 ${page.width} ${page.height}`"
-        role="img"
+        role="group"
         aria-labelledby="b-network-title b-network-desc"
       >
         <title id="b-network-title">Cluster-Netzwerk der Blutwerte</title>

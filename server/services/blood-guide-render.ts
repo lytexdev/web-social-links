@@ -280,7 +280,7 @@ function markerView(
   }
   const toc = [
     { id: 'kurzfassung', label: SECTION_LABELS.summary },
-    { id: 'einordner', label: SECTION_LABELS.gauge },
+    ...(marker.ranges.length > 0 ? [{ id: 'einordner', label: SECTION_LABELS.gauge }] : []),
     { id: 'bereiche', label: SECTION_LABELS.ranges },
     { id: 'physiologie', label: SECTION_LABELS.physiology },
     ...(causes.length > 0 ? [{ id: 'ursachen', label: SECTION_LABELS.causes }] : []),

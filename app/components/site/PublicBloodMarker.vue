@@ -60,7 +60,7 @@ const action = `${props.base}/${props.page.slug}`
           <div class="p-prose" v-html="page.html.summary" />
         </section>
 
-        <PublicBloodGauge :page="page" :action="action" />
+        <PublicBloodGauge v-if="page.ranges.length > 0" :page="page" :action="action" />
 
         <section id="bereiche" class="b-section" aria-labelledby="bereiche-h">
           <h2 id="bereiche-h">Bereiche</h2>
@@ -68,7 +68,11 @@ const action = `${props.base}/${props.page.slug}`
             Referenzbereiche beschreiben eine Population, Optimalbereiche ein Risiko.
             Laborspezifische Bereiche auf dem eigenen Befund haben Vorrang.
           </p>
-          <div class="b-table-wrap">
+          <p v-if="page.ranges.length === 0" class="b-muted">
+            Für diesen Marker ist noch kein belegter Bereich hinterlegt. Maßgeblich ist der Bereich
+            auf dem eigenen Befund.
+          </p>
+          <div v-else class="b-table-wrap">
             <table class="b-table">
               <thead>
                 <tr>
@@ -257,6 +261,7 @@ const action = `${props.base}/${props.page.slug}`
           </template>
           <p>
             <a
+              class="r-chip"
               :href="`${base}/vergleich?m=${[page.slug, ...page.cluster.slice(0, 2).map((link) => link.href.split('/').pop())].join(',')}`"
               >Mit verwandten Markern vergleichen</a
             >

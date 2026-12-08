@@ -13,6 +13,7 @@ export default defineNitroPlugin((nitroApp) => {
     }
     const model = event.context.publicModel
     if (model?.kind === 'blood') {
+      html.head.push('<link rel="stylesheet" href="/css/blood.css">')
       html.head.push(`<script type="application/ld+json">${model.jsonLd}</script>`)
       html.bodyAppend.push('<script src="/js/blood-guide.js" type="module"></script>')
     }

@@ -79,7 +79,7 @@ export function glossaryLinker(guide: BloodGuide, base: string): GlossaryLinker 
   const terms = [...guide.glossary].sort((a, b) => b.term.length - a.term.length)
   const patterns = terms.map((term) => ({
     term,
-    regex: new RegExp(`(^|[^\\p{L}\\p{N}])(${escapeRegExp(term.term)})(?=[^\\p{L}\\p{N}]|$)`, 'u'),
+    regex: new RegExp(`(^|[^\\p{L}\\p{N}])(${escapeRegExp(term.term)})(?=[^\\p{L}\\p{N}]|$)`, 'iu'),
   }))
   return {
     link(html: string): string {

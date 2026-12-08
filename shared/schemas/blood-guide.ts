@@ -230,7 +230,10 @@ export const markerSchema = z
     category: z.enum(CATEGORY_IDS),
     matrix: z.enum(MATRICES),
     tube: prose.optional(),
-    conversion: slug.optional(),
+    conversion: z
+      .string()
+      .regex(/^[a-z][a-zA-Z0-9]*$/)
+      .optional(),
     units: z.array(unitSchema).min(1).optional(),
     ranges: z.array(rangeSchema),
     summary: prose,
