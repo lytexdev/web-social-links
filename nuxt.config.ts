@@ -39,6 +39,12 @@ export default defineNuxtConfig({
     '/admin': { ssr: false, noScripts: false },
     '/admin/preview': { ssr: true, noScripts: true },
     '/_nuxt/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/og/**': {
+      headers: {
+        'cache-control': 'public, max-age=31536000, immutable',
+        'cross-origin-resource-policy': 'cross-origin',
+      },
+    },
   },
   vite: {
     plugins: [tailwindcss()],

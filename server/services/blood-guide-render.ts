@@ -84,6 +84,7 @@ type Query = Record<string, string>
 type UnitSystem = 'konventionell' | 'SI'
 
 export const BLOOD_BASE = `/${GUIDES_PATH}/${BLOOD_PATH}`
+export const BLOOD_OG_BASE = `/og/${BLOOD_PATH}`
 
 export interface BloodAssets {
   compiled: CompiledGuide
@@ -1224,8 +1225,10 @@ export function buildBloodModel(
   const crumbs = [{ href: `/${GUIDES_PATH}`, label: guidesTitle }, ...resolved.crumbs]
   const unitPage = resolved.page.view === 'marker' || resolved.page.view === 'compare'
   const title = base.title ? `${resolved.heading} · ${base.title}` : resolved.heading
+  const ogFile = assets.compiled.og?.[options.segments.join('/')]
   return {
     ...base,
+    ogImage: ogFile ? `${options.origin}${BLOOD_OG_BASE}/${ogFile}` : base.ogImage,
     kind: 'blood',
     title,
     description: resolved.description || base.description,

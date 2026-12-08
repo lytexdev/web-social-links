@@ -10,7 +10,7 @@ export type RouteKind =
   | 'unknown-api'
   | 'internal'
 
-const ASSET_PREFIXES = ['/_nuxt/', '/js/', '/icons/']
+const ASSET_PREFIXES = ['/_nuxt/', '/js/', '/css/', '/og/', '/icons/']
 const ASSET_FILES = new Set(['/favicon.ico', '/apple-touch-icon.png', '/icon.png'])
 
 export function routeKind(path: string): RouteKind {

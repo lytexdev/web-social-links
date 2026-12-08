@@ -36,6 +36,7 @@ export interface CompiledGuide {
   guide: BloodGuide
   search: SearchEntry[]
   network: Network
+  og?: Record<string, string>
 }
 
 export interface BloodLink {

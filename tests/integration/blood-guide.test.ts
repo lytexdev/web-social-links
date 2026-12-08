@@ -53,6 +53,24 @@ describe('blood value guide', () => {
     expect(response.headers['x-robots-tag']).toContain('index')
   })
 
+  it('links a prerendered preview image per guide page that messengers may fetch', async () => {
+    const marker = await page('/guides/blutwerte/ferritin')
+    const match = marker.text.match(
+      /property="og:image" content="https?:\/\/[^/"]+(\/og\/blutwerte\/ferritin-[0-9a-f]{12}\.jpg)"/,
+    )
+    expect(match).not.toBeNull()
+    expect(marker.text).toContain('content="summary_large_image"')
+    const image = await rawRequest(server, match?.[1] ?? '')
+    expect(image.status).toBe(200)
+    expect(image.headers['content-type']).toBe('image/jpeg')
+    expect(image.headers['cross-origin-resource-policy']).toBe('cross-origin')
+    expect(image.headers['cache-control']).toContain('immutable')
+    const calculator = await page('/guides/blutwerte/rechner/homa')
+    expect(calculator.text).toMatch(/\/og\/blutwerte\/rechner-homa-[0-9a-f]{12}\.jpg/)
+    const index = await page('/guides/blutwerte')
+    expect(index.text).toMatch(/\/og\/blutwerte\/index-[0-9a-f]{12}\.jpg/)
+  })
+
   it('places a submitted value without storing the page in any cache', async () => {
     const response = await page('/guides/blutwerte/ferritin?wert=20&unit=%C2%B5g%2Fl')
     expect(response.status).toBe(200)

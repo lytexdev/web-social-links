@@ -6,6 +6,8 @@ describe('routeKind', () => {
   it.each([
     ['/healthz', 'health'],
     ['/_nuxt/entry.js', 'asset'],
+    ['/css/blood.css', 'asset'],
+    ['/og/blutwerte/ferritin-0123456789ab.jpg', 'asset'],
     ['/media/abc-def-96.webp', 'media'],
     ['/admin', 'admin-page'],
     ['/admin/design', 'admin-page'],
