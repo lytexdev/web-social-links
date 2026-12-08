@@ -20,3 +20,9 @@ AGENTS.md
 *.local.json
 *.sqlite
 *.sqlite-*
+server/assets/icons
+server/assets/guides
+public/js/calc
+public/js/guide
+public/css
+public/og
