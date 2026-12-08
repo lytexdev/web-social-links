@@ -1,5 +1,5 @@
 - id: methodik
-  title: Methodik und Testmodalität
+  title: Methodik & Testmodalität
   summary: Matrix, Röhrchen, Entnahmeart und Präanalytik entscheiden darüber, ob ein Wert überhaupt interpretierbar ist
   icon: test-pipe
   keywords:
@@ -35,7 +35,7 @@
     - Inflammation
     - Akute-Phase
 - id: glukose
-  title: Glukosestoffwechsel und Pankreas
+  title: Glukosestoffwechsel & Pankreas
   summary: Glukose, Insulin, Langzeitmarker und exokrine Pankreasenzyme
   icon: candy
   keywords:
@@ -47,7 +47,7 @@
     - Pankreas
     - Bauchspeicheldrüse
 - id: lipide
-  title: Lipide und kardiovaskuläres Risiko
+  title: Lipide & kardiovaskuläres Risiko
   summary: Cholesterinmasse, Partikelzahl, genetisches Lp(a) und Membranfettsäuren
   icon: droplet-half-2
   keywords:
@@ -57,7 +57,7 @@
     - Lipidprofil
     - Herz-Kreislauf
 - id: vitamine
-  title: Vitamine und Methylierung
+  title: Vitamine & Methylierung
   summary: Vitamin D, B12, Folat, B6 und Homocystein als funktioneller Endpunkt
   icon: sun
   keywords:
@@ -76,7 +76,7 @@
     - Fettleber
     - Galle
 - id: muskel
-  title: Muskel und Energiestoffwechsel
+  title: Muskel & Energiestoffwechsel
   summary: Creatinkinase und Laktat zwischen Trainingsreiz, Diagnostik und Leistungsdiagnostik
   icon: barbell
   keywords:
@@ -94,7 +94,7 @@
     - Filtration
     - Harn
 - id: elektrolyte
-  title: Elektrolyte und Mineralien
+  title: Elektrolyte & Mineralien
   summary: Natrium, Kalium, Magnesium, Kalzium und Chlorid mit ihren präanalytischen Artefakten
   icon: bolt
   keywords:

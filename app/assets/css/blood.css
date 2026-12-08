@@ -58,6 +58,7 @@
   margin-top: 1rem;
   padding-bottom: 0.75rem;
   border-bottom: 1px solid var(--wsl-line);
+  position: relative;
   overflow-x: auto;
 }
 
@@ -91,6 +92,32 @@
 
 .b-main {
   margin-top: 2rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.b-main,
+.b-layout > *,
+.b-search > *,
+.b-section,
+.b-gauge,
+.b-gauge-form > *,
+.b-calc-form > *,
+.b-pattern-form > * {
+  min-width: 0;
+}
+
+.b-main .r-chip {
+  min-height: 2rem;
+  padding-block: 0.25rem;
+  white-space: normal;
+  text-align: start;
+}
+
+.b-source-meta,
+.b-formula,
+.b-main a[href^='https://doi.org'] {
+  overflow-wrap: anywhere;
 }
 
 .b-hero {
@@ -332,6 +359,19 @@
   gap: 0.5rem;
 }
 
+.b-field-row {
+  flex-wrap: wrap;
+}
+
+.b-field-row .r-input:first-child {
+  flex-basis: 8rem;
+}
+
+.b-field-row select.r-input {
+  flex: 1 1 7rem;
+  max-width: 100%;
+}
+
 .b-search-row .r-input,
 .b-field-row .r-input:first-child {
   flex: 1;
@@ -410,7 +450,7 @@
 }
 
 .b-category {
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 0.75rem;
 }
@@ -438,6 +478,8 @@
 .b-category-title,
 .b-card-title {
   font-weight: 600;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .b-category-count {
@@ -478,9 +520,28 @@
 .b-legend,
 .b-defs {
   display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.75rem 1rem;
+  gap: 0.25rem;
   margin: 0;
+}
+
+.b-defs dd + dt {
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+  .b-defs {
+    grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+    gap: 0.75rem 1rem;
+  }
+
+  .b-defs dd + dt {
+    margin-top: 0;
+  }
+}
+
+.b-causes > *,
+.b-cause-group li {
+  min-width: 0;
 }
 
 .b-defs dt {
@@ -497,6 +558,7 @@
 }
 
 .b-table-wrap {
+  position: relative;
   overflow-x: auto;
   margin-top: 1rem;
   border: 1px solid var(--wsl-line);
@@ -963,16 +1025,22 @@
   font-weight: 400;
   line-height: 1.5;
   box-shadow: 0 8px 24px color-mix(in srgb, #000 25%, transparent);
-  opacity: 0;
-  visibility: hidden;
+  display: none;
   pointer-events: none;
   transition: opacity var(--wsl-duration-hover) ease-out;
 }
 
 .b-term:hover .b-term-card,
 .b-term:focus-within .b-term-card {
+  display: block;
   opacity: 1;
-  visibility: visible;
+}
+
+@starting-style {
+  .b-term:hover .b-term-card,
+  .b-term:focus-within .b-term-card {
+    opacity: 0;
+  }
 }
 
 .b-figure {
