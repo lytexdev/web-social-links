@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
+- Blood value guide at `/guides/blutwerte`: one page per marker with reference, optimal, threshold and risk ranges kept apart, evidence grades A to D, mechanism, causes, preanalytics, capillary suitability, PED and TRT monitoring context, FAQ and numbered sources with DOI and PMID
+- A range gauge per marker, 16 calculators after the primary literature (HOMA, free testosterone, eGFR, LDL and others) and a unit converter; entered values stay in the browser and never reach the server with JavaScript enabled
+- Search with synonyms, English names, lay terms and typo tolerance, filters for category, evidence, matrix, fasting, capillary suitability and context, a pattern explorer, a comparison of up to three markers, a printable panel builder, a preparation checklist, a cluster network, a glossary with hover cards and 14 explanatory figures
+- Sitemap at `/sitemap.xml` with a pointer in `robots.txt` while indexing is on
+- The privacy policy draft covers the blood value guide when it is enabled
 - References page: a public GitHub repository of Markdown source lists is synced once a day and on request and shown at a configurable address with redirecting aliases, with search, type and topic filters, evidence levels per claim, linked source numbers and a changelog per entry
 - Admin view for the references repository with sync status and notes on incomplete entries
 - Own icons for nasal spray, powder and round tablets, German search terms in the icon picker
