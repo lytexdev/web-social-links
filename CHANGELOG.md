@@ -10,6 +10,13 @@ All notable changes to this project are documented here. The format follows [Kee
 - A range gauge per marker, 16 calculators after the primary literature (HOMA, free testosterone, eGFR, LDL and others) and a unit converter; entered values stay in the browser and never reach the server with JavaScript enabled
 - Search with synonyms, English names, lay terms and typo tolerance, filters for category, evidence, matrix, fasting, capillary suitability and context, a pattern explorer, a comparison of up to three markers, a printable panel builder, a preparation checklist, a cluster network, a glossary with hover cards and 14 explanatory figures
 - A preview image per guide page for messengers and social networks, drawn at build time with the self hosted Montserrat
+- A plain language summary on every blood guide page and a switch between a simple and a detailed view
+- Zoom, drag, full screen and summary cards for the cluster network
+- One glossary for all guides at `/guides/glossar`; the old address redirects there
+- An image from the media library for each sampling method in the blood guide
+- An AI flag for media that adds a small AI badge to the image on every public page
+- The profile avatar and name as a small link to the start page on every subpage and in every footer
+- schema.org data for the start page and the references pages in the sitemap
 - Sitemap at `/sitemap.xml` with a pointer in `robots.txt` while indexing is on
 - The privacy policy draft covers the blood value guide when it is enabled
 - References page: a public GitHub repository of Markdown source lists is synced once a day and on request and shown at a configurable address with redirecting aliases, with search, type and topic filters, evidence levels per claim, linked source numbers and a changelog per entry
@@ -52,6 +59,9 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Fixed
 
+- Guide pages no longer scroll sideways on narrow phones
+- Links to a section of a marker page keep their anchor
+- Related terms in the glossary link to each other instead of disappearing
 - The syringe drawing stuck out of the result box next to the amount
 - The scale under the syringe kept the name of the previously chosen syringe while typing
 - Without JavaScript the peptide calculator ignored the switch to the nasal spray and always computed a syringe
